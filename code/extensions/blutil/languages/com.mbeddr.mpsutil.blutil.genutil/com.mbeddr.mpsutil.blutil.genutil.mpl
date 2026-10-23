@@ -66,7 +66,7 @@
           <greater-priority-mapping>
             <generator generatorUID="afbe2b2e-ae8e-4fde-a4ba-1b3fa862ed4f(com.mbeddr.mpsutil.blutil.genutil#8997822907117612984)" />
             <external-mapping>
-              <mapping-node modelUID="r:97d56114-1dce-45d8-861d-a7c3e9a761c6(main@generator)" nodeID="8997822907117612985" />
+              <mapping-node modelUID="r:97d56114-1dce-45d8-861d-a7c3e9a761c6(com.mbeddr.mpsutil.blutil.genutil.generator.template.main@generator)" nodeID="8997822907117612985" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>

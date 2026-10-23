@@ -8,7 +8,7 @@ import jetbrains.mps.smodel.language.LanguageRuntime;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.mps.openapi.module.SModuleReference;
 import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
-import main.QueriesGenerated;
+import com.mbeddr.mpsutil.blutil.genutil.generator.template.main.QueriesGenerated;
 import java.util.Collection;
 import org.jetbrains.mps.openapi.language.SLanguage;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
@@ -43,6 +43,6 @@ public class Generator extends TemplateModuleInterpreted2 {
 
   @Override
   public Collection<TemplateMappingPriorityRule> getPriorities() {
-    return TemplateUtil.asCollection(TemplateUtil.createAfterOrTogetherRule(TemplateUtil.createRefExternal("afbe2b2e-ae8e-4fde-a4ba-1b3fa862ed4f(com.mbeddr.mpsutil.blutil.genutil#8997822907117612984)", TemplateUtil.createRefNormal("r:97d56114-1dce-45d8-861d-a7c3e9a761c6(main@generator)", "8997822907117612985", "GeneratorUtil")), TemplateUtil.createRefExternal("f1457ec8-c780-4f6f-89b4-c79af7789be1(jetbrains.mps.lang.generator#1167163152317)", TemplateUtil.createRefNormal("r:00000000-0000-4000-0000-011c895902e9(jetbrains.mps.lang.generator.generator.baseLanguage.template.main@generator)", "4914935534438618871", "GenMain"))));
+    return TemplateUtil.asCollection(TemplateUtil.createAfterOrTogetherRule(TemplateUtil.createRefExternal("afbe2b2e-ae8e-4fde-a4ba-1b3fa862ed4f(com.mbeddr.mpsutil.blutil.genutil#8997822907117612984)", TemplateUtil.createRefNormal("r:97d56114-1dce-45d8-861d-a7c3e9a761c6(com.mbeddr.mpsutil.blutil.genutil.generator.template.main@generator)", "8997822907117612985", "GeneratorUtil")), TemplateUtil.createRefExternal("f1457ec8-c780-4f6f-89b4-c79af7789be1(jetbrains.mps.lang.generator#1167163152317)", TemplateUtil.createRefNormal("r:00000000-0000-4000-0000-011c895902e9(jetbrains.mps.lang.generator.generator.baseLanguage.template.main@generator)", "4914935534438618871", "GenMain"))));
   }
 }

@@ -8,7 +8,7 @@ import jetbrains.mps.smodel.language.LanguageRuntime;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.mps.openapi.module.SModuleReference;
 import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
-import main.QueriesGenerated;
+import de.q60.mps.shadowmodels.transformation.generator.template.main.QueriesGenerated;
 import jetbrains.mps.generator.runtime.TemplateModuleBase;
 import java.util.Collection;
 import org.jetbrains.mps.openapi.language.SLanguage;
@@ -55,6 +55,6 @@ public class Generator extends TemplateModuleInterpreted2 {
 
   @Override
   public Collection<TemplateMappingPriorityRule> getPriorities() {
-    return TemplateUtil.asCollection(TemplateUtil.createStrictlyAfterRule(TemplateUtil.createRefExternal("955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)", TemplateUtil.createRefNormal("r:86e5b406-daab-41a3-9a8d-885e22836214(main@generator)", "9155712576884065731", "9155712576884065731")), TemplateUtil.createRefExternal("9403afb2-a8b8-418b-add1-1ddb008187f1(de.q60.mps.polymorphicfunctions#01)", TemplateUtil.createRefLocal())), TemplateUtil.createStrictlyBeforeRule(TemplateUtil.createRefExternal("955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)", TemplateUtil.createRefNormal("r:86e5b406-daab-41a3-9a8d-885e22836214(main@generator)", "6069004802150030168", "mc_main")), TemplateUtil.createRefExternal("9403afb2-a8b8-418b-add1-1ddb008187f1(de.q60.mps.polymorphicfunctions#01)", TemplateUtil.createRefLocal())));
+    return TemplateUtil.asCollection(TemplateUtil.createStrictlyAfterRule(TemplateUtil.createRefExternal("955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)", TemplateUtil.createRefNormal("r:86e5b406-daab-41a3-9a8d-885e22836214(de.q60.mps.shadowmodels.transformation.generator.template.main@generator)", "9155712576884065731", "9155712576884065731")), TemplateUtil.createRefExternal("9403afb2-a8b8-418b-add1-1ddb008187f1(de.q60.mps.polymorphicfunctions#01)", TemplateUtil.createRefLocal())), TemplateUtil.createStrictlyBeforeRule(TemplateUtil.createRefExternal("955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)", TemplateUtil.createRefNormal("r:86e5b406-daab-41a3-9a8d-885e22836214(de.q60.mps.shadowmodels.transformation.generator.template.main@generator)", "6069004802150030168", "mc_main")), TemplateUtil.createRefExternal("9403afb2-a8b8-418b-add1-1ddb008187f1(de.q60.mps.polymorphicfunctions#01)", TemplateUtil.createRefLocal())));
   }
 }

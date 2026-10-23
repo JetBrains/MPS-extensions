@@ -48,6 +48,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 - *de.itemis.mps.editor.celllayout.runtime* When scaling grid rows, the rounding error was always added to the last row, even when its weight was 0, and a weighted row with a height of 0 did not grow.
 - *de.itemis.mps.editor.celllayout.runtime* The selection bounds of cells with a top-down layout overlapped where the gap between two neighbouring cells was closed.
 - *de.itemis.mps.editor.celllayout.runtime* When the layout watchdog had used up its budget, a nested layout started over with a new budget instead of timing out.
+- *nl.f1re.testing* `fileNodeEditor` returned null when editor tests ran headless, for example on CI. It now reads the file editor from the data context of the editor component, as the MPS editor tests do. Use it only on the event dispatch thread (EDT).
 
 ## September 2026
 

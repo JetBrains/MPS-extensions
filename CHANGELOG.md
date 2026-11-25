@@ -6,11 +6,6 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ## November 2026
 
-### Fixed
-
-- *de.itemis.mps.editor.diagram.runtime* Fix `IllegalStateException: Editor is already disposed` logged when a diagram editor is closed while its automatic layout is still running.
-- *de.q60.mps.shadowmodels.runtime* The IDE no longer freezes during Make when shadow models react to repository changes. Shadow models applied these changes in a write action from inside the modal Make progress, which had to wait until generation finished. The changes are now applied after the modal progress closes.
-
 ### Changed
 
 - *com.jetbrains.mpsext.viewmodel* Less memory. A computation that reads more than 100 nodes of one model depends on the roots that contain them instead of on each node, together with a filter of the nodes it read, so that a change of a node it didn't read rarely removes its value. The limit is set with the system property `mpsext.viewmodel.nodeDependencyLimit`. The *View Models* tool window adds the rows below a row when it is first expanded, and drops its rows while it is hidden.
@@ -19,7 +14,12 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Fixed
 
+- *de.itemis.mps.editor.diagram.runtime* Fix `IllegalStateException: Editor is already disposed` logged when a diagram editor is closed while its automatic layout is still running.
+- *de.q60.mps.shadowmodels.runtime* The IDE no longer freezes during Make when shadow models react to repository changes. Shadow models applied these changes in a write action from inside the modal Make progress, which had to wait until generation finished. The changes are now applied after the modal progress closes.
+- *de.itemis.mps.editor.celllayout.runtime* Lines in an indent layout now follow `indent-layout-no-wrap` as in the MPS indent layout. A line does not wrap before a cell that sets it, or before the first cell of a collection that sets it. Cells inside the laid-out collection that set it were ignored before. For subclasses: `IndentLayout.findBestWrapPoint` now returns -1 when no-wrap forbids every break point, and both protected `IndentLayout.isNoWrap` methods are removed.
+- *de.itemis.mps.editor.celllayout.runtime* Text in an indent layout now wraps even when its collection or a cell around it sets `indent-layout-no-wrap` as in the MPS indent layout. Before, such text never wrapped. To keep cells on one line, put them in a horizontal collection.
 - *com.jetbrains.mpsext.viewmodel.runtime* Writing to a view model in a headless run without an IDE (such as the Ant generate task) failed with a NullPointerException in ViewModels.findProject, which broke code that stores check results during generation. View models no longer need a project or an IDE: a write stores the value at once, so reading it back returns it, also while generating.
+- *nl.f1re.testing* `fileNodeEditor` returned null when editor tests ran headless, for example on CI. It now reads the file editor from the data context of the editor component, as the MPS editor tests do. Use it only on the event dispatch thread (EDT).
 
 ## October 2026
 

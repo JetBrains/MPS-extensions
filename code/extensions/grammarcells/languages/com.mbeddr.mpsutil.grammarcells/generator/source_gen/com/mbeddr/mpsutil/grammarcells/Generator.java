@@ -41,7 +41,7 @@ public class Generator extends TemplateModuleInterpreted2 {
 
   @Override
   public Collection<SLanguage> getTargetLanguages() {
-    SLanguage[] rv = new SLanguage[13];
+    SLanguage[] rv = new SLanguage[14];
     rv[0] = MetaAdapterFactory.getLanguage(0x9d69e71978c84286L, 0x90dbfb19c107d049L, "com.mbeddr.mpsutil.grammarcells");
     rv[1] = MetaAdapterFactory.getLanguage(0x654422bfe75f44dcL, 0x936d188890a746ceL, "de.slisson.mps.reflection");
     rv[2] = MetaAdapterFactory.getLanguage(0x52733268be244f5fL, 0xab84a73b7c0c03b0L, "de.slisson.mps.richtext.customcell");
@@ -49,12 +49,13 @@ public class Generator extends TemplateModuleInterpreted2 {
     rv[4] = MetaAdapterFactory.getLanguage(0xfd3920347849419dL, 0x907112563d152375L, "jetbrains.mps.baseLanguage.closures");
     rv[5] = MetaAdapterFactory.getLanguage(0x8388864671ce4f1cL, 0x9c53c54016f6ad4fL, "jetbrains.mps.baseLanguage.collections");
     rv[6] = MetaAdapterFactory.getLanguage(0xa247e09e243545baL, 0xb8d207e93feba96aL, "jetbrains.mps.baseLanguage.tuples");
-    rv[7] = MetaAdapterFactory.getLanguage(0xaee9cad2acd44608L, 0xaef20004f6a1cdbdL, "jetbrains.mps.lang.actions");
-    rv[8] = MetaAdapterFactory.getLanguage(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, "jetbrains.mps.lang.editor");
-    rv[9] = MetaAdapterFactory.getLanguage(0x446c26eb2b7b4bf0L, 0x9b35f83fa582753eL, "jetbrains.mps.lang.modelapi");
-    rv[10] = MetaAdapterFactory.getLanguage(0x13744753c81f424aL, 0x9c1bcf8943bf4e86L, "jetbrains.mps.lang.sharedConcepts");
-    rv[11] = MetaAdapterFactory.getLanguage(0x7866978ea0f04cc7L, 0x81bc4d213d9375e1L, "jetbrains.mps.lang.smodel");
-    rv[12] = MetaAdapterFactory.getLanguage(0xc7fb639fbe784307L, 0x89b0b5959c3fa8c8L, "jetbrains.mps.lang.text");
+    rv[7] = MetaAdapterFactory.getLanguage(0xdf345b11b8c74213L, 0xac6648d2a9b75d88L, "jetbrains.mps.baseLanguageInternal");
+    rv[8] = MetaAdapterFactory.getLanguage(0xaee9cad2acd44608L, 0xaef20004f6a1cdbdL, "jetbrains.mps.lang.actions");
+    rv[9] = MetaAdapterFactory.getLanguage(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, "jetbrains.mps.lang.editor");
+    rv[10] = MetaAdapterFactory.getLanguage(0x446c26eb2b7b4bf0L, 0x9b35f83fa582753eL, "jetbrains.mps.lang.modelapi");
+    rv[11] = MetaAdapterFactory.getLanguage(0x13744753c81f424aL, 0x9c1bcf8943bf4e86L, "jetbrains.mps.lang.sharedConcepts");
+    rv[12] = MetaAdapterFactory.getLanguage(0x7866978ea0f04cc7L, 0x81bc4d213d9375e1L, "jetbrains.mps.lang.smodel");
+    rv[13] = MetaAdapterFactory.getLanguage(0xc7fb639fbe784307L, 0x89b0b5959c3fa8c8L, "jetbrains.mps.lang.text");
     return Arrays.asList(rv);
   }
 

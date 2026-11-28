@@ -330,6 +330,7 @@
         <child id="8276990574895933172" name="throwable" index="1zc67B" />
       </concept>
       <concept id="7024111702304501416" name="jetbrains.mps.baseLanguage.structure.OrAssignmentExpression" flags="nn" index="3vZ8r8" />
+      <concept id="7024111702304501418" name="jetbrains.mps.baseLanguage.structure.AndAssignmentExpression" flags="nn" index="3vZ8ra" />
       <concept id="8276990574909231788" name="jetbrains.mps.baseLanguage.structure.FinallyClause" flags="ng" index="1wplmZ">
         <child id="8276990574909234106" name="finallyBody" index="1wplMD" />
       </concept>
@@ -537,8 +538,12 @@
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <property id="1156234966388" name="shortDescription" index="OYnhT" />
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
+      </concept>
+      <concept id="1196978630214" name="jetbrains.mps.lang.core.structure.IResolveInfo" flags="ngI" index="2Lv6Xg">
+        <property id="1196978656277" name="resolveInfo" index="2Lvdk3" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
@@ -5000,6 +5005,180 @@
       <node concept="3Tm1VV" id="2XygduEizZ4" role="1B3o_S" />
       <node concept="3cqZAl" id="2XygduEizZ5" role="3clF45" />
     </node>
+    <node concept="2tJIrI" id="2XygduL33Wi" role="jymVt" />
+    <node concept="2YIFZL" id="2XygduKfhBG" role="jymVt">
+      <property role="TrG5h" value="createFlagSideTransformMenuItems" />
+      <node concept="37vLTG" id="2XygduKfhBJ" role="3clF46">
+        <property role="TrG5h" value="ctx" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="2XygduKfhBK" role="1tU5fm">
+          <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2XygduKfhBL" role="3clF46">
+        <property role="TrG5h" value="outputConcept" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3bZ5Sz" id="2XygduKfhBM" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduKfhBN" role="3clF46">
+        <property role="TrG5h" value="flagText" />
+        <property role="3TUv4t" value="true" />
+        <node concept="17QB3L" id="2XygduKfhBO" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduKfhBP" role="3clF46">
+        <property role="TrG5h" value="cellId" />
+        <property role="3TUv4t" value="true" />
+        <node concept="17QB3L" id="2XygduKfhBQ" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduKfhBR" role="3clF46">
+        <property role="TrG5h" value="modelAccess" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="2XygduKfhBS" role="1tU5fm">
+          <ref role="3uigEE" node="4AuGfbNRhNO" resolve="IFlagModelAccess" />
+        </node>
+      </node>
+      <node concept="_YKpA" id="2XygduKfhBT" role="3clF45">
+        <node concept="3uibUv" id="2XygduKfhBU" role="_ZDj9">
+          <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2XygduKfhBV" role="1B3o_S" />
+      <node concept="3clFbS" id="2XygduL34i9" role="3clF47">
+        <node concept="3cpWs8" id="2XygduL34ia" role="3cqZAp">
+          <node concept="3cpWsn" id="2XygduL34ib" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="result" />
+            <property role="2Lvdk3" value="result" />
+            <node concept="2ShNRf" id="2XygduL34ic" role="33vP2m">
+              <node concept="Tc6Ow" id="2XygduL34id" role="2ShVmc">
+                <node concept="3uibUv" id="2XygduL34ie" role="HW$YZ">
+                  <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
+                </node>
+              </node>
+            </node>
+            <node concept="_YKpA" id="2XygduL34if" role="1tU5fm">
+              <node concept="3uibUv" id="2XygduL34ig" role="_ZDj9">
+                <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34ih" role="3cqZAp">
+          <node concept="3vZ8ra" id="2XygduL34ii" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34ij" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34hV" resolve="applicable" />
+            </node>
+            <node concept="2YIFZM" id="2XygduL34ik" role="37vLTx">
+              <ref role="1Pybhc" node="RbLMy696h3" resolve="GrammarCellsUtil" />
+              <ref role="37wK5l" node="2XygduL34f_" resolve="isFlagSideTransformLocationApplicable" />
+              <node concept="37vLTw" id="2XygduL34il" role="37wK5m">
+                <ref role="3cqZAo" node="2XygduKfhBJ" resolve="ctx" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2XygduL34im" role="3cqZAp">
+          <node concept="37vLTw" id="2XygduL34in" role="3clFbw">
+            <ref role="3cqZAo" node="2XygduL34hV" resolve="applicable" />
+          </node>
+          <node concept="3clFbS" id="2XygduL34io" role="3clFbx">
+            <node concept="3clFbF" id="2XygduL34ip" role="3cqZAp">
+              <node concept="2OqwBi" id="2XygduL34iq" role="3clFbG">
+                <node concept="37vLTw" id="2XygduL34ir" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2XygduL34ib" resolve="result" />
+                </node>
+                <node concept="TSZUe" id="2XygduL34is" role="2OqNvi">
+                  <node concept="2ShNRf" id="2XygduL34it" role="25WWJ7">
+                    <node concept="1pGfFk" id="2XygduL34iu" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" node="2XygduL34bs" resolve="FlagSideTransformMenuItem" />
+                      <node concept="37vLTw" id="2XygduL34iv" role="37wK5m">
+                        <ref role="3cqZAo" node="2XygduKfhBJ" resolve="ctx" />
+                      </node>
+                      <node concept="37vLTw" id="2XygduL34iw" role="37wK5m">
+                        <ref role="3cqZAo" node="2XygduKfhBL" resolve="outputConcept" />
+                      </node>
+                      <node concept="37vLTw" id="2XygduL34ix" role="37wK5m">
+                        <ref role="3cqZAo" node="2XygduKfhBN" resolve="flagText" />
+                      </node>
+                      <node concept="37vLTw" id="2XygduL34iy" role="37wK5m">
+                        <ref role="3cqZAo" node="2XygduKfhBP" resolve="cellId" />
+                      </node>
+                      <node concept="37vLTw" id="2XygduL34iz" role="37wK5m">
+                        <ref role="3cqZAo" node="2XygduKfhBR" resolve="modelAccess" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2XygduL34i$" role="3cqZAp">
+          <node concept="37vLTw" id="2XygduL34i_" role="3cqZAk">
+            <ref role="3cqZAo" node="2XygduL34ib" resolve="result" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2XygduL34hV" role="3clF46">
+        <property role="TrG5h" value="applicable" />
+        <node concept="10P_77" id="2XygduL34hW" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2XygduLkXSw" role="jymVt" />
+    <node concept="2YIFZL" id="2XygduL34f_" role="jymVt">
+      <property role="TrG5h" value="isFlagSideTransformLocationApplicable" />
+      <node concept="3Tm1VV" id="2XygduL34fC" role="1B3o_S" />
+      <node concept="10P_77" id="2XygduL34fD" role="3clF45" />
+      <node concept="37vLTG" id="2XygduL34fE" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="ctx" />
+        <property role="2Lvdk3" value="ctx" />
+        <node concept="3uibUv" id="2XygduL34fF" role="1tU5fm">
+          <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2XygduL34fG" role="3clF47">
+        <node concept="3cpWs6" id="2XygduL34fH" role="3cqZAp">
+          <node concept="22lmx$" id="2XygduL34fI" role="3cqZAk">
+            <node concept="3fqX7Q" id="2XygduL34fJ" role="3uHU7B">
+              <node concept="2YIFZM" id="2XygduL34fK" role="3fr31v">
+                <ref role="37wK5l" node="1DVF61P3qzQ" resolve="isProperty" />
+                <ref role="1Pybhc" node="RbLMy696h3" resolve="GrammarCellsUtil" />
+                <node concept="2OqwBi" id="2XygduL34fL" role="37wK5m">
+                  <node concept="2OqwBi" id="2XygduL34fM" role="2Oq$k0">
+                    <node concept="37vLTw" id="2XygduL34fN" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2XygduL34fE" resolve="ctx" />
+                    </node>
+                    <node concept="liA8E" id="2XygduL34fO" role="2OqNvi">
+                      <ref role="37wK5l" to="uddc:~TransformationMenuContext.getEditorContext()" resolve="getEditorContext" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2XygduL34fP" role="2OqNvi">
+                    <ref role="37wK5l" to="cj4x:~EditorContext.getSelectedCell()" resolve="getSelectedCell" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3y3z36" id="2XygduL34fQ" role="3uHU7w">
+              <node concept="2OqwBi" id="2XygduL34fR" role="3uHU7B">
+                <node concept="37vLTw" id="2XygduL34fS" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2XygduL34fE" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="2XygduL34fT" role="2OqNvi">
+                  <ref role="37wK5l" to="uddc:~TransformationMenuContext.getMenuLocation()" resolve="getMenuLocation" />
+                </node>
+              </node>
+              <node concept="10M0yZ" id="2XygduL34fU" role="3uHU7w">
+                <ref role="1PxDUh" to="9eyi:~MenuLocations" resolve="MenuLocations" />
+                <ref role="3cqZAo" to="9eyi:~MenuLocations.RIGHT_SIDE_TRANSFORM" resolve="RIGHT_SIDE_TRANSFORM" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2XygduLkXT2" role="jymVt" />
   </node>
   <node concept="312cEu" id="RbLMy69lMx">
     <property role="TrG5h" value="AbstractGrammarActionDescriptor" />
@@ -35787,6 +35966,279 @@
       <node concept="3uibUv" id="a6$2lCr6J1" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
       </node>
+    </node>
+  </node>
+  <node concept="312cEu" id="2XygduL34b4">
+    <property role="TrG5h" value="FlagSideTransformMenuItem" />
+    <node concept="3Tm1VV" id="2XygduL34b6" role="1B3o_S" />
+    <node concept="3uibUv" id="2XygduL34b7" role="1zkMxy">
+      <ref role="3uigEE" to="gdpt:1YKLYyyGBzT" resolve="GrammarCellsSideTransformTransformationMenuItem" />
+    </node>
+    <node concept="312cEg" id="2XygduL34b8" role="jymVt">
+      <property role="TrG5h" value="myContext" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3uibUv" id="2XygduL34ba" role="1tU5fm">
+        <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
+      </node>
+      <node concept="3Tm6S6" id="2XygduL34bb" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="2XygduL34bc" role="jymVt">
+      <property role="TrG5h" value="myOutputConcept" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3bZ5Sz" id="2XygduL34be" role="1tU5fm" />
+      <node concept="3Tm6S6" id="2XygduL34bf" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="2XygduL34bg" role="jymVt">
+      <property role="TrG5h" value="myFlagText" />
+      <property role="3TUv4t" value="true" />
+      <node concept="17QB3L" id="2XygduL34bi" role="1tU5fm" />
+      <node concept="3Tm6S6" id="2XygduL34bj" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="2XygduL34bk" role="jymVt">
+      <property role="TrG5h" value="myCellId" />
+      <property role="3TUv4t" value="true" />
+      <node concept="17QB3L" id="2XygduL34bm" role="1tU5fm" />
+      <node concept="3Tm6S6" id="2XygduL34bn" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="2XygduL34bo" role="jymVt">
+      <property role="TrG5h" value="myModelAccess" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3uibUv" id="2XygduL34bq" role="1tU5fm">
+        <ref role="3uigEE" node="4AuGfbNRhNO" resolve="IFlagModelAccess" />
+      </node>
+      <node concept="3Tm6S6" id="2XygduL34br" role="1B3o_S" />
+    </node>
+    <node concept="3clFbW" id="2XygduL34bs" role="jymVt">
+      <node concept="37vLTG" id="2XygduL34bv" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="ctx" />
+        <property role="2Lvdk3" value="ctx" />
+        <node concept="3uibUv" id="2XygduL34bw" role="1tU5fm">
+          <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2XygduL34bx" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="outputConcept" />
+        <property role="2Lvdk3" value="outputConcept" />
+        <node concept="3bZ5Sz" id="2XygduL34by" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduL34bz" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="flagText" />
+        <property role="2Lvdk3" value="flagText" />
+        <node concept="17QB3L" id="2XygduL34b$" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduL34b_" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="cellId" />
+        <property role="2Lvdk3" value="cellId" />
+        <node concept="17QB3L" id="2XygduL34bA" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduL34bB" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="modelAccess" />
+        <property role="2Lvdk3" value="modelAccess" />
+        <node concept="3uibUv" id="2XygduL34bC" role="1tU5fm">
+          <ref role="3uigEE" node="4AuGfbNRhNO" resolve="IFlagModelAccess" />
+        </node>
+      </node>
+      <node concept="3cqZAl" id="2XygduL34bD" role="3clF45" />
+      <node concept="3Tm1VV" id="2XygduL34bE" role="1B3o_S" />
+      <node concept="3clFbS" id="2XygduL34bF" role="3clF47">
+        <node concept="XkiVB" id="2XygduL34bG" role="3cqZAp">
+          <ref role="37wK5l" to="gdpt:My09KinEek" resolve="GrammarCellsSideTransformTransformationMenuItem" />
+          <node concept="37vLTw" id="2XygduL34bH" role="37wK5m">
+            <ref role="3cqZAo" node="2XygduL34bv" resolve="ctx" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34bI" role="3cqZAp">
+          <node concept="37vLTI" id="2XygduL34bJ" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34bK" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
+            </node>
+            <node concept="37vLTw" id="2XygduL34bL" role="37vLTx">
+              <ref role="3cqZAo" node="2XygduL34bv" resolve="ctx" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34bM" role="3cqZAp">
+          <node concept="37vLTI" id="2XygduL34bN" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34bO" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34bc" resolve="myOutputConcept" />
+            </node>
+            <node concept="37vLTw" id="2XygduL34bP" role="37vLTx">
+              <ref role="3cqZAo" node="2XygduL34bx" resolve="outputConcept" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34bQ" role="3cqZAp">
+          <node concept="37vLTI" id="2XygduL34bR" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34bS" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34bg" resolve="myFlagText" />
+            </node>
+            <node concept="37vLTw" id="2XygduL34bT" role="37vLTx">
+              <ref role="3cqZAo" node="2XygduL34bz" resolve="flagText" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34bU" role="3cqZAp">
+          <node concept="37vLTI" id="2XygduL34bV" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34bW" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34bk" resolve="myCellId" />
+            </node>
+            <node concept="37vLTw" id="2XygduL34bX" role="37vLTx">
+              <ref role="3cqZAo" node="2XygduL34b_" resolve="cellId" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduL34bY" role="3cqZAp">
+          <node concept="37vLTI" id="2XygduL34bZ" role="3clFbG">
+            <node concept="37vLTw" id="2XygduL34c0" role="37vLTJ">
+              <ref role="3cqZAo" node="2XygduL34bo" resolve="myModelAccess" />
+            </node>
+            <node concept="37vLTw" id="2XygduL34c1" role="37vLTx">
+              <ref role="3cqZAo" node="2XygduL34bB" resolve="modelAccess" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="2XygduKfhCF" role="jymVt">
+      <property role="TrG5h" value="getMatchingText" />
+      <property role="2Lvdk3" value="getMatchingText" />
+      <node concept="17QB3L" id="2XygduKfhCI" role="3clF45" />
+      <node concept="37vLTG" id="2XygduKfhCJ" role="3clF46">
+        <property role="TrG5h" value="pattern" />
+        <property role="2Lvdk3" value="pattern" />
+        <node concept="17QB3L" id="2XygduKfhCK" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2XygduKfhCL" role="3clF47">
+        <node concept="3clFbF" id="2XygduKfhCM" role="3cqZAp">
+          <node concept="37vLTw" id="2XygduKfhCN" role="3clFbG">
+            <ref role="3cqZAo" node="2XygduL34bg" resolve="myFlagText" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2XygduKfhCO" role="1B3o_S" />
+    </node>
+    <node concept="3clFb_" id="2XygduKfhCP" role="jymVt">
+      <property role="TrG5h" value="execute" />
+      <property role="2Lvdk3" value="execute" />
+      <node concept="3cqZAl" id="2XygduKfhCS" role="3clF45" />
+      <node concept="37vLTG" id="2XygduKfhCT" role="3clF46">
+        <property role="TrG5h" value="pattern" />
+        <property role="2Lvdk3" value="pattern" />
+        <node concept="17QB3L" id="2XygduKfhCU" role="1tU5fm" />
+        <node concept="2AHcQZ" id="2XygduKfhCV" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2XygduKfhCW" role="3clF47">
+        <node concept="3clFbF" id="2XygduKfhCX" role="3cqZAp">
+          <node concept="1rXfSq" id="2XygduKfhCY" role="3clFbG">
+            <ref role="37wK5l" node="2XygduKfhD2" resolve="doSubstitute" />
+            <node concept="37vLTw" id="2XygduKfhCZ" role="37wK5m">
+              <ref role="3cqZAo" node="2XygduKfhCT" resolve="pattern" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2XygduKfhD0" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2XygduKfhD1" role="1B3o_S" />
+    </node>
+    <node concept="3clFb_" id="2XygduKfhD2" role="jymVt">
+      <property role="TrG5h" value="doSubstitute" />
+      <property role="2Lvdk3" value="doSubstitute" />
+      <node concept="3Tqbb2" id="2XygduKfhD5" role="3clF45" />
+      <node concept="37vLTG" id="2XygduKfhD6" role="3clF46">
+        <property role="TrG5h" value="pattern" />
+        <property role="2Lvdk3" value="pattern" />
+        <node concept="17QB3L" id="2XygduKfhD7" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2XygduKfhD8" role="3clF47">
+        <node concept="3cpWs8" id="2XygduKfhD9" role="3cqZAp">
+          <node concept="3cpWsn" id="2XygduKfhDa" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="node" />
+            <property role="2Lvdk3" value="node" />
+            <node concept="1PxgMI" id="2XygduKfhDb" role="33vP2m">
+              <node concept="2OqwBi" id="2XygduKfhDc" role="1m5AlR">
+                <node concept="37vLTw" id="2XygduKfhDd" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
+                </node>
+                <node concept="liA8E" id="2XygduKfhDe" role="2OqNvi">
+                  <ref role="37wK5l" to="uddc:~TransformationMenuContext.getNode()" resolve="getNode" />
+                </node>
+              </node>
+              <node concept="25Kdxt" id="2XygduKfhDf" role="3oSUPX">
+                <node concept="37vLTw" id="2XygduKfhDg" role="25KhWn">
+                  <ref role="3cqZAo" node="2XygduL34bc" resolve="myOutputConcept" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="2XygduKfhDh" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduKfhDi" role="3cqZAp">
+          <node concept="2OqwBi" id="2XygduKfhDj" role="3clFbG">
+            <node concept="37vLTw" id="2XygduKfhDk" role="2Oq$k0">
+              <ref role="3cqZAo" node="2XygduL34bo" resolve="myModelAccess" />
+            </node>
+            <node concept="liA8E" id="2XygduKfhDl" role="2OqNvi">
+              <ref role="37wK5l" node="4AuGfbNRhRa" resolve="write" />
+              <node concept="37vLTw" id="2XygduKfhDm" role="37wK5m">
+                <ref role="3cqZAo" node="2XygduKfhDa" resolve="node" />
+              </node>
+              <node concept="3clFbT" id="2XygduKfhDn" role="37wK5m">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduKfhDo" role="3cqZAp">
+          <node concept="2YIFZM" id="2XygduKfhDp" role="3clFbG">
+            <ref role="1Pybhc" to="epaj:~SelectionUtil" resolve="SelectionUtil" />
+            <ref role="37wK5l" to="epaj:~SelectionUtil.selectLabelCellAnSetCaret(jetbrains.mps.openapi.editor.EditorContext,org.jetbrains.mps.openapi.model.SNode,java.lang.String,int)" resolve="selectLabelCellAnSetCaret" />
+            <node concept="2OqwBi" id="2XygduKfhDq" role="37wK5m">
+              <node concept="37vLTw" id="2XygduKfhDr" role="2Oq$k0">
+                <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
+              </node>
+              <node concept="liA8E" id="2XygduKfhDs" role="2OqNvi">
+                <ref role="37wK5l" to="uddc:~TransformationMenuContext.getEditorContext()" resolve="getEditorContext" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="2XygduKfhDt" role="37wK5m">
+              <ref role="3cqZAo" node="2XygduKfhDa" resolve="node" />
+            </node>
+            <node concept="37vLTw" id="2XygduKfhDu" role="37wK5m">
+              <ref role="3cqZAo" node="2XygduL34bk" resolve="myCellId" />
+            </node>
+            <node concept="3cmrfG" id="2XygduKfhDv" role="37wK5m">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2XygduKfhDw" role="3cqZAp">
+          <node concept="10Nm6u" id="2XygduKfhDx" role="3cqZAk" />
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2XygduKfhDy" role="1B3o_S" />
+    </node>
+    <node concept="3clFb_" id="2XygduKfhDz" role="jymVt">
+      <property role="TrG5h" value="getOutputConcept" />
+      <property role="2Lvdk3" value="getOutputConcept" />
+      <node concept="3bZ5Sz" id="2XygduKfhDA" role="3clF45" />
+      <node concept="3clFbS" id="2XygduKfhDB" role="3clF47">
+        <node concept="3clFbF" id="2XygduKfhDC" role="3cqZAp">
+          <node concept="37vLTw" id="2XygduKfhDD" role="3clFbG">
+            <ref role="3cqZAo" node="2XygduL34bc" resolve="myOutputConcept" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2XygduKfhDE" role="1B3o_S" />
     </node>
   </node>
 </model>

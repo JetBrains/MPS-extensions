@@ -1024,5 +1024,10 @@
     <property role="TrG5h" value="TEST_DisabledFlagSubstitution" />
     <ref role="1TJDcQ" node="4JqtTEfgLJB" resolve="TEST_FlagNextToChild" />
   </node>
+  <node concept="1TIwiD" id="2XygduKJ_Ps">
+    <property role="EcuMT" value="3414362762627669340" />
+    <property role="TrG5h" value="TEST_InvertedFlag" />
+    <ref role="1TJDcQ" node="4JqtTEfgLJB" resolve="TEST_FlagNextToChild" />
+  </node>
 </model>
 

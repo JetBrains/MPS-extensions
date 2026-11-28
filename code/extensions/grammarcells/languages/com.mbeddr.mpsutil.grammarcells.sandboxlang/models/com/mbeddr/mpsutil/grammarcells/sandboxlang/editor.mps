@@ -7,6 +7,7 @@
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="b1ab8c10-c118-4755-bf2a-cebab35cf533" name="jetbrains.mps.lang.editor.tooltips" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -251,6 +252,7 @@
       <concept id="484443907672824414" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell_SubstituteCondition" flags="ig" index="3gMsPO" />
       <concept id="484443907672900465" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell_SubstituteCondition_substitutedNode" flags="ng" index="3gMLhr" />
       <concept id="7363578995839203705" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell" flags="sg" stub="1984422498400729024" index="1kHk_G">
+        <property id="5304871968609388228" name="inverted" index="2UvnoQ" />
         <property id="8224407690718723337" name="doNotGenerateNodeSubstituteAction" index="ZpkCL" />
         <child id="484443907672828832" name="substituteCondition" index="3gMvMa" />
         <child id="621193272061064649" name="sideTransformCondition" index="1m$hSO" />
@@ -295,10 +297,17 @@
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
+      <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
+        <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
+        <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
+      </concept>
       <concept id="7835263205327057228" name="jetbrains.mps.lang.smodel.structure.Node_GetChildrenAndChildAttributesOperation" flags="ng" index="Bykcj" />
       <concept id="8329979535468945057" name="jetbrains.mps.lang.smodel.structure.Node_PresentationOperation" flags="ng" index="2Iv5rx" />
       <concept id="5168775467716640652" name="jetbrains.mps.lang.smodel.structure.OperationParm_LinkQualifier" flags="ng" index="1aIX9F">
         <child id="5168775467716640653" name="linkQualifier" index="1aIX9E" />
+      </concept>
+      <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
+        <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="6870613620390542976" name="jetbrains.mps.lang.smodel.structure.ConceptAliasOperation" flags="ng" index="3n3YKJ" />
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
@@ -310,6 +319,7 @@
       <concept id="1172326502327" name="jetbrains.mps.lang.smodel.structure.Concept_IsExactlyOperation" flags="nn" index="3O6GUB">
         <child id="1206733650006" name="conceptArgument" index="3QVz_e" />
       </concept>
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
       </concept>
@@ -4158,6 +4168,84 @@
           <property role="3F0ifm" value="flagA:" />
         </node>
         <node concept="3F0A7n" id="2XygduI5_cN" role="3EZMnx">
+          <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="2XygduKQmCY">
+    <property role="TrG5h" value="TEST_InvertedFlag_Editor" />
+    <ref role="1XX52x" to="ibwz:2XygduKJ_Ps" resolve="TEST_InvertedFlag" />
+    <node concept="3EZMnI" id="2XygduKQmCZ" role="2wV5jI">
+      <node concept="1kHk_G" id="2XygduKQmD0" role="3EZMnx">
+        <property role="ZpkCL" value="true" />
+        <property role="2UvnoQ" value="true" />
+        <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
+        <node concept="pkWqt" id="2XygduKQmD1" role="pqm2j">
+          <node concept="3clFbS" id="2XygduKQmD2" role="2VODD2">
+            <node concept="3cpWs6" id="2XygduKQmD3" role="3cqZAp">
+              <node concept="3clFbT" id="2XygduKQmD4" role="3cqZAk">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1m$hWp" id="2XygduLaBxW" role="1m$hSO">
+          <node concept="3clFbS" id="2XygduLaBxX" role="2VODD2">
+            <node concept="3cpWs6" id="2XygduLaBxY" role="3cqZAp">
+              <node concept="2OqwBi" id="2XygduLaBxZ" role="3cqZAk">
+                <node concept="2OqwBi" id="2XygduLaBy0" role="2Oq$k0">
+                  <node concept="1PxgMI" id="2XygduLaBy1" role="2Oq$k0">
+                    <node concept="313q4" id="2XygduLaBy2" role="1m5AlR" />
+                    <node concept="chp4Y" id="2XygduLaBy3" role="3oSUPX">
+                      <ref role="cht4Q" to="ibwz:2XygduKJ_Ps" resolve="TEST_InvertedFlag" />
+                    </node>
+                  </node>
+                  <node concept="3TrEf2" id="2XygduLaBy4" role="2OqNvi">
+                    <ref role="3Tt5mk" to="ibwz:4JqtTEfgLJH" resolve="childA" />
+                  </node>
+                </node>
+                <node concept="1mIQ4w" id="2XygduLaBy5" role="2OqNvi">
+                  <node concept="chp4Y" id="2XygduLaBy6" role="cj9EA">
+                    <ref role="cht4Q" to="ibwz:4qdNcH$0Q5B" resolve="PrivateVisibility" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="uPpia" id="2XygduLaByT" role="1djCvC">
+          <node concept="3clFbS" id="2XygduLaByU" role="2VODD2">
+            <node concept="3cpWs6" id="2XygduLaByV" role="3cqZAp">
+              <node concept="3cpWs3" id="2XygduLaByW" role="3cqZAk">
+                <node concept="Xl_RD" id="2XygduLaByX" role="3uHU7B">
+                  <property role="Xl_RC" value="Enable " />
+                </node>
+                <node concept="1oAbNU" id="2XygduLaByY" role="3uHU7w" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3F1sOY" id="2XygduKQmD5" role="3EZMnx">
+        <ref role="1NtTu8" to="ibwz:4JqtTEfgLJH" resolve="childA" />
+      </node>
+      <node concept="3F0ifn" id="2XygduKQmD6" role="3EZMnx">
+        <property role="3F0ifm" value="TEST_InvertedFlag" />
+      </node>
+      <node concept="l2Vlx" id="2XygduKQmD7" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="2XygduKQmD8" role="6VMZX">
+      <node concept="2iRkQZ" id="2XygduKQmD9" role="2iSdaV" />
+      <node concept="3EZMnI" id="2XygduKQmDa" role="3EZMnx">
+        <node concept="2iRfu4" id="2XygduKQmDb" role="2iSdaV" />
+        <node concept="VPM3Z" id="2XygduKQmDc" role="3F10Kt">
+          <property role="VOm3f" value="false" />
+        </node>
+        <node concept="3F0ifn" id="2XygduKQmDd" role="3EZMnx">
+          <property role="3F0ifm" value="flagA:" />
+        </node>
+        <node concept="3F0A7n" id="2XygduKQmDe" role="3EZMnx">
           <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
         </node>
       </node>

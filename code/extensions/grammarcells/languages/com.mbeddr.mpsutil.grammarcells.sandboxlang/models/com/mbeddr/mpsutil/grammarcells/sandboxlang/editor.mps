@@ -6,12 +6,13 @@
     <use id="e359e0a2-368a-4c40-ae2a-e5a09f9cfd58" name="de.itemis.mps.editor.math.notations" version="0" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="b1ab8c10-c118-4755-bf2a-cebab35cf533" name="jetbrains.mps.lang.editor.tooltips" version="0" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
     <import index="z60i" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)" />
     <import index="lzb2" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui(MPS.IDEA/)" />
-    <import index="ibwz" ref="r:ad27d4b4-fc2c-4b6d-9e22-455eb0ccf354(com.mbeddr.mpsutil.grammarcells.sandboxlang.structure)" implicit="true" />
+    <import index="ibwz" ref="r:ad27d4b4-fc2c-4b6d-9e22-455eb0ccf354(com.mbeddr.mpsutil.grammarcells.sandboxlang.structure)" />
     <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
@@ -197,6 +198,9 @@
         <property id="1068580320021" name="value" index="3cmrfH" />
       </concept>
       <concept id="1068581242875" name="jetbrains.mps.baseLanguage.structure.PlusExpression" flags="nn" index="3cpWs3" />
+      <concept id="1068581242878" name="jetbrains.mps.baseLanguage.structure.ReturnStatement" flags="nn" index="3cpWs6">
+        <child id="1068581517676" name="expression" index="3cqZAk" />
+      </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
@@ -247,6 +251,7 @@
       <concept id="484443907672824414" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell_SubstituteCondition" flags="ig" index="3gMsPO" />
       <concept id="484443907672900465" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell_SubstituteCondition_substitutedNode" flags="ng" index="3gMLhr" />
       <concept id="7363578995839203705" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell" flags="sg" stub="1984422498400729024" index="1kHk_G">
+        <property id="8224407690718723337" name="doNotGenerateNodeSubstituteAction" index="ZpkCL" />
         <child id="484443907672828832" name="substituteCondition" index="3gMvMa" />
         <child id="621193272061064649" name="sideTransformCondition" index="1m$hSO" />
       </concept>
@@ -4116,6 +4121,46 @@
         <property role="3F0ifm" value="/" />
       </node>
       <node concept="l2Vlx" id="2ab_dvCoZjw" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="2XygduI5_cp">
+    <ref role="1XX52x" to="ibwz:2XygduI0N3L" resolve="TEST_DisabledFlagSubstitution" />
+    <node concept="3EZMnI" id="2XygduI5_cq" role="2wV5jI">
+      <node concept="1kHk_G" id="2XygduI5_cr" role="3EZMnx">
+        <property role="ZpkCL" value="true" />
+        <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
+        <node concept="pkWqt" id="2XygduI5_cs" role="pqm2j">
+          <node concept="3clFbS" id="2XygduIaxCA" role="2VODD2">
+            <node concept="3cpWs6" id="2XygduIaxCB" role="3cqZAp">
+              <node concept="3clFbT" id="2XygduIaxCC" role="3cqZAk">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3F1sOY" id="2XygduI5_cE" role="3EZMnx">
+        <ref role="1NtTu8" to="ibwz:4JqtTEfgLJH" resolve="childA" />
+      </node>
+      <node concept="3F0ifn" id="2XygduI5_cF" role="3EZMnx">
+        <property role="3F0ifm" value="TEST_DisabledFlagSubstitution" />
+      </node>
+      <node concept="l2Vlx" id="2XygduI5_cG" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="2XygduI5_cH" role="6VMZX">
+      <node concept="2iRkQZ" id="2XygduI5_cI" role="2iSdaV" />
+      <node concept="3EZMnI" id="2XygduI5_cJ" role="3EZMnx">
+        <node concept="2iRfu4" id="2XygduI5_cK" role="2iSdaV" />
+        <node concept="VPM3Z" id="2XygduI5_cL" role="3F10Kt">
+          <property role="VOm3f" value="false" />
+        </node>
+        <node concept="3F0ifn" id="2XygduI5_cM" role="3EZMnx">
+          <property role="3F0ifm" value="flagA:" />
+        </node>
+        <node concept="3F0A7n" id="2XygduI5_cN" role="3EZMnx">
+          <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
+        </node>
+      </node>
     </node>
   </node>
 </model>

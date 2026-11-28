@@ -12,6 +12,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 - *com.mbeddr.mpsutil.grammarcells* Optional cells now generate their BACKSPACE/DELETE actions as calls to the new `OptionalCellUtil` runtime helpers instead of anonymous action classes, which makes the generated editor code smaller.
 - *com.mbeddr.mpsutil.grammarcells* Optional cells now generate the menu items for inserting an optional child as calls to the new `OptionalCellUtil` runtime helpers instead of inlined code with anonymous action item classes, which makes the generated editor code smaller.
 - *com.mbeddr.mpsutil.grammarcells* Flag cells generate a shared runtime helper call for DELETE and BACKSPACE actions, reducing repeated editor code while preserving flag inversion and caret movement.
+- *com.mbeddr.mpsutil.grammarcells* Flag cells that cannot generate node substitution actions no longer generate empty substitution factories. Rendering and side transformations remain unchanged.
 
 ### Fixed
 

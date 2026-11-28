@@ -4855,6 +4855,151 @@
         </node>
       </node>
     </node>
+    <node concept="2YIFZL" id="2XygduEizYk" role="jymVt">
+      <property role="TrG5h" value="setFlagDeleteActions" />
+      <node concept="37vLTG" id="2XygduEizYl" role="3clF46">
+        <property role="TrG5h" value="cell" />
+        <node concept="3uibUv" id="2XygduEizYm" role="1tU5fm">
+          <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2XygduEizYn" role="3clF46">
+        <property role="TrG5h" value="node" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3Tqbb2" id="2XygduEiL2r" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2XygduEizYp" role="3clF46">
+        <property role="TrG5h" value="access" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="2XygduEizYq" role="1tU5fm">
+          <ref role="3uigEE" node="4AuGfbNRhNO" resolve="IFlagModelAccess" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2XygduEizYr" role="3clF47">
+        <node concept="3clFbF" id="2XygduEizYs" role="3cqZAp">
+          <node concept="2OqwBi" id="2XygduEi$aN" role="3clFbG">
+            <node concept="37vLTw" id="2XygduEi$91" role="2Oq$k0">
+              <ref role="3cqZAo" node="2XygduEizYl" resolve="cell" />
+            </node>
+            <node concept="liA8E" id="2XygduEi$aO" role="2OqNvi">
+              <ref role="37wK5l" to="f4zo:~EditorCell.setAction(jetbrains.mps.openapi.editor.cells.CellActionType,jetbrains.mps.openapi.editor.cells.CellAction)" resolve="setAction" />
+              <node concept="Rm8GO" id="2XygduEi$c_" role="37wK5m">
+                <ref role="1Px2BO" to="f4zo:~CellActionType" resolve="CellActionType" />
+                <ref role="Rm8GQ" to="f4zo:~CellActionType.DELETE" resolve="DELETE" />
+              </node>
+              <node concept="2ShNRf" id="2XygduEi$aQ" role="37wK5m">
+                <node concept="YeOm9" id="2XygduEi$aR" role="2ShVmc">
+                  <node concept="1Y3b0j" id="2XygduEi$aS" role="YeSDq">
+                    <ref role="1Y3XeK" node="7Q6ZOiKKoRz" resolve="CellActionWithReadAccess" />
+                    <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                    <node concept="3clFb_" id="2XygduEi$aT" role="jymVt">
+                      <property role="TrG5h" value="execute" />
+                      <node concept="37vLTG" id="2XygduEi$aU" role="3clF46">
+                        <property role="TrG5h" value="editorContext" />
+                        <node concept="3uibUv" id="2XygduEi$aV" role="1tU5fm">
+                          <ref role="3uigEE" to="cj4x:~EditorContext" resolve="EditorContext" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="2XygduEi$aW" role="3clF47">
+                        <node concept="3clFbF" id="2XygduEi$aX" role="3cqZAp">
+                          <node concept="2OqwBi" id="2XygduEi$ih" role="3clFbG">
+                            <node concept="37vLTw" id="2XygduEi$dD" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2XygduEizYp" resolve="access" />
+                            </node>
+                            <node concept="liA8E" id="2XygduEi$ii" role="2OqNvi">
+                              <ref role="37wK5l" node="4AuGfbNRhRa" resolve="write" />
+                              <node concept="37vLTw" id="2XygduEi$ij" role="37wK5m">
+                                <ref role="3cqZAo" node="2XygduEizYn" resolve="node" />
+                              </node>
+                              <node concept="3clFbT" id="2XygduEi$ik" role="37wK5m" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="2XygduEi$b1" role="3cqZAp">
+                          <node concept="2YIFZM" id="2XygduEi$eK" role="3clFbG">
+                            <ref role="1Pybhc" node="RbLMy696h3" resolve="GrammarCellsUtil" />
+                            <ref role="37wK5l" node="73exJLGPETz" resolve="selectPrevNextOnSameLine" />
+                            <node concept="37vLTw" id="2XygduEi$eL" role="37wK5m">
+                              <ref role="3cqZAo" node="2XygduEi$aU" resolve="editorContext" />
+                            </node>
+                            <node concept="3clFbT" id="2XygduEi$eM" role="37wK5m">
+                              <property role="3clFbU" value="true" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3Tm1VV" id="2XygduEi$b5" role="1B3o_S" />
+                      <node concept="3cqZAl" id="2XygduEi$b6" role="3clF45" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2XygduEizYK" role="3cqZAp">
+          <node concept="2OqwBi" id="2XygduEi$bg" role="3clFbG">
+            <node concept="37vLTw" id="2XygduEi$am" role="2Oq$k0">
+              <ref role="3cqZAo" node="2XygduEizYl" resolve="cell" />
+            </node>
+            <node concept="liA8E" id="2XygduEi$bh" role="2OqNvi">
+              <ref role="37wK5l" to="f4zo:~EditorCell.setAction(jetbrains.mps.openapi.editor.cells.CellActionType,jetbrains.mps.openapi.editor.cells.CellAction)" resolve="setAction" />
+              <node concept="Rm8GO" id="2XygduEi$fO" role="37wK5m">
+                <ref role="1Px2BO" to="f4zo:~CellActionType" resolve="CellActionType" />
+                <ref role="Rm8GQ" to="f4zo:~CellActionType.BACKSPACE" resolve="BACKSPACE" />
+              </node>
+              <node concept="2ShNRf" id="2XygduEi$bj" role="37wK5m">
+                <node concept="YeOm9" id="2XygduEi$bk" role="2ShVmc">
+                  <node concept="1Y3b0j" id="2XygduEi$bl" role="YeSDq">
+                    <ref role="1Y3XeK" node="7Q6ZOiKKoRz" resolve="CellActionWithReadAccess" />
+                    <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                    <node concept="3clFb_" id="2XygduEi$bm" role="jymVt">
+                      <property role="TrG5h" value="execute" />
+                      <node concept="37vLTG" id="2XygduEi$bn" role="3clF46">
+                        <property role="TrG5h" value="editorContext" />
+                        <node concept="3uibUv" id="2XygduEi$bo" role="1tU5fm">
+                          <ref role="3uigEE" to="cj4x:~EditorContext" resolve="EditorContext" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="2XygduEi$bp" role="3clF47">
+                        <node concept="3clFbF" id="2XygduEi$bq" role="3cqZAp">
+                          <node concept="2OqwBi" id="2XygduEi$i$" role="3clFbG">
+                            <node concept="37vLTw" id="2XygduEi$gS" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2XygduEizYp" resolve="access" />
+                            </node>
+                            <node concept="liA8E" id="2XygduEi$i_" role="2OqNvi">
+                              <ref role="37wK5l" node="4AuGfbNRhRa" resolve="write" />
+                              <node concept="37vLTw" id="2XygduEi$iA" role="37wK5m">
+                                <ref role="3cqZAo" node="2XygduEizYn" resolve="node" />
+                              </node>
+                              <node concept="3clFbT" id="2XygduEi$iB" role="37wK5m" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="2XygduEi$bu" role="3cqZAp">
+                          <node concept="2YIFZM" id="2XygduEi$hZ" role="3clFbG">
+                            <ref role="1Pybhc" node="RbLMy696h3" resolve="GrammarCellsUtil" />
+                            <ref role="37wK5l" node="73exJLGPETz" resolve="selectPrevNextOnSameLine" />
+                            <node concept="37vLTw" id="2XygduEi$i0" role="37wK5m">
+                              <ref role="3cqZAo" node="2XygduEi$bn" resolve="editorContext" />
+                            </node>
+                            <node concept="3clFbT" id="2XygduEi$i1" role="37wK5m" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3Tm1VV" id="2XygduEi$by" role="1B3o_S" />
+                      <node concept="3cqZAl" id="2XygduEi$bz" role="3clF45" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2XygduEizZ4" role="1B3o_S" />
+      <node concept="3cqZAl" id="2XygduEizZ5" role="3clF45" />
+    </node>
   </node>
   <node concept="312cEu" id="RbLMy69lMx">
     <property role="TrG5h" value="AbstractGrammarActionDescriptor" />

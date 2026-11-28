@@ -662,6 +662,88 @@
             <property role="3oM_SC" value="smaller." />
           </node>
         </node>
+        <node concept="2DRihI" id="2XygduEmatc" role="15bAlk">
+          <node concept="15Ami3" id="2XygduEmate" role="1PaTwD">
+            <node concept="37shsh" id="2XygduEmatf" role="15Aodc">
+              <node concept="1dCxOk" id="2XygduEmatg" role="37shsm">
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2XygduEmath" role="1PaTwD">
+            <property role="3oM_SC" value="Flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmati" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatj" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatk" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatl" role="1PaTwD">
+            <property role="3oM_SC" value="shared" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatm" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatn" role="1PaTwD">
+            <property role="3oM_SC" value="helper" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmato" role="1PaTwD">
+            <property role="3oM_SC" value="call" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatp" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatq" role="1PaTwD">
+            <property role="3oM_SC" value="DELETE" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatr" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmats" role="1PaTwD">
+            <property role="3oM_SC" value="BACKSPACE" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatt" role="1PaTwD">
+            <property role="3oM_SC" value="actions," />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatu" role="1PaTwD">
+            <property role="3oM_SC" value="reducing" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatv" role="1PaTwD">
+            <property role="3oM_SC" value="repeated" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatw" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatx" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmaty" role="1PaTwD">
+            <property role="3oM_SC" value="while" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatz" role="1PaTwD">
+            <property role="3oM_SC" value="preserving" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmat$" role="1PaTwD">
+            <property role="3oM_SC" value="flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmat_" role="1PaTwD">
+            <property role="3oM_SC" value="inversion" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatA" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatB" role="1PaTwD">
+            <property role="3oM_SC" value="caret" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatC" role="1PaTwD">
+            <property role="3oM_SC" value="movement." />
+          </node>
+        </node>
       </node>
       <node concept="15bAme" id="itfOcEu8bQ" role="15bAlL">
         <node concept="2DRihI" id="itfOcEu8bR" role="15bAlk">

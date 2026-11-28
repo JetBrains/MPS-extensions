@@ -4536,5 +4536,121 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="2XygduEmarT">
+    <property role="TrG5h" value="FlagNextToChild_Delete" />
+    <node concept="3clFbS" id="2XygduEmat4" role="LjaKd">
+      <node concept="2HxZob" id="2XygduEmat5" role="3cqZAp">
+        <node concept="1iFQzN" id="2XygduEmat6" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:7HPyHg84hwg" resolve="Delete" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2XygduEmarX" role="25YQCW">
+      <node concept="2cssWn" id="2XygduEmarY" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="2XygduEmarZ" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="2XygduEmas0" role="2cssWr">
+            <node concept="34AmLX" id="2XygduEmas1" role="2cssZA">
+              <property role="34AmLC" value="true" />
+              <node concept="yzEQG" id="2XygduEmas2" role="34AmLR" />
+              <node concept="LIFWc" id="2XygduEmas3" role="lGtFl">
+                <property role="LIFWa" value="0" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="LIFWd" value="flag_flagA" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQG" id="2XygduEsacu" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="2XygduEmas5" role="2cssWm" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="2XygduEmas6" role="25YQFr">
+      <node concept="2cssWn" id="2XygduEmas7" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="2XygduEmas8" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="2XygduEmas9" role="2cssWr">
+            <node concept="34AmLX" id="2XygduEmasa" role="2cssZA">
+              <property role="34AmLC" value="false" />
+              <node concept="yzEQG" id="2XygduEmasb" role="34AmLR">
+                <node concept="LIFWc" id="2XygduEmat7" role="lGtFl">
+                  <property role="LIFWd" value="ALIAS_EDITOR_COMPONENT" />
+                  <property role="LIFWa" value="0" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="0" />
+                  <property role="p6zMs" value="0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQG" id="2XygduEsacv" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="2XygduEmasd" role="2cssWm" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2XygduEmase">
+    <property role="TrG5h" value="FlagNextToChild_Backspace" />
+    <node concept="3clFbS" id="2XygduEmat8" role="LjaKd">
+      <node concept="2HxZob" id="2XygduEmat9" role="3cqZAp">
+        <node concept="1iFQzN" id="2XygduEmata" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:7HPyHg86S0x" resolve="Backspace" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2XygduEmasi" role="25YQCW">
+      <node concept="2cssWn" id="2XygduEmasj" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="2XygduEmask" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="2XygduEmasl" role="2cssWr">
+            <node concept="34AmLX" id="2XygduEmasm" role="2cssZA">
+              <property role="34AmLC" value="true" />
+              <node concept="yzEQG" id="2XygduEmasn" role="34AmLR" />
+              <node concept="LIFWc" id="2XygduEmaso" role="lGtFl">
+                <property role="LIFWa" value="0" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="LIFWd" value="flag_flagA" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQG" id="2XygduEsacw" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="2XygduEmasq" role="2cssWm" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="2XygduEmasr" role="25YQFr">
+      <node concept="2cssWn" id="2XygduEmass" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="2XygduEmast" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="2XygduEmasu" role="2cssWr">
+            <node concept="34AmLX" id="2XygduEmasv" role="2cssZA">
+              <property role="34AmLC" value="false" />
+              <node concept="yzEQG" id="2XygduEmasw" role="34AmLR">
+                <node concept="LIFWc" id="2XygduEmatb" role="lGtFl">
+                  <property role="LIFWd" value="ALIAS_EDITOR_COMPONENT" />
+                  <property role="LIFWa" value="0" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="0" />
+                  <property role="p6zMs" value="0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQG" id="2XygduEsacx" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="2XygduEmasy" role="2cssWm" />
+      </node>
+    </node>
+  </node>
 </model>
 

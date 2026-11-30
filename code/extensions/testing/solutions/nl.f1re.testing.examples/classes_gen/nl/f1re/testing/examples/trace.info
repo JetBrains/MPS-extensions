@@ -183,42 +183,6 @@
       <unit id="2039284509583725033" at="22,0,62,0" name="nl.f1re.testing.examples.Notification_Test" />
     </file>
   </root>
-  <root nodeRef="r:7278af02-5968-483c-a44b-8f5fe18eb6a2(nl.f1re.testing.examples@tests)/2964412296094353359">
-    <file name="Redo_Test.java">
-      <node id="2964412296094353359" at="24,22,25,60" concept="14" />
-      <node id="2964412296094353359" at="29,44,30,36" concept="3" />
-      <node id="2964412296094353359" at="35,52,36,19" concept="14" />
-      <node id="2964412296094353359" at="40,51,41,72" concept="3" />
-      <node id="2964412296094375048" at="41,72,42,23" concept="3" />
-      <node id="2964412296094353370" at="42,23,43,73" concept="8" />
-      <node id="2964412296094388018" at="44,63,45,71" concept="8" />
-      <node id="2964412296094353381" at="45,71,46,94" concept="3" />
-      <node id="2964412296094375972" at="46,94,47,94" concept="3" />
-      <node id="2964412296094353359" at="21,0,23,0" concept="12" trace="ourParametersCacheExtension" />
-      <node id="2964412296094353359" at="24,0,27,0" concept="2" trace="Redo_Test#()V" />
-      <node id="2964412296094353359" at="35,0,38,0" concept="2" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
-      <node id="2964412296094353359" at="28,0,32,0" concept="7" trace="test_Redo#()V" />
-      <node id="2964412296094353375" at="43,73,48,9" concept="3" />
-      <node id="2964412296094353359" at="39,0,50,0" concept="7" trace="testMethodImpl#()V" />
-      <scope id="2964412296094353359" at="24,22,25,60" />
-      <scope id="2964412296094353359" at="29,44,30,36" />
-      <scope id="2964412296094353359" at="35,52,36,19" />
-      <scope id="2964412296094353359" at="24,0,27,0" />
-      <scope id="2964412296094353359" at="35,0,38,0">
-        <var name="owner" id="2964412296094353359" />
-      </scope>
-      <scope id="2964412296094353380" at="44,63,47,94">
-        <var name="undoManager" id="2964412296094388019" />
-      </scope>
-      <scope id="2964412296094353359" at="28,0,32,0" />
-      <scope id="2964412296094353359" at="40,51,48,9">
-        <var name="ideaProject" id="2964412296094353371" />
-      </scope>
-      <scope id="2964412296094353359" at="39,0,50,0" />
-      <unit id="2964412296094353359" at="33,0,51,0" name="nl.f1re.testing.examples.Redo_Test$TestBody" />
-      <unit id="2964412296094353359" at="19,0,52,0" name="nl.f1re.testing.examples.Redo_Test" />
-    </file>
-  </root>
   <root nodeRef="r:7278af02-5968-483c-a44b-8f5fe18eb6a2(nl.f1re.testing.examples@tests)/2964412296094418661">
     <file name="OpenEditor_Test.java">
       <node id="2964412296094418661" at="29,28,30,60" concept="14" />
@@ -1269,36 +1233,6 @@
       <unit id="5419898927163069105" at="68,45,74,9" name="nl.f1re.testing.examples.ExtensionPointMasking_Test$TestBody$1" />
       <unit id="5419898927162506180" at="54,0,92,0" name="nl.f1re.testing.examples.ExtensionPointMasking_Test$TestBody" />
       <unit id="5419898927162506180" at="30,0,93,0" name="nl.f1re.testing.examples.ExtensionPointMasking_Test" />
-    </file>
-  </root>
-  <root nodeRef="r:7278af02-5968-483c-a44b-8f5fe18eb6a2(nl.f1re.testing.examples@tests)/5419898927163096912">
-    <file name="Undo_Test.java">
-      <node id="5419898927163096912" at="24,22,25,60" concept="14" />
-      <node id="5419898927163096912" at="29,44,30,36" concept="3" />
-      <node id="5419898927163096912" at="35,52,36,19" concept="14" />
-      <node id="5419898927163096912" at="40,51,41,72" concept="3" />
-      <node id="5419898927163097142" at="41,72,42,23" concept="3" />
-      <node id="2964412296093126136" at="42,23,43,73" concept="8" />
-      <node id="2964412296093120903" at="43,73,44,174" concept="3" />
-      <node id="5419898927163096912" at="21,0,23,0" concept="12" trace="ourParametersCacheExtension" />
-      <node id="5419898927163096912" at="24,0,27,0" concept="2" trace="Undo_Test#()V" />
-      <node id="5419898927163096912" at="35,0,38,0" concept="2" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
-      <node id="5419898927163096912" at="28,0,32,0" concept="7" trace="test_Undo#()V" />
-      <node id="5419898927163096912" at="39,0,46,0" concept="7" trace="testMethodImpl#()V" />
-      <scope id="5419898927163096912" at="24,22,25,60" />
-      <scope id="5419898927163096912" at="29,44,30,36" />
-      <scope id="5419898927163096912" at="35,52,36,19" />
-      <scope id="5419898927163096912" at="24,0,27,0" />
-      <scope id="5419898927163096912" at="35,0,38,0">
-        <var name="owner" id="5419898927163096912" />
-      </scope>
-      <scope id="5419898927163096912" at="28,0,32,0" />
-      <scope id="5419898927163096912" at="40,51,44,174">
-        <var name="ideaProject" id="2964412296093126137" />
-      </scope>
-      <scope id="5419898927163096912" at="39,0,46,0" />
-      <unit id="5419898927163096912" at="33,0,47,0" name="nl.f1re.testing.examples.Undo_Test$TestBody" />
-      <unit id="5419898927163096912" at="19,0,48,0" name="nl.f1re.testing.examples.Undo_Test" />
     </file>
   </root>
   <root nodeRef="r:7278af02-5968-483c-a44b-8f5fe18eb6a2(nl.f1re.testing.examples@tests)/5763077163305028161">

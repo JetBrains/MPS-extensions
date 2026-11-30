@@ -329,6 +329,10 @@
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
       <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
+      <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
+      <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
+        <child id="1145404616321" name="leftExpression" index="2JrQYb" />
+      </concept>
       <concept id="1212008292747" name="jetbrains.mps.lang.smodel.structure.Model_GetLongNameOperation" flags="nn" index="LkI2h" />
       <concept id="3648723375513868532" name="jetbrains.mps.lang.smodel.structure.NodePointer_ResolveOperation" flags="ng" index="Vyspw" />
       <concept id="1206482823744" name="jetbrains.mps.lang.smodel.structure.Model_AddRootOperation" flags="nn" index="3BYIHo">
@@ -396,6 +400,12 @@
         <property role="TrG5h" value="name" />
         <node concept="17QB3L" id="5kBF9y1Djht" role="1tU5fm" />
       </node>
+      <node concept="37vLTG" id="41fiVc$sGWC" role="3clF46">
+        <property role="TrG5h" value="repo4temp" />
+        <node concept="3uibUv" id="41fiVc$t29Z" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
+      </node>
       <node concept="3clFbS" id="5kBF9y1D5n5" role="3clF47">
         <node concept="3cpWs6" id="5kBF9y1D5mY" role="3cqZAp">
           <node concept="2OqwBi" id="5kBF9y1D5o2" role="3cqZAk">
@@ -410,9 +420,12 @@
               <node concept="37vLTw" id="5kBF9y1D5o6" role="37wK5m">
                 <ref role="3cqZAo" node="75V$0rwmuk8" resolve="name" />
               </node>
-              <node concept="2YIFZM" id="5kBF9y1D5o7" role="37wK5m">
+              <node concept="2YIFZM" id="41fiVc$t5X0" role="37wK5m">
+                <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                 <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <node concept="37vLTw" id="41fiVc$t6RK" role="37wK5m">
+                  <ref role="3cqZAo" node="41fiVc$sGWC" resolve="repo4temp" />
+                </node>
               </node>
             </node>
           </node>
@@ -804,6 +817,19 @@
               <node concept="Xl_RD" id="5kBF9y1lOT7" role="37wK5m">
                 <property role="Xl_RC" value="langvis.first.structure" />
               </node>
+              <node concept="2OqwBi" id="41fiVc$td9Y" role="37wK5m">
+                <node concept="liA8E" id="41fiVc$tdT4" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                </node>
+                <node concept="2JrnkZ" id="41fiVc$tda7" role="2Oq$k0">
+                  <node concept="2OqwBi" id="41fiVc$tb$2" role="2JrQYb">
+                    <node concept="37vLTw" id="41fiVc$taJa" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5kBF9y1lOSX" resolve="target" />
+                    </node>
+                    <node concept="I4A8Y" id="41fiVc$tcw9" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -815,6 +841,19 @@
               <ref role="37wK5l" node="75V$0rwmuk7" resolve="model" />
               <node concept="Xl_RD" id="5kBF9y1lOTc" role="37wK5m">
                 <property role="Xl_RC" value="langvis.second.structure" />
+              </node>
+              <node concept="2OqwBi" id="41fiVc$tiBV" role="37wK5m">
+                <node concept="liA8E" id="41fiVc$tiBW" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                </node>
+                <node concept="2JrnkZ" id="41fiVc$tiBX" role="2Oq$k0">
+                  <node concept="2OqwBi" id="41fiVc$tiBY" role="2JrQYb">
+                    <node concept="37vLTw" id="41fiVc$tiBZ" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5kBF9y1lOSX" resolve="target" />
+                    </node>
+                    <node concept="I4A8Y" id="41fiVc$tiC0" role="2OqNvi" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -1421,6 +1460,14 @@
               <ref role="37wK5l" node="75V$0rwmuk7" resolve="model" />
               <node concept="Xl_RD" id="5kBF9y1CVE5" role="37wK5m">
                 <property role="Xl_RC" value="ordinary.solution.structure" />
+              </node>
+              <node concept="2OqwBi" id="41fiVc$tl_c" role="37wK5m">
+                <node concept="37vLTw" id="41fiVc$tjNt" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5kBF9y1mC4w" resolve="project" />
+                </node>
+                <node concept="liA8E" id="41fiVc$tn7N" role="2OqNvi">
+                  <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                </node>
               </node>
             </node>
             <node concept="H_c77" id="5kBF9y1De48" role="1tU5fm" />

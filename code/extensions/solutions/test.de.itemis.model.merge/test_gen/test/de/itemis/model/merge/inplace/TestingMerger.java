@@ -4,8 +4,9 @@ package test.de.itemis.model.merge.inplace;
 
 import org.jetbrains.mps.openapi.model.SNode;
 import org.jetbrains.mps.openapi.model.SModel;
-import jetbrains.mps.smodel.tempmodel.TemporaryModels;
+import jetbrains.mps.project.Project;
 import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
+import jetbrains.mps.smodel.tempmodel.TemporaryModels;
 import de.itemis.model.merge.runtime.runtime.ModelMerger;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
@@ -32,11 +33,12 @@ public class TestingMerger {
   private SModel rightModel;
   public SModel resultModel;
 
-  /*package*/ TestingMerger(SNode policy) {
+  /*package*/ TestingMerger(SNode policy, Project project) {
     this.policy = policy;
-    leftModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
-    rightModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
-    resultModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+    TempModuleOptions tempModule = TempModuleOptions.nonReloadableModule(project.getRepository());
+    leftModel = TemporaryModels.getInstance().createEditable(false, tempModule);
+    rightModel = TemporaryModels.getInstance().createEditable(false, tempModule);
+    resultModel = TemporaryModels.getInstance().createEditable(false, tempModule);
   }
 
   /*package*/ SModel mergeInplace() {

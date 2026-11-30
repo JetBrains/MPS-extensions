@@ -61,7 +61,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_addRootIntoTargetModel() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"), myProject);
         merger.addToRight(getAnnotatedNode("newRoot"));
 
         merger.mergeInplace();
@@ -72,7 +72,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_removeRoot() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"), myProject);
         merger.addToLeft(getAnnotatedNode("existOnlyLeft"));
         merger.addToRight(getAnnotatedNode("newRoot"));
 
@@ -85,7 +85,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_addAnotherRootWhenTargetModelIsNotEmpty() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"), myProject);
         merger.addToLeft(getAnnotatedNode("someRoot_L"));
         merger.addToRight(getAnnotatedNode("someRoot_R"), getAnnotatedNode("newRoot"));
 
@@ -98,7 +98,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_updateMergedRoot() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"), myProject);
         merger.addToLeft(getAnnotatedNode("someRoot_L"));
         merger.addToRight(getAnnotatedNode("someRoot_R"));
 
@@ -111,7 +111,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_maintainMpsIdsForUpdatedRoots() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithProperty_RightPrioritry"), myProject);
         merger.addToLeft(getAnnotatedNode("someRoot_L"));
         merger.addToRight(getAnnotatedNode("someRoot_R"));
 
@@ -124,7 +124,7 @@ public class UpdateRootsInPlace_Test extends BaseTransformationTest {
     public void test_maintainMpsIdsForUpdatedChildren() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithChildren_RightPriority"));
+        TestingMerger merger = new TestingMerger(TestBody.this.getPolicy("ConceptWithChildren_RightPriority"), myProject);
         merger.addToLeft(getAnnotatedNode("parentInLeft"));
         merger.addToRight(getAnnotatedNode("parentInRight"));
 

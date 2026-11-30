@@ -389,74 +389,74 @@
   </root>
   <root nodeRef="r:a4055897-4d16-4474-96e9-a78cf2abfe5a(de.itemis.model.merge.runtime.runtime)/2539562795365890128">
     <file name="ModelMergingRunner.java">
-      <node id="2539562795369130665" at="27,85,28,86" concept="5" />
-      <node id="5508454827563937925" at="31,64,32,63" concept="10" />
-      <node id="5508454827563937946" at="32,63,33,159" concept="11" />
-      <node id="5508454827564195240" at="36,74,37,82" concept="5" />
-      <node id="8799385891959918398" at="40,86,41,50" concept="5" />
-      <node id="7635770638306137529" at="44,97,45,84" concept="10" />
-      <node id="7635770638306137537" at="45,84,46,86" concept="10" />
-      <node id="7635770638306137545" at="46,86,47,0" concept="13" />
-      <node id="8799385891959428672" at="47,0,48,52" concept="10" />
-      <node id="8799385891959456132" at="48,52,49,37" concept="5" />
-      <node id="8799385891959505662" at="49,37,50,48" concept="5" />
-      <node id="2539562795367343301" at="61,69,62,115" concept="10" />
-      <node id="2539562795367343309" at="62,115,63,42" concept="5" />
-      <node id="2539562795367343315" at="63,42,64,23" concept="11" />
-      <node id="2539562795365890128" at="68,0,69,0" concept="14" trace="modelRef$l8tE" />
-      <node id="2539562795366404932" at="27,0,30,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="5508454827564195229" at="36,0,39,0" concept="15" trace="runLeftMerge#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="5508454827563926994" at="40,0,43,0" concept="15" trace="runLeftMerge#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="5508454827563937956" at="31,0,35,0" concept="15" trace="resolveModel#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SModel;" />
-      <node id="2539562795367343290" at="61,0,66,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;)Lorg/jetbrains/mps/openapi/model/SModel;" />
-      <node id="7635770638306137526" at="44,0,52,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SModel;)V" />
-      <scope id="2539562795366404944" at="27,85,28,86" />
-      <scope id="5508454827564195239" at="36,74,37,82" />
-      <scope id="5508454827563927004" at="40,86,41,50" />
-      <scope id="5508454827563937922" at="31,64,33,159">
+      <node id="2539562795369130665" at="28,85,29,86" concept="5" />
+      <node id="5508454827563937925" at="32,64,33,63" concept="10" />
+      <node id="5508454827563937946" at="33,63,34,159" concept="11" />
+      <node id="5508454827564195240" at="37,74,38,82" concept="5" />
+      <node id="8799385891959918398" at="41,86,42,50" concept="5" />
+      <node id="7635770638306137529" at="45,97,46,84" concept="10" />
+      <node id="7635770638306137537" at="46,84,47,86" concept="10" />
+      <node id="7635770638306137545" at="47,86,48,0" concept="13" />
+      <node id="8799385891959428672" at="48,0,49,52" concept="10" />
+      <node id="8799385891959456132" at="49,52,50,37" concept="5" />
+      <node id="8799385891959505662" at="50,37,51,48" concept="5" />
+      <node id="2539562795367343301" at="62,69,63,166" concept="10" />
+      <node id="2539562795367343309" at="63,166,64,42" concept="5" />
+      <node id="2539562795367343315" at="64,42,65,23" concept="11" />
+      <node id="2539562795365890128" at="69,0,70,0" concept="14" trace="modelRef$l8tE" />
+      <node id="2539562795366404932" at="28,0,31,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5508454827564195229" at="37,0,40,0" concept="15" trace="runLeftMerge#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5508454827563926994" at="41,0,44,0" concept="15" trace="runLeftMerge#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5508454827563937956" at="32,0,36,0" concept="15" trace="resolveModel#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SModel;" />
+      <node id="2539562795367343290" at="62,0,67,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;)Lorg/jetbrains/mps/openapi/model/SModel;" />
+      <node id="7635770638306137526" at="45,0,53,0" concept="15" trace="run#(Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SModel;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SModel;)V" />
+      <scope id="2539562795366404944" at="28,85,29,86" />
+      <scope id="5508454827564195239" at="37,74,38,82" />
+      <scope id="5508454827563927004" at="41,86,42,50" />
+      <scope id="5508454827563937922" at="32,64,34,159">
         <var name="repository" id="5508454827563937926" />
       </scope>
-      <scope id="2539562795366404932" at="27,0,30,0">
+      <scope id="2539562795366404932" at="28,0,31,0">
         <var name="left" id="2539562795366404938" />
         <var name="policy" id="2539562795366404936" />
         <var name="resultModel" id="2539562795366404934" />
         <var name="right" id="2539562795366404940" />
       </scope>
-      <scope id="5508454827564195229" at="36,0,39,0">
+      <scope id="5508454827564195229" at="37,0,40,0">
         <var name="left" id="5508454827564195231" />
         <var name="policy" id="5508454827564195235" />
         <var name="right" id="5508454827564195233" />
       </scope>
-      <scope id="5508454827563926994" at="40,0,43,0">
+      <scope id="5508454827563926994" at="41,0,44,0">
         <var name="leftModel" id="5508454827563926996" />
         <var name="policy" id="5508454827563927000" />
         <var name="rightModel" id="5508454827563926998" />
       </scope>
-      <scope id="2539562795367343300" at="61,69,64,23">
+      <scope id="2539562795367343300" at="62,69,65,23">
         <var name="resultModel" id="2539562795367343302" />
       </scope>
-      <scope id="5508454827563937956" at="31,0,35,0">
+      <scope id="5508454827563937956" at="32,0,36,0">
         <var name="left" id="5508454827563937950" />
         <var name="policy" id="5508454827563937948" />
       </scope>
-      <scope id="2539562795367343290" at="61,0,66,0">
+      <scope id="2539562795367343290" at="62,0,67,0">
         <var name="left" id="2539562795367343294" />
         <var name="policy" id="2539562795367343292" />
         <var name="right" id="2539562795367343296" />
       </scope>
-      <scope id="7635770638306137528" at="44,97,50,48">
+      <scope id="7635770638306137528" at="45,97,51,48">
         <var name="leftRootNodes" id="7635770638306137530" />
         <var name="merger" id="8799385891959428673" />
         <var name="rightRootNodes" id="7635770638306137538" />
       </scope>
-      <scope id="7635770638306137526" at="44,0,52,0">
+      <scope id="7635770638306137526" at="45,0,53,0">
         <var name="leftModel" id="7635770638306137602" />
         <var name="policy" id="7635770638306137606" />
         <var name="resultModel" id="7635770638306137608" />
         <var name="rightModel" id="7635770638306137604" />
       </scope>
-      <unit id="2539562795365890128" at="67,0,70,0" name="de.itemis.model.merge.runtime.runtime.ModelMergingRunner$LINKS" />
-      <unit id="2539562795365890128" at="17,0,71,0" name="de.itemis.model.merge.runtime.runtime.ModelMergingRunner" />
+      <unit id="2539562795365890128" at="68,0,71,0" name="de.itemis.model.merge.runtime.runtime.ModelMergingRunner$LINKS" />
+      <unit id="2539562795365890128" at="18,0,72,0" name="de.itemis.model.merge.runtime.runtime.ModelMergingRunner" />
     </file>
   </root>
   <root nodeRef="r:a4055897-4d16-4474-96e9-a78cf2abfe5a(de.itemis.model.merge.runtime.runtime)/2809110038650832344">

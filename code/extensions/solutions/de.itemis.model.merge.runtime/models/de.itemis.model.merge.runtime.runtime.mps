@@ -19706,9 +19706,22 @@
               <node concept="liA8E" id="2cYlIwYEMja" role="2OqNvi">
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
                 <node concept="3clFbT" id="2cYlIwYEMjb" role="37wK5m" />
-                <node concept="2YIFZM" id="2cYlIwYEMjc" role="37wK5m">
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <node concept="2YIFZM" id="41fiVc$rL$T" role="37wK5m">
+                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                   <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                  <node concept="2OqwBi" id="41fiVc$rSme" role="37wK5m">
+                    <node concept="liA8E" id="41fiVc$rSVJ" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                    </node>
+                    <node concept="2JrnkZ" id="41fiVc$rSmn" role="2Oq$k0">
+                      <node concept="2OqwBi" id="41fiVc$rR5j" role="2JrQYb">
+                        <node concept="37vLTw" id="41fiVc$rQB$" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2cYlIwYEMiW" resolve="policy" />
+                        </node>
+                        <node concept="I4A8Y" id="41fiVc$rRS_" role="2OqNvi" />
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>

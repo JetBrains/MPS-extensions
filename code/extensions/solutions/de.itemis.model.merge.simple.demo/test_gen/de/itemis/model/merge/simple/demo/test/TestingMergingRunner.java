@@ -6,12 +6,14 @@ import org.jetbrains.mps.openapi.model.SNode;
 import org.jetbrains.mps.openapi.model.SModel;
 import jetbrains.mps.smodel.tempmodel.TemporaryModels;
 import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import de.itemis.model.merge.runtime.runtime.ModelMergingRunner;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import java.util.List;
 import com.google.common.collect.Lists;
 import org.junit.Assert;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
+import jetbrains.mps.project.Project;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import org.jetbrains.mps.openapi.language.SProperty;
 import java.util.Objects;
@@ -39,7 +41,7 @@ public class TestingMergingRunner {
   private SModel resultModel;
 
   public static SModel mergedModel(SNode me) {
-    SModel model = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+    SModel model = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.nonReloadableModule(SNodeOperations.getModel(me).getRepository()));
     ModelMergingRunner.run(model, SLinkOperations.getTarget(me, LINKS.mergingPolicy$oKjV), SLinkOperations.getTarget(me, LINKS.left$OkQH), SLinkOperations.getTarget(me, LINKS.right$l3Qo));
     return model;
   }
@@ -54,11 +56,12 @@ public class TestingMergingRunner {
     return ListSequence.fromList(roots).getElement(0);
   }
 
-  /*package*/ TestingMergingRunner(SNode policy) {
+  /*package*/ TestingMergingRunner(SNode policy, Project project) {
     this.policy = policy;
-    leftModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
-    rightModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
-    resultModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+    TempModuleOptions tempModule = TempModuleOptions.nonReloadableModule(project.getRepository());
+    leftModel = TemporaryModels.getInstance().createEditable(false, tempModule);
+    rightModel = TemporaryModels.getInstance().createEditable(false, tempModule);
+    resultModel = TemporaryModels.getInstance().createEditable(false, tempModule);
   }
 
   /*package*/ SModel mergeModels(SModel leftModel, SModel rightModel) {

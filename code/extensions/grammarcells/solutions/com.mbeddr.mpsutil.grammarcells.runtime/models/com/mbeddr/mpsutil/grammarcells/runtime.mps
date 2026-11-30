@@ -35974,14 +35974,6 @@
     <node concept="3uibUv" id="2XygduL34b7" role="1zkMxy">
       <ref role="3uigEE" to="gdpt:1YKLYyyGBzT" resolve="GrammarCellsSideTransformTransformationMenuItem" />
     </node>
-    <node concept="312cEg" id="2XygduL34b8" role="jymVt">
-      <property role="TrG5h" value="myContext" />
-      <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2XygduL34ba" role="1tU5fm">
-        <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
-      </node>
-      <node concept="3Tm6S6" id="2XygduL34bb" role="1B3o_S" />
-    </node>
     <node concept="312cEg" id="2XygduL34bc" role="jymVt">
       <property role="TrG5h" value="myOutputConcept" />
       <property role="3TUv4t" value="true" />
@@ -36052,16 +36044,6 @@
             <ref role="3cqZAo" node="2XygduL34bv" resolve="ctx" />
           </node>
         </node>
-        <node concept="3clFbF" id="2XygduL34bI" role="3cqZAp">
-          <node concept="37vLTI" id="2XygduL34bJ" role="3clFbG">
-            <node concept="37vLTw" id="2XygduL34bK" role="37vLTJ">
-              <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
-            </node>
-            <node concept="37vLTw" id="2XygduL34bL" role="37vLTx">
-              <ref role="3cqZAo" node="2XygduL34bv" resolve="ctx" />
-            </node>
-          </node>
-        </node>
         <node concept="3clFbF" id="2XygduL34bM" role="3cqZAp">
           <node concept="37vLTI" id="2XygduL34bN" role="3clFbG">
             <node concept="37vLTw" id="2XygduL34bO" role="37vLTJ">
@@ -36121,6 +36103,9 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="2XygduKfhCO" role="1B3o_S" />
+      <node concept="2AHcQZ" id="1xZ6N07BBiL" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
     </node>
     <node concept="3clFb_" id="2XygduKfhCP" role="jymVt">
       <property role="TrG5h" value="execute" />
@@ -36166,8 +36151,8 @@
             <property role="2Lvdk3" value="node" />
             <node concept="1PxgMI" id="2XygduKfhDb" role="33vP2m">
               <node concept="2OqwBi" id="2XygduKfhDc" role="1m5AlR">
-                <node concept="37vLTw" id="2XygduKfhDd" role="2Oq$k0">
-                  <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
+                <node concept="1rXfSq" id="1xZ6N07BAMi" role="2Oq$k0">
+                  <ref role="37wK5l" to="gdpt:5fS8LrorqMN" resolve="getContext" />
                 </node>
                 <node concept="liA8E" id="2XygduKfhDe" role="2OqNvi">
                   <ref role="37wK5l" to="uddc:~TransformationMenuContext.getNode()" resolve="getNode" />
@@ -36203,8 +36188,8 @@
             <ref role="1Pybhc" to="epaj:~SelectionUtil" resolve="SelectionUtil" />
             <ref role="37wK5l" to="epaj:~SelectionUtil.selectLabelCellAnSetCaret(jetbrains.mps.openapi.editor.EditorContext,org.jetbrains.mps.openapi.model.SNode,java.lang.String,int)" resolve="selectLabelCellAnSetCaret" />
             <node concept="2OqwBi" id="2XygduKfhDq" role="37wK5m">
-              <node concept="37vLTw" id="2XygduKfhDr" role="2Oq$k0">
-                <ref role="3cqZAo" node="2XygduL34b8" resolve="myContext" />
+              <node concept="1rXfSq" id="1xZ6N07BB2I" role="2Oq$k0">
+                <ref role="37wK5l" to="gdpt:5fS8LrorqMN" resolve="getContext" />
               </node>
               <node concept="liA8E" id="2XygduKfhDs" role="2OqNvi">
                 <ref role="37wK5l" to="uddc:~TransformationMenuContext.getEditorContext()" resolve="getEditorContext" />
@@ -36239,6 +36224,9 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="2XygduKfhDE" role="1B3o_S" />
+      <node concept="2AHcQZ" id="1xZ6N07BChk" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
     </node>
   </node>
 </model>

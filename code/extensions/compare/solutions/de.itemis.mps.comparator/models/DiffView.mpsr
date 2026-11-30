@@ -376,12 +376,125 @@
             <node concept="1QHqEK" id="4fDEEqQDpGF" role="3cqZAp">
               <node concept="1QHqEC" id="4fDEEqQDpGH" role="1QHqEI">
                 <node concept="3clFbS" id="4fDEEqQDpGJ" role="1bW5cS">
+                  <node concept="3SKdUt" id="41fiVc$uLiH" role="3cqZAp">
+                    <node concept="1PaTwC" id="41fiVc$uLiI" role="1aUNEU">
+                      <node concept="3oM_SD" id="41fiVc$uLiJ" role="1PaTwD">
+                        <property role="3oM_SC" value="FWIW," />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uMjt" role="1PaTwD">
+                        <property role="3oM_SC" value="repo" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uOfd" role="1PaTwD">
+                        <property role="3oM_SC" value="here" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uPIe" role="1PaTwD">
+                        <property role="3oM_SC" value="is" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uPIf" role="1PaTwD">
+                        <property role="3oM_SC" value="MPSModuleRepository" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uVew" role="1PaTwD">
+                        <property role="3oM_SC" value="(see" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uW7s" role="1PaTwD">
+                        <property role="3oM_SC" value="templates" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uW$q" role="1PaTwD">
+                        <property role="3oM_SC" value="that" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uW_q" role="1PaTwD">
+                        <property role="3oM_SC" value="generate" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uWWP" role="1PaTwD">
+                        <property role="3oM_SC" value="usages" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uXLl" role="1PaTwD">
+                        <property role="3oM_SC" value="of" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uXLm" role="1PaTwD">
+                        <property role="3oM_SC" value="this" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uXMm" role="1PaTwD">
+                        <property role="3oM_SC" value="method)," />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uQLd" role="1PaTwD">
+                        <property role="3oM_SC" value="the" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uQMd" role="1PaTwD">
+                        <property role="3oM_SC" value="same" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uR8D" role="1PaTwD">
+                        <property role="3oM_SC" value="as" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uR_B" role="1PaTwD">
+                        <property role="3oM_SC" value="the" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uS1A" role="1PaTwD">
+                        <property role="3oM_SC" value="one" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3SKdUt" id="41fiVc$uYPZ" role="3cqZAp">
+                    <node concept="1PaTwC" id="41fiVc$uYQ0" role="1aUNEU">
+                      <node concept="3oM_SD" id="41fiVc$uYQ1" role="1PaTwD">
+                        <property role="3oM_SC" value="in" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uZrL" role="1PaTwD">
+                        <property role="3oM_SC" value="use" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$uZRL" role="1PaTwD">
+                        <property role="3oM_SC" value="for" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v0KH" role="1PaTwD">
+                        <property role="3oM_SC" value="TempModuleOption.forDefaultModule()," />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v4lG" role="1PaTwD">
+                        <property role="3oM_SC" value="which" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v4ME" role="1PaTwD">
+                        <property role="3oM_SC" value="implies" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v5Iz" role="1PaTwD">
+                        <property role="3oM_SC" value="write" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v733" role="1PaTwD">
+                        <property role="3oM_SC" value="access" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v7yP" role="1PaTwD">
+                        <property role="3oM_SC" value="here," />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v8$E" role="1PaTwD">
+                        <property role="3oM_SC" value="and" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$v8_E" role="1PaTwD">
+                        <property role="3oM_SC" value="this" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vaok" role="1PaTwD">
+                        <property role="3oM_SC" value="read" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vapk" role="1PaTwD">
+                        <property role="3oM_SC" value="action" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vaQi" role="1PaTwD">
+                        <property role="3oM_SC" value="{}" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vbjg" role="1PaTwD">
+                        <property role="3oM_SC" value="being" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vccc" role="1PaTwD">
+                        <property role="3oM_SC" value="no-op" />
+                      </node>
+                    </node>
+                  </node>
                   <node concept="3clFbF" id="4fDEEqQDyYm" role="3cqZAp">
                     <node concept="37vLTI" id="4fDEEqQDyYo" role="3clFbG">
                       <node concept="1rXfSq" id="7IJcaFQE9lp" role="37vLTx">
                         <ref role="37wK5l" node="5oR1gCFG4ZA" resolve="cloneNode" />
                         <node concept="37vLTw" id="7IJcaFQE9lq" role="37wK5m">
                           <ref role="3cqZAo" node="5oR1gCFT86O" resolve="expected" />
+                        </node>
+                        <node concept="37vLTw" id="41fiVc$uk3c" role="37wK5m">
+                          <ref role="3cqZAo" node="5oR1gCFT86W" resolve="repo" />
                         </node>
                       </node>
                       <node concept="37vLTw" id="4fDEEqQDyYs" role="37vLTJ">
@@ -395,6 +508,9 @@
                         <ref role="37wK5l" node="5oR1gCFG4ZA" resolve="cloneNode" />
                         <node concept="37vLTw" id="7IJcaFQE9lv" role="37wK5m">
                           <ref role="3cqZAo" node="5oR1gCFT86Q" resolve="actual" />
+                        </node>
+                        <node concept="37vLTw" id="41fiVc$ullB" role="37wK5m">
+                          <ref role="3cqZAo" node="5oR1gCFT86W" resolve="repo" />
                         </node>
                       </node>
                       <node concept="37vLTw" id="4fDEEqQD$Bn" role="37vLTJ">
@@ -725,12 +841,40 @@
             <node concept="1QHqEK" id="4fDEEqQDMSP" role="3cqZAp">
               <node concept="1QHqEC" id="4fDEEqQDMSR" role="1QHqEI">
                 <node concept="3clFbS" id="4fDEEqQDMST" role="1bW5cS">
+                  <node concept="3SKdUt" id="41fiVc$veRG" role="3cqZAp">
+                    <node concept="1PaTwC" id="41fiVc$veRH" role="1aUNEU">
+                      <node concept="3oM_SD" id="41fiVc$veRI" role="1PaTwD">
+                        <property role="3oM_SC" value="see" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vfyE" role="1PaTwD">
+                        <property role="3oM_SC" value="comment" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vg3h" role="1PaTwD">
+                        <property role="3oM_SC" value="about" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vh7B" role="1PaTwD">
+                        <property role="3oM_SC" value="similar" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vkjW" role="1PaTwD">
+                        <property role="3oM_SC" value="read" />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vj9L" role="1PaTwD">
+                        <property role="3oM_SC" value="action," />
+                      </node>
+                      <node concept="3oM_SD" id="41fiVc$vlny" role="1PaTwD">
+                        <property role="3oM_SC" value="above." />
+                      </node>
+                    </node>
+                  </node>
                   <node concept="3clFbF" id="4fDEEqQDD45" role="3cqZAp">
                     <node concept="37vLTI" id="4fDEEqQDD47" role="3clFbG">
                       <node concept="1rXfSq" id="6GJZxHzjF1Y" role="37vLTx">
                         <ref role="37wK5l" node="5oR1gCFG4ZA" resolve="cloneNode" />
                         <node concept="37vLTw" id="6GJZxHzjF1Z" role="37wK5m">
                           <ref role="3cqZAo" node="3zBhpJM4Bmr" resolve="expected" />
+                        </node>
+                        <node concept="37vLTw" id="41fiVc$uub0" role="37wK5m">
+                          <ref role="3cqZAo" node="3zBhpJM5Jws" resolve="repo" />
                         </node>
                       </node>
                       <node concept="37vLTw" id="4fDEEqQDD4b" role="37vLTJ">
@@ -744,6 +888,9 @@
                         <ref role="37wK5l" node="5oR1gCFG4ZA" resolve="cloneNode" />
                         <node concept="37vLTw" id="7IJcaFQCiDm" role="37wK5m">
                           <ref role="3cqZAo" node="3zBhpJM4Bmt" resolve="actual" />
+                        </node>
+                        <node concept="37vLTw" id="41fiVc$uvNq" role="37wK5m">
+                          <ref role="3cqZAo" node="3zBhpJM5Jws" resolve="repo" />
                         </node>
                       </node>
                       <node concept="37vLTw" id="4fDEEqQDE3W" role="37vLTJ">
@@ -1163,6 +1310,9 @@
             <node concept="37vLTw" id="5oR1gCFGbJj" role="37wK5m">
               <ref role="3cqZAo" node="5oR1gCFGbJf" resolve="copy" />
             </node>
+            <node concept="37vLTw" id="41fiVc$uzPZ" role="37wK5m">
+              <ref role="3cqZAo" node="41fiVc$ulOg" resolve="repo4temp" />
+            </node>
           </node>
         </node>
         <node concept="3cpWs6" id="5oR1gCFGd8w" role="3cqZAp">
@@ -1175,6 +1325,12 @@
       <node concept="37vLTG" id="5oR1gCFG55c" role="3clF46">
         <property role="TrG5h" value="expected" />
         <node concept="3Tqbb2" id="5oR1gCFG55b" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="41fiVc$ulOg" role="3clF46">
+        <property role="TrG5h" value="repo4temp" />
+        <node concept="3uibUv" id="41fiVc$un1W" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
       </node>
       <node concept="P$JXv" id="5oR1gCFGaNf" role="lGtFl">
         <node concept="TUZQ0" id="5oR1gCFGaNi" role="3nqlJM">
@@ -1279,9 +1435,12 @@
                     <node concept="3clFbT" id="2u2Kgtdk$Ie" role="37wK5m">
                       <property role="3clFbU" value="true" />
                     </node>
-                    <node concept="2YIFZM" id="5oR1gCFG6rb" role="37wK5m">
+                    <node concept="2YIFZM" id="41fiVc$uEpg" role="37wK5m">
+                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                       <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                      <node concept="37vLTw" id="41fiVc$uFMz" role="37wK5m">
+                        <ref role="3cqZAo" node="41fiVc$u$Qp" resolve="repo4temp" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1368,9 +1527,12 @@
                     <node concept="3clFbT" id="33$34j7M7zu" role="37wK5m">
                       <property role="3clFbU" value="true" />
                     </node>
-                    <node concept="2YIFZM" id="33$34j7M7zv" role="37wK5m">
-                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                    <node concept="2YIFZM" id="41fiVc$uHbx" role="37wK5m">
+                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                       <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                      <node concept="37vLTw" id="41fiVc$uJ5C" role="37wK5m">
+                        <ref role="3cqZAo" node="41fiVc$u$Qp" resolve="repo4temp" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1402,6 +1564,12 @@
       <node concept="37vLTG" id="5oR1gCFG6rp" role="3clF46">
         <property role="TrG5h" value="node" />
         <node concept="3Tqbb2" id="5oR1gCFG6rq" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="41fiVc$u$Qp" role="3clF46">
+        <property role="TrG5h" value="repo4temp" />
+        <node concept="3uibUv" id="41fiVc$uA7B" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
       </node>
       <node concept="3Tm6S6" id="5oR1gCFG6rn" role="1B3o_S" />
       <node concept="P$JXv" id="5oR1gCFG8pk" role="lGtFl">

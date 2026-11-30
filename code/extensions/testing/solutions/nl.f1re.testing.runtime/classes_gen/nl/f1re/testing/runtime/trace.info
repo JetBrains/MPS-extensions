@@ -176,16 +176,16 @@
       <node id="2964412296095768302" at="45,57,46,102" concept="9" />
       <node id="2964412296095859331" at="46,102,47,32" concept="4" />
       <node id="7743737196472199111" at="47,32,48,19" concept="10" />
-      <node id="4940118688292621883" at="51,44,52,100" concept="9" />
-      <node id="4940118688292621892" at="52,100,53,82" concept="10" />
+      <node id="4940118688292621883" at="54,44,55,96" concept="9" />
+      <node id="771339992238348165" at="55,96,56,82" concept="10" />
       <node id="7743737196471307691" at="23,0,26,0" concept="3" trace="EditorComponentTestHelper#(Ljetbrains/mps/openapi/editor/EditorComponent;)V" />
-      <node id="4940118688292621880" at="51,0,55,0" concept="8" trace="getFileEditor#()Ljetbrains/mps/ide/editor/MPSFileNodeEditor;" />
+      <node id="4940118688292621880" at="54,0,58,0" concept="8" trace="getFileEditor#()Ljetbrains/mps/ide/editor/MPSFileNodeEditor;" />
       <node id="7743737196471314832" at="27,0,32,0" concept="8" trace="increaseUIScale#()V" />
       <node id="4395092345676043200" at="33,0,38,0" concept="8" trace="decreaseUIScale#()V" />
       <node id="4395092345676048928" at="39,0,44,0" concept="8" trace="resetUIScale#()V" />
       <node id="7743737196472175584" at="45,0,50,0" concept="8" trace="openContextAssistant#()Ljetbrains/mps/openapi/editor/assist/ContextAssistantManager;" />
       <scope id="7743737196471307694" at="23,69,24,43" />
-      <scope id="4940118688292621882" at="51,44,53,82">
+      <scope id="4940118688292621882" at="54,44,56,82">
         <var name="dataContext" id="4940118688292621884" />
       </scope>
       <scope id="7743737196471307691" at="23,0,26,0">
@@ -203,12 +203,12 @@
       <scope id="7743737196472175587" at="45,57,48,19">
         <var name="manager" id="2964412296095768303" />
       </scope>
-      <scope id="4940118688292621880" at="51,0,55,0" />
+      <scope id="4940118688292621880" at="54,0,58,0" />
       <scope id="7743737196471314832" at="27,0,32,0" />
       <scope id="4395092345676043200" at="33,0,38,0" />
       <scope id="4395092345676048928" at="39,0,44,0" />
       <scope id="7743737196472175584" at="45,0,50,0" />
-      <unit id="7743737196471307031" at="19,0,56,0" name="nl.f1re.testing.runtime.EditorComponentTestHelper" />
+      <unit id="7743737196471307031" at="19,0,59,0" name="nl.f1re.testing.runtime.EditorComponentTestHelper" />
     </file>
   </root>
   <root nodeRef="r:e0971d7a-26cb-4f9b-923b-022db20993f1(nl.f1re.testing.runtime)/7743737196471919105">

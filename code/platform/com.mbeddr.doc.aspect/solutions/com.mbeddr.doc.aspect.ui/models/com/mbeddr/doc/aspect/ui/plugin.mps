@@ -4445,7 +4445,7 @@
     </node>
   </node>
   <node concept="312cEu" id="42eJI8NYOPC">
-    <property role="TrG5h" value="DocumentationSelectionListener" />
+    <property role="TrG5h" value="DocumentationEditorListener" />
     <property role="1EXbeo" value="true" />
     <node concept="3uibUv" id="42eJI8NYOPD" role="1zkMxy">
       <ref role="3uigEE" to="b8lf:~SingularSelectionListenerAdapter" resolve="SingularSelectionListenerAdapter" />
@@ -5399,7 +5399,7 @@
           <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
         </node>
         <node concept="3uibUv" id="42eJI8NYQ_U" role="11_B2D">
-          <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+          <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
         </node>
       </node>
       <node concept="2ShNRf" id="42eJI8NYQI_" role="33vP2m">
@@ -5410,7 +5410,7 @@
             <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
           </node>
           <node concept="3uibUv" id="42eJI8NYQIF" role="1pMfVU">
-            <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+            <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
           </node>
         </node>
       </node>
@@ -5425,7 +5425,7 @@
           <ref role="3uigEE" to="cj4x:~EditorComponent" resolve="EditorComponent" />
         </node>
         <node concept="3uibUv" id="42eJI8NYQA3" role="11_B2D">
-          <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+          <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
         </node>
       </node>
       <node concept="2ShNRf" id="42eJI8NYQIG" role="33vP2m">
@@ -5436,7 +5436,7 @@
             <ref role="3uigEE" to="cj4x:~EditorComponent" resolve="EditorComponent" />
           </node>
           <node concept="3uibUv" id="42eJI8NYQIM" role="1pMfVU">
-            <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+            <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
           </node>
         </node>
       </node>
@@ -5535,7 +5535,7 @@
           <node concept="3cpWsn" id="42eJI8NYQA$" role="3cpWs9">
             <property role="TrG5h" value="listener" />
             <node concept="3uibUv" id="42eJI8NYQAA" role="1tU5fm">
-              <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+              <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
             </node>
             <node concept="2OqwBi" id="42eJI8NYQN6" role="33vP2m">
               <node concept="2OqwBi" id="42eJI8NYQAC" role="2Oq$k0">
@@ -5568,7 +5568,7 @@
                 </node>
                 <node concept="2ShNRf" id="6NJYBYbyCRp" role="37vLTx">
                   <node concept="1pGfFk" id="6NJYBYbyCRA" role="2ShVmc">
-                    <ref role="37wK5l" node="42eJI8NYOPM" resolve="DocumentationSelectionListener" />
+                    <ref role="37wK5l" node="42eJI8NYOPM" resolve="DocumentationEditorListener" />
                     <node concept="37vLTw" id="6NJYBYbyCRB" role="37wK5m">
                       <ref role="3cqZAo" node="42eJI8NYQAs" resolve="project" />
                     </node>
@@ -5659,7 +5659,7 @@
             <property role="3TUv4t" value="true" />
             <property role="TrG5h" value="listener" />
             <node concept="3uibUv" id="42eJI8NYQBl" role="1tU5fm">
-              <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationSelectionListener" />
+              <ref role="3uigEE" node="42eJI8NYOPC" resolve="DocumentationEditorListener" />
             </node>
             <node concept="2OqwBi" id="42eJI8NYQZq" role="33vP2m">
               <node concept="2OqwBi" id="42eJI8NYQBn" role="2Oq$k0">

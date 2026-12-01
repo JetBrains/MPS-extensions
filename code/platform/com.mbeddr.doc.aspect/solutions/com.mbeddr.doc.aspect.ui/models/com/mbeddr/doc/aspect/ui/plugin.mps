@@ -3516,44 +3516,62 @@
                                     </node>
                                   </node>
                                 </node>
-                              </node>
-                              <node concept="3clFbC" id="DxJoPcq$jf" role="3clFbw">
-                                <node concept="10Nm6u" id="DxJoPcq$jg" role="3uHU7w" />
-                                <node concept="37vLTw" id="DxJoPcq$jh" role="3uHU7B">
-                                  <ref role="3cqZAo" node="DxJoPcq$iD" resolve="nodeContent" />
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="3clFbH" id="DxJoPcq$ji" role="3cqZAp" />
-                            <node concept="3clFbJ" id="DxJoPcq$jj" role="3cqZAp">
-                              <node concept="3clFbS" id="DxJoPcq$jk" role="3clFbx">
-                                <node concept="3clFbF" id="DxJoPcq$jl" role="3cqZAp">
-                                  <node concept="2OqwBi" id="DxJoPcq$jm" role="3clFbG">
-                                    <node concept="37vLTw" id="DxJoPcq$jn" role="2Oq$k0">
-                                      <ref role="3cqZAo" node="DxJoPcq$gd" resolve="contentManager" />
+                                <node concept="3SKdUt" id="42eJI8O9BiW" role="3cqZAp">
+                                  <node concept="1PaTwC" id="42eJI8O9Bj0" role="1aUNEU">
+                                    <node concept="3oM_SD" id="42eJI8O9Bj2" role="1PaTwD">
+                                      <property role="3oM_SC" value="addTab()" />
                                     </node>
-                                    <node concept="liA8E" id="DxJoPcq$jo" role="2OqNvi">
-                                      <ref role="37wK5l" to="v7ux:~ContentManager.setSelectedContent(com.intellij.ui.content.Content)" resolve="setSelectedContent" />
-                                      <node concept="2OqwBi" id="DxJoPcq$jp" role="37wK5m">
-                                        <node concept="37vLTw" id="DxJoPcq$jq" role="2Oq$k0">
+                                    <node concept="3oM_SD" id="42eJI8O9Bj3" role="1PaTwD">
+                                      <property role="3oM_SC" value="selects" />
+                                    </node>
+                                    <node concept="3oM_SD" id="42eJI8O9Bj4" role="1PaTwD">
+                                      <property role="3oM_SC" value="the" />
+                                    </node>
+                                    <node concept="3oM_SD" id="42eJI8O9Bj5" role="1PaTwD">
+                                      <property role="3oM_SC" value="node" />
+                                    </node>
+                                    <node concept="3oM_SD" id="42eJI8O9Bj6" role="1PaTwD">
+                                      <property role="3oM_SC" value="tab" />
+                                    </node>
+                                  </node>
+                                </node>
+                                <node concept="3clFbJ" id="DxJoPcq$jj" role="3cqZAp">
+                                  <node concept="3clFbS" id="DxJoPcq$jk" role="3clFbx">
+                                    <node concept="3clFbF" id="DxJoPcq$jl" role="3cqZAp">
+                                      <node concept="2OqwBi" id="DxJoPcq$jm" role="3clFbG">
+                                        <node concept="37vLTw" id="DxJoPcq$jn" role="2Oq$k0">
                                           <ref role="3cqZAo" node="DxJoPcq$gd" resolve="contentManager" />
                                         </node>
-                                        <node concept="liA8E" id="DxJoPcq$jr" role="2OqNvi">
-                                          <ref role="37wK5l" to="v7ux:~ContentManager.getContent(javax.swing.JComponent)" resolve="getContent" />
-                                          <node concept="2OqwBi" id="DxJoPcq$js" role="37wK5m">
-                                            <node concept="2WthIp" id="DxJoPcq$jt" role="2Oq$k0" />
-                                            <node concept="2BZ7hE" id="DxJoPcq$ju" role="2OqNvi">
-                                              <ref role="2WH_rO" node="19PERUGMVUM" resolve="conceptDocPanel" />
+                                        <node concept="liA8E" id="DxJoPcq$jo" role="2OqNvi">
+                                          <ref role="37wK5l" to="v7ux:~ContentManager.setSelectedContent(com.intellij.ui.content.Content)" resolve="setSelectedContent" />
+                                          <node concept="2OqwBi" id="DxJoPcq$jp" role="37wK5m">
+                                            <node concept="37vLTw" id="DxJoPcq$jq" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="DxJoPcq$gd" resolve="contentManager" />
+                                            </node>
+                                            <node concept="liA8E" id="DxJoPcq$jr" role="2OqNvi">
+                                              <ref role="37wK5l" to="v7ux:~ContentManager.getContent(javax.swing.JComponent)" resolve="getContent" />
+                                              <node concept="2OqwBi" id="DxJoPcq$js" role="37wK5m">
+                                                <node concept="2WthIp" id="DxJoPcq$jt" role="2Oq$k0" />
+                                                <node concept="2BZ7hE" id="DxJoPcq$ju" role="2OqNvi">
+                                                  <ref role="2WH_rO" node="19PERUGMVUM" resolve="conceptDocPanel" />
+                                                </node>
+                                              </node>
                                             </node>
                                           </node>
                                         </node>
                                       </node>
                                     </node>
                                   </node>
+                                  <node concept="37vLTw" id="DxJoPcq$jv" role="3clFbw">
+                                    <ref role="3cqZAo" node="DxJoPcq$gI" resolve="showConceptContent" />
+                                  </node>
                                 </node>
                               </node>
-                              <node concept="37vLTw" id="DxJoPcq$jv" role="3clFbw">
-                                <ref role="3cqZAo" node="DxJoPcq$gI" resolve="showConceptContent" />
+                              <node concept="3clFbC" id="DxJoPcq$jf" role="3clFbw">
+                                <node concept="10Nm6u" id="DxJoPcq$jg" role="3uHU7w" />
+                                <node concept="37vLTw" id="DxJoPcq$jh" role="3uHU7B">
+                                  <ref role="3cqZAo" node="DxJoPcq$iD" resolve="nodeContent" />
+                                </node>
                               </node>
                             </node>
                           </node>

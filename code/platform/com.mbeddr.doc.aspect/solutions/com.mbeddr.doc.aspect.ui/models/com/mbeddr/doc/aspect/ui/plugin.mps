@@ -55,7 +55,6 @@
     <import index="461n" ref="r:3b46a963-6deb-4d82-bdc0-36b5d9297fcf(de.slisson.mps.conditionalEditor.hints.editor)" />
     <import index="g51k" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor.cells(MPS.Editor/)" />
     <import index="wvnl" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor.extensions(MPS.Editor/)" />
-    <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="jkny" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.wm(MPS.IDEA/)" />
     <import index="3a50" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide(MPS.Platform/)" />
     <import index="w1kc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel(MPS.Core/)" />
@@ -388,9 +387,6 @@
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
       <concept id="8866923313515890008" name="jetbrains.mps.lang.smodel.structure.AsNodeOperation" flags="nn" index="FGMqu" />
-      <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
-        <child id="1145404616321" name="leftExpression" index="2JrQYb" />
-      </concept>
       <concept id="1171310072040" name="jetbrains.mps.lang.smodel.structure.Node_GetContainingRootOperation" flags="nn" index="2Rxl7S" />
       <concept id="6677504323281689838" name="jetbrains.mps.lang.smodel.structure.SConceptType" flags="in" index="3bZ5Sz" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
@@ -3186,19 +3182,15 @@
                                   <node concept="37vLTw" id="DxJoPcq$j$" role="2XxRq1">
                                     <ref role="3cqZAo" node="DxJoPcq$jw" resolve="selectedNode" />
                                   </node>
-                                  <node concept="2EnYce" id="DxJoPcq$gU" role="2XxRq1">
-                                    <node concept="2OqwBi" id="DxJoPcq$gV" role="2Oq$k0">
-                                      <node concept="2JrnkZ" id="DxJoPcq$gW" role="2Oq$k0">
-                                        <node concept="37vLTw" id="DxJoPcq$jy" role="2JrQYb">
-                                          <ref role="3cqZAo" node="DxJoPcq$jw" resolve="selectedNode" />
-                                        </node>
-                                      </node>
-                                      <node concept="liA8E" id="DxJoPcq$gY" role="2OqNvi">
-                                        <ref role="37wK5l" to="mhbf:~SNode.getModel()" resolve="getModel" />
+                                  <node concept="2OqwBi" id="59ofyYMJiNV" role="2XxRq1">
+                                    <node concept="2OqwBi" id="59ofyYMJiNW" role="2Oq$k0">
+                                      <node concept="2WthIp" id="59ofyYMJiNX" role="2Oq$k0" />
+                                      <node concept="2BZ7hE" id="59ofyYMJiNY" role="2OqNvi">
+                                        <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
                                       </node>
                                     </node>
-                                    <node concept="liA8E" id="DxJoPcq$gZ" role="2OqNvi">
-                                      <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                                    <node concept="liA8E" id="59ofyYMJiNZ" role="2OqNvi">
+                                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
                                     </node>
                                   </node>
                                 </node>

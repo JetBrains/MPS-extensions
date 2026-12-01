@@ -8,7 +8,6 @@
     <use id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers" version="-1" />
     <use id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources" version="4" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="654422bf-e75f-44dc-936d-188890a746ce" name="de.slisson.mps.reflection" version="-1" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="58e731a3-6aaa-444a-bf40-801b91c15878" name="com.mbeddr.mpsutil.lang.plugin.extensions" version="-1" />
@@ -68,9 +67,6 @@
     <import index="wyuk" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.components(MPS.Core/)" implicit="true" />
   </imports>
   <registry>
-    <language id="654422bf-e75f-44dc-936d-188890a746ce" name="de.slisson.mps.reflection">
-      <concept id="8473566765277240526" name="de.slisson.mps.reflection.structure.ReflectionMethodCall" flags="ng" index="1PvZjq" />
-    </language>
     <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
       <concept id="7927811850890310904" name="jetbrains.mps.lang.resources.structure.ConstantFieldIcon" flags="ng" index="1GtWCo">
         <child id="7927811850890311914" name="field" index="1GtWoa" />
@@ -288,9 +284,6 @@
       </concept>
       <concept id="1068581242863" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclaration" flags="nr" index="3cpWsn" />
       <concept id="1068581517677" name="jetbrains.mps.baseLanguage.structure.VoidType" flags="in" index="3cqZAl" />
-      <concept id="1079359253375" name="jetbrains.mps.baseLanguage.structure.ParenthesizedExpression" flags="nn" index="1eOMI4">
-        <child id="1079359253376" name="expression" index="1eOMHV" />
-      </concept>
       <concept id="1081506762703" name="jetbrains.mps.baseLanguage.structure.GreaterThanExpression" flags="nn" index="3eOSWO" />
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
@@ -429,10 +422,6 @@
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
-      <concept id="4222318806802425298" name="jetbrains.mps.lang.core.structure.SuppressErrorsAnnotation" flags="ng" index="15s5l7">
-        <property id="8575328350543493365" name="message" index="huDt6" />
-        <property id="2423417345669755629" name="filter" index="1eyWvh" />
-      </concept>
     </language>
     <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
       <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
@@ -493,30 +482,15 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="5UujJsmpWtW" role="3cqZAp">
-          <node concept="2OqwBi" id="5UujJsmpX2J" role="3clFbG">
-            <node concept="2YIFZM" id="5UujJsmpWwt" role="2Oq$k0">
-              <ref role="37wK5l" to="bd8o:~ApplicationManager.getApplication()" resolve="getApplication" />
-              <ref role="1Pybhc" to="bd8o:~ApplicationManager" resolve="ApplicationManager" />
+        <node concept="3clFbF" id="42eJI8O4qtB" role="3cqZAp">
+          <node concept="2OqwBi" id="69s3uhHTVSp" role="3clFbG">
+            <node concept="37vLTw" id="69s3uhHTVJR" role="2Oq$k0">
+              <ref role="3cqZAo" node="69s3uhHTVgT" resolve="tool" />
             </node>
-            <node concept="liA8E" id="5UujJsmpXDE" role="2OqNvi">
-              <ref role="37wK5l" to="bd8o:~Application.invokeLater(java.lang.Runnable)" resolve="invokeLater" />
-              <node concept="1bVj0M" id="5UujJsmpXEW" role="37wK5m">
-                <node concept="3clFbS" id="5UujJsmpXEZ" role="1bW5cS">
-                  <node concept="3clFbF" id="69s3uhHTVJT" role="3cqZAp">
-                    <node concept="2OqwBi" id="69s3uhHTVSp" role="3clFbG">
-                      <node concept="37vLTw" id="69s3uhHTVJR" role="2Oq$k0">
-                        <ref role="3cqZAo" node="69s3uhHTVgT" resolve="tool" />
-                      </node>
-                      <node concept="liA8E" id="69s3uhHTW97" role="2OqNvi">
-                        <ref role="37wK5l" to="71xd:~BaseTool.openTool(boolean)" resolve="openTool" />
-                        <node concept="3clFbT" id="69s3uhHTW9J" role="37wK5m">
-                          <property role="3clFbU" value="true" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
+            <node concept="liA8E" id="69s3uhHTW97" role="2OqNvi">
+              <ref role="37wK5l" to="71xd:~BaseTool.openToolLater(boolean)" resolve="openToolLater" />
+              <node concept="3clFbT" id="69s3uhHTW9J" role="37wK5m">
+                <property role="3clFbU" value="true" />
               </node>
             </node>
           </node>
@@ -1254,7 +1228,7 @@
                         <ref role="32nkFo" node="1KDc5EfHUF3" resolve="TabbedDocViewer" />
                       </node>
                       <node concept="2BZ7hE" id="7r8qu42xnkg" role="2OqNvi">
-                        <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="currentProject" />
+                        <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
                       </node>
                     </node>
                     <node concept="liA8E" id="7r8qu42xnkh" role="2OqNvi">
@@ -1286,142 +1260,18 @@
           </node>
         </node>
         <node concept="3clFbH" id="37C79oTgBuQ" role="3cqZAp" />
-        <node concept="3cpWs8" id="45KItpiTOlc" role="3cqZAp">
-          <node concept="3cpWsn" id="45KItpiTOld" role="3cpWs9">
-            <property role="TrG5h" value="project" />
-            <node concept="3uibUv" id="45KItpiTJp2" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
-            </node>
-            <node concept="2OqwBi" id="45KItpiTOle" role="33vP2m">
-              <node concept="2WthIp" id="45KItpiTOlf" role="2Oq$k0" />
-              <node concept="2BZ7hE" id="45KItpiTOlg" role="2OqNvi">
-                <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="currentProject" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="7L6mE24SeUQ" role="3cqZAp">
-          <node concept="3cpWsn" id="7L6mE24SeUP" role="3cpWs9">
-            <property role="TrG5h" value="registry" />
-            <node concept="3uibUv" id="7L6mE24SeUR" role="1tU5fm">
-              <ref role="3uigEE" to="wvnl:~EditorExtensionRegistry" resolve="EditorExtensionRegistry" />
-            </node>
-            <node concept="2OqwBi" id="7L6mE24SfIQ" role="33vP2m">
-              <node concept="1eOMI4" id="7L6mE24SeUW" role="2Oq$k0">
-                <node concept="10QFUN" id="7L6mE24SeUT" role="1eOMHV">
-                  <node concept="37vLTw" id="7L6mE24SeUU" role="10QFUP">
-                    <ref role="3cqZAo" node="45KItpiTOld" resolve="project" />
-                  </node>
-                  <node concept="3uibUv" id="7L6mE24SeUV" role="10QFUM">
-                    <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
-                  </node>
-                </node>
-              </node>
-              <node concept="liA8E" id="7L6mE24SfIR" role="2OqNvi">
-                <ref role="37wK5l" to="z1c3:~Project.getComponent(java.lang.Class)" resolve="getComponent" />
-                <node concept="3VsKOn" id="7L6mE24SfIS" role="37wK5m">
-                  <ref role="3VsUkX" to="wvnl:~EditorExtensionRegistry" resolve="EditorExtensionRegistry" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3J1_TO" id="7L6mE24SeVp" role="3cqZAp">
-          <node concept="3uVAMA" id="7L6mE24SeVq" role="1zxBo5">
-            <node concept="3clFbS" id="7L6mE24SeVf" role="1zc67A" />
-            <node concept="XOnhg" id="7L6mE24SeVb" role="1zc67B">
-              <property role="TrG5h" value="le" />
-              <node concept="nSUau" id="7L6mE24SeVd" role="1tU5fm">
-                <node concept="3uibUv" id="7L6mE24SeVc" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~LinkageError" resolve="LinkageError" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="7L6mE24SeV7" role="1zxBo7">
-            <node concept="3clFbF" id="7L6mE24SeV8" role="3cqZAp">
-              <node concept="2OqwBi" id="7L6mE24Sg5n" role="3clFbG">
-                <node concept="37vLTw" id="7L6mE24SfjU" role="2Oq$k0">
-                  <ref role="3cqZAo" node="7L6mE24SeUP" resolve="registry" />
-                </node>
-                <node concept="liA8E" id="7L6mE24Sg5o" role="2OqNvi">
-                  <ref role="37wK5l" to="wvnl:~EditorExtensionRegistry.extend(jetbrains.mps.openapi.editor.EditorComponent)" resolve="extend" />
-                  <node concept="37vLTw" id="7L6mE24Sg5p" role="37wK5m">
-                    <ref role="3cqZAo" node="7r8qu42xnk8" resolve="editorComponent" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="37C79oTgC1_" role="3cqZAp">
-          <node concept="1PaTwC" id="37C79oTgC1A" role="1aUNEU">
-            <node concept="3oM_SD" id="37C79oTgCc9" role="1PaTwD">
-              <property role="3oM_SC" value="The" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCcc" role="1PaTwD">
-              <property role="3oM_SC" value="following" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCch" role="1PaTwD">
-              <property role="3oM_SC" value="call" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCdM" role="1PaTwD">
-              <property role="3oM_SC" value="is" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCdV" role="1PaTwD">
-              <property role="3oM_SC" value="need" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCey" role="1PaTwD">
-              <property role="3oM_SC" value="to" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCeJ" role="1PaTwD">
-              <property role="3oM_SC" value="emit" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCeY" role="1PaTwD">
-              <property role="3oM_SC" value="an" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCff" role="1PaTwD">
-              <property role="3oM_SC" value="event" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCfy" role="1PaTwD">
-              <property role="3oM_SC" value="for" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCge" role="1PaTwD">
-              <property role="3oM_SC" value="EditorComponentCreateListener.EDITOR_COMPONENT_CREATION." />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCg_" role="1PaTwD">
-              <property role="3oM_SC" value="It" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCgY" role="1PaTwD">
-              <property role="3oM_SC" value="is" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCil" role="1PaTwD">
-              <property role="3oM_SC" value="need," />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCiM" role="1PaTwD">
-              <property role="3oM_SC" value="for" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCjh" role="1PaTwD">
-              <property role="3oM_SC" value="example" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgClx" role="1PaTwD">
-              <property role="3oM_SC" value="for" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCkU" role="1PaTwD">
-              <property role="3oM_SC" value="hyperlink" />
-            </node>
-            <node concept="3oM_SD" id="37C79oTgCm6" role="1PaTwD">
-              <property role="3oM_SC" value="references." />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="37C79oTg3Td" role="3cqZAp">
-          <node concept="2OqwBi" id="37C79oTg4GH" role="3clFbG">
-            <node concept="37vLTw" id="37C79oTg3Tb" role="2Oq$k0">
+        <node concept="3clFbF" id="4Rsd2qDJkZd" role="3cqZAp">
+          <node concept="2YIFZM" id="4Rsd2qDJkZh" role="3clFbG">
+            <ref role="1Pybhc" to="wvnl:~EditorExtensionUtil" resolve="EditorExtensionUtil" />
+            <ref role="37wK5l" to="wvnl:~EditorExtensionUtil.extendUsingProject(jetbrains.mps.openapi.editor.EditorComponent,org.jetbrains.mps.openapi.project.Project)" resolve="extendUsingProject" />
+            <node concept="37vLTw" id="4Rsd2qDJkZi" role="37wK5m">
               <ref role="3cqZAo" node="7r8qu42xnk8" resolve="editorComponent" />
             </node>
-            <node concept="1PvZjq" id="37C79oTg5Re" role="2OqNvi">
-              <ref role="37wK5l" to="exr9:~EditorComponent.notifyCreation()" resolve="notifyCreation" />
+            <node concept="2OqwBi" id="45KItpiTOle" role="37wK5m">
+              <node concept="2WthIp" id="45KItpiTOlf" role="2Oq$k0" />
+              <node concept="2BZ7hE" id="45KItpiTOlg" role="2OqNvi">
+                <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
+              </node>
             </node>
           </node>
         </node>
@@ -2150,14 +2000,10 @@
             </node>
             <node concept="2OqwBi" id="7NPCd7DFsuf" role="33vP2m">
               <node concept="2WthIp" id="7NPCd7DFsug" role="2Oq$k0" />
-              <node concept="1PvZjq" id="7NPCd7DFsuh" role="2OqNvi">
-                <ref role="37wK5l" to="71xd:~BaseTool.getContentManager()" resolve="getContentManager" />
+              <node concept="liA8E" id="4Rsd2qDEgFo" role="2OqNvi">
+                <ref role="37wK5l" to="71xd:~BaseTabbedProjectTool.getContentManager()" resolve="getContentManager" />
               </node>
             </node>
-          </node>
-          <node concept="15s5l7" id="7NPCd7DFt0J" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;" />
-            <property role="huDt6" value="all typesystem messages" />
           </node>
         </node>
         <node concept="3clFbH" id="7NPCd7DFsV4" role="3cqZAp" />
@@ -2637,14 +2483,10 @@
                   </node>
                   <node concept="2OqwBi" id="7NPCd7DFpgy" role="33vP2m">
                     <node concept="2WthIp" id="7NPCd7DFpgz" role="2Oq$k0" />
-                    <node concept="1PvZjq" id="7NPCd7DFpg$" role="2OqNvi">
-                      <ref role="37wK5l" to="71xd:~BaseTool.getContentManager()" resolve="getContentManager" />
+                    <node concept="liA8E" id="4Rsd2qDHIka" role="2OqNvi">
+                      <ref role="37wK5l" to="71xd:~BaseTabbedProjectTool.getContentManager()" resolve="getContentManager" />
                     </node>
                   </node>
-                </node>
-                <node concept="15s5l7" id="7NPCd7DFs3u" role="lGtFl">
-                  <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;" />
-                  <property role="huDt6" value="all typesystem messages" />
                 </node>
               </node>
               <node concept="3clFbH" id="7NPCd7DF0ir" role="3cqZAp" />
@@ -2838,7 +2680,7 @@
                       <node concept="2OqwBi" id="1XKxHZsWWjp" role="2Oq$k0">
                         <node concept="2WthIp" id="1XKxHZsWWjq" role="2Oq$k0" />
                         <node concept="2BZ7hE" id="1XKxHZsWWjr" role="2OqNvi">
-                          <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="currentProject" />
+                          <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
                         </node>
                       </node>
                       <node concept="liA8E" id="1XKxHZsWWjs" role="2OqNvi">
@@ -3383,11 +3225,11 @@
       </node>
     </node>
     <node concept="2BZ0e9" id="1IUlN8Q4hs1" role="2XNbBz">
-      <property role="TrG5h" value="currentProject" />
+      <property role="TrG5h" value="mpsProject" />
       <property role="3TUv4t" value="true" />
       <node concept="3Tm6S6" id="1IUlN8Q4hs2" role="1B3o_S" />
       <node concept="3uibUv" id="1IUlN8Q4jXm" role="1tU5fm">
-        <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+        <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
       </node>
     </node>
     <node concept="2xpIHi" id="1KDc5EfHWdy" role="uR5cp">
@@ -3408,7 +3250,7 @@
             <node concept="2OqwBi" id="1IUlN8Q4jwF" role="37vLTJ">
               <node concept="2WthIp" id="1IUlN8Q4jwI" role="2Oq$k0" />
               <node concept="2BZ7hE" id="1IUlN8Q4jwK" role="2OqNvi">
-                <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="currentProject" />
+                <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
               </node>
             </node>
             <node concept="2YIFZM" id="Rnh3smAKSV" role="37vLTx">
@@ -3590,14 +3432,10 @@
                             </node>
                             <node concept="2OqwBi" id="DxJoPcq$gf" role="33vP2m">
                               <node concept="2WthIp" id="DxJoPcq$gg" role="2Oq$k0" />
-                              <node concept="1PvZjq" id="DxJoPcq$gh" role="2OqNvi">
-                                <ref role="37wK5l" to="71xd:~BaseTool.getContentManager()" resolve="getContentManager" />
+                              <node concept="liA8E" id="4Rsd2qDEflK" role="2OqNvi">
+                                <ref role="37wK5l" to="71xd:~BaseTabbedProjectTool.getContentManager()" resolve="getContentManager" />
                               </node>
                             </node>
-                          </node>
-                          <node concept="15s5l7" id="DxJoPcq$gi" role="lGtFl">
-                            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;" />
-                            <property role="huDt6" value="all typesystem messages" />
                           </node>
                         </node>
                         <node concept="3SKdUt" id="DxJoPcq$gj" role="3cqZAp">
@@ -3851,14 +3689,6 @@
                                 </node>
                                 <node concept="3clFbF" id="DxJoPcq$h_" role="3cqZAp">
                                   <node concept="2OqwBi" id="DxJoPcq$hA" role="3clFbG">
-                                    <node concept="1eOMI4" id="DxJoPcq$hB" role="2Oq$k0">
-                                      <node concept="10QFUN" id="DxJoPcq$hC" role="1eOMHV">
-                                        <node concept="3uibUv" id="DxJoPcq$hD" role="10QFUM">
-                                          <ref role="3uigEE" to="71xd:~BaseTabbedProjectTool" resolve="BaseTabbedProjectTool" />
-                                        </node>
-                                        <node concept="2WthIp" id="DxJoPcq$hE" role="10QFUP" />
-                                      </node>
-                                    </node>
                                     <node concept="liA8E" id="DxJoPcq$hF" role="2OqNvi">
                                       <ref role="37wK5l" to="71xd:~BaseTabbedProjectTool.addTab(javax.swing.JComponent,java.lang.String,javax.swing.Icon,jetbrains.mps.plugins.tool.IComponentDisposer,boolean)" resolve="addTab" />
                                       <node concept="2OqwBi" id="DxJoPcq$hG" role="37wK5m">
@@ -3880,10 +3710,9 @@
                                       <node concept="10Nm6u" id="DxJoPcq$hO" role="37wK5m" />
                                       <node concept="3clFbT" id="DxJoPcq$hP" role="37wK5m" />
                                     </node>
-                                  </node>
-                                  <node concept="15s5l7" id="DxJoPcq$hQ" role="lGtFl">
-                                    <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;" />
-                                    <property role="huDt6" value="all typesystem messages" />
+                                    <node concept="2WthIp" id="42eJI8O5suL" role="2Oq$k0">
+                                      <ref role="32nkFo" node="1KDc5EfHUF3" resolve="TabbedDocViewer" />
+                                    </node>
                                   </node>
                                 </node>
                                 <node concept="3clFbF" id="DxJoPcq$hR" role="3cqZAp">
@@ -4017,14 +3846,6 @@
                               <node concept="3clFbS" id="DxJoPcq$iM" role="3clFbx">
                                 <node concept="3clFbF" id="DxJoPcq$iN" role="3cqZAp">
                                   <node concept="2OqwBi" id="DxJoPcq$iO" role="3clFbG">
-                                    <node concept="1eOMI4" id="DxJoPcq$iP" role="2Oq$k0">
-                                      <node concept="10QFUN" id="DxJoPcq$iQ" role="1eOMHV">
-                                        <node concept="3uibUv" id="DxJoPcq$iR" role="10QFUM">
-                                          <ref role="3uigEE" to="71xd:~BaseTabbedProjectTool" resolve="BaseTabbedProjectTool" />
-                                        </node>
-                                        <node concept="2WthIp" id="DxJoPcq$iS" role="10QFUP" />
-                                      </node>
-                                    </node>
                                     <node concept="liA8E" id="DxJoPcq$iT" role="2OqNvi">
                                       <ref role="37wK5l" to="71xd:~BaseTabbedProjectTool.addTab(javax.swing.JComponent,java.lang.String,javax.swing.Icon,jetbrains.mps.plugins.tool.IComponentDisposer,boolean)" resolve="addTab" />
                                       <node concept="2OqwBi" id="DxJoPcq$iU" role="37wK5m">
@@ -4046,10 +3867,9 @@
                                       <node concept="10Nm6u" id="DxJoPcq$j2" role="37wK5m" />
                                       <node concept="3clFbT" id="DxJoPcq$j3" role="37wK5m" />
                                     </node>
-                                  </node>
-                                  <node concept="15s5l7" id="DxJoPcq$j4" role="lGtFl">
-                                    <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;" />
-                                    <property role="huDt6" value="all typesystem messages" />
+                                    <node concept="2WthIp" id="42eJI8O5u49" role="2Oq$k0">
+                                      <ref role="32nkFo" node="1KDc5EfHUF3" resolve="TabbedDocViewer" />
+                                    </node>
                                   </node>
                                 </node>
                                 <node concept="3clFbF" id="DxJoPcq$j5" role="3cqZAp">

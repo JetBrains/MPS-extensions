@@ -8,7 +8,6 @@ import jetbrains.mps.ide.tools.BaseTool;
 import com.intellij.openapi.project.Project;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
-import jetbrains.mps.plugins.part.ProjectPluginPart;
 
 public class Ui_ProjectPlugin extends BaseProjectPlugin {
   public Ui_ProjectPlugin() {
@@ -17,8 +16,5 @@ public class Ui_ProjectPlugin extends BaseProjectPlugin {
     List<BaseTool> tools = ListSequence.fromList(new ArrayList<BaseTool>());
     ListSequence.fromList(tools).addElement(new TabbedDocViewer_Tool(project));
     return tools;
-  }
-  public void fillCustomParts(List<ProjectPluginPart> parts) {
-    parts.add(new DocumentationProjectPlugin_ProjectPluginPart());
   }
 }

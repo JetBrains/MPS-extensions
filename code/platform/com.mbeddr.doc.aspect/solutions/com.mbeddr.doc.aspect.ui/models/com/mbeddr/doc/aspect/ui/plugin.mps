@@ -1012,7 +1012,7 @@
   </node>
   <node concept="2wDNrl" id="1KDc5EfHUF3">
     <property role="TrG5h" value="TabbedDocViewer" />
-    <property role="2XNbzY" value="Documentation" />
+    <property role="2XNbzY" value="Language Documentation" />
     <property role="tEvSQ" value="true" />
     <node concept="2XrIbr" id="7_6SPLNAJc_" role="2XNbBy">
       <property role="TrG5h" value="addOnShowListener" />

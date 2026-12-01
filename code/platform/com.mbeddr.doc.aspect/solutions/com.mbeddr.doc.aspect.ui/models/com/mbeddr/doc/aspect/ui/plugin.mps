@@ -5025,6 +5025,53 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="42eJI8O90pt" role="3cqZAp">
+          <node concept="1Wc70l" id="42eJI8O90pu" role="3clFbw">
+            <node concept="3y3z36" id="42eJI8O90pv" role="3uHU7B">
+              <node concept="2OqwBi" id="42eJI8O90pw" role="3uHU7B">
+                <node concept="Xjq3P" id="42eJI8O90px" role="2Oq$k0" />
+                <node concept="2OwXpG" id="42eJI8O90py" role="2OqNvi">
+                  <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
+                </node>
+              </node>
+              <node concept="10Nm6u" id="42eJI8O90pz" role="3uHU7w" />
+            </node>
+            <node concept="3clFbC" id="42eJI8O90p$" role="3uHU7w">
+              <node concept="2OqwBi" id="42eJI8O90ri" role="3uHU7B">
+                <node concept="2OqwBi" id="42eJI8O90qW" role="2Oq$k0">
+                  <node concept="2OqwBi" id="42eJI8O90pB" role="2Oq$k0">
+                    <node concept="Xjq3P" id="42eJI8O90pC" role="2Oq$k0" />
+                    <node concept="2OwXpG" id="42eJI8O90pD" role="2OqNvi">
+                      <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="42eJI8O90qX" role="2OqNvi">
+                    <ref role="37wK5l" to="lwvz:~SingularSelection.getEditorCell()" resolve="getEditorCell" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="42eJI8O90rj" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getEditorComponent()" resolve="getEditorComponent" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="42eJI8O90pE" role="3uHU7w">
+                <ref role="3cqZAo" node="42eJI8NYOQd" resolve="component" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="42eJI8O90pG" role="3clFbx">
+            <node concept="3clFbF" id="42eJI8O90pH" role="3cqZAp">
+              <node concept="37vLTI" id="42eJI8O90pI" role="3clFbG">
+                <node concept="2OqwBi" id="42eJI8O90pJ" role="37vLTJ">
+                  <node concept="Xjq3P" id="42eJI8O90pK" role="2Oq$k0" />
+                  <node concept="2OwXpG" id="42eJI8O90pL" role="2OqNvi">
+                    <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="42eJI8O90pM" role="37vLTx" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3cqZAl" id="42eJI8NYOQq" role="3clF45" />
     </node>
@@ -5049,26 +5096,26 @@
       </node>
       <node concept="3clFbS" id="42eJI8NYOQx" role="3clF47">
         <node concept="3clFbJ" id="42eJI8NYOQy" role="3cqZAp">
-          <node concept="1Wc70l" id="42eJI8NYOQz" role="3clFbw">
-            <node concept="3y3z36" id="42eJI8NYOQ$" role="3uHU7B">
-              <node concept="2OqwBi" id="42eJI8NYOQ_" role="3uHU7B">
-                <node concept="Xjq3P" id="42eJI8NYOQA" role="2Oq$k0" />
-                <node concept="2OwXpG" id="42eJI8NYOQB" role="2OqNvi">
+          <node concept="22lmx$" id="42eJI8O8ZII" role="3clFbw">
+            <node concept="3clFbC" id="42eJI8O8ZIJ" role="3uHU7B">
+              <node concept="2OqwBi" id="42eJI8O8ZIK" role="3uHU7B">
+                <node concept="Xjq3P" id="42eJI8O8ZIL" role="2Oq$k0" />
+                <node concept="2OwXpG" id="42eJI8O8ZIM" role="2OqNvi">
                   <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
                 </node>
               </node>
-              <node concept="10Nm6u" id="42eJI8NYOQC" role="3uHU7w" />
+              <node concept="10Nm6u" id="42eJI8O8ZIN" role="3uHU7w" />
             </node>
-            <node concept="3fqX7Q" id="42eJI8O5HQ6" role="3uHU7w">
-              <node concept="1rXfSq" id="42eJI8O5HQ7" role="3fr31v">
+            <node concept="3fqX7Q" id="42eJI8O8ZIO" role="3uHU7w">
+              <node concept="1rXfSq" id="42eJI8O8ZIP" role="3fr31v">
                 <ref role="37wK5l" node="42eJI8O5D60" resolve="isSameTarget" />
-                <node concept="2OqwBi" id="42eJI8O5HQ8" role="37wK5m">
-                  <node concept="Xjq3P" id="42eJI8O5HQ9" role="2Oq$k0" />
-                  <node concept="2OwXpG" id="42eJI8O5HQa" role="2OqNvi">
+                <node concept="2OqwBi" id="42eJI8O8ZIQ" role="37wK5m">
+                  <node concept="Xjq3P" id="42eJI8O8ZIR" role="2Oq$k0" />
+                  <node concept="2OwXpG" id="42eJI8O8ZIS" role="2OqNvi">
                     <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
                   </node>
                 </node>
-                <node concept="37vLTw" id="42eJI8O5HQb" role="37wK5m">
+                <node concept="37vLTw" id="42eJI8O8ZIT" role="37wK5m">
                   <ref role="3cqZAo" node="42eJI8NYOQv" resolve="selection" />
                 </node>
               </node>

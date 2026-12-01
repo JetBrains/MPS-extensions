@@ -19,6 +19,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 - *de.q60.mps.shadowmodels.runtime* Shadow models no longer log "deadlock prevention: can not elevate model read to a command" when they react to repository changes while an editor is being opened. Opening an editor inside a read action lets other EDT events run, and shadow models tried to start a command there. They now wait until the read action ends.
 - *com.dslfoundry.langvis.plugin* The Language Vis tool window no longer fails with `NullPointerException: Parameter specified as non-null is null` when a project opens. The tool asked for its toolbar action group before MPS had registered it. The toolbar is now added after the tool is initialized.
 - *com.jetbrains.mpsext.viewmodel.runtime* Writing to a view model in a headless run without an IDE (such as the Ant generate task) failed with a NullPointerException in ViewModels.findProject, which broke code that stores check results during generation. View models no longer need a project or an IDE: a write stores the value at once, so reading it back returns it, also while generating.
+- *nl.f1re.testing* `fileNodeEditor` returned null when editor tests ran headless, for example on CI. It now reads the file editor from the data context of the editor component, as the MPS editor tests do. Use it only on the event dispatch thread (EDT).
 
 ### Changed
 

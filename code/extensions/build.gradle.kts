@@ -15,9 +15,9 @@ plugins {
     id("buildlogic.versioning")
     id("buildlogic.maven-publishing")
     id("de.itemis.mps.gradle.launcher")
-    id("org.cyclonedx.bom") version "3.5.1"
+    id("org.cyclonedx.bom") version "3.6.1"
 
-    id("com.specificlanguages.mps") version "2.1.1"
+    id("com.specificlanguages.mps") version "2.1.2"
 }
 
 group = "de.itemis.mps"
@@ -46,7 +46,7 @@ bundledDependencies {
     create("diagram") {
         destinationDir = codeDir.dir("diagram/solutions/de.itemis.mps.editor.diagram.runtime/lib")
 
-        val elkVersion = "0.12.1"
+        val elkVersion = "0.12.2"
 
         dependency("de.itemis.mps:jgraphx:1.0.0")
 
@@ -93,7 +93,7 @@ bundledDependencies {
 
         dependency("org.apache.commons:commons-csv:1.14.1")
         dependency("commons-io:commons-io:2.22.0")
-        dependency("org.apache.commons:commons-lang3:3.21.0")
+        dependency("org.apache.commons:commons-lang3:3.22.0")
         dependency("org.apache.commons:commons-math3:3.6.1")
         dependency("org.apache.commons:commons-csv:1.14.1")
         dependency("commons-primitives:commons-primitives:1.0")

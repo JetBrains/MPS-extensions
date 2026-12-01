@@ -64,6 +64,7 @@
     <import index="qkt" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.actionSystem(MPS.IDEA/)" />
     <import index="qq03" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide.actions(MPS.Platform/)" />
     <import index="z60i" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)" />
+    <import index="btn2" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ide.impl(MPS.IDEA/)" />
   </imports>
   <registry>
     <language id="a247e09e-2435-45ba-b8d2-07e93feba96a" name="jetbrains.mps.baseLanguage.tuples">
@@ -319,6 +320,7 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
+      <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
       <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
         <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
@@ -1089,12 +1091,13 @@
               <ref role="3uigEE" to="qkt:~DataContext" resolve="DataContext" />
             </node>
             <node concept="2OqwBi" id="4ieOWnFWOSY" role="33vP2m">
-              <node concept="2YIFZM" id="4ieOWnFWOSZ" role="2Oq$k0">
-                <ref role="1Pybhc" to="ddhc:~DataManager" resolve="DataManager" />
-                <ref role="37wK5l" to="ddhc:~DataManager.getInstance()" resolve="getInstance" />
+              <node concept="2ShNRf" id="EOmqbunKE6" role="2Oq$k0">
+                <node concept="1pGfFk" id="EOmqbunKE7" role="2ShVmc">
+                  <ref role="37wK5l" to="btn2:~DataManagerImpl.&lt;init&gt;()" resolve="DataManagerImpl" />
+                </node>
               </node>
               <node concept="liA8E" id="4ieOWnFWOT0" role="2OqNvi">
-                <ref role="37wK5l" to="ddhc:~DataManager.getDataContext(java.awt.Component)" resolve="getDataContext" />
+                <ref role="37wK5l" to="btn2:~DataManagerImpl.getDataContext(java.awt.Component)" resolve="getDataContext" />
                 <node concept="10QFUN" id="4ieOWnFWOT1" role="37wK5m">
                   <node concept="3uibUv" id="4ieOWnFWOT2" role="10QFUM">
                     <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
@@ -1107,7 +1110,7 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="4ieOWnFWOT4" role="3cqZAp">
+        <node concept="3cpWs6" id="EOmqbuqPu5" role="3cqZAp">
           <node concept="10QFUN" id="2EmVdCCM9gb" role="3cqZAk">
             <node concept="2OqwBi" id="2EmVdCCM9g7" role="10QFUP">
               <node concept="10M0yZ" id="2EmVdCCM9g8" role="2Oq$k0">
@@ -1131,6 +1134,40 @@
         <ref role="3uigEE" to="k3nr:~MPSFileNodeEditor" resolve="MPSFileNodeEditor" />
       </node>
       <node concept="3Tm1VV" id="4ieOWnFWOT9" role="1B3o_S" />
+      <node concept="P$JXv" id="7321$VEe8Cc" role="lGtFl">
+        <node concept="1PaTwC" id="3hHmuCoz2T1" role="1Vez_I">
+          <node concept="3oM_SD" id="3hHmuCoz2T2" role="1PaTwD">
+            <property role="3oM_SC" value="Call" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T3" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T4" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T5" role="1PaTwD">
+            <property role="3oM_SC" value="event" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T6" role="1PaTwD">
+            <property role="3oM_SC" value="dispatch" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T7" role="1PaTwD">
+            <property role="3oM_SC" value="thread" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T8" role="1PaTwD">
+            <property role="3oM_SC" value="(EDT)." />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2T9" role="1PaTwD">
+            <property role="3oM_SC" value="DataManagerImpl.getDataContext" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2Ta" role="1PaTwD">
+            <property role="3oM_SC" value="asserts" />
+          </node>
+          <node concept="3oM_SD" id="3hHmuCoz2Tb" role="1PaTwD">
+            <property role="3oM_SC" value="it." />
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="wUiM63PS_P">

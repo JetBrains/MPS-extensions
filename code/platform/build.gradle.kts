@@ -6,7 +6,7 @@ import de.itemis.mps.gradle.tasks.Remigrate
 import javax.xml.parsers.DocumentBuilderFactory
 
 plugins {
-    id("com.specificlanguages.mps") version "2.1.1"
+    id("com.specificlanguages.mps") version "2.1.2"
     id("de.itemis.mps.gradle.common")
     id("buildlogic.versioning")
     id("buildlogic.maven-publishing")
@@ -69,7 +69,7 @@ tasks.withType<RunAnt>().configureEach {
 bundledDependencies {
     create("commonmark") {
         destinationDir = layout.projectDirectory.dir("com.mbeddr.doc/languages/com.mbeddr.doc.gen_markdown/lib")
-        dependency("org.commonmark:commonmark:0.32.0")
+        dependency("org.commonmark:commonmark:0.33.0")
     }
     create("poiOoxml") {
         destinationDir = layout.projectDirectory.dir("com.mbeddr.doc/solutions/com.mbeddr.spreadsheet.libs/lib")
@@ -107,7 +107,7 @@ bundledDependencies {
     }
     create("mockito") {
         destinationDir = layout.projectDirectory.dir("com.mbeddr.mpsutil/solutions/org.mockito/lib")
-        dependency("org.mockito:mockito-core:5.24.0")
+        dependency("org.mockito:mockito-core:5.25.0")
     }
     create("ecore") {
         destinationDir = layout.projectDirectory.dir("com.mbeddr.mpsutil/solutions/com.mbeddr.mpsutil.ecore.stubs/lib")

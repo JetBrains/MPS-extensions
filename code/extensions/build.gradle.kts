@@ -56,12 +56,12 @@ bundledDependencies {
         dependency("org.eclipse.elk:org.eclipse.elk.alg.topdownpacking:$elkVersion")
         dependency("org.eclipse.elk:org.eclipse.elk.core:$elkVersion")
         dependency("org.eclipse.elk:org.eclipse.elk.graph:$elkVersion")
-        dependency("org.eclipse.emf:org.eclipse.emf.common:2.46.0")
-        dependency("org.eclipse.emf:org.eclipse.emf.ecore:2.43.0")
+        dependency("org.eclipse.emf:org.eclipse.emf.common:2.47.0")
+        dependency("org.eclipse.emf:org.eclipse.emf.ecore:2.44.0")
         dependency("org.eclipse.emf:org.eclipse.emf.ecore.xmi:2.41.0")
 
         // xbase lib appears to be an undeclared runtime dependency of elk.alg.layered since 0.11.0
-        dependency("org.eclipse.xtext:org.eclipse.xtext.xbase.lib:2.44.0")
+        dependency("org.eclipse.xtext:org.eclipse.xtext.xbase.lib:2.45.0")
 
         configuration {
             exclude(group = "com.google.guava")

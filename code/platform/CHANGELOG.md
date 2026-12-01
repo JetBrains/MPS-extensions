@@ -10,6 +10,7 @@ Semantic Versioning and the changes are simply documented in reverse chronologic
 ## Fixed
 
 - `com.mbeddr.mpsutil.contextactions`: The "Context Actions 2" tool window no longer fails to register, with a `NullPointerException` in `ContextActionsTool_Tool`, when the selection changes before tool windows are initialized.
+- `com.mbeddr.doc.aspect`: Various improvements to the documentation tool window. It is now called "Language Documentation" to avoid a conflict with the "Documentation" tool window of MPS, follows the selection and the open editors more reliably, no longer reacts to other projects, keeps the selected tab, and opens links on Ctrl/Cmd+click.
 
 # November 2026
 

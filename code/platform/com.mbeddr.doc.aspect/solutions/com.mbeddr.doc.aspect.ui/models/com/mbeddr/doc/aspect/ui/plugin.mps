@@ -72,10 +72,6 @@
       <concept id="7927811850890310904" name="jetbrains.mps.lang.resources.structure.ConstantFieldIcon" flags="ng" index="1GtWCo">
         <child id="7927811850890311914" name="field" index="1GtWoa" />
       </concept>
-      <concept id="8974276187400029883" name="jetbrains.mps.lang.resources.structure.FileIcon" flags="ng" index="1QGGSu" />
-      <concept id="8974276187400029891" name="jetbrains.mps.lang.resources.structure.IconExpression" flags="nn" index="1QGGTA">
-        <child id="8974276187400029893" name="icon" index="1QGGTw" />
-      </concept>
     </language>
     <language id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin">
       <concept id="1207145163717" name="jetbrains.mps.lang.plugin.structure.ElementListContents" flags="ng" index="ftmFs">
@@ -1666,8 +1662,9 @@
                 </node>
                 <node concept="liA8E" id="7r8qu42xWDu" role="2OqNvi">
                   <ref role="37wK5l" to="v7ux:~Content.setIcon(javax.swing.Icon)" resolve="setIcon" />
-                  <node concept="1QGGTA" id="7r8qu42xWDv" role="37wK5m">
-                    <node concept="1QGGSu" id="MipY_gd8yr" role="1QGGTw" />
+                  <node concept="10M0yZ" id="42eJI8O9Kkx" role="37wK5m">
+                    <ref role="3cqZAo" to="z2i8:~AllIcons$Toolwindows.Documentation" resolve="Documentation" />
+                    <ref role="1PxDUh" to="z2i8:~AllIcons$Toolwindows" resolve="AllIcons.Toolwindows" />
                   </node>
                 </node>
               </node>
@@ -2291,12 +2288,23 @@
                       </node>
                       <node concept="liA8E" id="11K_5nNfofI" role="2OqNvi">
                         <ref role="37wK5l" to="v7ux:~Content.setDisplayName(java.lang.String)" resolve="setDisplayName" />
-                        <node concept="2OqwBi" id="oU9tb2JOHK" role="37wK5m">
-                          <node concept="2WthIp" id="oU9tb2JOsf" role="2Oq$k0" />
-                          <node concept="2XshWL" id="oU9tb2JP2Q" role="2OqNvi">
-                            <ref role="2WH_rO" node="1pHrmYJMqHS" resolve="getPresentationSafe" />
-                            <node concept="37vLTw" id="oU9tb2JPCo" role="2XxRq1">
-                              <ref role="3cqZAo" node="11K_5nNfog0" resolve="conceptDoc" />
+                        <node concept="3K4zz7" id="42eJI8O9Iln" role="37wK5m">
+                          <node concept="37vLTw" id="42eJI8O9Ilo" role="3K4Cdx">
+                            <ref role="3cqZAo" node="11K_5nNfoei" resolve="hasConceptDoc" />
+                          </node>
+                          <node concept="2OqwBi" id="42eJI8O9Ilp" role="3K4E3e">
+                            <node concept="2WthIp" id="42eJI8O9Ilq" role="2Oq$k0" />
+                            <node concept="2XshWL" id="42eJI8O9Ilr" role="2OqNvi">
+                              <ref role="2WH_rO" node="1pHrmYJMqHS" resolve="getPresentationSafe" />
+                              <node concept="37vLTw" id="42eJI8O9Ils" role="2XxRq1">
+                                <ref role="3cqZAo" node="11K_5nNfog0" resolve="conceptDoc" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="42eJI8O9Ilt" role="3K4GZi">
+                            <node concept="2WthIp" id="42eJI8O9Ilu" role="2Oq$k0" />
+                            <node concept="2BZ7hE" id="42eJI8O9Ilv" role="2OqNvi">
+                              <ref role="2WH_rO" node="7r8qu42xNeI" resolve="CONCEPT_DOC_TITLE" />
                             </node>
                           </node>
                         </node>

@@ -66,7 +66,9 @@
     <import index="7oz1" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor.configuration(MPS.Editor/)" />
     <import index="n7yi" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor.cells.optional(MPS.Editor/)" />
     <import index="hyam" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt.event(JDK/)" />
-    <import index="wyuk" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.components(MPS.Core/)" implicit="true" />
+    <import index="iwsx" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.fileEditor(MPS.IDEA/)" />
+    <import index="wyuk" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.components(MPS.Core/)" />
+    <import index="4b2m" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.util.messages(MPS.IDEA/)" />
   </imports>
   <registry>
     <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
@@ -5258,26 +5260,85 @@
       </node>
       <node concept="3Tm6S6" id="42eJI8NYOPL" role="1B3o_S" />
     </node>
+    <node concept="312cEg" id="6NJYBYbyxdK" role="jymVt">
+      <property role="TrG5h" value="connection" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3uibUv" id="6NJYBYbyxdM" role="1tU5fm">
+        <ref role="3uigEE" to="4b2m:~MessageBusConnection" resolve="MessageBusConnection" />
+      </node>
+      <node concept="3Tm6S6" id="6NJYBYbyxdN" role="1B3o_S" />
+    </node>
     <node concept="3clFbW" id="42eJI8NYOPM" role="jymVt">
       <node concept="3cqZAl" id="42eJI8NYOPN" role="3clF45" />
       <node concept="37vLTG" id="42eJI8NYOPO" role="3clF46">
-        <property role="TrG5h" value="documentationHandler" />
+        <property role="TrG5h" value="project" />
         <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="42eJI8NYOPP" role="1tU5fm">
-          <ref role="3uigEE" node="24MikXOfIA3" resolve="DocumentationHandler" />
+        <node concept="3uibUv" id="6NJYBYbyBXr" role="1tU5fm">
+          <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
         </node>
       </node>
       <node concept="3clFbS" id="42eJI8NYOPQ" role="3clF47">
-        <node concept="3clFbF" id="42eJI8NYOPR" role="3cqZAp">
-          <node concept="37vLTI" id="42eJI8NYOPS" role="3clFbG">
-            <node concept="2OqwBi" id="42eJI8NYOPT" role="37vLTJ">
-              <node concept="Xjq3P" id="42eJI8NYOPU" role="2Oq$k0" />
-              <node concept="2OwXpG" id="42eJI8NYOPV" role="2OqNvi">
+        <node concept="3clFbF" id="6NJYBYbyBXu" role="3cqZAp">
+          <node concept="37vLTI" id="6NJYBYbyBXv" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyBXw" role="37vLTJ">
+              <node concept="Xjq3P" id="6NJYBYbyBXx" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyBXy" role="2OqNvi">
                 <ref role="2Oxat5" node="42eJI8NYOPE" resolve="documentationHandler" />
               </node>
             </node>
-            <node concept="37vLTw" id="42eJI8NYOPW" role="37vLTx">
-              <ref role="3cqZAo" node="42eJI8NYOPO" resolve="documentationHandler" />
+            <node concept="2ShNRf" id="6NJYBYbyBYc" role="37vLTx">
+              <node concept="1pGfFk" id="6NJYBYbyBYp" role="2ShVmc">
+                <ref role="37wK5l" node="24MikXOgcww" resolve="DocumentationHandler" />
+                <node concept="37vLTw" id="6NJYBYbyBYq" role="37wK5m">
+                  <ref role="3cqZAo" node="42eJI8NYOPO" resolve="project" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6NJYBYbyBX_" role="3cqZAp">
+          <node concept="37vLTI" id="6NJYBYbyBXA" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyBXB" role="37vLTJ">
+              <node concept="Xjq3P" id="6NJYBYbyBXC" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyBXD" role="2OqNvi">
+                <ref role="2Oxat5" node="6NJYBYbyxdK" resolve="connection" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6NJYBYbyCOX" role="37vLTx">
+              <node concept="2OqwBi" id="6NJYBYbyCOz" role="2Oq$k0">
+                <node concept="2OqwBi" id="6NJYBYbyBZO" role="2Oq$k0">
+                  <node concept="37vLTw" id="6NJYBYbyBYG" role="2Oq$k0">
+                    <ref role="3cqZAo" node="42eJI8NYOPO" resolve="project" />
+                  </node>
+                  <node concept="liA8E" id="6NJYBYbyBZP" role="2OqNvi">
+                    <ref role="37wK5l" to="z1c4:~MPSProject.getProject()" resolve="getProject" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="6NJYBYbyCO$" role="2OqNvi">
+                  <ref role="37wK5l" to="4nm9:~Project.getMessageBus()" resolve="getMessageBus" />
+                </node>
+              </node>
+              <node concept="liA8E" id="6NJYBYbyCOY" role="2OqNvi">
+                <ref role="37wK5l" to="4b2m:~MessageBus.connect()" resolve="connect" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6NJYBYbyBXH" role="3cqZAp">
+          <node concept="2OqwBi" id="6NJYBYbyBYW" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyBXJ" role="2Oq$k0">
+              <node concept="Xjq3P" id="6NJYBYbyBXK" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyBXL" role="2OqNvi">
+                <ref role="2Oxat5" node="6NJYBYbyxdK" resolve="connection" />
+              </node>
+            </node>
+            <node concept="liA8E" id="6NJYBYbyBYX" role="2OqNvi">
+              <ref role="37wK5l" to="4b2m:~SimpleMessageBusConnection.subscribe(com.intellij.util.messages.Topic,java.lang.Object)" resolve="subscribe" />
+              <node concept="10M0yZ" id="6NJYBYbyBZR" role="37wK5m">
+                <ref role="1PxDUh" to="iwsx:~FileEditorManagerListener" resolve="FileEditorManagerListener" />
+                <ref role="3cqZAo" to="iwsx:~FileEditorManagerListener.FILE_EDITOR_MANAGER" resolve="FILE_EDITOR_MANAGER" />
+              </node>
+              <node concept="Xjq3P" id="6NJYBYbyBYZ" role="37wK5m" />
             </node>
           </node>
         </node>
@@ -5470,6 +5531,25 @@
       </node>
       <node concept="3cqZAl" id="42eJI8NYOQq" role="3clF45" />
     </node>
+    <node concept="3clFb_" id="6NJYBYbyCQx" role="jymVt">
+      <property role="TrG5h" value="dispose" />
+      <node concept="3clFbS" id="6NJYBYbyCQy" role="3clF47">
+        <node concept="3clFbF" id="6NJYBYbyCQz" role="3cqZAp">
+          <node concept="2OqwBi" id="6NJYBYbyCQZ" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyCQ_" role="2Oq$k0">
+              <node concept="Xjq3P" id="6NJYBYbyCQA" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyCQB" role="2OqNvi">
+                <ref role="2Oxat5" node="6NJYBYbyxdK" resolve="connection" />
+              </node>
+            </node>
+            <node concept="liA8E" id="6NJYBYbyCR0" role="2OqNvi">
+              <ref role="37wK5l" to="4b2m:~SimpleMessageBusConnection.disconnect()" resolve="disconnect" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cqZAl" id="6NJYBYbyCQC" role="3clF45" />
+    </node>
     <node concept="3clFb_" id="42eJI8NYOQr" role="jymVt">
       <property role="TrG5h" value="selectionChangedTo" />
       <node concept="2AHcQZ" id="42eJI8NYOQs" role="2AJF6D">
@@ -5552,6 +5632,153 @@
       <node concept="3Tmbuc" id="42eJI8NYOR0" role="1B3o_S" />
       <node concept="3cqZAl" id="42eJI8NYOR1" role="3clF45" />
     </node>
+    <node concept="3clFb_" id="6NJYBYbyvnY" role="jymVt">
+      <property role="TrG5h" value="selectionChanged" />
+      <node concept="2AHcQZ" id="6NJYBYbyvnZ" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="37vLTG" id="6NJYBYbyvo0" role="3clF46">
+        <property role="TrG5h" value="event" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="6NJYBYbyvo1" role="1tU5fm">
+          <ref role="3uigEE" to="iwsx:~FileEditorManagerEvent" resolve="FileEditorManagerEvent" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="6NJYBYbyvo2" role="3clF47">
+        <node concept="3cpWs8" id="1__u2AuO8PH" role="3cqZAp">
+          <node concept="3cpWsn" id="1__u2AuO8PG" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="newEditor" />
+            <node concept="3uibUv" id="1__u2AuO8PI" role="1tU5fm">
+              <ref role="3uigEE" to="iwsx:~FileEditor" resolve="FileEditor" />
+            </node>
+            <node concept="2OqwBi" id="1__u2AuO9Oh" role="33vP2m">
+              <node concept="37vLTw" id="1__u2AuO9O7" role="2Oq$k0">
+                <ref role="3cqZAo" node="6NJYBYbyvo0" resolve="event" />
+              </node>
+              <node concept="liA8E" id="1__u2AuO9Oi" role="2OqNvi">
+                <ref role="37wK5l" to="iwsx:~FileEditorManagerEvent.getNewEditor()" resolve="getNewEditor" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="6NJYBYbyvo3" role="3cqZAp">
+          <node concept="2ZW3vV" id="6NJYBYbyvo6" role="3clFbw">
+            <node concept="37vLTw" id="1__u2AuO9Ov" role="2ZW6bz">
+              <ref role="3cqZAo" node="1__u2AuO8PG" resolve="newEditor" />
+            </node>
+            <node concept="3uibUv" id="6NJYBYbyvo5" role="2ZW6by">
+              <ref role="3uigEE" to="k3nr:~MPSFileNodeEditor" resolve="MPSFileNodeEditor" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="6NJYBYbyvo8" role="3clFbx">
+            <node concept="3cpWs8" id="6NJYBYbyvoa" role="3cqZAp">
+              <node concept="3cpWsn" id="6NJYBYbyvo9" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="editor" />
+                <node concept="3uibUv" id="6NJYBYbyvob" role="1tU5fm">
+                  <ref role="3uigEE" to="cj4x:~Editor" resolve="Editor" />
+                </node>
+                <node concept="2OqwBi" id="6NJYBYbyxao" role="33vP2m">
+                  <node concept="1eOMI4" id="6NJYBYbyvog" role="2Oq$k0">
+                    <node concept="10QFUN" id="6NJYBYbyvod" role="1eOMHV">
+                      <node concept="37vLTw" id="1__u2AuO9Ow" role="10QFUP">
+                        <ref role="3cqZAo" node="1__u2AuO8PG" resolve="newEditor" />
+                      </node>
+                      <node concept="3uibUv" id="6NJYBYbyvof" role="10QFUM">
+                        <ref role="3uigEE" to="k3nr:~MPSFileNodeEditor" resolve="MPSFileNodeEditor" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="6NJYBYbyxap" role="2OqNvi">
+                    <ref role="37wK5l" to="k3nr:~MPSFileNodeEditor.getNodeEditor()" resolve="getNodeEditor" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="6NJYBYbyvoh" role="3cqZAp">
+              <node concept="1Wc70l" id="6NJYBYbyvoi" role="3clFbw">
+                <node concept="3y3z36" id="6NJYBYbyvoj" role="3uHU7B">
+                  <node concept="37vLTw" id="6NJYBYbyvok" role="3uHU7B">
+                    <ref role="3cqZAo" node="6NJYBYbyvo9" resolve="editor" />
+                  </node>
+                  <node concept="10Nm6u" id="6NJYBYbyvol" role="3uHU7w" />
+                </node>
+                <node concept="3y3z36" id="6NJYBYbyvom" role="3uHU7w">
+                  <node concept="2OqwBi" id="6NJYBYbyxb7" role="3uHU7B">
+                    <node concept="37vLTw" id="6NJYBYbyxar" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6NJYBYbyvo9" resolve="editor" />
+                    </node>
+                    <node concept="liA8E" id="6NJYBYbyxb8" role="2OqNvi">
+                      <ref role="37wK5l" to="cj4x:~Editor.getCurrentEditorComponent()" resolve="getCurrentEditorComponent" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="6NJYBYbyvoo" role="3uHU7w" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="6NJYBYbyvoq" role="3clFbx">
+                <node concept="3clFbF" id="6NJYBYbyvor" role="3cqZAp">
+                  <node concept="1rXfSq" id="6NJYBYbyvos" role="3clFbG">
+                    <ref role="37wK5l" node="6NJYBYbyvow" resolve="showDocOf" />
+                    <node concept="2OqwBi" id="6NJYBYbyxbj" role="37wK5m">
+                      <node concept="37vLTw" id="6NJYBYbyxau" role="2Oq$k0">
+                        <ref role="3cqZAo" node="6NJYBYbyvo9" resolve="editor" />
+                      </node>
+                      <node concept="liA8E" id="6NJYBYbyxbk" role="2OqNvi">
+                        <ref role="37wK5l" to="cj4x:~Editor.getCurrentEditorComponent()" resolve="getCurrentEditorComponent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="6NJYBYbyvou" role="1B3o_S" />
+      <node concept="3cqZAl" id="6NJYBYbyvov" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="6NJYBYbyvow" role="jymVt">
+      <property role="TrG5h" value="showDocOf" />
+      <node concept="37vLTG" id="6NJYBYbyvox" role="3clF46">
+        <property role="TrG5h" value="component" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="6NJYBYbyvoy" role="1tU5fm">
+          <ref role="3uigEE" to="cj4x:~EditorComponent" resolve="EditorComponent" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="6NJYBYbyvoz" role="3clF47">
+        <node concept="3clFbF" id="6NJYBYbyvo$" role="3cqZAp">
+          <node concept="2OqwBi" id="6NJYBYbyxaH" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyvoA" role="2Oq$k0">
+              <node concept="Xjq3P" id="6NJYBYbyvoB" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyvoC" role="2OqNvi">
+                <ref role="2Oxat5" node="42eJI8NYOPE" resolve="documentationHandler" />
+              </node>
+            </node>
+            <node concept="liA8E" id="6NJYBYbyxaI" role="2OqNvi">
+              <ref role="37wK5l" node="7nEUKLwzpqx" resolve="showDoc" />
+              <node concept="37vLTw" id="6NJYBYbyxaJ" role="37wK5m">
+                <ref role="3cqZAo" node="6NJYBYbyvox" resolve="component" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6NJYBYbyvoE" role="3cqZAp">
+          <node concept="37vLTI" id="6NJYBYbyvoF" role="3clFbG">
+            <node concept="2OqwBi" id="6NJYBYbyvoG" role="37vLTJ">
+              <node concept="Xjq3P" id="6NJYBYbyvoH" role="2Oq$k0" />
+              <node concept="2OwXpG" id="6NJYBYbyvoI" role="2OqNvi">
+                <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="6NJYBYbyvoJ" role="37vLTx" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="6NJYBYbyvoK" role="1B3o_S" />
+      <node concept="3cqZAl" id="6NJYBYbyvoL" role="3clF45" />
+    </node>
     <node concept="3clFb_" id="42eJI8Ocl4N" role="jymVt">
       <property role="TrG5h" value="hierarchyChanged" />
       <node concept="2AHcQZ" id="42eJI8Ocl4O" role="2AJF6D">
@@ -5608,41 +5835,22 @@
             <node concept="3cpWs6" id="42eJI8Ocl55" role="3cqZAp" />
           </node>
         </node>
-        <node concept="3clFbF" id="42eJI8Ocl56" role="3cqZAp">
-          <node concept="2OqwBi" id="42eJI8Ocl6v" role="3clFbG">
-            <node concept="2OqwBi" id="42eJI8Ocl58" role="2Oq$k0">
-              <node concept="Xjq3P" id="42eJI8Ocl59" role="2Oq$k0" />
-              <node concept="2OwXpG" id="42eJI8Ocl5a" role="2OqNvi">
-                <ref role="2Oxat5" node="42eJI8NYOPE" resolve="documentationHandler" />
-              </node>
-            </node>
-            <node concept="liA8E" id="42eJI8Ocl6w" role="2OqNvi">
-              <ref role="37wK5l" node="7nEUKLwzpqx" resolve="showDoc" />
-              <node concept="10QFUN" id="42eJI8Ocl6x" role="37wK5m">
-                <node concept="2OqwBi" id="42eJI8Ocl7r" role="10QFUP">
-                  <node concept="37vLTw" id="42eJI8Ocl71" role="2Oq$k0">
-                    <ref role="3cqZAo" node="42eJI8Ocl4P" resolve="event" />
-                  </node>
-                  <node concept="liA8E" id="42eJI8Ocl7s" role="2OqNvi">
-                    <ref role="37wK5l" to="hyam:~HierarchyEvent.getComponent()" resolve="getComponent" />
-                  </node>
+        <node concept="3clFbF" id="6NJYBYbyxd6" role="3cqZAp">
+          <node concept="1rXfSq" id="6NJYBYbyxd7" role="3clFbG">
+            <ref role="37wK5l" node="6NJYBYbyvow" resolve="showDocOf" />
+            <node concept="10QFUN" id="6NJYBYbyxd8" role="37wK5m">
+              <node concept="2OqwBi" id="6NJYBYbyxdq" role="10QFUP">
+                <node concept="37vLTw" id="6NJYBYbyxdg" role="2Oq$k0">
+                  <ref role="3cqZAo" node="42eJI8Ocl4P" resolve="event" />
                 </node>
-                <node concept="3uibUv" id="42eJI8Ocl6z" role="10QFUM">
-                  <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+                <node concept="liA8E" id="6NJYBYbyxdr" role="2OqNvi">
+                  <ref role="37wK5l" to="hyam:~HierarchyEvent.getComponent()" resolve="getComponent" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="42eJI8Ocl5e" role="3cqZAp">
-          <node concept="37vLTI" id="42eJI8Ocl5f" role="3clFbG">
-            <node concept="2OqwBi" id="42eJI8Ocl5g" role="37vLTJ">
-              <node concept="Xjq3P" id="42eJI8Ocl5h" role="2Oq$k0" />
-              <node concept="2OwXpG" id="42eJI8Ocl5i" role="2OqNvi">
-                <ref role="2Oxat5" node="42eJI8NYOPI" resolve="lastSelection" />
+              <node concept="3uibUv" id="6NJYBYbyxda" role="10QFUM">
+                <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
               </node>
             </node>
-            <node concept="10Nm6u" id="42eJI8Ocl5j" role="37vLTx" />
           </node>
         </node>
       </node>
@@ -5748,6 +5956,9 @@
     </node>
     <node concept="3uibUv" id="42eJI8Ocl4M" role="EKbjA">
       <ref role="3uigEE" to="hyam:~HierarchyListener" resolve="HierarchyListener" />
+    </node>
+    <node concept="3uibUv" id="6NJYBYby5SD" role="EKbjA">
+      <ref role="3uigEE" to="iwsx:~FileEditorManagerListener" resolve="FileEditorManagerListener" />
     </node>
   </node>
   <node concept="312cEu" id="42eJI8NYQ_O">
@@ -6037,21 +6248,16 @@
             <node concept="10Nm6u" id="42eJI8NYQAJ" role="3uHU7w" />
           </node>
           <node concept="3clFbS" id="42eJI8NYQAL" role="3clFbx">
-            <node concept="3clFbF" id="42eJI8NYQAM" role="3cqZAp">
-              <node concept="37vLTI" id="42eJI8NYQAN" role="3clFbG">
-                <node concept="37vLTw" id="42eJI8NYQAO" role="37vLTJ">
+            <node concept="3clFbF" id="6NJYBYbyCRk" role="3cqZAp">
+              <node concept="37vLTI" id="6NJYBYbyCRl" role="3clFbG">
+                <node concept="37vLTw" id="6NJYBYbyCRm" role="37vLTJ">
                   <ref role="3cqZAo" node="42eJI8NYQA$" resolve="listener" />
                 </node>
-                <node concept="2ShNRf" id="42eJI8NYQN9" role="37vLTx">
-                  <node concept="1pGfFk" id="42eJI8NYQNn" role="2ShVmc">
+                <node concept="2ShNRf" id="6NJYBYbyCRp" role="37vLTx">
+                  <node concept="1pGfFk" id="6NJYBYbyCRA" role="2ShVmc">
                     <ref role="37wK5l" node="42eJI8NYOPM" resolve="DocumentationSelectionListener" />
-                    <node concept="2ShNRf" id="42eJI8NYR7G" role="37wK5m">
-                      <node concept="1pGfFk" id="42eJI8NYR7T" role="2ShVmc">
-                        <ref role="37wK5l" node="24MikXOgcww" resolve="DocumentationHandler" />
-                        <node concept="37vLTw" id="42eJI8NYR7U" role="37wK5m">
-                          <ref role="3cqZAo" node="42eJI8NYQAs" resolve="project" />
-                        </node>
-                      </node>
+                    <node concept="37vLTw" id="6NJYBYbyCRB" role="37wK5m">
+                      <ref role="3cqZAo" node="42eJI8NYQAs" resolve="project" />
                     </node>
                   </node>
                 </node>
@@ -6247,6 +6453,16 @@
                   <node concept="37vLTw" id="42eJI8NYR9U" role="37wK5m">
                     <ref role="3cqZAo" node="42eJI8NYQBj" resolve="listener" />
                   </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6NJYBYbyCRD" role="3cqZAp">
+              <node concept="2OqwBi" id="6NJYBYbyCRS" role="3clFbG">
+                <node concept="37vLTw" id="6NJYBYbyCRH" role="2Oq$k0">
+                  <ref role="3cqZAo" node="42eJI8NYQBj" resolve="listener" />
+                </node>
+                <node concept="liA8E" id="6NJYBYbyCRT" role="2OqNvi">
+                  <ref role="37wK5l" node="6NJYBYbyCQx" resolve="dispose" />
                 </node>
               </node>
             </node>

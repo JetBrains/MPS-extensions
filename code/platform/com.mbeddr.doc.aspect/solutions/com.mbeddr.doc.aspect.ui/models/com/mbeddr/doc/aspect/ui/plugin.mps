@@ -64,6 +64,8 @@
     <import index="3a50" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide(MPS.Platform/)" />
     <import index="w1kc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel(MPS.Core/)" />
     <import index="z2i8" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.icons(MPS.IDEA/)" />
+    <import index="7oz1" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor.configuration(MPS.Editor/)" />
+    <import index="n7yi" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor.cells.optional(MPS.Editor/)" />
     <import index="wyuk" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.components(MPS.Core/)" implicit="true" />
   </imports>
   <registry>
@@ -192,6 +194,7 @@
         <child id="1137022507850" name="body" index="2VODD2" />
       </concept>
       <concept id="1070475354124" name="jetbrains.mps.baseLanguage.structure.ThisExpression" flags="nn" index="Xjq3P" />
+      <concept id="1070475587102" name="jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" flags="nn" index="XkiVB" />
       <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
         <property id="1070475926801" name="value" index="Xl_RC" />
       </concept>
@@ -284,6 +287,9 @@
       </concept>
       <concept id="1068581242863" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclaration" flags="nr" index="3cpWsn" />
       <concept id="1068581517677" name="jetbrains.mps.baseLanguage.structure.VoidType" flags="in" index="3cqZAl" />
+      <concept id="1079359253375" name="jetbrains.mps.baseLanguage.structure.ParenthesizedExpression" flags="nn" index="1eOMI4">
+        <child id="1079359253376" name="expression" index="1eOMHV" />
+      </concept>
       <concept id="1081506762703" name="jetbrains.mps.baseLanguage.structure.GreaterThanExpression" flags="nn" index="3eOSWO" />
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
@@ -296,6 +302,7 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
+      <concept id="1073063089578" name="jetbrains.mps.baseLanguage.structure.SuperMethodCall" flags="nn" index="3nyPlj" />
       <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk">
         <child id="1212687122400" name="typeParameter" index="1pMfVU" />
       </concept>
@@ -1213,46 +1220,22 @@
             <property role="TrG5h" value="editorComponent" />
             <property role="3TUv4t" value="true" />
             <node concept="3uibUv" id="5M27kBXP3Bs" role="1tU5fm">
-              <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+              <ref role="3uigEE" node="4Rsd2qDHT1F" resolve="TabbedDocViewerEditorComponent" />
             </node>
             <node concept="2ShNRf" id="7r8qu42xnk9" role="33vP2m">
-              <node concept="YeOm9" id="7r8qu42xnka" role="2ShVmc">
-                <node concept="1Y3b0j" id="7r8qu42xnkb" role="YeSDq">
-                  <property role="2bfB8j" value="true" />
-                  <ref role="1Y3XeK" to="exr9:~UIEditorComponent" resolve="UIEditorComponent" />
-                  <ref role="37wK5l" to="exr9:~UIEditorComponent.&lt;init&gt;(org.jetbrains.mps.openapi.module.SRepository,jetbrains.mps.nodeEditor.inspector.InspectorEditorComponent)" resolve="UIEditorComponent" />
-                  <node concept="3Tm1VV" id="7r8qu42xnkc" role="1B3o_S" />
-                  <node concept="2OqwBi" id="7r8qu42xnkd" role="37wK5m">
-                    <node concept="2OqwBi" id="7r8qu42xnke" role="2Oq$k0">
-                      <node concept="2WthIp" id="7r8qu42xnkf" role="2Oq$k0">
-                        <ref role="32nkFo" node="1KDc5EfHUF3" resolve="TabbedDocViewer" />
-                      </node>
-                      <node concept="2BZ7hE" id="7r8qu42xnkg" role="2OqNvi">
-                        <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
-                      </node>
+              <node concept="1pGfFk" id="4Rsd2qDIg9Y" role="2ShVmc">
+                <ref role="37wK5l" node="4Rsd2qDI0aJ" resolve="TabbedDocViewerEditorComponent" />
+                <node concept="2OqwBi" id="7r8qu42xnkd" role="37wK5m">
+                  <node concept="2OqwBi" id="7r8qu42xnke" role="2Oq$k0">
+                    <node concept="2WthIp" id="7r8qu42xnkf" role="2Oq$k0">
+                      <ref role="32nkFo" node="1KDc5EfHUF3" resolve="TabbedDocViewer" />
                     </node>
-                    <node concept="liA8E" id="7r8qu42xnkh" role="2OqNvi">
-                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    <node concept="2BZ7hE" id="7r8qu42xnkg" role="2OqNvi">
+                      <ref role="2WH_rO" node="1IUlN8Q4hs1" resolve="mpsProject" />
                     </node>
                   </node>
-                  <node concept="10Nm6u" id="5M27kBXP6aR" role="37wK5m" />
-                  <node concept="3clFb_" id="7r8qu42xnki" role="jymVt">
-                    <property role="1EzhhJ" value="false" />
-                    <property role="TrG5h" value="isReadOnly" />
-                    <property role="DiZV1" value="false" />
-                    <property role="od$2w" value="false" />
-                    <node concept="3Tm1VV" id="7r8qu42xnkj" role="1B3o_S" />
-                    <node concept="10P_77" id="7r8qu42xnkk" role="3clF45" />
-                    <node concept="3clFbS" id="7r8qu42xnkl" role="3clF47">
-                      <node concept="3clFbF" id="7r8qu42xnkm" role="3cqZAp">
-                        <node concept="3clFbT" id="7r8qu42xnkn" role="3clFbG">
-                          <property role="3clFbU" value="true" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="2AHcQZ" id="7r8qu42xnko" role="2AJF6D">
-                      <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
-                    </node>
+                  <node concept="liA8E" id="7r8qu42xnkh" role="2OqNvi">
+                    <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
                   </node>
                 </node>
               </node>
@@ -5142,6 +5125,188 @@
       </node>
     </node>
     <node concept="3Tm1VV" id="24MikXOhr$$" role="1B3o_S" />
+  </node>
+  <node concept="312cEu" id="4Rsd2qDHT1F">
+    <property role="TrG5h" value="TabbedDocViewerEditorComponent" />
+    <node concept="2tJIrI" id="4Rsd2qDI00P" role="jymVt" />
+    <node concept="3clFbW" id="4Rsd2qDI0aJ" role="jymVt">
+      <node concept="3cqZAl" id="4Rsd2qDI0aK" role="3clF45" />
+      <node concept="3Tm1VV" id="4Rsd2qDI0aL" role="1B3o_S" />
+      <node concept="3clFbS" id="4Rsd2qDI0aN" role="3clF47">
+        <node concept="XkiVB" id="4Rsd2qDI0aP" role="3cqZAp">
+          <ref role="37wK5l" to="exr9:~EditorComponent.&lt;init&gt;(org.jetbrains.mps.openapi.module.SRepository,jetbrains.mps.nodeEditor.configuration.EditorConfiguration)" resolve="EditorComponent" />
+          <node concept="37vLTw" id="4Rsd2qDI0aT" role="37wK5m">
+            <ref role="3cqZAo" node="4Rsd2qDI0aQ" resolve="repository" />
+          </node>
+          <node concept="2OqwBi" id="4Rsd2qDJiu4" role="37wK5m">
+            <node concept="2OqwBi" id="4Rsd2qDJitK" role="2Oq$k0">
+              <node concept="2ShNRf" id="4Rsd2qDJitt" role="2Oq$k0">
+                <node concept="1pGfFk" id="4Rsd2qDJitu" role="2ShVmc">
+                  <ref role="37wK5l" to="7oz1:~EditorConfigurationBuilder.&lt;init&gt;()" resolve="EditorConfigurationBuilder" />
+                </node>
+              </node>
+              <node concept="liA8E" id="4Rsd2qDJitL" role="2OqNvi">
+                <ref role="37wK5l" to="7oz1:~EditorConfigurationBuilder.readOnly(boolean)" resolve="readOnly" />
+                <node concept="3clFbT" id="4Rsd2qDJitM" role="37wK5m">
+                  <property role="3clFbU" value="true" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="4Rsd2qDJiu5" role="2OqNvi">
+              <ref role="37wK5l" to="7oz1:~EditorConfigurationBuilder.build()" resolve="build" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="4Rsd2qDI0aQ" role="3clF46">
+        <property role="TrG5h" value="repository" />
+        <node concept="3uibUv" id="4Rsd2qDI0aS" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="4Rsd2qDHT2q" role="jymVt" />
+    <node concept="3Tm1VV" id="4Rsd2qDHT1G" role="1B3o_S" />
+    <node concept="3uibUv" id="4Rsd2qDHXSD" role="1zkMxy">
+      <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+    </node>
+    <node concept="3clFb_" id="42eJI8NYW1c" role="jymVt">
+      <property role="TrG5h" value="changeSelectionWRTFocusPolicy" />
+      <node concept="2AHcQZ" id="42eJI8NYW1d" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="37vLTG" id="42eJI8NYW1e" role="3clF46">
+        <property role="TrG5h" value="cell" />
+        <node concept="2AHcQZ" id="42eJI8NYW1f" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="42eJI8NYW1g" role="1tU5fm">
+          <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="42eJI8NYW1h" role="3clF47">
+        <node concept="3cpWs8" id="42eJI8NYW1j" role="3cqZAp">
+          <node concept="3cpWsn" id="42eJI8NYW1i" role="3cpWs9">
+            <property role="TrG5h" value="result" />
+            <node concept="3uibUv" id="42eJI8NYW1k" role="1tU5fm">
+              <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+            </node>
+            <node concept="3nyPlj" id="42eJI8NYW1l" role="33vP2m">
+              <ref role="37wK5l" to="exr9:~EditorComponent.changeSelectionWRTFocusPolicy(jetbrains.mps.openapi.editor.cells.EditorCell)" resolve="changeSelectionWRTFocusPolicy" />
+              <node concept="37vLTw" id="42eJI8NYW1m" role="37wK5m">
+                <ref role="3cqZAo" node="42eJI8NYW1e" resolve="cell" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="42eJI8NYW1G" role="3cqZAp">
+          <node concept="1PaTwC" id="42eJI8NYW1H" role="1aUNEU">
+            <node concept="3oM_SD" id="42eJI8NYW1J" role="1PaTwD">
+              <property role="3oM_SC" value="A" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1K" role="1PaTwD">
+              <property role="3oM_SC" value="label" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1L" role="1PaTwD">
+              <property role="3oM_SC" value="shows" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1M" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1N" role="1PaTwD">
+              <property role="3oM_SC" value="caret" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1O" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1P" role="1PaTwD">
+              <property role="3oM_SC" value="soon" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1Q" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1R" role="1PaTwD">
+              <property role="3oM_SC" value="it" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1S" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1T" role="1PaTwD">
+              <property role="3oM_SC" value="selected," />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1U" role="1PaTwD">
+              <property role="3oM_SC" value="even" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1V" role="1PaTwD">
+              <property role="3oM_SC" value="if" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1W" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1X" role="1PaTwD">
+              <property role="3oM_SC" value="editor" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1Y" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW1Z" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="42eJI8NYW20" role="1PaTwD">
+              <property role="3oM_SC" value="focused" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="42eJI8NYW1n" role="3cqZAp">
+          <node concept="1Wc70l" id="42eJI8NYW1o" role="3clFbw">
+            <node concept="3fqX7Q" id="42eJI8NYW1p" role="3uHU7B">
+              <node concept="1eOMI4" id="42eJI8NYW1r" role="3fr31v">
+                <node concept="1rXfSq" id="42eJI8NYW1q" role="1eOMHV">
+                  <ref role="37wK5l" to="exr9:~EditorComponent.isFocusOwner()" resolve="isFocusOwner" />
+                </node>
+              </node>
+            </node>
+            <node concept="2ZW3vV" id="42eJI8NYW1u" role="3uHU7w">
+              <node concept="1rXfSq" id="42eJI8NYW1s" role="2ZW6bz">
+                <ref role="37wK5l" to="exr9:~EditorComponent.getDeepestSelectedCell()" resolve="getDeepestSelectedCell" />
+              </node>
+              <node concept="3uibUv" id="42eJI8NYW1t" role="2ZW6by">
+                <ref role="3uigEE" to="n7yi:~WithCaret" resolve="WithCaret" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="42eJI8NYW1w" role="3clFbx">
+            <node concept="3clFbF" id="42eJI8NYW1x" role="3cqZAp">
+              <node concept="2OqwBi" id="42eJI8NYW3B" role="3clFbG">
+                <node concept="1eOMI4" id="42eJI8NYW1A" role="2Oq$k0">
+                  <node concept="10QFUN" id="42eJI8NYW1z" role="1eOMHV">
+                    <node concept="1rXfSq" id="42eJI8NYW1$" role="10QFUP">
+                      <ref role="37wK5l" to="exr9:~EditorComponent.getDeepestSelectedCell()" resolve="getDeepestSelectedCell" />
+                    </node>
+                    <node concept="3uibUv" id="42eJI8NYW1_" role="10QFUM">
+                      <ref role="3uigEE" to="n7yi:~WithCaret" resolve="WithCaret" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="42eJI8NYW3C" role="2OqNvi">
+                  <ref role="37wK5l" to="n7yi:~WithCaret.setCaretVisible(boolean)" resolve="setCaretVisible" />
+                  <node concept="3clFbT" id="42eJI8NYW3D" role="37wK5m" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="42eJI8NYW1C" role="3cqZAp">
+          <node concept="37vLTw" id="42eJI8NYW1D" role="3cqZAk">
+            <ref role="3cqZAo" node="42eJI8NYW1i" resolve="result" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="42eJI8NYW1E" role="1B3o_S" />
+      <node concept="3uibUv" id="42eJI8NYW1F" role="3clF45">
+        <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+      </node>
+    </node>
   </node>
 </model>
 

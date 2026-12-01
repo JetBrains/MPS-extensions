@@ -5,6 +5,12 @@ All notable changes to the mbeddr platform will be documented in this file.
 The format is _loosely_ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). The project does _not_ follow
 Semantic Versioning and the changes are simply documented in reverse chronological order, grouped by calendar month.
 
+# December 2026
+
+## Fixed
+
+- `com.mbeddr.mpsutil.contextactions`: The "Context Actions 2" tool window no longer fails to register, with a `NullPointerException` in `ContextActionsTool_Tool`, when the selection changes before tool windows are initialized.
+
 # November 2026
 
 ## Changed

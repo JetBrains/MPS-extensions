@@ -59,6 +59,7 @@ import org.jetbrains.mps.openapi.language.SReferenceLink;
     Style style = new StyleImpl();
     new refStyleClass(this).apply(style, editorCell);
     style.set(StyleAttributes.getInstance().<HyperlinkHandler>getAttribute("com.mbeddr.mpsutil.hyperlink", "hyperlink-handler"), _StyleParameter_QueryFunction_mhyg7a_a0a());
+    style.set(StyleAttributes.NAVIGATABLE_NODE, _StyleParameter_QueryFunction_mhyg7a_a1a());
     style.set(StyleAttributes.EDITABLE, false);
     editorCell.getStyle().putAll(style);
     return editorCell;
@@ -79,6 +80,9 @@ import org.jetbrains.mps.openapi.language.SReferenceLink;
         });
       }
     };
+  }
+  private SNode _StyleParameter_QueryFunction_mhyg7a_a1a() {
+    return SLinkOperations.getTarget(getNode(), LINKS.target$G2cK);
   }
   private static <T> T as_9fmbns_a0a0b0c0a0a0a0a0a2a9(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);

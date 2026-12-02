@@ -15687,11 +15687,6 @@
             </node>
           </node>
         </node>
-        <node concept="1SiIV0" id="5NpY9mns6$e" role="3bR37C">
-          <node concept="3bR9La" id="5NpY9mns6$f" role="1SiIV1">
-            <ref role="3bR37D" to="90a9:64TsoMQT2qP" resolve="de.slisson.mps.hacks.editor" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="5NpY9mns6$i" role="3bR37C">
           <node concept="3bR9La" id="5NpY9mns6$j" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />

@@ -52,9 +52,11 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_TEST_AnnotationOnRootProperty_Annotation;
   private ConceptPresentation props_TEST_AnnotationOnRootProperty_Property;
   private ConceptPresentation props_TEST_CellModelTraversal;
+  private ConceptPresentation props_TEST_DisabledFlagSubstitution;
   private ConceptPresentation props_TEST_EnumWrapper;
   private ConceptPresentation props_TEST_FlagAndTooltip;
   private ConceptPresentation props_TEST_FlagNextToChild;
+  private ConceptPresentation props_TEST_InvertedFlag;
   private ConceptPresentation props_TEST_LayoutOfChildInOptional;
   private ConceptPresentation props_TEST_OptionalNextToRenderingConditon;
   private ConceptPresentation props_TEST_OptionalReadOnlyModelAccessorCell_Single;
@@ -379,6 +381,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_TEST_CellModelTraversal = cpb.create();
         }
         return props_TEST_CellModelTraversal;
+      case LanguageConceptSwitch.TEST_DisabledFlagSubstitution:
+        if (props_TEST_DisabledFlagSubstitution == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("TEST_DisabledFlagSubstitution");
+          props_TEST_DisabledFlagSubstitution = cpb.create();
+        }
+        return props_TEST_DisabledFlagSubstitution;
       case LanguageConceptSwitch.TEST_EnumWrapper:
         if (props_TEST_EnumWrapper == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -400,6 +409,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_TEST_FlagNextToChild = cpb.create();
         }
         return props_TEST_FlagNextToChild;
+      case LanguageConceptSwitch.TEST_InvertedFlag:
+        if (props_TEST_InvertedFlag == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("TEST_InvertedFlag");
+          props_TEST_InvertedFlag = cpb.create();
+        }
+        return props_TEST_InvertedFlag;
       case LanguageConceptSwitch.TEST_LayoutOfChildInOptional:
         if (props_TEST_LayoutOfChildInOptional == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

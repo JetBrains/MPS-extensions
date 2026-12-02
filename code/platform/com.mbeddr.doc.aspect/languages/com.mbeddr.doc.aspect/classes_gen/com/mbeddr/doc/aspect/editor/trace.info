@@ -1021,37 +1021,42 @@
       <node id="4858335459912145925" at="55,31,56,34" concept="5" />
       <node id="4858335459912145925" at="56,34,57,53" concept="1" />
       <node id="4858335459910094224" at="57,53,58,173" concept="1" />
-      <node id="52093402212157114" at="58,173,59,47" concept="1" />
-      <node id="4858335459912145925" at="59,47,60,40" concept="1" />
-      <node id="4858335459912145925" at="60,40,61,22" concept="6" />
-      <node id="4858335459912146011" at="63,71,64,39" concept="5" />
-      <node id="4858335459912146015" at="64,39,65,53" concept="5" />
-      <node id="4858335459912146033" at="68,81,69,93" concept="7" />
-      <node id="4858335459911728913" at="69,93,70,142" concept="7" />
-      <node id="4858335459912146045" at="70,142,71,160" concept="1" />
-      <node id="4858335459912146057" at="71,160,72,110" concept="1" />
-      <node id="4858335459912146048" at="77,77,78,47" concept="6" />
-      <node id="4858335459912145925" at="82,0,83,0" concept="9" trace="target$aemi" />
+      <node id="4651865343864345636" at="58,173,59,92" concept="1" />
+      <node id="52093402212157114" at="59,92,60,47" concept="1" />
+      <node id="4858335459912145925" at="60,47,61,40" concept="1" />
+      <node id="4858335459912145925" at="61,40,62,22" concept="6" />
+      <node id="4858335459912146011" at="64,71,65,39" concept="5" />
+      <node id="4858335459912146015" at="65,39,66,53" concept="5" />
+      <node id="4858335459912146033" at="69,81,70,93" concept="7" />
+      <node id="4858335459911728913" at="70,93,71,142" concept="7" />
+      <node id="4858335459912146045" at="71,142,72,160" concept="1" />
+      <node id="4858335459912146057" at="72,160,73,110" concept="1" />
+      <node id="4651865343864345639" at="78,60,79,67" concept="6" />
+      <node id="4858335459912146048" at="81,77,82,47" concept="6" />
+      <node id="4858335459912145925" at="86,0,87,0" concept="9" trace="target$aemi" />
       <node id="4858335459912145925" at="27,0,29,0" concept="2" trace="myNode" />
       <node id="4858335459912145925" at="41,0,44,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4858335459912145925" at="47,0,50,0" concept="4" trace="getText#()Ljava/lang/String;" />
-      <node id="4858335459912146048" at="77,0,80,0" concept="10" trace="as_1s47m_a0a0c0a0a0a0a0a2a9#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4651865343864345637" at="78,0,81,0" concept="4" trace="_StyleParameter_QueryFunction_1vbf5n_a1a#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="4858335459912146048" at="81,0,84,0" concept="10" trace="as_1s47m_a0a0c0a0a0a0a0a2a9#(Ljava/lang/Object;Ljava/lang/Class;)null" />
       <node id="4858335459912145925" at="30,0,34,0" concept="0" trace="DocRefWord_presentationMode_documentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4858335459912145925" at="35,0,40,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4858335459912145925" at="45,54,50,15" concept="5" />
-      <node id="4858335459912146030" at="67,44,73,11" concept="1" />
-      <node id="4858335459912146024" at="67,0,75,0" concept="4" trace="open#(Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkUtil;)V" />
-      <node id="4858335459912146019" at="65,53,75,6" concept="6" />
-      <node id="4858335459910094226" at="63,0,77,0" concept="4" trace="_StyleParameter_QueryFunction_1vbf5n_a0a#()Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkHandler;" />
-      <node id="4858335459912145925" at="45,0,63,0" concept="4" trace="createReadOnlyModelAccessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="4858335459912146030" at="68,44,74,11" concept="1" />
+      <node id="4858335459912146024" at="68,0,76,0" concept="4" trace="open#(Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkUtil;)V" />
+      <node id="4858335459912146019" at="66,53,76,6" concept="6" />
+      <node id="4858335459910094226" at="64,0,78,0" concept="4" trace="_StyleParameter_QueryFunction_1vbf5n_a0a#()Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkHandler;" />
+      <node id="4858335459912145925" at="45,0,64,0" concept="4" trace="createReadOnlyModelAccessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4858335459912145925" at="37,26,38,18" />
       <scope id="4858335459912145925" at="41,39,42,43" />
       <scope id="52093402212157120" at="47,31,48,112" />
-      <scope id="4858335459912146048" at="77,77,78,47" />
+      <scope id="4651865343864345638" at="78,60,79,67" />
+      <scope id="4858335459912146048" at="81,77,82,47" />
       <scope id="4858335459912145925" at="30,123,32,18" />
       <scope id="4858335459912145925" at="41,0,44,0" />
       <scope id="4858335459912145925" at="47,0,50,0" />
-      <scope id="4858335459912146048" at="77,0,80,0">
+      <scope id="4651865343864345637" at="78,0,81,0" />
+      <scope id="4858335459912146048" at="81,0,84,0">
         <var name="o" id="4858335459912146048" />
         <var name="type" id="4858335459912146048" />
       </scope>
@@ -1059,26 +1064,26 @@
         <var name="context" id="4858335459912145925" />
         <var name="node" id="4858335459912145925" />
       </scope>
-      <scope id="4858335459912146032" at="68,81,72,110" />
+      <scope id="4858335459912146032" at="69,81,73,110" />
       <scope id="4858335459912145925" at="35,0,40,0" />
-      <scope id="4858335459912146029" at="67,44,73,11" />
-      <scope id="4858335459912146024" at="67,0,75,0">
+      <scope id="4858335459912146029" at="68,44,74,11" />
+      <scope id="4858335459912146024" at="68,0,76,0">
         <var name="util" id="4858335459912146027" />
       </scope>
-      <scope id="4858335459910094228" at="63,71,75,6">
+      <scope id="4858335459910094228" at="64,71,76,6">
         <var name="context" id="4858335459912146016" />
         <var name="targetNode" id="4858335459912146012" />
       </scope>
-      <scope id="4858335459910094226" at="63,0,77,0" />
-      <scope id="4858335459912145925" at="45,54,61,22">
+      <scope id="4858335459910094226" at="64,0,78,0" />
+      <scope id="4858335459912145925" at="45,54,62,22">
         <var name="editorCell" id="4858335459912145925" />
         <var name="style" id="4858335459912145925" />
       </scope>
-      <scope id="4858335459912145925" at="45,0,63,0" />
-      <unit id="4858335459912145925" at="81,0,84,0" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder$LINKS" />
+      <scope id="4858335459912145925" at="45,0,64,0" />
+      <unit id="4858335459912145925" at="85,0,88,0" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder$LINKS" />
       <unit id="4858335459912145925" at="46,88,50,5" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder$1" />
-      <unit id="4858335459912146022" at="66,15,75,5" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder$2" />
-      <unit id="4858335459912145925" at="26,0,85,0" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder" />
+      <unit id="4858335459912146022" at="67,15,76,5" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder$2" />
+      <unit id="4858335459912145925" at="26,0,89,0" name="com.mbeddr.doc.aspect.editor.DocRefWord_presentationMode_documentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:23ce84b3-7dc4-479d-a4ba-481817934114(com.mbeddr.doc.aspect.editor)/4971378430054344140">
@@ -1111,41 +1116,46 @@
       <node id="4971378430054344140" at="58,31,59,34" concept="5" />
       <node id="4971378430054344140" at="59,34,60,53" concept="1" />
       <node id="4971378430054443286" at="60,53,61,173" concept="1" />
-      <node id="4971378430054396276" at="61,173,62,47" concept="1" />
-      <node id="4971378430054344140" at="62,47,63,40" concept="1" />
-      <node id="4971378430054344140" at="63,40,64,22" concept="6" />
-      <node id="184733277256797700" at="66,71,67,39" concept="5" />
-      <node id="184733277256430369" at="67,39,68,53" concept="5" />
-      <node id="921067565289605761" at="71,81,72,114" concept="5" />
-      <node id="921067565288662340" at="72,114,73,159" concept="5" />
-      <node id="921067565289648828" at="74,67,75,145" concept="7" />
-      <node id="921067565288628425" at="75,145,76,123" concept="1" />
-      <node id="184733277256072492" at="77,11,78,110" concept="1" />
-      <node id="921067565288643128" at="83,80,84,47" concept="6" />
-      <node id="4971378430054344140" at="88,0,89,0" concept="9" trace="Document$4G" />
-      <node id="4971378430054344140" at="92,0,93,0" concept="9" trace="target$G2cK" />
+      <node id="4651865343864345597" at="61,173,62,92" concept="1" />
+      <node id="4971378430054396276" at="62,92,63,47" concept="1" />
+      <node id="4971378430054344140" at="63,47,64,40" concept="1" />
+      <node id="4971378430054344140" at="64,40,65,22" concept="6" />
+      <node id="184733277256797700" at="67,71,68,39" concept="5" />
+      <node id="184733277256430369" at="68,39,69,53" concept="5" />
+      <node id="921067565289605761" at="72,81,73,114" concept="5" />
+      <node id="921067565288662340" at="73,114,74,159" concept="5" />
+      <node id="921067565289648828" at="75,67,76,145" concept="7" />
+      <node id="921067565288628425" at="76,145,77,123" concept="1" />
+      <node id="184733277256072492" at="78,11,79,110" concept="1" />
+      <node id="4651865343864345600" at="84,60,85,67" concept="6" />
+      <node id="921067565288643128" at="87,80,88,47" concept="6" />
+      <node id="4971378430054344140" at="92,0,93,0" concept="9" trace="Document$4G" />
+      <node id="4971378430054344140" at="96,0,97,0" concept="9" trace="target$G2cK" />
       <node id="4971378430054344140" at="30,0,32,0" concept="2" trace="myNode" />
       <node id="4971378430054344140" at="44,0,47,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4971378430054344140" at="50,0,53,0" concept="4" trace="getText#()Ljava/lang/String;" />
-      <node id="921067565288643128" at="83,0,86,0" concept="10" trace="as_zc99pz_a0a0b0c0a0a0a0a0a2a9#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4651865343864345598" at="84,0,87,0" concept="4" trace="_StyleParameter_QueryFunction_mhyg7a_a1a#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="921067565288643128" at="87,0,90,0" concept="10" trace="as_zc99pz_a0a0b0c0a0a0a0a0a2a9#(Ljava/lang/Object;Ljava/lang/Class;)null" />
       <node id="4971378430054344140" at="33,0,37,0" concept="0" trace="SectRefWord_presentationMode_documentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="921067565289636460" at="73,159,77,11" concept="3" />
+      <node id="921067565289636460" at="74,159,78,11" concept="3" />
       <node id="4971378430054344140" at="38,0,43,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4971378430054344140" at="48,54,53,15" concept="5" />
-      <node id="184733277257051278" at="70,44,79,11" concept="1" />
-      <node id="184733277256071322" at="70,0,81,0" concept="4" trace="open#(Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkUtil;)V" />
-      <node id="184733277256067719" at="68,53,81,6" concept="6" />
-      <node id="4971378430054443288" at="66,0,83,0" concept="4" trace="_StyleParameter_QueryFunction_mhyg7a_a0a#()Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkHandler;" />
-      <node id="4971378430054344140" at="48,0,66,0" concept="4" trace="createReadOnlyModelAccessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="184733277257051278" at="71,44,80,11" concept="1" />
+      <node id="184733277256071322" at="71,0,82,0" concept="4" trace="open#(Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkUtil;)V" />
+      <node id="184733277256067719" at="69,53,82,6" concept="6" />
+      <node id="4971378430054443288" at="67,0,84,0" concept="4" trace="_StyleParameter_QueryFunction_mhyg7a_a0a#()Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkHandler;" />
+      <node id="4971378430054344140" at="48,0,67,0" concept="4" trace="createReadOnlyModelAccessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4971378430054344140" at="40,26,41,18" />
       <scope id="4971378430054344140" at="44,39,45,43" />
       <scope id="4971378430054396282" at="50,31,51,112" />
-      <scope id="921067565288643128" at="83,80,84,47" />
+      <scope id="4651865343864345599" at="84,60,85,67" />
+      <scope id="921067565288643128" at="87,80,88,47" />
       <scope id="4971378430054344140" at="33,124,35,18" />
-      <scope id="921067565289636462" at="74,67,76,123" />
+      <scope id="921067565289636462" at="75,67,77,123" />
       <scope id="4971378430054344140" at="44,0,47,0" />
       <scope id="4971378430054344140" at="50,0,53,0" />
-      <scope id="921067565288643128" at="83,0,86,0">
+      <scope id="4651865343864345598" at="84,0,87,0" />
+      <scope id="921067565288643128" at="87,0,90,0">
         <var name="o" id="921067565288643128" />
         <var name="type" id="921067565288643128" />
       </scope>
@@ -1154,29 +1164,29 @@
         <var name="node" id="4971378430054344140" />
       </scope>
       <scope id="4971378430054344140" at="38,0,43,0" />
-      <scope id="184733277257051282" at="71,81,78,110">
+      <scope id="184733277257051282" at="72,81,79,110">
         <var name="currentDocument" id="921067565289605764" />
         <var name="targetDocument" id="921067565288662341" />
       </scope>
-      <scope id="184733277256071328" at="70,44,79,11" />
-      <scope id="184733277256071322" at="70,0,81,0">
+      <scope id="184733277256071328" at="71,44,80,11" />
+      <scope id="184733277256071322" at="71,0,82,0">
         <var name="util" id="184733277256071326" />
       </scope>
-      <scope id="4971378430054443289" at="66,71,81,6">
+      <scope id="4971378430054443289" at="67,71,82,6">
         <var name="context" id="184733277256430370" />
         <var name="targetNode" id="184733277256797701" />
       </scope>
-      <scope id="4971378430054344140" at="48,54,64,22">
+      <scope id="4971378430054344140" at="48,54,65,22">
         <var name="editorCell" id="4971378430054344140" />
         <var name="style" id="4971378430054344140" />
       </scope>
-      <scope id="4971378430054443288" at="66,0,83,0" />
-      <scope id="4971378430054344140" at="48,0,66,0" />
-      <unit id="4971378430054344140" at="87,0,90,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$CONCEPTS" />
-      <unit id="4971378430054344140" at="91,0,94,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$LINKS" />
+      <scope id="4971378430054443288" at="67,0,84,0" />
+      <scope id="4971378430054344140" at="48,0,67,0" />
+      <unit id="4971378430054344140" at="91,0,94,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$CONCEPTS" />
+      <unit id="4971378430054344140" at="95,0,98,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$LINKS" />
       <unit id="4971378430054344140" at="49,88,53,5" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$1" />
-      <unit id="184733277256071320" at="69,15,81,5" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$2" />
-      <unit id="4971378430054344140" at="29,0,95,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder" />
+      <unit id="184733277256071320" at="70,15,82,5" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder$2" />
+      <unit id="4971378430054344140" at="29,0,99,0" name="com.mbeddr.doc.aspect.editor.SectRefWord_presentationMode_documentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:23ce84b3-7dc4-479d-a4ba-481817934114(com.mbeddr.doc.aspect.editor)/7274233592957000245">

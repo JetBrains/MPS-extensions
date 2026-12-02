@@ -5,6 +5,8 @@ package com.mbeddr.doc.aspect.ui.plugin;
 import jetbrains.mps.plugins.applicationplugins.BaseApplicationPlugin;
 import com.intellij.openapi.extensions.PluginId;
 import org.jetbrains.annotations.NotNull;
+import java.util.List;
+import jetbrains.mps.plugins.part.ApplicationPluginPart;
 
 public class Ui_ApplicationPlugin extends BaseApplicationPlugin {
   private final PluginId myId = PluginId.getId("com.mbeddr.doc.aspect.ui");
@@ -25,5 +27,9 @@ public class Ui_ApplicationPlugin extends BaseApplicationPlugin {
   }
   public void adjustRegularGroups() {
     insertGroupIntoAnother(CodeGroup_ActionGroup.ID, "jetbrains.mps.ide.platform.actions.Code_ActionGroup", null);
+  }
+  @Override
+  public void fillCustomParts(List<ApplicationPluginPart> parts) {
+    parts.add(new DocumentationPlugin_AppPluginPart());
   }
 }

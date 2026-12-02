@@ -51,6 +51,10 @@ import jetbrains.mps.openapi.editor.cells.EditorCell_Collection;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.openapi.editor.menus.substitute.SubstituteMenuItem;
 import java.util.ArrayList;
+import jetbrains.mps.openapi.editor.cells.CellActionType;
+import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
+import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
+import jetbrains.mps.lang.editor.menus.transformation.MenuLocations;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
@@ -418,6 +422,34 @@ public class GrammarCellsUtil {
     }
     return result;
   }
+  public static void setFlagDeleteActions(EditorCell cell, final SNode node, final IFlagModelAccess access) {
+    cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
+      public void execute(EditorContext editorContext) {
+        access.write(node, false);
+        GrammarCellsUtil.selectPrevNextOnSameLine(editorContext, true);
+      }
+    });
+    cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
+      public void execute(EditorContext editorContext) {
+        access.write(node, false);
+        GrammarCellsUtil.selectPrevNextOnSameLine(editorContext, false);
+      }
+    });
+  }
+
+  public static List<TransformationMenuItem> createFlagSideTransformMenuItems(final TransformationMenuContext ctx, final SAbstractConcept outputConcept, final String flagText, final String cellId, final IFlagModelAccess modelAccess, boolean applicable) {
+    List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+    applicable &= GrammarCellsUtil.isFlagSideTransformLocationApplicable(ctx);
+    if (applicable) {
+      ListSequence.fromList(result).addElement(new FlagSideTransformMenuItem(ctx, outputConcept, flagText, cellId, modelAccess));
+    }
+    return result;
+  }
+
+  public static boolean isFlagSideTransformLocationApplicable(final TransformationMenuContext ctx) {
+    return !(GrammarCellsUtil.isProperty(ctx.getEditorContext().getSelectedCell())) || ctx.getMenuLocation() != MenuLocations.RIGHT_SIDE_TRANSFORM;
+  }
+
   private static SContainmentLink check_1c6hsm_a0f0gc(SNode checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getContainmentLink();

@@ -422,8 +422,8 @@
       <unit at="21,0,48,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.GrammarCellsSubstituteMenu_WrapType" />
     </file>
     <file name="IncludeBeforeAfterTransformations.java">
-      <unit at="35,0,43,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a0_1" />
-      <unit at="43,0,51,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a1_1" />
+      <unit at="35,0,43,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a0" />
+      <unit at="43,0,51,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a1" />
       <unit at="17,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations" />
     </file>
     <file name="template_GrammarCellsSideTransformationsMenu.java">
@@ -4291,7 +4291,7 @@
       <unit id="3414362762583102233" at="211,0,214,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$CONCEPTS" />
       <unit id="3414362762583102233" at="215,0,218,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$LINKS" />
       <unit id="3414362762583102233" at="126,50,131,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$1" />
-      <unit id="3414362762583102233" at="135,0,145,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$GenericMenuPart_a0a0a0a_1" />
+      <unit id="3414362762583102233" at="135,0,145,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$GenericMenuPart_a0a0a0a_0" />
       <unit id="3414362762583102233" at="149,0,200,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a$childASingleRoleHandler_u2u03x_b0a" />
       <unit id="3414362762583102233" at="36,0,219,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder_a" />
     </file>
@@ -4657,8 +4657,8 @@
       <unit id="3414362762629442110" at="239,0,242,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$LINKS" />
       <unit id="3414362762629442110" at="234,0,238,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$CONCEPTS" />
       <unit id="3414362762629442110" at="132,50,137,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$1" />
-      <unit id="3414362762629442110" at="150,102,159,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$GenericMenuPart_a0a0a0a_2$1" />
-      <unit id="3414362762629442110" at="141,0,162,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$GenericMenuPart_a0a0a0a_2" />
+      <unit id="3414362762629442110" at="150,102,159,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$GenericMenuPart_a0a0a0a_1$1" />
+      <unit id="3414362762629442110" at="141,0,162,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$GenericMenuPart_a0a0a0a_1" />
       <unit id="3414362762629442110" at="166,0,217,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a$childASingleRoleHandler_42zvj_b0a" />
       <unit id="3414362762629442110" at="42,0,243,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_InvertedFlag_EditorBuilder_a" />
     </file>
@@ -4820,7 +4820,7 @@
       <node id="3651222753554065544" at="164,35,165,26" concept="8" />
       <node id="3651222753554065544" at="166,17,167,42" concept="2" />
       <node id="3651222753554065544" at="170,40,171,26" concept="8" />
-      <node id="3651222753554065544" at="177,98,178,153" concept="8" />
+      <node id="3651222753554065544" at="177,98,178,155" concept="8" />
       <node id="3651222753554065544" at="180,6,181,70" concept="2" />
       <node id="3651222753554065544" at="181,70,182,22" concept="8" />
       <node id="3651222753554065544" at="188,90,189,107" concept="7" />
@@ -4893,7 +4893,7 @@
       <scope id="3651222753554065544" at="152,42,153,46" />
       <scope id="3651222753554065544" at="166,17,167,42" />
       <scope id="3651222753554065544" at="170,40,171,26" />
-      <scope id="3651222753554065544" at="177,98,178,153" />
+      <scope id="3651222753554065544" at="177,98,178,155" />
       <scope id="3651222753554065544" at="197,55,198,31" />
       <scope id="3651222753554065544" at="216,54,217,60" />
       <scope id="3651222753554065544" at="46,108,48,18" />
@@ -5001,12 +5001,12 @@
       </scope>
       <unit id="3651222753554065544" at="230,0,233,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$LINKS" />
       <unit id="3651222753554065544" at="234,0,237,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$CONCEPTS" />
-      <unit id="3651222753554065544" at="196,25,200,15" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0$1$1$1" />
+      <unit id="3651222753554065544" at="196,25,200,15" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0_0$1$1$1" />
       <unit id="3651222753554065544" at="175,50,180,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$1" />
-      <unit id="3651222753554065544" at="194,21,203,11" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0$1$1" />
-      <unit id="3651222753554065544" at="192,49,205,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0$1" />
-      <unit id="3651222753554065544" at="208,53,224,9" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0$2" />
-      <unit id="3651222753554065544" at="184,0,229,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0" />
+      <unit id="3651222753554065544" at="194,21,203,11" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0_0$1$1" />
+      <unit id="3651222753554065544" at="192,49,205,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0_0$1" />
+      <unit id="3651222753554065544" at="208,53,224,9" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0_0$2" />
+      <unit id="3651222753554065544" at="184,0,229,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$GenericMenuPart_a0a1a0_0" />
       <unit id="3651222753554065544" at="123,0,174,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a$childSingleRoleHandler_aigi30_a0b0a" />
       <unit id="3651222753554065544" at="42,0,238,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_LayoutOfChildInOptional_EditorBuilder_a" />
     </file>
@@ -9650,8 +9650,8 @@
     <file name="BracketsCell_SideTransformations_ParenthesesExpression_a0.java">
       <node id="6709378149497429393" at="21,70,22,342" concept="13" />
       <node id="6709378149497429393" at="27,124,28,156" concept="7" />
-      <node id="6709378149497429393" at="29,136,30,43" concept="2" />
-      <node id="6709378149497429393" at="32,135,33,43" concept="2" />
+      <node id="6709378149497429393" at="29,136,30,45" concept="2" />
+      <node id="6709378149497429393" at="32,135,33,45" concept="2" />
       <node id="6709378149497429393" at="34,5,35,18" concept="8" />
       <node id="6709378149497429393" at="42,90,43,47" concept="2" />
       <node id="6709378149497429393" at="44,11,45,257" concept="2" />
@@ -9672,8 +9672,8 @@
       <node id="6709378149497429393" at="25,0,37,0" concept="6" trace="getParts#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
       <node id="6709378149497429393" at="54,0,66,0" concept="6" trace="createItems#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
       <scope id="6709378149497429393" at="21,70,22,342" />
-      <scope id="6709378149497429393" at="29,136,30,43" />
-      <scope id="6709378149497429393" at="32,135,33,43" />
+      <scope id="6709378149497429393" at="29,136,30,45" />
+      <scope id="6709378149497429393" at="32,135,33,45" />
       <scope id="6709378149497429393" at="47,17,48,48" />
       <scope id="6709378149497429393" at="61,17,62,48" />
       <scope id="6709378149497429393" at="44,11,46,174" />
@@ -9694,8 +9694,8 @@
         <var name="ctx" id="6709378149497429393" />
       </scope>
       <unit id="6709378149497429393" at="68,0,71,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0$CONCEPTS" />
-      <unit id="6709378149497429393" at="38,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0$GenericMenuPart_a0" />
-      <unit id="6709378149497429393" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0$GenericMenuPart_a1" />
+      <unit id="6709378149497429393" at="38,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0$GenericMenuPart_a0_0" />
+      <unit id="6709378149497429393" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0$GenericMenuPart_a1_0" />
       <unit id="6709378149497429393" at="20,0,72,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_ParenthesesExpression_a0" />
     </file>
     <file name="GrammarActionsDescriptor.java">
@@ -10086,7 +10086,7 @@
       <node id="5465812603479727100" at="124,98,125,39" concept="2" />
       <node id="5465812603479727100" at="125,39,126,34" concept="2" />
       <node id="5465812603479727100" at="126,34,127,22" concept="8" />
-      <node id="5465812603479727100" at="132,98,133,154" concept="8" />
+      <node id="5465812603479727100" at="132,98,133,156" concept="8" />
       <node id="5465812603479727100" at="135,6,136,71" concept="2" />
       <node id="5465812603479727100" at="136,71,137,22" concept="8" />
       <node id="5465812603479727100" at="143,90,144,77" concept="7" />
@@ -10165,7 +10165,7 @@
       <scope id="5465812603479727100" at="97,12,98,59" />
       <scope id="5465812603479727100" at="104,33,105,19" />
       <scope id="5465812603479727100" at="120,46,121,64" />
-      <scope id="5465812603479727100" at="132,98,133,154" />
+      <scope id="5465812603479727100" at="132,98,133,156" />
       <scope id="5465812603479727100" at="164,28,165,20" />
       <scope id="5465812603479727100" at="179,118,180,137" />
       <scope id="5465812603479727100" at="182,42,183,47" />
@@ -10269,7 +10269,7 @@
       <unit id="5465812603479727100" at="215,0,218,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$CONCEPTS" />
       <unit id="5465812603479727100" at="219,0,222,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$LINKS" />
       <unit id="5465812603479727100" at="130,50,135,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$1" />
-      <unit id="5465812603479727100" at="139,0,149,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$GenericMenuPart_a0a0a0a" />
+      <unit id="5465812603479727100" at="139,0,149,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$GenericMenuPart_a0a0a0a_2" />
       <unit id="5465812603479727100" at="153,0,204,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a$childASingleRoleHandler_ml3ukb_b0a" />
       <unit id="5465812603479727100" at="38,0,223,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder_a" />
     </file>
@@ -12526,8 +12526,8 @@
         <var name="ctx" id="6709378149504660762" />
       </scope>
       <unit id="6709378149504660762" at="68,0,71,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$CONCEPTS" />
-      <unit id="6709378149504660762" at="38,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a0_0" />
-      <unit id="6709378149504660762" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a1_0" />
+      <unit id="6709378149504660762" at="38,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a0_1" />
+      <unit id="6709378149504660762" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a1_1" />
       <unit id="6709378149504660762" at="20,0,72,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0" />
     </file>
     <file name="BracketsExpression_Editor.java">
@@ -23346,7 +23346,7 @@
       <node id="9000496017962819301" at="194,35,195,26" concept="8" />
       <node id="9000496017962819301" at="196,17,197,42" concept="2" />
       <node id="9000496017962819301" at="200,40,201,26" concept="8" />
-      <node id="9000496017962819301" at="207,98,208,155" concept="8" />
+      <node id="9000496017962819301" at="207,98,208,153" concept="8" />
       <node id="9000496017962819301" at="210,6,211,70" concept="2" />
       <node id="9000496017962819301" at="211,70,212,22" concept="8" />
       <node id="9000496017962819301" at="218,90,219,107" concept="7" />
@@ -23427,7 +23427,7 @@
       <scope id="9000496017962819301" at="182,42,183,46" />
       <scope id="9000496017962819301" at="196,17,197,42" />
       <scope id="9000496017962819301" at="200,40,201,26" />
-      <scope id="9000496017962819301" at="207,98,208,155" />
+      <scope id="9000496017962819301" at="207,98,208,153" />
       <scope id="9000496017962819301" at="225,74,226,172" />
       <scope id="9000496017962819301" at="241,54,242,76" />
       <scope id="9000496017962819301" at="54,125,56,18" />
@@ -23549,11 +23549,11 @@
       <unit id="9000496017962819301" at="261,0,264,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$LINKS" />
       <unit id="9000496017962819301" at="265,0,268,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$CONCEPTS" />
       <unit id="9000496017962821311" at="136,88,140,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$1" />
-      <unit id="9000496017962819301" at="224,70,228,11" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0_0$1$1" />
+      <unit id="9000496017962819301" at="224,70,228,11" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0$1$1" />
       <unit id="9000496017962819301" at="205,50,210,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$2" />
-      <unit id="9000496017962819301" at="222,49,230,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0_0$1" />
-      <unit id="9000496017962819301" at="233,53,249,9" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0_0$2" />
-      <unit id="9000496017962819301" at="214,0,254,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0_0" />
+      <unit id="9000496017962819301" at="222,49,230,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0$1" />
+      <unit id="9000496017962819301" at="233,53,249,9" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0$2" />
+      <unit id="9000496017962819301" at="214,0,254,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$GenericMenuPart_a0a1a0" />
       <unit id="9000496017962819301" at="153,0,204,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a$childSingleRoleHandler_wdta04_b0a1a0" />
       <unit id="9000496017962819301" at="50,0,269,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_OptionalReadOnlyModelAccessorCell_Single_EditorBuilder_a" />
     </file>
@@ -23857,7 +23857,7 @@
       <node id="994107119628407664" at="176,99,177,40" concept="2" />
       <node id="994107119628407664" at="177,40,178,34" concept="2" />
       <node id="994107119628407664" at="178,34,179,22" concept="8" />
-      <node id="994107119628407664" at="184,98,185,156" concept="8" />
+      <node id="994107119628407664" at="184,98,185,154" concept="8" />
       <node id="994107119628407664" at="187,6,188,71" concept="2" />
       <node id="994107119628407664" at="188,71,189,22" concept="8" />
       <node id="994107119628407664" at="195,90,196,78" concept="7" />
@@ -24295,7 +24295,7 @@
       <scope id="994107119628407664" at="149,12,150,59" />
       <scope id="994107119628407664" at="156,33,157,19" />
       <scope id="994107119628407664" at="172,46,173,64" />
-      <scope id="994107119628407664" at="184,98,185,156" />
+      <scope id="994107119628407664" at="184,98,185,154" />
       <scope id="994107119628407664" at="221,46,222,64" />
       <scope id="994107119628407664" at="231,46,232,64" />
       <scope id="994107119628407664" at="249,28,250,20" />
@@ -24763,13 +24763,13 @@
       <unit id="994107119628407664" at="747,0,753,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$PROPS" />
       <unit id="994107119628407664" at="347,0,357,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0c0a" />
       <unit id="994107119628407664" at="415,0,425,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0d0a" />
-      <unit id="994107119628407664" at="200,102,211,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a0a_0$1" />
+      <unit id="994107119628407664" at="200,102,211,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a0a$1" />
       <unit id="994107119628407664" at="649,53,665,9" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a5a0$2" />
       <unit id="994107119628407664" at="430,48,452,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$4" />
       <unit id="994107119628407672" at="453,51,475,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$5" />
       <unit id="994107119628407664" at="675,48,697,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$7" />
       <unit id="994107119628407687" at="698,51,720,7" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$8" />
-      <unit id="994107119628407664" at="191,0,214,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a0a_0" />
+      <unit id="994107119628407664" at="191,0,214,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a0a" />
       <unit id="994107119628407664" at="634,0,670,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$GenericMenuPart_a0a0a5a0" />
       <unit id="994107119628407664" at="238,0,289,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$typeSingleRoleHandler_i0gfbw_a0b0a" />
       <unit id="994107119628407664" at="573,0,624,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.LocalVariableDeclaration_EditorBuilder_a$initializerSingleRoleHandler_i0gfbw_b0a0a5a0" />

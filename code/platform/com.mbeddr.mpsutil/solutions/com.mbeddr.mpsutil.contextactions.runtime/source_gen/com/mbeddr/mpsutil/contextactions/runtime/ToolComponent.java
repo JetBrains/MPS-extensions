@@ -27,6 +27,7 @@ import java.awt.Color;
 import jetbrains.mps.ide.ThreadUtils;
 import jetbrains.mps.nodeEditor.EditorComponent;
 import jetbrains.mps.openapi.editor.selection.Selection;
+import com.intellij.openapi.wm.ToolWindowManager;
 import java.util.Objects;
 import com.intellij.openapi.application.ApplicationManager;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
@@ -182,7 +183,7 @@ public class ToolComponent extends JComponent implements Disposable {
   }
 
   public boolean isToolVisible() {
-    return check_cnbxua_a0a73(myTool.getToolWindow());
+    return check_cnbxua_a0a73(ToolWindowManager.getInstance(myIdeaProject).getToolWindow(myTool.getId()));
   }
 
   public IContext getContext() {

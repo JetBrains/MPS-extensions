@@ -14,7 +14,6 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.ide.editor.MPSEditorDataKeys;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.plugins.projectplugins.ProjectPluginManager;
-import com.intellij.openapi.application.ApplicationManager;
 
 public class ShowDocumentation_Action extends BaseAction {
   private static final Icon ICON = AllIcons.Toolwindows.Documentation;
@@ -22,7 +21,7 @@ public class ShowDocumentation_Action extends BaseAction {
   public ShowDocumentation_Action() {
     super("Show Documentation", "", ICON);
     this.setIsAlwaysVisible(true);
-    this.setActionAccess(ActionAccess.UNDO_PROJECT);
+    this.setActionAccess(ActionAccess.READ_PROJECT);
     updateInBackground(true);
   }
   @Override
@@ -51,7 +50,8 @@ public class ShowDocumentation_Action extends BaseAction {
   @Override
   public void doExecute(@NotNull final AnActionEvent event, final Map<String, Object> _params) {
     final TabbedDocViewer_Tool tool = ProjectPluginManager.getInstance(event.getData(MPSCommonDataKeys.MPS_PROJECT).getProject()).getTool(TabbedDocViewer_Tool.class);
-    ApplicationManager.getApplication().invokeLater(() -> tool.openTool(true));
+    // Opening the tool notifies tool window listeners synchronously. Open it after the read action of this action.
+    tool.openToolLater(true);
     tool.showDocumentation(event.getData(MPSEditorDataKeys.EDITOR_CELL));
   }
 }

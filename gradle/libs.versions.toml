@@ -1,6 +1,20 @@
 [versions]
-mps = "2024.1.6"
+# MPS versions for all supported branches. This section is kept identical on all branches so that version updates
+# cascade from one maintenance branch to the next without merge conflicts. Each branch selects its version in
+# [libraries] below.
+
+# Version for the 2024.1 branch
+mps241 = "2024.1.6"
+
+# Version for the 2025.1 branch
+mps251 = "2025.1.6"
+
+# Version for the 2026.1 branch
+mps261 = "2026.1.2"
+
+# Version for the master branch
+mpsMaster = "263.8311.410"
 
 [libraries]
-mps = { module = "com.jetbrains:mps", version.ref = "mps" }
-jbr = { module = "com.jetbrains.mps:mps-jbr", version.ref = "mps" }
+mps = { module = "com.jetbrains:mps", version.ref = "mps241" }
+jbr = { module = "com.jetbrains.mps:mps-jbr", version.ref = "mps241" }

@@ -793,13 +793,20 @@
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.getInstance()" resolve="getInstance" />
               </node>
               <node concept="liA8E" id="rt4C5o0Ymo" role="2OqNvi">
-                <ref role="37wK5l" to="tqvn:~TemporaryModels.create(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="create" />
-                <node concept="3clFbT" id="rt4C5o0Ymp" role="37wK5m">
-                  <property role="3clFbU" value="true" />
-                </node>
-                <node concept="2YIFZM" id="60d$i5srx7j" role="37wK5m">
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <ref role="37wK5l" to="tqvn:~TemporaryModels.createReadOnly(jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createReadOnly" />
+                <node concept="2YIFZM" id="65DbEdNLwcy" role="37wK5m">
+                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                   <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                  <node concept="2OqwBi" id="65DbEdNLBeo" role="37wK5m">
+                    <node concept="2JrnkZ" id="65DbEdNLCMa" role="2Oq$k0">
+                      <node concept="37vLTw" id="65DbEdNL_vJ" role="2JrQYb">
+                        <ref role="3cqZAo" node="rt4C5o0YmD" resolve="expectedModel" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="65DbEdNLEvX" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
@@ -1371,13 +1378,20 @@
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.getInstance()" resolve="getInstance" />
               </node>
               <node concept="liA8E" id="4MUcKNHm4$O" role="2OqNvi">
-                <ref role="37wK5l" to="tqvn:~TemporaryModels.create(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="create" />
-                <node concept="3clFbT" id="4MUcKNHm4$P" role="37wK5m">
-                  <property role="3clFbU" value="true" />
-                </node>
-                <node concept="2YIFZM" id="4MUcKNHm4$Q" role="37wK5m">
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <ref role="37wK5l" to="tqvn:~TemporaryModels.createReadOnly(jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createReadOnly" />
+                <node concept="2YIFZM" id="65DbEdNLJWW" role="37wK5m">
+                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                   <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                  <node concept="2OqwBi" id="65DbEdNLMNS" role="37wK5m">
+                    <node concept="2JrnkZ" id="65DbEdNLNZh" role="2Oq$k0">
+                      <node concept="37vLTw" id="65DbEdNLLaz" role="2JrQYb">
+                        <ref role="3cqZAo" node="4MUcKNHlRCa" resolve="mpsMetaModel" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="65DbEdNLPku" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>

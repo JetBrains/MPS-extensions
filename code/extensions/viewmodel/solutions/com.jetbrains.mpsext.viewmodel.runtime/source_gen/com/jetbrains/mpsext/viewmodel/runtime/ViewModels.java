@@ -31,13 +31,17 @@ import jetbrains.mps.project.Project;
 import jetbrains.mps.ide.MPSCoreComponents;
 import jetbrains.mps.project.ProjectManager;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
-import jetbrains.mps.classloading.ModuleClassLoader;
 import java.util.function.Supplier;
+import jetbrains.mps.smodel.NodeReadEventsCaster;
+import jetbrains.mps.classloading.ModuleClassLoader;
 import java.util.concurrent.CompletableFuture;
 import org.jetbrains.mps.openapi.language.SLanguage;
 import jetbrains.mps.smodel.ModelImports;
 import org.jetbrains.mps.openapi.model.SModelReference;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPointerOperations;
+import com.intellij.openapi.application.ModalityState;
+import com.intellij.util.concurrency.AppExecutorUtil;
+import java.util.concurrent.TimeUnit;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SProperty;
@@ -331,7 +335,8 @@ public final class ViewModels {
   /**
    * Returns the value at the path of the view model. Needs read access. The value comes from the values, which a
    * write changes at once. The copy in the store is read along, so that a read from an editor is recorded as a
-   * dependency of its cells, which are updated when the copy changes.
+   * dependency of its cells, which are updated when the copy changes. A value read inside a computation (compute)
+   * adds what it was computed from to the dependencies of the computation.
    */
   public Object getPath(String viewModel, List<ViewModelKey> path) {
     List<ViewModelKey> qualified = qualify(viewModel, path);
@@ -343,7 +348,41 @@ public final class ViewModels {
     synchronized (values) {
       value = values.get(qualified);
     }
-    return readable(value);
+    value = readable(value);
+    ReadRecorder recording = ReadRecorder.current();
+    if (value != null && recording != null) {
+      recording.addDependencies(index.getDependencies(qualified));
+    }
+    return value;
+  }
+  /**
+   * Returns the value at the path of the view model, computed by the computation when there is none: then it is
+   * stored with the nodes the computation read, as compute and write do. For code that is run again and again, e.g.
+   * an editor that is built anew: the computation runs again only after a change of what the value was computed from.
+   * Needs read access, in which the computation runs. A null result is returned, not stored. When node read events are
+   * blocked (NodeReadAccessCasterInEditor.runReadTransparentAction) the reads of the computation can't be recorded:
+   * its result is returned, not stored, as nothing would remove it.
+   */
+  public <T> T getOrComputePath(String viewModel, List<ViewModelKey> path, Supplier<T> computation) {
+    Object stored = getPath(viewModel, path);
+    if (stored != null) {
+      return (T) stored;
+    }
+    if (NodeReadEventsCaster.areEventsBlocked()) {
+      return computation.get();
+    }
+    Computed<T> computed = compute(computation);
+    T value = computed.getValue();
+    List<ViewModelKey> qualified = qualify(viewModel, path);
+    if (value == null || !(write(qualified, value, computed.getDependencies()))) {
+      return value;
+    }
+    // a node is stored as a copy, which is the value from now on
+    Object written;
+    synchronized (values) {
+      written = values.get(qualified);
+    }
+    return ((written == null ? value : (T) written));
   }
   /**
    * Returns the store, for tools that show the stored data (the View Models tool window).
@@ -674,12 +713,29 @@ public final class ViewModels {
     }
   }
   private void runSync() {
-    syncScheduled.set(false);
     final Project commandProject = commandProject();
     if (commandProject == null) {
+      syncScheduled.set(false);
       return;
     }
+    if (commandProject.getRepository().getModelAccess().canRead()) {
+      // Run by an event loop nested in a read action, e.g. the one that waits for the editor of a new tab, which MPS opens in a read action: the write lock of the command would wait forever for the read lock of this thread. Nor can an undo-transparent command start inside another command.
+      retrySync();
+      return;
+    }
+    syncScheduled.set(false);
     commandProject.getRepository().getModelAccess().executeUndoTransparentCommand(() -> sync(commandProject.getRepository(), true));
+  }
+  private void retrySync() {
+    // After a pause rather than at once, so that the event loop isn't kept busy with retries until the read action ends, and a loop that runs until no event is left ends. The update stays scheduled meanwhile, so writes in between don't schedule another one.
+    final ViewModels viewModels = this;
+    final ModalityState modality = ModalityState.current();
+    AppExecutorUtil.getAppScheduledExecutorService().schedule(() -> {
+      Application application = ApplicationManager.getApplication();
+      if (application != null) {
+        application.invokeLater(() -> viewModels.runSync(), modality);
+      }
+    }, 50, TimeUnit.MILLISECONDS);
   }
   /**
    * Updates the store now for every value that changed, and removes the values of deleted key nodes. Has to be

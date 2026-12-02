@@ -284,6 +284,10 @@ Object v = results.getPath(path);                     // composite key: list<Vie
 Computed<T> c = results.compute(() -> evaluate(node)); // c.getValue(), c.getDependencies()
 Dependencies d = c.getDependencies().union(other.getDependencies()); // of two computations
 
+// editor code: the value, computed and written as above when there is none
+T v = results.getOrCompute(node, () -> evaluate(node));
+T v = results.getOrComputePath(path, () -> evaluate(node));
+
 // writing from any thread, with the read access the value was computed in; stored before write returns,
 // the future is completed: false when the write is rejected (read-only model, node in no model of a
 // repository)
@@ -301,7 +305,8 @@ results.drain();                                      // update the store now (i
 it stays valid when the store is recreated after a class reload. Batches and the store updates are
 shared by all view models: `startBatch` groups the store updates of every view model, and `drain`
 updates the store for all of them. `ViewModels` itself offers `named(name)` and the path-based
-primitives `getPath(viewModel, path)`, `writePath(viewModel, path, value, dependencies)` and `drain()`.
+primitives `getPath(viewModel, path)`, `getOrComputePath(viewModel, path, computation)`,
+`writePath(viewModel, path, value, dependencies)` and `drain()`.
 Internally the name of the view model is the first key of each path, so the values and the index of
 dependencies treat all view models alike.
 
@@ -350,6 +355,14 @@ viewmodel/TestResults/.writeComputed(item, c);
   is decided in one place, `ViewModelIndex.getDependentsOf`.
 * A computation inside another one adds its dependencies to the enclosing one (`ReadRecorder.start/stop`),
   because MPS only notifies the innermost read listener.
+* A stored value read inside a computation adds its dependencies to the computation (`getPath` calls
+  `ReadRecorder.addDependencies`). The nodes of the store are never dependencies, so without them a
+  value computed from a stored one would be kept when what that one was computed from changes.
+* `getOrCompute` (`ViewModels.getOrComputePath`) is made for editor code, which runs whenever the
+  editor is built: `getPath`, and when there is no value, `compute` and `write`. It returns what is
+  stored (for a node, the copy). A null result isn't stored. With read events blocked
+  (`NodeReadEventsCaster.areEventsBlocked`, e.g. in `NodeReadAccessCasterInEditor.runReadTransparentAction`)
+  nothing is recorded, so the result is returned and not stored.
 * A computation that lists the roots of a model (`SModel.getRootNodes`, which fires
   `modelNodesReadAccess`) depends on the roots of that model (`Dependencies.getRootLists`). A root added
   to or removed from the model is a change of it. Without it a computation that looks up roots (a scope, a
@@ -402,6 +415,13 @@ viewmodel/TestResults/.writeComputed(item, c);
   undo-transparent command is scheduled on the EDT, through an open project
   (`ViewModels.commandProject`), once per batch (outermost `startBatch`/`close` pair) or for each write
   outside a batch.
+* The scheduled update doesn't start its command while the EDT has read access. Then an event loop
+  nested in a read action runs it, e.g. while MPS opens the editor of a new tab
+  (`MPSEditorOpener.openNode` holds read access while `FileEditorManager.openFile` waits for the
+  editor and runs the pending EDT tasks), and the write lock of the command would wait forever for the
+  read lock of the same thread. It is tried again 50 ms later, until the read action has ended, and stays
+  scheduled meanwhile. Retrying at once would keep such a loop busy, and a loop that runs until no task is
+  left would never end.
 * An update makes the store equal to the values at every path that is out of sync: it puts the value
   (replacing a nested map), removes the entry (collapsing nested maps), or leaves a nested map whose
   entries are out of sync themselves. The order of the paths doesn't matter, because each update reads

@@ -2,7 +2,7 @@
 <debug-info version="2">
   <root>
     <file name="Language.java">
-      <unit at="18,0,61,0" name="test.com.jetbrains.mpsext.viewmodel.lang.Language" />
+      <unit at="19,0,65,0" name="test.com.jetbrains.mpsext.viewmodel.lang.Language" />
     </file>
   </root>
 </debug-info>

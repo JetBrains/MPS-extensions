@@ -19,6 +19,8 @@ public interface ViewModel {
   SNode getNode(SNode node);
 
   <T> Computed<T> compute(Supplier<T> computation);
+  <T> T getOrCompute(SNode node, Supplier<T> computation);
+  <T> T getOrComputePath(List<ViewModelKey> path, Supplier<T> computation);
 
   CompletableFuture<Boolean> write(SNode node, Object value, Dependencies dependencies);
 

@@ -9,11 +9,13 @@ import org.jetbrains.mps.openapi.language.SAbstractConcept;
 
 public final class LanguageConceptSwitch {
   private final LanguageConceptIndex myIndex;
-  public static final int TestItem = 0;
-  public static final int TestTree = 1;
+  public static final int TestComputation = 0;
+  public static final int TestItem = 1;
+  public static final int TestTree = 2;
 
   public LanguageConceptSwitch() {
     LanguageConceptIndexBuilder builder = new LanguageConceptIndexBuilder(0xa6e4e7fd4aa40f0L, 0x82cb73c779ae8eb4L);
+    builder.put(0x7b8da66e3e58f94fL, TestComputation);
     builder.put(0x2ca97b783b1b7b84L, TestItem);
     builder.put(0x555d295c2766266L, TestTree);
     myIndex = builder.seal();

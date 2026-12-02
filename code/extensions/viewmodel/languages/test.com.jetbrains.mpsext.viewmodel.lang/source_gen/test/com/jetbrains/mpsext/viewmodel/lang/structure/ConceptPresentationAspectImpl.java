@@ -9,6 +9,7 @@ import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.smodel.runtime.ConceptPresentationBuilder;
 
 public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase {
+  private ConceptPresentation props_TestComputation;
   private ConceptPresentation props_TestItem;
   private ConceptPresentation props_TestTree;
 
@@ -17,6 +18,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   public ConceptPresentation getDescriptor(SAbstractConcept c) {
     StructureAspectDescriptor structureDescriptor = (StructureAspectDescriptor) myLanguageRuntime.getAspect(jetbrains.mps.smodel.runtime.StructureAspectDescriptor.class);
     switch (structureDescriptor.internalIndex(c)) {
+      case LanguageConceptSwitch.TestComputation:
+        if (props_TestComputation == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("shows a value that its editor computes with getOrCompute of the view model Results");
+          cpb.presentationByName();
+          props_TestComputation = cpb.create();
+        }
+        return props_TestComputation;
       case LanguageConceptSwitch.TestItem:
         if (props_TestItem == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

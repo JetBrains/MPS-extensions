@@ -82,5 +82,25 @@
       <ref role="20lvS9" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
   </node>
+  <node concept="1TIwiD" id="6okrO2j99XD">
+    <property role="EcuMT" value="8902955030803970383" />
+    <property role="TrG5h" value="TestComputation" />
+    <property role="19KtqR" value="true" />
+    <property role="R4oN_" value="shows a value that its editor computes with getOrCompute of the view model Results" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" />
+    <node concept="PrWs8" id="6okrO2j99XE" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+    <node concept="1TJgyi" id="6okrO2j99XF" role="1TKVEl">
+      <property role="IQ2nx" value="7658062142132278052" />
+      <property role="TrG5h" value="input" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="1TJgyj" id="6okrO2j99XG" role="1TKVEi">
+      <property role="IQ2ns" value="944832780136996811" />
+      <property role="20kJfa" value="source" />
+      <ref role="20lvS9" node="6okrO2j99XD" resolve="TestComputation" />
+    </node>
+  </node>
 </model>
 

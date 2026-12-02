@@ -13,6 +13,7 @@ import jetbrains.mps.smodel.runtime.impl.ConceptDescriptorBuilder2;
 import jetbrains.mps.smodel.adapter.ids.PrimitiveTypeId;
 
 public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
+  /*package*/ final ConceptDescriptor myConceptTestComputation = createDescriptorForTestComputation();
   /*package*/ final ConceptDescriptor myConceptTestItem = createDescriptorForTestItem();
   /*package*/ final ConceptDescriptor myConceptTestTree = createDescriptorForTestTree();
   private final LanguageConceptSwitch myIndexSwitch;
@@ -29,13 +30,15 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptTestItem, myConceptTestTree);
+    return Arrays.asList(myConceptTestComputation, myConceptTestItem, myConceptTestTree);
   }
 
   @Override
   @Nullable
   public ConceptDescriptor getDescriptor(SConceptId id) {
     switch (myIndexSwitch.index(id)) {
+      case LanguageConceptSwitch.TestComputation:
+        return myConceptTestComputation;
       case LanguageConceptSwitch.TestItem:
         return myConceptTestItem;
       case LanguageConceptSwitch.TestTree:
@@ -50,6 +53,16 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     return myIndexSwitch.index(c);
   }
 
+  private static ConceptDescriptor createDescriptorForTestComputation() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("test.com.jetbrains.mpsext.viewmodel.lang", "TestComputation", 0xa6e4e7fd4aa40f0L, 0x82cb73c779ae8eb4L, 0x7b8da66e3e58f94fL);
+    b.class_(false, false, true);
+    b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
+    b.origin("r:21ee0faa-7644-494c-94ab-28674d9401b4(test.com.jetbrains.mpsext.viewmodel.lang.structure)/7355626414540103529");
+    b.version(3);
+    b.property("input", 0x6a46e6f1b1a95324L).type(PrimitiveTypeId.STRING).origin("7355626414540103531").done();
+    b.associate("source", 0xd1cb8685835dfcbL).target(0xa6e4e7fd4aa40f0L, 0x82cb73c779ae8eb4L, 0x7b8da66e3e58f94fL).optional(true).origin("7355626414540103532").done();
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForTestItem() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("test.com.jetbrains.mpsext.viewmodel.lang", "TestItem", 0xa6e4e7fd4aa40f0L, 0x82cb73c779ae8eb4L, 0x2ca97b783b1b7b84L);
     b.class_(false, false, true);

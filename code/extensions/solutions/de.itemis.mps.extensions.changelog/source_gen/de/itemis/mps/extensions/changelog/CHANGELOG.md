@@ -4,6 +4,20 @@ All notable changes to this project are documented in this file.
 
 The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) .The project does *not* follow Semantic Versioning and the changes are documented in reverse chronological order, grouped by calendar month.
 
+## December 2026
+
+### Added
+
+- *com.jetbrains.mpsext.viewmodel.runtime* getOrCompute returns the value of a node and computes it when there is none, for editor code, which runs whenever the editor is built: the value is stored with the nodes the computation read, so it is computed again only after one of them has changed. It does what code did with get, compute and writeComputed, and with a check of NodeReadEventsCaster.areEventsBlocked: with read events blocked the result is returned and not stored. getOrComputePath does the same for a composite key.
+
+### Changed
+
+- *com.jetbrains.mpsext.viewmodel.runtime* A computation that reads a stored value depends on what that value was computed from, so its own value is removed together with that one. Before, it was kept.
+
+### Fixed
+
+- *com.jetbrains.mpsext.viewmodel.runtime* Opening a new editor tab could freeze the IDE when its editor wrote to a view model while its cells were created, e.g. a value computed with compute. MPS opens the tab in a read action and runs pending UI tasks while it waits for the editor; the editor update that the write schedules was one of them and waited for write access forever. It now waits until the read action has ended.
+
 ## November 2026
 
 ### Changed

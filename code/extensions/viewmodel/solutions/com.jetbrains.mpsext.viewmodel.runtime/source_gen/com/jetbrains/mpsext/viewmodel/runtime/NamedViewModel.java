@@ -53,6 +53,22 @@ public final class NamedViewModel implements ViewModel {
   }
 
   /**
+   * Returns the value of the node, computed by the computation when there is none: then it is stored with the nodes
+   * the computation read, which remove it when they change. Made for editor code, which is run whenever the editor is
+   * built: the computation runs again only after such a change, and the cells are updated when the value is removed or
+   * stored. Needs read access, in which the computation runs. A null result is returned, not stored. With node read
+   * events blocked (NodeReadAccessCasterInEditor.runReadTransparentAction) the result is returned, not stored, as its
+   * reads can't be recorded.
+   */
+  public <T> T getOrCompute(SNode node, Supplier<T> computation) {
+    return ViewModels.getInstance().getOrComputePath(name, ViewModels.path(node), computation);
+  }
+  public <T> T getOrComputePath(List<ViewModelKey> path, Supplier<T> computation) {
+    // the value of a composite key, computed when there is none (getOrCompute)
+    return ViewModels.getInstance().getOrComputePath(name, path, computation);
+  }
+
+  /**
    * Writes the value of the node, from any thread, with the read access the value was computed in. The value is
    * stored at once, so get returns it right after the write, inside a command or not. The editors are updated when
    * the command the write is made in ends, otherwise by a later command.

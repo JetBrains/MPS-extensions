@@ -9,6 +9,14 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.openapi.editor.cells.EditorCell_Collection;
 import jetbrains.mps.openapi.editor.cells.EditorCell_Label;
+import org.jetbrains.mps.openapi.model.SNode;
+import org.jetbrains.mps.openapi.model.SNodeReference;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import com.jetbrains.mpsext.viewmodel.runtime.ViewModels;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import org.jetbrains.mps.openapi.language.SAbstractConcept;
+import org.jetbrains.mps.openapi.model.SReference;
+import java.util.Objects;
 
 public final class ViewModelTestUtil {
   public ViewModelTestUtil() {
@@ -56,5 +64,38 @@ public final class ViewModelTestUtil {
       }
     }
     return text[0];
+  }
+
+  /**
+   * Returns whether the store holds an entry with the node in its key, read in read actions until it does, or for
+   * about five seconds. The store is updated after the values: for a write outside a command, by a command
+   * scheduled on the EDT. Read actions don't update it, as the end of a command may.
+   */
+  public static boolean waitForStoreEntry(Project project, SNode key) {
+    final SNodeReference keyPointer = SNodeOperations.getPointer(key);
+    final boolean[] found = new boolean[1];
+    for (int i = 0; i < 50; i++) {
+      project.getRepository().getModelAccess().runReadAction(() -> {
+        SNode store = ViewModels.getInstance().getStore();
+        if (store != null) {
+          for (SNode storeNode : ListSequence.fromList(SNodeOperations.getNodeDescendants(store, null, false, new SAbstractConcept[]{}))) {
+            for (SReference reference : Sequence.fromIterable(storeNode.getReferences())) {
+              if (Objects.equals(keyPointer, reference.getTargetNodeReference())) {
+                found[0] = true;
+              }
+            }
+          }
+        }
+      });
+      if (found[0]) {
+        return true;
+      }
+      try {
+        Thread.sleep(100);
+      } catch (InterruptedException ex) {
+        return false;
+      }
+    }
+    return false;
   }
 }

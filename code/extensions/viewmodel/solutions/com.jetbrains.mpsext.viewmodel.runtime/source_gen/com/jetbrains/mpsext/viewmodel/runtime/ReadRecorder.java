@@ -28,12 +28,18 @@ public final class ReadRecorder extends AbstractNodesReadListener {
   public static final int NODE_LIMIT = Integer.getInteger("mpsext.viewmodel.nodeDependencyLimit", 100);
   private final Set<SNode> nodes = SetSequence.fromSet(new HashSet<SNode>());
   private final Set<SModelReference> rootLists = SetSequence.fromSet(new HashSet<SModelReference>());
+  private Dependencies storedValueDependencies = Dependencies.NONE;
   private SNode lastNode = null;
   private final SModel excludedModel;
   private ReadRecorder parent = null;
 
   public ReadRecorder(SModel excludedModel) {
     this.excludedModel = excludedModel;
+  }
+
+  public static ReadRecorder current() {
+    // the innermost recording of this thread, null when there is none
+    return ourCurrent.get();
   }
 
   public void start() {
@@ -50,7 +56,17 @@ public final class ReadRecorder extends AbstractNodesReadListener {
     if (parent != null) {
       SetSequence.fromSet(parent.nodes).addSequence(SetSequence.fromSet(nodes));
       SetSequence.fromSet(parent.rootLists).addSequence(SetSequence.fromSet(rootLists));
+      parent.storedValueDependencies = parent.storedValueDependencies.union(storedValueDependencies);
     }
+  }
+
+  /**
+   * Adds the dependencies of a stored value that the computation read. The nodes of the store are never
+   * dependencies, so without them a value computed from another one would be kept when what that one was computed
+   * from changes.
+   */
+  public void addDependencies(Dependencies dependencies) {
+    storedValueDependencies = storedValueDependencies.union(dependencies);
   }
 
   public Dependencies getDependencies() {
@@ -110,7 +126,7 @@ public final class ReadRecorder extends AbstractNodesReadListener {
     } finally {
       NodeReadAccessCasterInEditor.setEventsBlocked(wereBlocked);
     }
-    return Dependencies.of(nodeRefs, rootLists, rootDependencies);
+    return Dependencies.of(nodeRefs, rootLists, rootDependencies).union(storedValueDependencies);
   }
 
   private void record(SNode node) {

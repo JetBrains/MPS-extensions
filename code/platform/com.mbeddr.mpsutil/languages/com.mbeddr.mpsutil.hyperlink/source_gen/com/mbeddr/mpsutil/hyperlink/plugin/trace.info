@@ -15,31 +15,31 @@
   <root nodeRef="04e1f940-330e-483b-9a6a-1648b396a81c/r:8ee8d931-50ee-4faf-9bc7-42bf68f76be9(com.mbeddr.mpsutil.hyperlink/com.mbeddr.mpsutil.hyperlink.plugin)/144279664517527144">
     <file name="HyperlinkListener.java">
       <node id="144279664518116703" at="27,0,28,0" concept="2" trace="myEditorComponent" />
-      <node id="4881184844578998247" at="28,0,29,0" concept="2" trace="myReferenceUnderliner" />
+      <node id="4881184844578998247" at="28,0,29,0" concept="2" trace="myUnderliner" />
       <node id="144279664518118625" at="30,61,31,40" concept="1" />
-      <node id="4881184844579503021" at="31,40,32,69" concept="1" />
+      <node id="4881184844579503021" at="31,40,32,60" concept="1" />
       <node id="144279664518140950" at="35,25,36,45" concept="1" />
       <node id="144279664518164257" at="36,45,37,51" concept="1" />
       <node id="144279664518166930" at="40,27,41,48" concept="1" />
       <node id="144279664518187146" at="41,48,42,54" concept="1" />
-      <node id="3567981706580987321" at="42,54,43,36" concept="1" />
+      <node id="3567981706580987321" at="42,54,43,27" concept="1" />
       <node id="144279664518563821" at="48,80,49,13" concept="6" />
-      <node id="144279664519122400" at="50,5,51,81" concept="5" />
-      <node id="144279664518932932" at="51,81,52,60" concept="5" />
-      <node id="144279664518563849" at="53,29,54,13" concept="6" />
-      <node id="144279664518563851" at="55,5,56,111" concept="5" />
-      <node id="144279664518563866" at="57,31,58,13" concept="6" />
-      <node id="6459847791818236884" at="59,5,60,74" concept="5" />
-      <node id="437756102021966853" at="60,74,61,57" concept="5" />
-      <node id="6459847791819240536" at="61,57,62,70" concept="5" />
-      <node id="4487898060061760240" at="62,70,63,68" concept="5" />
-      <node id="4487898060061773731" at="65,86,66,15" concept="6" />
-      <node id="144279664518563868" at="67,7,68,80" concept="5" />
-      <node id="7098636944729128251" at="68,80,69,214" concept="1" />
-      <node id="144279664518563897" at="70,87,71,15" concept="6" />
-      <node id="4881184844579852232" at="72,7,73,0" concept="8" />
-      <node id="4881184844579822300" at="73,0,74,76" concept="1" />
-      <node id="4881184844579758155" at="74,76,75,45" concept="1" />
+      <node id="3717579575956797446" at="50,5,51,25" concept="1" />
+      <node id="144279664519122400" at="51,25,52,81" concept="5" />
+      <node id="144279664518932932" at="52,81,53,60" concept="5" />
+      <node id="144279664518563849" at="54,29,55,13" concept="6" />
+      <node id="144279664518563851" at="56,5,57,111" concept="5" />
+      <node id="144279664518563866" at="58,31,59,13" concept="6" />
+      <node id="6459847791818236884" at="60,5,61,74" concept="5" />
+      <node id="437756102021966853" at="61,74,62,57" concept="5" />
+      <node id="6459847791819240536" at="62,57,63,70" concept="5" />
+      <node id="4487898060061760240" at="63,70,64,68" concept="5" />
+      <node id="4487898060061773731" at="66,86,67,15" concept="6" />
+      <node id="144279664518563868" at="68,7,69,80" concept="5" />
+      <node id="7098636944729128251" at="69,80,70,214" concept="1" />
+      <node id="144279664518563897" at="71,87,72,15" concept="6" />
+      <node id="4881184844579852232" at="73,7,74,0" concept="8" />
+      <node id="4881184844579758155" at="74,0,75,56" concept="1" />
       <node id="144279664519220297" at="79,91,80,56" concept="6" />
       <node id="6459847791818130291" at="83,99,84,56" concept="6" />
       <node id="4487898060061732097" at="87,95,88,56" concept="6" />
@@ -86,10 +86,10 @@
       <node id="7223612304167656326" at="198,36,199,42" concept="6" />
       <node id="7223612304167656326" at="200,5,201,16" concept="6" />
       <node id="144279664518563816" at="47,40,50,5" concept="3" />
-      <node id="144279664518563839" at="52,60,55,5" concept="3" />
-      <node id="144279664518563856" at="56,111,59,5" concept="3" />
-      <node id="4487898060061766508" at="64,155,67,7" concept="3" />
-      <node id="144279664518563887" at="69,214,72,7" concept="3" />
+      <node id="144279664518563839" at="53,60,56,5" concept="3" />
+      <node id="144279664518563856" at="57,111,60,5" concept="3" />
+      <node id="4487898060061766508" at="65,155,68,7" concept="3" />
+      <node id="144279664518563887" at="70,214,73,7" concept="3" />
       <node id="144279664519166966" at="79,0,82,0" concept="4" trace="isHyperlinkReference#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
       <node id="6459847791818130285" at="83,0,86,0" concept="4" trace="getHyperlinkHandler#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Lcom/mbeddr/mpsutil/hyperlink/runtime/HyperlinkHandler;" />
       <node id="4487898060061732091" at="87,0,90,0" concept="4" trace="getHyperlinkStyle#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Lcom/mbeddr/mpsutil/hyperlink/editor/HyperlinkStyle;" />
@@ -125,16 +125,16 @@
       <node id="7223612304167610601" at="185,0,191,0" concept="10" trace="check_ij1rpp_a0a0u#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljetbrains/mps/openapi/editor/style/Style;" />
       <node id="7223612304167656325" at="191,0,197,0" concept="10" trace="check_ij1rpp_a0a22#(Ljetbrains/mps/openapi/editor/style/Style;)Ljava/lang/Boolean;" />
       <node id="7223612304167656326" at="197,0,203,0" concept="10" trace="check_ij1rpp_a0a0w#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljetbrains/mps/openapi/editor/style/Style;" />
+      <node id="144279664519148625" at="64,68,76,5" concept="3" />
       <node id="144279664518289738" at="115,76,127,7" concept="3" />
-      <node id="144279664519148625" at="63,68,76,5" concept="3" />
       <node id="144279664518253893" at="109,174,129,5" concept="3" />
       <node id="144279664518211096" at="103,0,131,0" concept="4" trace="mousePressed#(Ljava/awt/event/MouseEvent;)V" />
       <node id="144279664518202230" at="46,0,78,0" concept="4" trace="mouseMoved#(Ljava/awt/event/MouseEvent;)V" />
       <scope id="144279664518563822" at="48,80,49,13" />
-      <scope id="144279664518563844" at="53,29,54,13" />
-      <scope id="144279664518563861" at="57,31,58,13" />
-      <scope id="4487898060061766510" at="65,86,66,15" />
-      <scope id="144279664518563892" at="70,87,71,15" />
+      <scope id="144279664518563844" at="54,29,55,13" />
+      <scope id="144279664518563861" at="58,31,59,13" />
+      <scope id="4487898060061766510" at="66,86,67,15" />
+      <scope id="144279664518563892" at="71,87,72,15" />
       <scope id="144279664519166970" at="79,91,80,56" />
       <scope id="6459847791818130290" at="83,99,84,56" />
       <scope id="4487898060061732096" at="87,95,88,56" />
@@ -157,9 +157,9 @@
       <scope id="7223612304167610601" at="186,36,187,42" />
       <scope id="7223612304167656325" at="192,36,193,140" />
       <scope id="7223612304167656326" at="198,36,199,42" />
-      <scope id="144279664518118621" at="30,61,32,69" />
+      <scope id="144279664518118621" at="30,61,32,60" />
       <scope id="144279664517541434" at="35,25,37,51" />
-      <scope id="144279664518112943" at="40,27,43,36" />
+      <scope id="144279664518112943" at="40,27,43,27" />
       <scope id="144279664519166966" at="79,0,82,0">
         <var name="cell" id="144279664519212278" />
       </scope>
@@ -234,7 +234,7 @@
       <scope id="7223612304167656326" at="197,0,203,0">
         <var name="checkedDotOperand" id="7223612304167656326" />
       </scope>
-      <scope id="144279664519148628" at="64,155,75,45">
+      <scope id="144279664519148628" at="65,155,75,56">
         <var name="snodeWRTReference" id="144279664518563867" />
       </scope>
       <scope id="144279664518253896" at="110,19,128,0">
@@ -285,131 +285,69 @@
     </file>
   </root>
   <root nodeRef="04e1f940-330e-483b-9a6a-1648b396a81c/r:8ee8d931-50ee-4faf-9bc7-42bf68f76be9(com.mbeddr.mpsutil.hyperlink/com.mbeddr.mpsutil.hyperlink.plugin)/4881184844579008788">
-    <file name="ReferenceUnderliner.java">
-      <node id="4881184844579008789" at="23,0,24,0" concept="2" trace="myLastReferenceCell" />
-      <node id="4881184844579008793" at="24,0,25,0" concept="2" trace="myEditorComponent" />
-      <node id="4881184844579008797" at="25,0,26,0" concept="2" trace="myIsActive" />
-      <node id="3567981706580509924" at="28,0,29,0" concept="2" trace="keyCode" />
-      <node id="3567981706580509943" at="31,38,32,26" concept="1" />
-      <node id="3567981706580509947" at="32,26,33,90" concept="7" />
-      <node id="3567981706580509965" at="33,90,34,47" concept="7" />
-      <node id="3567981706580509973" at="34,47,35,25" concept="1" />
-      <node id="3567981706580509989" at="40,38,41,27" concept="1" />
-      <node id="3567981706580509991" at="41,27,42,27" concept="1" />
-      <node id="3567981706580562435" at="53,48,54,15" concept="6" />
-      <node id="3567981706580562441" at="56,43,57,35" concept="1" />
-      <node id="3567981706580562445" at="57,35,58,15" concept="6" />
-      <node id="3567981706580562446" at="59,7,60,25" concept="1" />
-      <node id="3567981706580562452" at="61,26,62,35" concept="1" />
-      <node id="3567981706580562456" at="62,35,63,15" concept="6" />
-      <node id="3567981706580562457" at="64,7,65,132" concept="5" />
-      <node id="3567981706580562476" at="66,31,67,35" concept="1" />
-      <node id="3567981706580562480" at="67,35,68,15" concept="6" />
-      <node id="3567981706580562481" at="69,7,70,216" concept="5" />
-      <node id="3567981706580562518" at="70,216,71,66" concept="5" />
-      <node id="3567981706580562538" at="72,70,73,35" concept="1" />
-      <node id="3567981706580562542" at="73,35,74,15" concept="6" />
-      <node id="3567981706580562543" at="75,7,76,52" concept="1" />
-      <node id="3567981706580562549" at="76,52,77,23" concept="1" />
-      <node id="3567981706580644949" at="86,41,87,25" concept="1" />
-      <node id="3567981706580644951" at="87,25,88,33" concept="1" />
-      <node id="8782562286075993246" at="92,25,93,31" concept="1" />
-      <node id="3567981706580761047" at="93,31,94,52" concept="1" />
-      <node id="3567981706580785405" at="94,52,95,69" concept="1" />
-      <node id="3567981706580813544" at="95,69,96,57" concept="1" />
-      <node id="4881184844579008806" at="99,63,100,40" concept="1" />
-      <node id="4881184844579008810" at="100,40,101,49" concept="1" />
-      <node id="4881184844579008861" at="101,49,102,66" concept="1" />
-      <node id="4881184844579008966" at="102,66,103,54" concept="1" />
-      <node id="4881184844579008999" at="107,38,108,90" concept="1" />
-      <node id="4881184844579009004" at="108,90,109,85" concept="1" />
-      <node id="4881184844579009008" at="109,85,110,51" concept="1" />
-      <node id="4881184844579009020" at="115,38,116,89" concept="1" />
-      <node id="4881184844579009025" at="116,89,117,82" concept="1" />
-      <node id="4881184844579009029" at="117,82,118,51" concept="1" />
-      <node id="4881184844579582604" at="122,79,123,31" concept="6" />
-      <node id="4881184844579687012" at="126,53,127,31" concept="1" />
-      <node id="3567981706580562417" at="48,0,51,0" concept="4" trace="mouseDragged#(Ljava/awt/event/MouseEvent;)V" />
-      <node id="3567981706580562429" at="52,42,55,7" concept="3" />
-      <node id="3567981706580644937" at="82,0,85,0" concept="4" trace="focusGained#(Ljava/awt/event/FocusEvent;)V" />
-      <node id="4881184844579568687" at="122,0,125,0" concept="4" trace="getLastReferenceCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4881184844579672856" at="126,0,129,0" concept="4" trace="setLastReferenceCell#(Ljetbrains/mps/nodeEditor/cells/EditorCell;)V" />
-      <node id="3567981706580509982" at="39,41,43,7" concept="3" />
-      <node id="3567981706580562436" at="55,7,59,7" concept="3" />
-      <node id="3567981706580562448" at="60,25,64,7" concept="3" />
-      <node id="3567981706580562471" at="65,132,69,7" concept="3" />
-      <node id="3567981706580562527" at="71,66,75,7" concept="3" />
-      <node id="3567981706580644944" at="85,0,90,0" concept="4" trace="focusLost#(Ljava/awt/event/FocusEvent;)V" />
-      <node id="4881184844579008993" at="106,34,111,5" concept="3" />
-      <node id="4881184844579009014" at="114,32,119,5" concept="3" />
-      <node id="3567981706580509936" at="30,40,36,7" concept="3" />
-      <node id="3567981706580941176" at="92,0,98,0" concept="4" trace="dispose#()V" />
-      <node id="4881184844579008801" at="99,0,105,0" concept="0" trace="ReferenceUnderliner#(Ljetbrains/mps/nodeEditor/EditorComponent;)V" />
-      <node id="3567981706580509977" at="38,0,45,0" concept="4" trace="keyReleased#(Ljava/awt/event/KeyEvent;)V" />
-      <node id="4881184844579008991" at="106,0,113,0" concept="4" trace="clearControlOver#()V" />
-      <node id="4881184844579009012" at="114,0,121,0" concept="4" trace="setControlOver#()V" />
-      <node id="3567981706580509931" at="29,0,38,0" concept="4" trace="keyPressed#(Ljava/awt/event/KeyEvent;)V" />
-      <node id="3567981706580654191" at="81,0,91,0" concept="2" trace="focusListener" />
-      <node id="3567981706580530265" at="27,0,46,0" concept="2" trace="keyAdapter" />
-      <node id="3567981706580562424" at="51,0,79,0" concept="4" trace="mouseMoved#(Ljava/awt/event/MouseEvent;)V" />
-      <node id="3567981706580592352" at="47,0,80,0" concept="2" trace="mouseMotionListener" />
-      <scope id="3567981706580562421" at="49,44,49,44" />
-      <scope id="3567981706580644941" at="83,43,83,43" />
-      <scope id="3567981706580562434" at="53,48,54,15" />
-      <scope id="4881184844579568690" at="122,79,123,31" />
-      <scope id="4881184844579672859" at="126,53,127,31" />
-      <scope id="3567981706580509988" at="40,38,42,27" />
-      <scope id="3567981706580562440" at="56,43,58,15" />
-      <scope id="3567981706580562451" at="61,26,63,15" />
-      <scope id="3567981706580562475" at="66,31,68,15" />
-      <scope id="3567981706580562537" at="72,70,74,15" />
-      <scope id="3567981706580644948" at="86,41,88,33" />
-      <scope id="3567981706580562417" at="48,0,51,0">
-        <var name="e" id="3567981706580562419" />
-      </scope>
-      <scope id="3567981706580644937" at="82,0,85,0">
+    <file name="HyperlinkUnderliner.java">
+      <node id="4881184844579008789" at="19,0,20,0" concept="2" trace="myUnderlinedCell" />
+      <node id="4881184844579008793" at="20,0,21,0" concept="2" trace="myEditorComponent" />
+      <node id="3567981706580509924" at="23,0,24,0" concept="2" trace="keyCode" />
+      <node id="3567981706580509989" at="26,38,27,16" concept="1" />
+      <node id="3567981706580644949" at="37,41,38,14" concept="1" />
+      <node id="8782562286075993246" at="42,25,43,28" concept="1" />
+      <node id="3567981706580761047" at="43,28,44,52" concept="1" />
+      <node id="3567981706580813544" at="44,52,45,57" concept="1" />
+      <node id="4881184844579008806" at="48,63,49,40" concept="1" />
+      <node id="4881184844579008810" at="49,40,50,49" concept="1" />
+      <node id="4881184844579008966" at="50,49,51,54" concept="1" />
+      <node id="4881184844579008999" at="55,35,56,87" concept="1" />
+      <node id="4881184844579009004" at="56,87,57,85" concept="1" />
+      <node id="4881184844579009008" at="57,85,58,51" concept="1" />
+      <node id="3717579575956797396" at="58,51,59,30" concept="1" />
+      <node id="3717579575956797405" at="63,42,64,12" concept="1" />
+      <node id="3717579575956797407" at="64,12,65,28" concept="1" />
+      <node id="4881184844579009020" at="66,35,67,86" concept="1" />
+      <node id="4881184844579009025" at="67,86,68,82" concept="1" />
+      <node id="4881184844579009029" at="68,82,69,51" concept="1" />
+      <node id="3567981706580509982" at="25,41,28,7" concept="3" />
+      <node id="3567981706580644937" at="33,0,36,0" concept="4" trace="focusGained#(Ljava/awt/event/FocusEvent;)V" />
+      <node id="3567981706580644944" at="36,0,40,0" concept="4" trace="focusLost#(Ljava/awt/event/FocusEvent;)V" />
+      <node id="3567981706580941176" at="42,0,47,0" concept="4" trace="dispose#()V" />
+      <node id="4881184844579008801" at="48,0,53,0" concept="0" trace="HyperlinkUnderliner#(Ljetbrains/mps/nodeEditor/EditorComponent;)V" />
+      <node id="4881184844579009014" at="65,28,70,5" concept="3" />
+      <node id="3567981706580509977" at="24,0,30,0" concept="4" trace="keyReleased#(Ljava/awt/event/KeyEvent;)V" />
+      <node id="4881184844579008993" at="54,23,60,5" concept="3" />
+      <node id="4881184844579008991" at="54,0,62,0" concept="4" trace="clear#()V" />
+      <node id="3567981706580530265" at="22,0,31,0" concept="2" trace="keyAdapter" />
+      <node id="3567981706580654191" at="32,0,41,0" concept="2" trace="focusListener" />
+      <node id="4881184844579009012" at="63,0,72,0" concept="4" trace="underline#(Ljetbrains/mps/nodeEditor/cells/EditorCell;)V" />
+      <scope id="3567981706580644941" at="34,43,34,43" />
+      <scope id="3567981706580509988" at="26,38,27,16" />
+      <scope id="3567981706580644948" at="37,41,38,14" />
+      <scope id="3567981706580509981" at="25,41,28,7" />
+      <scope id="3567981706580644937" at="33,0,36,0">
         <var name="e" id="3567981706580644939" />
       </scope>
-      <scope id="4881184844579008998" at="107,38,110,51" />
-      <scope id="4881184844579009019" at="115,38,118,51" />
-      <scope id="4881184844579568687" at="122,0,125,0" />
-      <scope id="4881184844579672856" at="126,0,129,0">
-        <var name="cell" id="4881184844579683081" />
-      </scope>
-      <scope id="3567981706580509942" at="31,38,35,25" />
-      <scope id="3567981706580509981" at="39,41,43,7" />
-      <scope id="3567981706580941179" at="92,25,96,57" />
-      <scope id="4881184844579008805" at="99,63,103,54" />
-      <scope id="3567981706580644944" at="85,0,90,0">
+      <scope id="3567981706580941179" at="42,25,45,57" />
+      <scope id="4881184844579008805" at="48,63,51,54" />
+      <scope id="4881184844579009019" at="66,35,69,51" />
+      <scope id="3567981706580644944" at="36,0,40,0">
         <var name="e" id="3567981706580644946" />
       </scope>
-      <scope id="4881184844579008992" at="106,34,111,5" />
-      <scope id="4881184844579009013" at="114,32,119,5" />
-      <scope id="3567981706580509935" at="30,40,36,7" />
-      <scope id="3567981706580941176" at="92,0,98,0" />
-      <scope id="4881184844579008801" at="99,0,105,0">
+      <scope id="4881184844579008998" at="55,35,59,30" />
+      <scope id="3567981706580941176" at="42,0,47,0" />
+      <scope id="4881184844579008801" at="48,0,53,0">
         <var name="editorComponent" id="4881184844579008803" />
       </scope>
-      <scope id="3567981706580509977" at="38,0,45,0">
+      <scope id="3567981706580509977" at="24,0,30,0">
         <var name="e" id="3567981706580509979" />
       </scope>
-      <scope id="4881184844579008991" at="106,0,113,0" />
-      <scope id="4881184844579009012" at="114,0,121,0" />
-      <scope id="3567981706580509931" at="29,0,38,0">
-        <var name="e" id="3567981706580509933" />
+      <scope id="4881184844579008992" at="54,23,60,5" />
+      <scope id="4881184844579009013" at="63,42,70,5" />
+      <scope id="4881184844579008991" at="54,0,62,0" />
+      <scope id="4881184844579009012" at="63,0,72,0">
+        <var name="cell" id="3717579575956797402" />
       </scope>
-      <scope id="3567981706580562428" at="52,42,77,23">
-        <var name="editorCell" id="3567981706580562458" />
-        <var name="snodeWRTReference" id="3567981706580562482" />
-        <var name="url" id="3567981706580562519" />
-      </scope>
-      <scope id="3567981706580562424" at="51,0,79,0">
-        <var name="e" id="3567981706580562426" />
-      </scope>
-      <unit id="3567981706580644936" at="81,50,90,3" name="com.mbeddr.mpsutil.hyperlink.plugin.ReferenceUnderliner$3" />
-      <unit id="3567981706580509923" at="27,44,45,3" name="com.mbeddr.mpsutil.hyperlink.plugin.ReferenceUnderliner$1" />
-      <unit id="3567981706580562416" at="47,62,79,3" name="com.mbeddr.mpsutil.hyperlink.plugin.ReferenceUnderliner$2" />
-      <unit id="4881184844579008788" at="22,0,130,0" name="com.mbeddr.mpsutil.hyperlink.plugin.ReferenceUnderliner" />
+      <unit id="3567981706580509923" at="22,44,30,3" name="com.mbeddr.mpsutil.hyperlink.plugin.HyperlinkUnderliner$1" />
+      <unit id="3567981706580644936" at="32,50,40,3" name="com.mbeddr.mpsutil.hyperlink.plugin.HyperlinkUnderliner$2" />
+      <unit id="4881184844579008788" at="18,0,73,0" name="com.mbeddr.mpsutil.hyperlink.plugin.HyperlinkUnderliner" />
     </file>
   </root>
   <root nodeRef="04e1f940-330e-483b-9a6a-1648b396a81c/r:8ee8d931-50ee-4faf-9bc7-42bf68f76be9(com.mbeddr.mpsutil.hyperlink/com.mbeddr.mpsutil.hyperlink.plugin)/8782562286075570254">

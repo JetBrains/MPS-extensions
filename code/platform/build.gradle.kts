@@ -73,7 +73,7 @@ bundledDependencies {
     }
     create("poiOoxml") {
         destinationDir = layout.projectDirectory.dir("com.mbeddr.doc/solutions/com.mbeddr.spreadsheet.libs/lib")
-        dependency("org.apache.poi:poi-ooxml:5.5.1")
+        dependency("org.apache.poi:poi-ooxml:6.0.0")
         configuration {
             exclude(module = "commons-compress")
             exclude(module = "commons-math3")

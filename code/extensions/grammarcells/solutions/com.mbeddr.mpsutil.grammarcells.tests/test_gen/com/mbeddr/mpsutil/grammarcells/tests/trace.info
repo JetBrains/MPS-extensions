@@ -375,6 +375,192 @@
       <unit id="2489246874090072059" at="15,0,48,0" name="com.mbeddr.mpsutil.grammarcells.tests.AnnotationOnRootProperty_Test" />
     </file>
   </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762520340217">
+    <file name="FlagNextToChild_Delete_Test.java">
+      <node id="3414362762520340217" at="19,40,20,60" concept="10" />
+      <node id="3414362762520340217" at="24,62,25,36" concept="2" />
+      <node id="3414362762520340217" at="30,52,31,19" concept="10" />
+      <node id="3414362762520340217" at="35,51,36,72" concept="2" />
+      <node id="3414362762520340293" at="36,72,37,69" concept="2" />
+      <node id="3414362762520340217" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762520340217" at="19,0,22,0" concept="1" trace="FlagNextToChild_Delete_Test#()V" />
+      <node id="3414362762520340217" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762520340217" at="23,0,27,0" concept="4" trace="test_FlagNextToChild_Delete#()V" />
+      <node id="3414362762520340217" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762520340217" at="19,40,20,60" />
+      <scope id="3414362762520340217" at="24,62,25,36" />
+      <scope id="3414362762520340217" at="30,52,31,19" />
+      <scope id="3414362762520340217" at="35,51,37,69" />
+      <scope id="3414362762520340217" at="19,0,22,0" />
+      <scope id="3414362762520340217" at="30,0,33,0">
+        <var name="owner" id="3414362762520340217" />
+      </scope>
+      <scope id="3414362762520340217" at="23,0,27,0" />
+      <scope id="3414362762520340217" at="34,0,39,0" />
+      <unit id="3414362762520340217" at="28,0,40,0" name="com.mbeddr.mpsutil.grammarcells.tests.FlagNextToChild_Delete_Test$TestBody" />
+      <unit id="3414362762520340217" at="14,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.FlagNextToChild_Delete_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762520340238">
+    <file name="FlagNextToChild_Backspace_Test.java">
+      <node id="3414362762520340238" at="19,43,20,60" concept="10" />
+      <node id="3414362762520340238" at="24,65,25,36" concept="2" />
+      <node id="3414362762520340238" at="30,52,31,19" concept="10" />
+      <node id="3414362762520340238" at="35,51,36,72" concept="2" />
+      <node id="3414362762520340297" at="36,72,37,72" concept="2" />
+      <node id="3414362762520340238" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762520340238" at="19,0,22,0" concept="1" trace="FlagNextToChild_Backspace_Test#()V" />
+      <node id="3414362762520340238" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762520340238" at="23,0,27,0" concept="4" trace="test_FlagNextToChild_Backspace#()V" />
+      <node id="3414362762520340238" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762520340238" at="19,43,20,60" />
+      <scope id="3414362762520340238" at="24,65,25,36" />
+      <scope id="3414362762520340238" at="30,52,31,19" />
+      <scope id="3414362762520340238" at="35,51,37,72" />
+      <scope id="3414362762520340238" at="19,0,22,0" />
+      <scope id="3414362762520340238" at="30,0,33,0">
+        <var name="owner" id="3414362762520340238" />
+      </scope>
+      <scope id="3414362762520340238" at="23,0,27,0" />
+      <scope id="3414362762520340238" at="34,0,39,0" />
+      <unit id="3414362762520340238" at="28,0,40,0" name="com.mbeddr.mpsutil.grammarcells.tests.FlagNextToChild_Backspace_Test$TestBody" />
+      <unit id="3414362762520340238" at="14,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.FlagNextToChild_Backspace_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762583102262">
+    <file name="DisabledFlagSubstitution_SideTransform_Test.java">
+      <node id="3414362762583102262" at="19,56,20,60" concept="10" />
+      <node id="3414362762583102262" at="24,78,25,36" concept="2" />
+      <node id="3414362762583102262" at="30,52,31,19" concept="10" />
+      <node id="3414362762583102262" at="35,51,36,72" concept="2" />
+      <node id="3414362762583102264" at="36,72,37,22" concept="2" />
+      <node id="3414362762583102265" at="37,22,38,26" concept="2" />
+      <node id="3414362762583102262" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762583102262" at="19,0,22,0" concept="1" trace="DisabledFlagSubstitution_SideTransform_Test#()V" />
+      <node id="3414362762583102262" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762583102262" at="23,0,27,0" concept="4" trace="test_DisabledFlagSubstitution_SideTransform#()V" />
+      <node id="3414362762583102262" at="34,0,40,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762583102262" at="19,56,20,60" />
+      <scope id="3414362762583102262" at="24,78,25,36" />
+      <scope id="3414362762583102262" at="30,52,31,19" />
+      <scope id="3414362762583102262" at="19,0,22,0" />
+      <scope id="3414362762583102262" at="30,0,33,0">
+        <var name="owner" id="3414362762583102262" />
+      </scope>
+      <scope id="3414362762583102262" at="35,51,38,26" />
+      <scope id="3414362762583102262" at="23,0,27,0" />
+      <scope id="3414362762583102262" at="34,0,40,0" />
+      <unit id="3414362762583102262" at="28,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_SideTransform_Test$TestBody" />
+      <unit id="3414362762583102262" at="14,0,42,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_SideTransform_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762583102283">
+    <file name="DisabledFlagSubstitution_Delete_Test.java">
+      <node id="3414362762583102283" at="19,49,20,60" concept="10" />
+      <node id="3414362762583102283" at="24,71,25,36" concept="2" />
+      <node id="3414362762583102283" at="30,52,31,19" concept="10" />
+      <node id="3414362762583102283" at="35,51,36,72" concept="2" />
+      <node id="3414362762583102285" at="36,72,37,69" concept="2" />
+      <node id="3414362762583102283" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762583102283" at="19,0,22,0" concept="1" trace="DisabledFlagSubstitution_Delete_Test#()V" />
+      <node id="3414362762583102283" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762583102283" at="23,0,27,0" concept="4" trace="test_DisabledFlagSubstitution_Delete#()V" />
+      <node id="3414362762583102283" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762583102283" at="19,49,20,60" />
+      <scope id="3414362762583102283" at="24,71,25,36" />
+      <scope id="3414362762583102283" at="30,52,31,19" />
+      <scope id="3414362762583102283" at="35,51,37,69" />
+      <scope id="3414362762583102283" at="19,0,22,0" />
+      <scope id="3414362762583102283" at="30,0,33,0">
+        <var name="owner" id="3414362762583102283" />
+      </scope>
+      <scope id="3414362762583102283" at="23,0,27,0" />
+      <scope id="3414362762583102283" at="34,0,39,0" />
+      <unit id="3414362762583102283" at="28,0,40,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_Delete_Test$TestBody" />
+      <unit id="3414362762583102283" at="14,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_Delete_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762583102305">
+    <file name="DisabledFlagSubstitution_Backspace_Test.java">
+      <node id="3414362762583102305" at="19,52,20,60" concept="10" />
+      <node id="3414362762583102305" at="24,74,25,36" concept="2" />
+      <node id="3414362762583102305" at="30,52,31,19" concept="10" />
+      <node id="3414362762583102305" at="35,51,36,72" concept="2" />
+      <node id="3414362762583102307" at="36,72,37,72" concept="2" />
+      <node id="3414362762583102305" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762583102305" at="19,0,22,0" concept="1" trace="DisabledFlagSubstitution_Backspace_Test#()V" />
+      <node id="3414362762583102305" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762583102305" at="23,0,27,0" concept="4" trace="test_DisabledFlagSubstitution_Backspace#()V" />
+      <node id="3414362762583102305" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762583102305" at="19,52,20,60" />
+      <scope id="3414362762583102305" at="24,74,25,36" />
+      <scope id="3414362762583102305" at="30,52,31,19" />
+      <scope id="3414362762583102305" at="35,51,37,72" />
+      <scope id="3414362762583102305" at="19,0,22,0" />
+      <scope id="3414362762583102305" at="30,0,33,0">
+        <var name="owner" id="3414362762583102305" />
+      </scope>
+      <scope id="3414362762583102305" at="23,0,27,0" />
+      <scope id="3414362762583102305" at="34,0,39,0" />
+      <unit id="3414362762583102305" at="28,0,40,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_Backspace_Test$TestBody" />
+      <unit id="3414362762583102305" at="14,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.DisabledFlagSubstitution_Backspace_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762629442129">
+    <file name="InvertedFlag_SideTransform_Test.java">
+      <node id="3414362762629442129" at="19,44,20,60" concept="10" />
+      <node id="3414362762629442129" at="24,66,25,36" concept="2" />
+      <node id="3414362762629442129" at="30,52,31,19" concept="10" />
+      <node id="3414362762629442129" at="35,51,36,72" concept="2" />
+      <node id="3414362762629442131" at="36,72,37,22" concept="2" />
+      <node id="3414362762629442132" at="37,22,38,26" concept="2" />
+      <node id="3414362762629442129" at="16,0,18,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762629442129" at="19,0,22,0" concept="1" trace="InvertedFlag_SideTransform_Test#()V" />
+      <node id="3414362762629442129" at="30,0,33,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762629442129" at="23,0,27,0" concept="4" trace="test_InvertedFlag_SideTransform#()V" />
+      <node id="3414362762629442129" at="34,0,40,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762629442129" at="19,44,20,60" />
+      <scope id="3414362762629442129" at="24,66,25,36" />
+      <scope id="3414362762629442129" at="30,52,31,19" />
+      <scope id="3414362762629442129" at="19,0,22,0" />
+      <scope id="3414362762629442129" at="30,0,33,0">
+        <var name="owner" id="3414362762629442129" />
+      </scope>
+      <scope id="3414362762629442129" at="35,51,38,26" />
+      <scope id="3414362762629442129" at="23,0,27,0" />
+      <scope id="3414362762629442129" at="34,0,40,0" />
+      <unit id="3414362762629442129" at="28,0,41,0" name="com.mbeddr.mpsutil.grammarcells.tests.InvertedFlag_SideTransform_Test$TestBody" />
+      <unit id="3414362762629442129" at="14,0,42,0" name="com.mbeddr.mpsutil.grammarcells.tests.InvertedFlag_SideTransform_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3414362762634754241">
+    <file name="InvertedFlag_CustomConditionDisabled_Test.java">
+      <node id="3414362762634754241" at="21,54,22,60" concept="10" />
+      <node id="3414362762634754241" at="26,76,27,36" concept="2" />
+      <node id="3414362762634754241" at="32,52,33,19" concept="10" />
+      <node id="3414362762634754241" at="37,51,38,72" concept="2" />
+      <node id="3414362762634754243" at="38,72,39,22" concept="2" />
+      <node id="3414362762634754244" at="39,22,40,26" concept="2" />
+      <node id="3414362762636060437" at="40,26,41,94" concept="2" />
+      <node id="3414362762634754241" at="18,0,20,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="3414362762634754241" at="21,0,24,0" concept="1" trace="InvertedFlag_CustomConditionDisabled_Test#()V" />
+      <node id="3414362762634754241" at="32,0,35,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3414362762634754241" at="25,0,29,0" concept="4" trace="test_InvertedFlag_CustomConditionDisabled#()V" />
+      <node id="3414362762634754241" at="36,0,43,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="3414362762634754241" at="21,54,22,60" />
+      <scope id="3414362762634754241" at="26,76,27,36" />
+      <scope id="3414362762634754241" at="32,52,33,19" />
+      <scope id="3414362762634754241" at="21,0,24,0" />
+      <scope id="3414362762634754241" at="32,0,35,0">
+        <var name="owner" id="3414362762634754241" />
+      </scope>
+      <scope id="3414362762634754241" at="25,0,29,0" />
+      <scope id="3414362762634754241" at="37,51,41,94" />
+      <scope id="3414362762634754241" at="36,0,43,0" />
+      <unit id="3414362762634754241" at="30,0,44,0" name="com.mbeddr.mpsutil.grammarcells.tests.InvertedFlag_CustomConditionDisabled_Test$TestBody" />
+      <unit id="3414362762634754241" at="16,0,45,0" name="com.mbeddr.mpsutil.grammarcells.tests.InvertedFlag_CustomConditionDisabled_Test" />
+    </file>
+  </root>
   <root nodeRef="r:c3955e24-2895-4226-ac08-7390af54ffba(com.mbeddr.mpsutil.grammarcells.tests@tests)/3651222753554827786">
     <file name="LayoutOfChildInOptional_Test.java">
       <node id="3651222753554827786" at="24,41,25,60" concept="10" />

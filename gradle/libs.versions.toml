@@ -10,7 +10,7 @@ mps241 = "2024.1.6"
 mps251 = "2025.1.6"
 
 # Version for the 2026.1 branch
-mps261 = "2026.1.2"
+mps261 = "2026.1.3"
 
 # Version for the master branch
 mpsMaster = "263.8311.410"

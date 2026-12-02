@@ -14,7 +14,7 @@ To use MPS Extensions in your project, add a Maven or Gradle dependency on the `
 
 [![MPS-Extensions](https://img.shields.io/badge/Github%20pages-MPS--Extensions-success)](https://github.com/orgs/JetBrains/packages?tab=packages&q=de.itemis.mps.extensions)
 
-Each maintenance branch is built against the MPS version in `gradle/libs.versions.toml` of that branch and publishes artifacts for that version. To find the latest published version for an MPS release, use the [latest version finder](https://nkoester.github.io/mps-libraries-latest-version-finder/).
+Each maintenance branch is built against the MPS version selected in the `[libraries]` section of `gradle/libs.versions.toml` on that branch and publishes artifacts for that version. To find the latest published version for an MPS release, use the [latest version finder](https://nkoester.github.io/mps-libraries-latest-version-finder/).
 
 ## mbeddr Platform
 

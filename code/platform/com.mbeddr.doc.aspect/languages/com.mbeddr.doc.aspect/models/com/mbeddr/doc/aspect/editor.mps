@@ -72,6 +72,10 @@
       <concept id="1088013125922" name="jetbrains.mps.lang.editor.structure.CellModel_RefCell" flags="sg" stub="730538219795941030" index="1iCGBv">
         <child id="1088186146602" name="editorComponent" index="1sWHZn" />
       </concept>
+      <concept id="7597241200646296619" name="jetbrains.mps.lang.editor.structure.QueryFunction_SNode" flags="in" index="3k4GqP" />
+      <concept id="7597241200646296617" name="jetbrains.mps.lang.editor.structure.NavigatableNodeStyleClassItem" flags="ln" index="3k4GqR">
+        <child id="7597241200646296618" name="functionNode" index="3k4GqO" />
+      </concept>
       <concept id="1381004262292414836" name="jetbrains.mps.lang.editor.structure.ICellStyle" flags="ngI" index="1k5N5V">
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
       </concept>
@@ -588,6 +592,20 @@
           </node>
         </node>
       </node>
+      <node concept="3k4GqR" id="42eJI8NZ1fX" role="3F10Kt">
+        <node concept="3k4GqP" id="42eJI8NZ1fY" role="3k4GqO">
+          <node concept="3clFbS" id="42eJI8NZ1fZ" role="2VODD2">
+            <node concept="3clFbF" id="42eJI8NZ1g0" role="3cqZAp">
+              <node concept="2OqwBi" id="42eJI8NZ1g1" role="3clFbG">
+                <node concept="pncrf" id="42eJI8NZ1g2" role="2Oq$k0" />
+                <node concept="3TrEf2" id="42eJI8NZ1g3" role="2OqNvi">
+                  <ref role="3Tt5mk" to="2c95:2TZO3DbvhAJ" resolve="target" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="1o6EjwiSKwf">
@@ -977,6 +995,20 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3k4GqR" id="42eJI8NZ1g$" role="3F10Kt">
+        <node concept="3k4GqP" id="42eJI8NZ1g_" role="3k4GqO">
+          <node concept="3clFbS" id="42eJI8NZ1gA" role="2VODD2">
+            <node concept="3clFbF" id="42eJI8NZ1gB" role="3cqZAp">
+              <node concept="2OqwBi" id="42eJI8NZ1gC" role="3clFbG">
+                <node concept="pncrf" id="42eJI8NZ1gD" role="2Oq$k0" />
+                <node concept="3TrEf2" id="42eJI8NZ1gE" role="2OqNvi">
+                  <ref role="3Tt5mk" to="2c95:2T4ELtZGU9" resolve="target" />
                 </node>
               </node>
             </node>

@@ -33,6 +33,9 @@ Object result = viewmodel/CheckResults/.get(node);
 Computed<Result> computed = viewmodel/CheckResults/.compute({ => evaluate(node); });
 viewmodel/CheckResults/.writeComputed(node, computed);
 
+// in editor code: the stored value, or else the value computed now and stored (see below)
+Result result = viewmodel/CheckResults/.getOrCompute(node, { => evaluate(node); });
+
 // remove the value of a node, or all values of the view model
 viewmodel/CheckResults/.remove(node);
 viewmodel/CheckResults/.clear();
@@ -50,6 +53,17 @@ generates).
   when it was rejected because the node is in a read-only model or isn't in a model of the repository (e.g. a node of
   a transient model while generating).
 
+### Computing a value in editor code
+
+Editor code runs whenever the editor is built. `getOrCompute(node, computation)` returns the value of the node and
+computes it when there is none: the value is then stored with the nodes the computation read, as `compute` and
+`writeComputed` store it. The computation runs again only after one of those nodes has changed, and the editor is
+updated then. It needs read access, which editor code has, inside a command or not.
+
+* A `null` result is returned, not stored, so it is computed on each call.
+* With node read events blocked (`NodeReadAccessCasterInEditor.runReadTransparentAction`) the reads of the computation
+  can't be recorded, and nothing would remove the value: the result is returned, not stored.
+
 ## Java API
 
 Code that doesn't use the language depends on the runtime solution and uses the same interface:
@@ -60,6 +74,7 @@ ViewModel results = ViewModels.named("my.language.checkResults");
 Object value = results.get(node);
 Computed<Object> computed = results.compute(() -> evaluate(node));
 results.writeComputed(node, computed);            // the value with the dependencies of its computation
+Object stored = results.getOrCompute(node, () -> evaluate(node)); // the value, computed and stored when there is none
 results.write(node, value, dependencies);         // Dependencies, e.g. computed.getDependencies(); Dependencies.NONE
 results.write(node, value, nodes);                // set<node-ptr<>>: dependencies on single nodes
 results.writePath(path, value, dependencies);     // composite keys: list<ViewModelKey>
@@ -84,7 +99,9 @@ A value is removed when:
 * a model it was computed from is reloaded from disk, or removed from the repository;
 * the node it belongs to is deleted.
 
-Only reads made inside `compute` are recorded. Dependencies passed explicitly to `write` are used as they are; the
+Only reads made inside `compute`, or inside the computation of `getOrCompute`, are recorded. A computation that reads a
+stored value (with `get` or `getOrCompute`) depends on what that value was computed from, so its own value is removed
+together with that one. Dependencies passed explicitly to `write` are used as they are; the
 dependencies of several computations can be merged with `union`
 (`first.getDependencies().union(second.getDependencies())`). A stored object whose class was unloaded by a class reload
 reads as `null`.

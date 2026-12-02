@@ -8,24 +8,20 @@ import javax.swing.Icon;
 import com.intellij.icons.AllIcons;
 import jetbrains.mps.nodeEditor.EditorComponent;
 import javax.swing.JPanel;
-import jetbrains.mps.project.Project;
+import jetbrains.mps.project.MPSProject;
+import com.intellij.openapi.project.Project;
 import com.intellij.openapi.wm.ToolWindowAnchor;
 import jetbrains.mps.ide.project.ProjectHelper;
 import java.awt.CardLayout;
-import javax.swing.event.AncestorListener;
 import org.jetbrains.annotations.Nullable;
 import org.jetbrains.mps.openapi.model.SNode;
 import com.intellij.openapi.application.ApplicationManager;
 import java.awt.BorderLayout;
-import jetbrains.mps.nodeEditor.UIEditorComponent;
-import jetbrains.mps.openapi.editor.extensions.EditorExtensionRegistry;
-import de.slisson.mps.reflection.runtime.ReflectionUtil;
+import jetbrains.mps.openapi.editor.extensions.EditorExtensionUtil;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.RuntimeFlags;
 import jetbrains.mps.TestMode;
 import jetbrains.mps.nodeEditor.cells.EditorCell;
-import com.intellij.ui.content.ContentManager;
-import jetbrains.mps.ide.tools.BaseTool;
 import com.intellij.ui.content.Content;
 import org.jetbrains.mps.openapi.language.SLanguage;
 import org.jetbrains.mps.openapi.module.SRepository;
@@ -35,6 +31,7 @@ import com.mbeddr.doc.aspect.runtime.IDocumentationAspectDescriptor;
 import com.mbeddr.doc.aspect.runtime.DocumentationAspectHelper;
 import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.ide.icons.GlobalIconManager;
+import com.intellij.ui.content.ContentManager;
 import com.mbeddr.core.base.behavior.IDocumentable__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
@@ -42,7 +39,6 @@ import com.intellij.openapi.wm.ToolWindowManager;
 import jetbrains.mps.ide.MPSCoreComponents;
 import jetbrains.mps.smodel.MPSModuleRepository;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
-import org.jetbrains.mps.openapi.model.SModel;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
@@ -57,15 +53,16 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
   private String NODE_DOC_TITLE = "Node";
   private String PANEL_EDITOR = "Editor Panel";
   private String PANEL_EMPTY = "Empty Panel";
-  private Project currentProject;
-  private com.intellij.openapi.project.Project ideaProject;
-  public TabbedDocViewer_Tool(com.intellij.openapi.project.Project project) {
-    super(project, "Documentation", null, ICON, ToolWindowAnchor.BOTTOM, true);
+  private MPSProject mpsProject;
+  private Project ideaProject;
+  private jetbrains.mps.openapi.editor.EditorComponent documentedComponent;
+  public TabbedDocViewer_Tool(Project project) {
+    super(project, "Language Documentation", null, ICON, ToolWindowAnchor.BOTTOM, true);
   }
-  public void init(com.intellij.openapi.project.Project project) {
+  public void init(Project project) {
     super.init(project);
     TabbedDocViewer_Tool.this.ideaProject = project;
-    TabbedDocViewer_Tool.this.currentProject = ProjectHelper.fromIdeaProject(project);
+    TabbedDocViewer_Tool.this.mpsProject = ProjectHelper.fromIdeaProject(project);
 
     TabbedDocViewer_Tool.this.conceptDocPanel = new JPanel(new CardLayout());
     TabbedDocViewer_Tool.this.conceptDocEditor = TabbedDocViewer_Tool.this.createEditorTab(TabbedDocViewer_Tool.this.conceptDocPanel);
@@ -77,17 +74,14 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
 
     TabbedDocViewer_Tool.this.showNodeOrConceptContent(null);
   }
+  public void dispose() {
+    TabbedDocViewer_Tool.this.conceptDocEditor.dispose();
+    TabbedDocViewer_Tool.this.nodeDocEditor.dispose();
+    super.dispose();
+  }
   @Override
   protected boolean isInitiallyAvailable() {
     return true;
-  }
-  public void addOnShowListener(final AncestorListener onShow) {
-    TabbedDocViewer_Tool.this.nodeDocPanel.addAncestorListener(onShow);
-    TabbedDocViewer_Tool.this.conceptDocPanel.addAncestorListener(onShow);
-  }
-  public void removeOnShowListener(final AncestorListener onShow) {
-    TabbedDocViewer_Tool.this.nodeDocPanel.removeAncestorListener(onShow);
-    TabbedDocViewer_Tool.this.conceptDocPanel.removeAncestorListener(onShow);
   }
   public void initializeTabsForSelection(@Nullable final SNode selectedNode) {
     final boolean wasOpen = TabbedDocViewer_Tool.this.toolIsOpened();
@@ -96,26 +90,19 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
 
     // make sure that we preserve the state of the tool
     if (wasOpen) {
-      ApplicationManager.getApplication().invokeLater(() -> TabbedDocViewer_Tool.this.openTool(false));
+      // The callers hold a read action. Opening the tool notifies tool window listeners synchronously.
+      ApplicationManager.getApplication().invokeLater(() -> {
+        if (!(TabbedDocViewer_Tool.this.isDisposed())) {
+          TabbedDocViewer_Tool.this.openTool(false);
+        }
+      });
     }
   }
   private EditorComponent createEditorTab(final JPanel parentPanel) {
     final JPanel editorPanel = new JPanel(new BorderLayout());
-    final EditorComponent editorComponent = new UIEditorComponent(TabbedDocViewer_Tool.this.currentProject.getRepository(), null) {
-      @Override
-      public boolean isReadOnly() {
-        return true;
-      }
-    };
+    final TabbedDocViewerEditorComponent editorComponent = new TabbedDocViewerEditorComponent(TabbedDocViewer_Tool.this.mpsProject.getRepository());
 
-    Project project = TabbedDocViewer_Tool.this.currentProject;
-    EditorExtensionRegistry registry = ((Project) project).getComponent(EditorExtensionRegistry.class);
-    try {
-      registry.extend(editorComponent);
-    } catch (LinkageError le) {
-    }
-    // The following call is need to emit an event for EditorComponentCreateListener.EDITOR_COMPONENT_CREATION. It is need, for example for hyperlink references.
-    ReflectionUtil.callVoidMethod(EditorComponent.class, editorComponent, "notifyCreation", new Class[]{}, new Object[]{});
+    EditorExtensionUtil.extendUsingProject(editorComponent, TabbedDocViewer_Tool.this.mpsProject);
 
     editorPanel.add(editorComponent.getExternalComponent(), BorderLayout.CENTER);
     parentPanel.add(editorPanel, TabbedDocViewer_Tool.this.PANEL_EDITOR);
@@ -171,20 +158,14 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
     TabbedDocViewer_Tool.this.showNodeDoc(null);
     TabbedDocViewer_Tool.this.showConceptDoc(null);
 
-    final ContentManager contentManager = ((ContentManager) ReflectionUtil.callMethod(BaseTool.class, TabbedDocViewer_Tool.this, "getContentManager", new Class[]{}, new Object[]{}));
-
-    Content content = contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel);
+    TabbedDocViewer_Tool.this.resetDocTab(TabbedDocViewer_Tool.this.conceptDocPanel, TabbedDocViewer_Tool.this.CONCEPT_DOC_TITLE);
+    TabbedDocViewer_Tool.this.resetDocTab(TabbedDocViewer_Tool.this.nodeDocPanel, TabbedDocViewer_Tool.this.NODE_DOC_TITLE);
+  }
+  private void resetDocTab(final JPanel panel, final String title) {
+    Content content = TabbedDocViewer_Tool.this.getContentManager().getContent(panel);
     if (content != null) {
-      content.setDisplayName(TabbedDocViewer_Tool.this.CONCEPT_DOC_TITLE);
+      content.setDisplayName(title);
       content.setIcon(AllIcons.Toolwindows.Documentation);
-      content.setCloseable(false);
-    }
-
-    content = contentManager.getContent(TabbedDocViewer_Tool.this.nodeDocPanel);
-    if (content != null) {
-      content.setDisplayName(TabbedDocViewer_Tool.this.NODE_DOC_TITLE);
-      content.setIcon(IconContainer.ICON0);
-      content.setCloseable(false);
     }
   }
   private boolean hasDocAspect(final SLanguage language, @Nullable final SRepository repository) {
@@ -211,6 +192,7 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
     return DocumentationAspectHelper.getDocumentation(repository, selectedNode, null) != null;
   }
   public void showDocumentation(final jetbrains.mps.openapi.editor.cells.EditorCell editorCell) {
+    TabbedDocViewer_Tool.this.documentedComponent = editorCell.getEditorComponent();
     final SNode selectedNode = DocumentationAspectHelper.getNodeUnderCursor(editorCell);
     final SProperty property = DocumentationAspectHelper.getPropertyUnderCursor(editorCell);
     TabbedDocViewer_Tool.this.showDocumentation(selectedNode, property, editorCell);
@@ -222,7 +204,7 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
       TabbedDocViewer_Tool.this.reset();
     } else {
       final GlobalIconManager iconManager = ApplicationManager.getApplication().getService(GlobalIconManager.class);
-      final ContentManager contentManager = ((ContentManager) ReflectionUtil.callMethod(BaseTool.class, TabbedDocViewer_Tool.this, "getContentManager", new Class[]{}, new Object[]{}));
+      final ContentManager contentManager = TabbedDocViewer_Tool.this.getContentManager();
 
       // show documentation for node
       final SNode nodeDoc = (SNodeOperations.isInstanceOf(selectedNode, CONCEPTS.IDocumentable$NV) ? IDocumentable__BehaviorDescriptor.getDocNodeOrNull_id11K_5nNeRli.invoke(SNodeOperations.cast(selectedNode, CONCEPTS.IDocumentable$NV), editorCell) : null);
@@ -236,20 +218,19 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
 
       // show documentation for concept
       SAbstractConcept selectedConcept = SNodeOperations.getConcept(selectedNode);
-      final SNode conceptDoc = DocumentationAspectHelper.getDocumentation(TabbedDocViewer_Tool.this.currentProject.getRepository(), selectedNode, property);
+      final SNode conceptDoc = DocumentationAspectHelper.getDocumentation(TabbedDocViewer_Tool.this.mpsProject.getRepository(), selectedNode, property);
       TabbedDocViewer_Tool.this.showConceptDoc(conceptDoc);
       final boolean hasConceptDoc = conceptDoc != null;
       final Content conceptDocContent = contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel);
       if (conceptDocContent != null) {
-        conceptDocContent.setDisplayName(TabbedDocViewer_Tool.this.getPresentationSafe(conceptDoc));
+        conceptDocContent.setDisplayName((hasConceptDoc ? TabbedDocViewer_Tool.this.getPresentationSafe(conceptDoc) : TabbedDocViewer_Tool.this.CONCEPT_DOC_TITLE));
         conceptDocContent.setIcon(iconManager.getIconFor(SNodeOperations.asNode(selectedConcept)));
       }
       boolean shouldAddConceptDoc = hasConceptDoc && conceptDocContent != null;
       boolean shouldAddNodeDoc = hasNodeDoc && nodeDocContent != null;
 
       int contentsNo = contentManager.getContents().length;
-      // Special logic necessary if both contents are available. ContentManger.setContent()
-      // caused infinite recursion as both contents were seen as ancestor of each other triggering TabOnShowListenerAdapter until a StackOverflow happened.
+      // The contents are added already, so addContent() only puts the concept tab before the node tab.
       if (shouldAddConceptDoc) {
         contentManager.addContent(conceptDocContent, 0);
       }
@@ -273,34 +254,35 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
     TabbedDocViewer_Tool.this.showDocumentation(node, property, null);
   }
   private void showNodeOrConceptContent(final SNode selectedNode) {
-    ToolWindowManager.getInstance(TabbedDocViewer_Tool.this.ideaProject).invokeLater(new Runnable() {
-      @Override
-      public void run() {
-        final ContentManager contentManager = ((ContentManager) ReflectionUtil.callMethod(BaseTool.class, TabbedDocViewer_Tool.this, "getContentManager", new Class[]{}, new Object[]{}));
-        // show the concept doc content if no node is selected
-        // or if the language of the selected node's concept has doc aspec
-        SRepository repository = MPSCoreComponents.getInstance().getPlatform().findComponent(MPSModuleRepository.class);
-        final Wrappers._boolean showConceptContent = new Wrappers._boolean(false);
-        repository.getModelAccess().runReadAction(() -> showConceptContent.value = selectedNode == null || TabbedDocViewer_Tool.this.hasDoc(selectedNode, check_y802y7_b0a0a0a0f0a0a0a0a0q(selectedNode.getModel())));
+    // init() is called when plugins are loaded, which may be before tool windows can be registered.
+    // Until the read action below the node may be deleted or other documentation may be shown. The node only decides whether the concept tab is added.
+    ToolWindowManager.getInstance(TabbedDocViewer_Tool.this.ideaProject).invokeLater(() -> {
+      if (TabbedDocViewer_Tool.this.isDisposed()) {
+        return;
+      }
+      final ContentManager contentManager = TabbedDocViewer_Tool.this.getContentManager();
+      // show the concept doc content if no node is selected
+      // or if the language of the selected node's concept has doc aspec
+      SRepository repository = MPSCoreComponents.getInstance().getPlatform().findComponent(MPSModuleRepository.class);
+      final Wrappers._boolean showConceptContent = new Wrappers._boolean(false);
+      repository.getModelAccess().runReadAction(() -> showConceptContent.value = selectedNode == null || TabbedDocViewer_Tool.this.hasDoc(selectedNode, TabbedDocViewer_Tool.this.mpsProject.getRepository()));
 
-        if (showConceptContent.value && contentManager != null) {
-          final Content conceptContent = contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel);
-          if (conceptContent == null) {
-            // use the low-level API (and ignore the type system error) because this is the only way to set the open flag
-            ((BaseTabbedProjectTool) TabbedDocViewer_Tool.this).addTab(TabbedDocViewer_Tool.this.conceptDocPanel, TabbedDocViewer_Tool.this.CONCEPT_DOC_TITLE, AllIcons.Toolwindows.Documentation, null, false);
-            contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel).setCloseable(false);
-            TabbedDocViewer_Tool.this.pinTab(TabbedDocViewer_Tool.this.conceptDocPanel);
-            contentManager.setSelectedContent(contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel));
-          }
+      if (showConceptContent.value && contentManager != null) {
+        final Content conceptContent = contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel);
+        if (conceptContent == null) {
+          TabbedDocViewer_Tool.this.addDocTab(contentManager, TabbedDocViewer_Tool.this.conceptDocPanel, TabbedDocViewer_Tool.this.CONCEPT_DOC_TITLE);
+          TabbedDocViewer_Tool.this.pinTab(TabbedDocViewer_Tool.this.conceptDocPanel);
+          contentManager.setSelectedContent(contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel));
         }
-        if (contentManager != null) {
-          // always show the node doc content
-          final Content nodeContent = contentManager.getContent(TabbedDocViewer_Tool.this.nodeDocPanel);
-          if (nodeContent == null) {
-            ((BaseTabbedProjectTool) TabbedDocViewer_Tool.this).addTab(TabbedDocViewer_Tool.this.nodeDocPanel, TabbedDocViewer_Tool.this.NODE_DOC_TITLE, AllIcons.Toolwindows.Documentation, null, false);
-            contentManager.getContent(TabbedDocViewer_Tool.this.nodeDocPanel).setCloseable(false);
-          }
-
+      }
+      if (contentManager != null) {
+        // MPS removes all tabs when it reloads classes. Keep the stripe button when the last tab is removed.
+        TabbedDocViewer_Tool.this.getToolWindow().setToHideOnEmptyContent(false);
+        // always show the node doc content
+        final Content nodeContent = contentManager.getContent(TabbedDocViewer_Tool.this.nodeDocPanel);
+        if (nodeContent == null) {
+          TabbedDocViewer_Tool.this.addDocTab(contentManager, TabbedDocViewer_Tool.this.nodeDocPanel, TabbedDocViewer_Tool.this.NODE_DOC_TITLE);
+          // addTab() selects the node tab
           if (showConceptContent.value) {
             contentManager.setSelectedContent(contentManager.getContent(TabbedDocViewer_Tool.this.conceptDocPanel));
           }
@@ -308,11 +290,20 @@ public class TabbedDocViewer_Tool extends BaseTabbedProjectTool {
       }
     });
   }
-  private static SRepository check_y802y7_b0a0a0a0f0a0a0a0a0q(SModel checkedDotOperand) {
-    if (null != checkedDotOperand) {
-      return checkedDotOperand.getRepository();
+  private void addDocTab(final ContentManager contentManager, final JPanel panel, final String title) {
+    // use the low-level API because this is the only way to set the open flag
+    TabbedDocViewer_Tool.this.addTab(panel, title, AllIcons.Toolwindows.Documentation, null, false);
+    contentManager.getContent(panel).setCloseable(false);
+  }
+  public void clearDocumentation(final jetbrains.mps.openapi.editor.EditorComponent component) {
+    if (TabbedDocViewer_Tool.this.documentedComponent == null || TabbedDocViewer_Tool.this.isDisposed() || TabbedDocViewer_Tool.this.getContentManager() == null) {
+      return;
     }
-    return null;
+    // The inspector stays open when an editor is closed, but it doesn't inspect a node of that editor any more.
+    if (TabbedDocViewer_Tool.this.documentedComponent == component || TabbedDocViewer_Tool.this.documentedComponent.getEditedNode() == null) {
+      TabbedDocViewer_Tool.this.documentedComponent = null;
+      TabbedDocViewer_Tool.this.reset();
+    }
   }
 
   private static final class CONCEPTS {

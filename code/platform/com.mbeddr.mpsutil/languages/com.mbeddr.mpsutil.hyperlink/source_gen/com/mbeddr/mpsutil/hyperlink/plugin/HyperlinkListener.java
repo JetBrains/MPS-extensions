@@ -25,11 +25,11 @@ import jetbrains.mps.editor.runtime.style.StyleAttributes;
 public class HyperlinkListener extends MouseAdapter {
 
   private final EditorComponent myEditorComponent;
-  private final ReferenceUnderliner myReferenceUnderliner;
+  private final HyperlinkUnderliner myUnderliner;
 
   public HyperlinkListener(EditorComponent editorComponent) {
     myEditorComponent = editorComponent;
-    myReferenceUnderliner = new ReferenceUnderliner(editorComponent);
+    myUnderliner = new HyperlinkUnderliner(editorComponent);
   }
 
   public void install() {
@@ -40,7 +40,7 @@ public class HyperlinkListener extends MouseAdapter {
   public void uninstall() {
     myEditorComponent.removeMouseListener(this);
     myEditorComponent.removeMouseMotionListener(this);
-    myReferenceUnderliner.dispose();
+    myUnderliner.dispose();
   }
 
   @Override
@@ -48,6 +48,7 @@ public class HyperlinkListener extends MouseAdapter {
     if (!(myEditorComponent.isFocusOwner()) || myEditorComponent.isDisposed()) {
       return;
     }
+    myUnderliner.clear();
     boolean isCtrlDown = (SystemInfo.isMac ? e.isMetaDown() : e.isControlDown());
     EditorCell myRootCell = myEditorComponent.getRootCell();
     if (myRootCell == null) {
@@ -71,8 +72,7 @@ public class HyperlinkListener extends MouseAdapter {
         return;
       }
 
-      myReferenceUnderliner.setLastReferenceCell((EditorCell) cellAtCursor);
-      myReferenceUnderliner.setControlOver();
+      myUnderliner.underline((EditorCell) cellAtCursor);
     }
   }
 

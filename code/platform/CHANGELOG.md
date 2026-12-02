@@ -5,12 +5,30 @@ All notable changes to the mbeddr platform will be documented in this file.
 The format is _loosely_ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). The project does _not_ follow
 Semantic Versioning and the changes are simply documented in reverse chronological order, grouped by calendar month.
 
+# December 2026
+
+## Removed
+
+- `com.mbeddr.doc.aspect`: `IDocumentationHandler` and `TabbedDocViewer.addOnShowListener()`/`removeOnShowListener()` were removed.
+
+## Fixed
+
+- `com.mbeddr.mpsutil.contextactions`: The "Context Actions 2" tool window no longer fails to register, with a `NullPointerException` in `ContextActionsTool_Tool`, when the selection changes before tool windows are initialized.
+- `com.mbeddr.doc.aspect`: Various improvements to the documentation tool window. It is now called "Language Documentation" to avoid a conflict with the "Documentation" tool window of MPS, follows the selection and the open editors more reliably, no longer reacts to other projects, keeps the selected tab, and opens links on Ctrl/Cmd+click.
+- `com.mbeddr.mpsutil.hyperlink`: The hyperlink language no longer underlines references and cells with a URL on Ctrl/Cmd+hover itself, which MPS already does. Its underlining could stay active after the editor lost the focus while Ctrl/Cmd was held, for example after Ctrl/Cmd+click opened another editor. The underlining of MPS has the same problem, so references stay underlined on hover in that case until it is fixed in MPS.
+
 # November 2026
 
 ## Changed
 
 - The mbeddr platform is now developed and published in [MPS-extensions](https://github.com/JetBrains/MPS-extensions), under `code/platform`. Report platform issues in [MPS-extensions issues](https://github.com/JetBrains/MPS-extensions/issues).
 - `com.mbeddr.mpsutil.review`: The `RemoveComments` intention is now also available on the commented node, not only inside a note.
+- `com.mbeddr.mpsutil.interpreter`: Evaluation is faster. An interpreter picks the evaluators per concept once, remembers the subtype checks of type-guarded evaluators, and computes the presentation of a computation trace only when the trace is shown.
+- `com.mbeddr.mpsutil.interpreter`: `IEvaluator.getConcept()` is now binding: an interpreter calls `matchesEvaluator` only for nodes of that concept and its subconcepts. A hand-written evaluator that matches nodes of other concepts must return null from `getConcept()`.
+- `com.mbeddr.mpsutil.interpreter`: `InterpreterBase.listEvaluators()` returns one shared, unmodifiable list instead of a fresh copy. A caller that modifies the result gets an `UnsupportedOperationException` and has to copy the list first.
+- `com.mbeddr.mpsutil.interpreter`: `ComputationTrace.getSyntax()` shows the node as it is when the syntax is first read with model access. Without read access it returns the concept name.
+- `com.mbeddr.mpsutil.interpreter`: Nothing is traced below a `DummyComputationTrace`, so `IReveal` annotations are not evaluated there. Value inspectors still collect values.
+- `com.mbeddr.mpsutil.traceExplorer`: `ITraceRecord` has a new default method `initialize()`, which the trace explorer calls with model access before it shows a record.
 
 ## Fixed
 

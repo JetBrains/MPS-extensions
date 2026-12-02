@@ -3567,16 +3567,28 @@
       <node concept="3clFbS" id="4kYnSKvay2q" role="3clF47">
         <node concept="3clFbF" id="4kYnSKvankc" role="3cqZAp">
           <node concept="2EnYce" id="4kYnSKvd_gs" role="3clFbG">
-            <node concept="2OqwBi" id="4kYnSKvcPYl" role="2Oq$k0">
-              <node concept="37vLTw" id="4kYnSKvcPzX" role="2Oq$k0">
-                <ref role="3cqZAo" node="4kYnSKvcGHR" resolve="myTool" />
-              </node>
-              <node concept="liA8E" id="4kYnSKvcQi4" role="2OqNvi">
-                <ref role="37wK5l" to="71xd:~BaseTool.getToolWindow()" resolve="getToolWindow" />
-              </node>
-            </node>
             <node concept="liA8E" id="4kYnSKvaNIR" role="2OqNvi">
               <ref role="37wK5l" to="jkny:~ToolWindow.isVisible()" resolve="isVisible" />
+            </node>
+            <node concept="2OqwBi" id="28_krQcEqyN" role="2Oq$k0">
+              <node concept="2YIFZM" id="28_krQcEoDw" role="2Oq$k0">
+                <ref role="1Pybhc" to="jkny:~ToolWindowManager" resolve="ToolWindowManager" />
+                <ref role="37wK5l" to="jkny:~ToolWindowManager.getInstance(com.intellij.openapi.project.Project)" resolve="getInstance" />
+                <node concept="37vLTw" id="28_krQcEoDx" role="37wK5m">
+                  <ref role="3cqZAo" node="5lGdLibXSq5" resolve="myIdeaProject" />
+                </node>
+              </node>
+              <node concept="liA8E" id="28_krQcEqyO" role="2OqNvi">
+                <ref role="37wK5l" to="jkny:~ToolWindowManager.getToolWindow(java.lang.String)" resolve="getToolWindow" />
+                <node concept="2OqwBi" id="28_krQcEqzh" role="37wK5m">
+                  <node concept="37vLTw" id="28_krQcEqyQ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="4kYnSKvcGHR" resolve="myTool" />
+                  </node>
+                  <node concept="liA8E" id="28_krQcEqzi" role="2OqNvi">
+                    <ref role="37wK5l" to="71xd:~BaseTool.getId()" resolve="getId" />
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>

@@ -66,7 +66,7 @@ We also provide the artefacts as a maven repository. Where you can fetch them du
     }
 ```
 
-Replace `VERSION` with a published version. To find the latest published version for an MPS release, use the [latest version finder](https://nkoester.github.io/mps-libraries-latest-version-finder/). Each maintenance branch is built against the MPS version in its `gradle/libs.versions.toml`.
+Replace `VERSION` with a published version. To find the latest published version for an MPS release, use the [latest version finder](https://nkoester.github.io/mps-libraries-latest-version-finder/). Each maintenance branch is built against the MPS version selected in the `[libraries]` section of its `gradle/libs.versions.toml`.
 
 ### Artefacts in GitHub Packages
 

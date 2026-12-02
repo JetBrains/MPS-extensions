@@ -13,6 +13,7 @@
     <import index="ybvp" ref="r:9a78f919-8cd1-47b6-b308-465ff912d555(test.com.jetbrains.mpsext.viewmodel.lang.viewmodels)" />
     <import index="46yd" ref="r:21ee0faa-7644-494c-94ab-28674d9401b4(test.com.jetbrains.mpsext.viewmodel.lang.structure)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
+    <import index="g88e" ref="r:3cc3bfcc-afbf-4fbe-ab1c-b493e4e10e4f(test.com.jetbrains.mpsext.viewmodel.lang.behavior)" implicit="true" />
   </imports>
   <registry>
     <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
@@ -102,6 +103,9 @@
         <reference id="4851465508841353702" name="viewModel" index="1lRUZb" />
       </concept>
     </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
@@ -165,6 +169,40 @@
                         <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
                       </node>
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="6okrO2j9mvy">
+    <ref role="1XX52x" to="46yd:6okrO2j99XD" resolve="TestComputation" />
+    <node concept="3EZMnI" id="6okrO2j9mv$" role="2wV5jI">
+      <node concept="l2Vlx" id="6okrO2j9mv_" role="2iSdaV" />
+      <node concept="3F0A7n" id="6okrO2j9mvA" role="3EZMnx">
+        <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
+      </node>
+      <node concept="3F0ifn" id="6okrO2j9mvB" role="3EZMnx">
+        <property role="3F0ifm" value=":" />
+      </node>
+      <node concept="3F0A7n" id="6okrO2j9mvC" role="3EZMnx">
+        <ref role="1NtTu8" to="46yd:6okrO2j99XF" resolve="input" />
+      </node>
+      <node concept="3F0ifn" id="6okrO2j9mvD" role="3EZMnx">
+        <property role="3F0ifm" value="-&gt;" />
+      </node>
+      <node concept="1HlG4h" id="6okrO2j9mvE" role="3EZMnx">
+        <node concept="1HfYo3" id="6okrO2j9mvI" role="1HlULh">
+          <node concept="3TQlhw" id="6okrO2j9mvL" role="1Hhtcw">
+            <node concept="3clFbS" id="6okrO2j9mvN" role="2VODD2">
+              <node concept="3cpWs6" id="6okrO2j9mvO" role="3cqZAp">
+                <node concept="2OqwBi" id="6okrO2j9mvP" role="3cqZAk">
+                  <node concept="pncrf" id="6okrO2j9mvS" role="2Oq$k0" />
+                  <node concept="2qgKlT" id="6okrO2j9mvT" role="2OqNvi">
+                    <ref role="37wK5l" to="g88e:6okrO2j9gtM" resolve="computedValue" />
                   </node>
                 </node>
               </node>

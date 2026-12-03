@@ -32979,14 +32979,13 @@
     <node concept="312cEg" id="2yFW2a6C5po" role="jymVt">
       <property role="TrG5h" value="menuParts" />
       <node concept="3Tm6S6" id="2yFW2a6C5pu" role="1B3o_S" />
-      <node concept="3uibUv" id="2yFW2a6CbKN" role="1tU5fm">
-        <ref role="3uigEE" to="33ny:~List" resolve="List" />
-        <node concept="3uibUv" id="2yFW2a6CbKO" role="11_B2D">
+      <node concept="_YKpA" id="2yFW2ahYWy3" role="1tU5fm">
+        <node concept="3uibUv" id="2yFW2ahYWy4" role="_ZDj9">
           <ref role="3uigEE" to="v95p:~MenuPart" resolve="MenuPart" />
-          <node concept="3uibUv" id="2yFW2a6CbKP" role="11_B2D">
+          <node concept="3uibUv" id="2yFW2ahYWy5" role="11_B2D">
             <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
           </node>
-          <node concept="3uibUv" id="2yFW2a6CbKQ" role="11_B2D">
+          <node concept="3uibUv" id="2yFW2ahYWy6" role="11_B2D">
             <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
           </node>
         </node>
@@ -33104,14 +33103,13 @@
       </node>
       <node concept="37vLTG" id="2yFW2a6CbL7" role="3clF46">
         <property role="TrG5h" value="menuParts" />
-        <node concept="3uibUv" id="2yFW2a6P9va" role="1tU5fm">
-          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-          <node concept="3uibUv" id="2yFW2a6P9vb" role="11_B2D">
+        <node concept="_YKpA" id="2yFW2ahYWyJ" role="1tU5fm">
+          <node concept="3uibUv" id="2yFW2ahYWyK" role="_ZDj9">
             <ref role="3uigEE" to="v95p:~MenuPart" resolve="MenuPart" />
-            <node concept="3uibUv" id="2yFW2a6P9vc" role="11_B2D">
+            <node concept="3uibUv" id="2yFW2ahYWyL" role="11_B2D">
               <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
             </node>
-            <node concept="3uibUv" id="2yFW2a6P9vd" role="11_B2D">
+            <node concept="3uibUv" id="2yFW2ahYWyM" role="11_B2D">
               <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
             </node>
           </node>

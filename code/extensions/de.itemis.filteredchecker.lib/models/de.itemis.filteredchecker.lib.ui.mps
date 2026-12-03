@@ -12,7 +12,6 @@
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
     <import index="z1c3" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.project(MPS.Platform/)" />
     <import index="az2z" ref="r:49cd603c-67b0-4de1-96ef-31f82e8e723e(de.itemis.filteredchecker.lib.mps)" />
-    <import index="81hl" ref="r:0af9fb68-b3f1-4888-b28b-d59a2f1320f3(de.itemis.filteredchecker.lib.core)" />
     <import index="jkny" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.wm(MPS.IDEA/)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="v7ux" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui.content(MPS.IDEA/)" />
@@ -37,7 +36,8 @@
     <import index="hyam" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt.event(JDK/)" />
     <import index="v18h" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:kotlin(MPS.IDEA/)" />
     <import index="xnls" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide.icons(MPS.Platform/)" />
-    <import index="1m72" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.components(MPS.IDEA/)" implicit="true" />
+    <import index="1m72" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.components(MPS.IDEA/)" />
+    <import index="mv3g" ref="r:70c4e207-d1f7-468b-aeb6-46ddaf446cbd(de.itemis.filteredchecker.core)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -353,7 +353,7 @@
           <node concept="2OqwBi" id="4zwXph4NLdy" role="3clFbG">
             <node concept="2ShNRf" id="4zwXph4NKTc" role="2Oq$k0">
               <node concept="1pGfFk" id="4zwXph4NKTo" role="2ShVmc">
-                <ref role="37wK5l" to="az2z:4zwXph4$r4Z" resolve="CheckTask" />
+                <ref role="37wK5l" to="az2z:4zwXph4$r4Z" />
                 <node concept="37vLTw" id="4zwXph4NKTp" role="37wK5m">
                   <ref role="3cqZAo" node="4zwXph4NFsU" resolve="project" />
                 </node>
@@ -482,7 +482,7 @@
         <node concept="3uibUv" id="4zwXph4NFtu" role="1tU5fm">
           <ref role="3uigEE" to="33ny:~List" resolve="List" />
           <node concept="3uibUv" id="4zwXph4NFtv" role="11_B2D">
-            <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+            <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
           </node>
         </node>
       </node>
@@ -554,7 +554,7 @@
             </node>
             <node concept="2ShNRf" id="4zwXph4QKF6" role="33vP2m">
               <node concept="1pGfFk" id="4zwXph4QKFh" role="2ShVmc">
-                <ref role="37wK5l" node="4zwXph4P0mH" resolve="ResultPanel" />
+                <ref role="37wK5l" node="4zwXph4P0mH" />
                 <node concept="37vLTw" id="4zwXph4QKFi" role="37wK5m">
                   <ref role="3cqZAo" node="4zwXph4NFtp" resolve="mpsProject" />
                 </node>
@@ -785,7 +785,7 @@
                                   </node>
                                 </node>
                                 <node concept="10M0yZ" id="4zwXph516AN" role="37vLTx">
-                                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="AllIcons.General" />
+                                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="General" />
                                   <ref role="3cqZAo" to="z2i8:~AllIcons$General.Filter" resolve="Filter" />
                                 </node>
                               </node>
@@ -959,7 +959,7 @@
       <node concept="3uibUv" id="4zwXph4P0ls" role="1tU5fm">
         <ref role="3uigEE" to="33ny:~List" resolve="List" />
         <node concept="3uibUv" id="4zwXph4P0lt" role="11_B2D">
-          <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
         </node>
       </node>
       <node concept="3Tm6S6" id="4zwXph4P0lu" role="1B3o_S" />
@@ -967,11 +967,11 @@
     <node concept="312cEg" id="4zwXph4P0lv" role="jymVt">
       <property role="TrG5h" value="myQuery" />
       <node concept="3uibUv" id="4zwXph4P0lx" role="1tU5fm">
-        <ref role="3uigEE" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
+        <ref role="3uigEE" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
       </node>
       <node concept="10M0yZ" id="4zwXph4Peo9" role="33vP2m">
-        <ref role="1PxDUh" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
-        <ref role="3cqZAo" to="81hl:4zwXph4x7zm" resolve="EMPTY" />
+        <ref role="1PxDUh" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
+        <ref role="3cqZAo" to="mv3g:4zwXph4x7zm" resolve="EMPTY" />
       </node>
       <node concept="3Tm6S6" id="4zwXph4P0lz" role="1B3o_S" />
     </node>
@@ -981,17 +981,17 @@
       <node concept="3uibUv" id="4zwXph4P0lA" role="1tU5fm">
         <ref role="3uigEE" to="33ny:~EnumSet" resolve="EnumSet" />
         <node concept="3uibUv" id="4zwXph4P0lB" role="11_B2D">
-          <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
         </node>
       </node>
       <node concept="2YIFZM" id="4zwXph58GeC" role="33vP2m">
         <ref role="37wK5l" to="33ny:~EnumSet.allOf(java.lang.Class)" resolve="allOf" />
         <ref role="1Pybhc" to="33ny:~EnumSet" resolve="EnumSet" />
         <node concept="3VsKOn" id="4zwXph59j$8" role="37wK5m">
-          <ref role="3VsUkX" to="81hl:4zwXph4qF6O" resolve="Severity" />
+          <ref role="3VsUkX" to="mv3g:4zwXph4qF6O" resolve="Severity" />
         </node>
         <node concept="3uibUv" id="4zwXph5aCtE" role="3PaCim">
-          <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
         </node>
       </node>
       <node concept="3Tm6S6" id="4zwXph4P0lF" role="1B3o_S" />
@@ -1023,7 +1023,7 @@
           <node concept="3$GHV9" id="4zwXph4P0lV" role="3$GQph">
             <node concept="2OqwBi" id="4zwXph4P0lR" role="3$I4v7">
               <node concept="uiWXb" id="4zwXph4SYTr" role="2Oq$k0">
-                <ref role="uiZuM" to="81hl:4zwXph4qF6O" resolve="Severity" />
+                <ref role="uiZuM" to="mv3g:4zwXph4qF6O" resolve="Severity" />
               </node>
               <node concept="1Rwk04" id="4zwXph4T55J" role="2OqNvi" />
             </node>
@@ -1161,7 +1161,7 @@
         <node concept="3uibUv" id="4zwXph4P0mO" role="1tU5fm">
           <ref role="3uigEE" to="33ny:~List" resolve="List" />
           <node concept="3uibUv" id="4zwXph4P0mP" role="11_B2D">
-            <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+            <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
           </node>
         </node>
       </node>
@@ -1280,7 +1280,7 @@
               <ref role="37wK5l" to="qkt:~DefaultActionGroup.add(com.intellij.openapi.actionSystem.AnAction)" resolve="add" />
               <node concept="2ShNRf" id="4zwXph4Sd7w" role="37wK5m">
                 <node concept="1pGfFk" id="4zwXph4Sd7x" role="2ShVmc">
-                  <ref role="37wK5l" node="4zwXph4P0zf" resolve="ResultPanel.RerunAction" />
+                  <ref role="37wK5l" node="4zwXph4P0zf" />
                 </node>
               </node>
             </node>
@@ -1329,7 +1329,7 @@
                       <property role="Xl_RC" value="Expand all nodes" />
                     </node>
                     <node concept="10M0yZ" id="4zwXph4SmcD" role="37wK5m">
-                      <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="AllIcons.Actions" />
+                      <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="Actions" />
                       <ref role="3cqZAo" to="z2i8:~AllIcons$Actions.Expandall" resolve="Expandall" />
                     </node>
                   </node>
@@ -1381,7 +1381,7 @@
                       <property role="Xl_RC" value="Collapse all nodes" />
                     </node>
                     <node concept="10M0yZ" id="4zwXph4SxbD" role="37wK5m">
-                      <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="AllIcons.Actions" />
+                      <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="Actions" />
                       <ref role="3cqZAo" to="z2i8:~AllIcons$Actions.Collapseall" resolve="Collapseall" />
                     </node>
                   </node>
@@ -1445,7 +1445,25 @@
             <node concept="liA8E" id="4zwXph4SYSi" role="2OqNvi">
               <ref role="37wK5l" to="g1qu:~StatusText.setText(java.lang.String)" resolve="setText" />
               <node concept="Xl_RD" id="4zwXph4SYSj" role="37wK5m">
-                <property role="Xl_RC" value="Filter messages: all words must match" />
+                <property role="Xl_RC" value="Filter messages: all words must match; wildcards * ? [abc]" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3xptwv9a145" role="3cqZAp">
+          <node concept="2OqwBi" id="3xptwv9a40q" role="3clFbG">
+            <node concept="2OqwBi" id="3xptwv9a157" role="2Oq$k0">
+              <node concept="37vLTw" id="3xptwv9a14i" role="2Oq$k0">
+                <ref role="3cqZAo" node="4zwXph4P0lG" resolve="myFilterField" />
+              </node>
+              <node concept="liA8E" id="3xptwv9a158" role="2OqNvi">
+                <ref role="37wK5l" to="lzb2:~SearchTextField.getTextEditor()" resolve="getTextEditor" />
+              </node>
+            </node>
+            <node concept="liA8E" id="3xptwv9a40r" role="2OqNvi">
+              <ref role="37wK5l" to="dxuu:~JComponent.setToolTipText(java.lang.String)" resolve="setToolTipText" />
+              <node concept="Xl_RD" id="3xptwv9a40s" role="37wK5m">
+                <property role="Xl_RC" value="&lt;html&gt;Space-separated words; an issue is shown if its message contains all of them (case-insensitive).&lt;br&gt;Wildcards: &lt;b&gt;*&lt;/b&gt; any characters, &lt;b&gt;?&lt;/b&gt; one character, &lt;b&gt;[abc]&lt;/b&gt; / &lt;b&gt;[a-z]&lt;/b&gt; one of, &lt;b&gt;[!x]&lt;/b&gt; / &lt;b&gt;[^x]&lt;/b&gt; none of.&lt;br&gt;Prefix a wildcard with &lt;b&gt;\\&lt;/b&gt; to search for it literally, e.g. &lt;b&gt;\\*&lt;/b&gt;&lt;/html&gt;" />
               </node>
             </node>
           </node>
@@ -1626,12 +1644,12 @@
         </node>
         <node concept="1DcWWT" id="4zwXph4P0oT" role="3cqZAp">
           <node concept="uiWXb" id="4zwXph4ZbYt" role="1DdaDG">
-            <ref role="uiZuM" to="81hl:4zwXph4qF6O" resolve="Severity" />
+            <ref role="uiZuM" to="mv3g:4zwXph4qF6O" resolve="Severity" />
           </node>
           <node concept="3cpWsn" id="4zwXph4P0pm" role="1Duv9x">
             <property role="TrG5h" value="s" />
             <node concept="3uibUv" id="4zwXph4P0po" role="1tU5fm">
-              <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+              <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
             </node>
           </node>
           <node concept="3clFbS" id="4zwXph4P0oV" role="2LFqv$">
@@ -2049,7 +2067,7 @@
             </node>
             <node concept="2ShNRf" id="4zwXph50mQQ" role="33vP2m">
               <node concept="1pGfFk" id="4zwXph50mRR" role="2ShVmc">
-                <ref role="37wK5l" node="4zwXph4Zlj2" resolve="IssueTreeCellRenderer" />
+                <ref role="37wK5l" node="4zwXph4Zlj2" />
                 <node concept="1bVj0M" id="4zwXph50mRS" role="37wK5m">
                   <node concept="3clFbS" id="4zwXph50mRT" role="1bW5cS">
                     <node concept="3clFbF" id="4zwXph50mRU" role="3cqZAp">
@@ -2209,10 +2227,10 @@
                         <ref role="37wK5l" to="rgfa:~DefaultMutableTreeNode.&lt;init&gt;(java.lang.Object)" resolve="DefaultMutableTreeNode" />
                         <node concept="2ShNRf" id="4zwXph50ElB" role="37wK5m">
                           <node concept="1pGfFk" id="4zwXph50ElC" role="2ShVmc">
-                            <ref role="37wK5l" to="81hl:4zwXph4vlWE" resolve="IssueRecord" />
+                            <ref role="37wK5l" to="mv3g:4zwXph4vlWE" />
                             <node concept="Rm8GO" id="4zwXph50ElD" role="37wK5m">
-                              <ref role="1Px2BO" to="81hl:4zwXph4qF6O" resolve="Severity" />
-                              <ref role="Rm8GQ" to="81hl:4zwXph4x4WT" resolve="ERROR" />
+                              <ref role="1Px2BO" to="mv3g:4zwXph4qF6O" resolve="Severity" />
+                              <ref role="Rm8GQ" to="mv3g:4zwXph4x4WT" resolve="ERROR" />
                             </node>
                             <node concept="Xl_RD" id="4zwXph50ElE" role="37wK5m">
                               <property role="Xl_RC" value="Sample" />
@@ -2225,8 +2243,8 @@
                               <property role="Xl_RC" value="node" />
                             </node>
                             <node concept="Rm8GO" id="4zwXph50ElK" role="37wK5m">
-                              <ref role="1Px2BO" to="81hl:4zwXph4vlUr" resolve="IssueRecord.LocationKind" />
-                              <ref role="Rm8GQ" to="81hl:4zwXph4vlU$" resolve="NONE" />
+                              <ref role="1Px2BO" to="mv3g:4zwXph4vlUr" resolve="LocationKind" />
+                              <ref role="Rm8GQ" to="mv3g:4zwXph4vlU$" resolve="NONE" />
                             </node>
                             <node concept="10Nm6u" id="4zwXph50ElL" role="37wK5m" />
                           </node>
@@ -2618,7 +2636,7 @@
       <node concept="37vLTG" id="4zwXph4P0sU" role="3clF46">
         <property role="TrG5h" value="severity" />
         <node concept="3uibUv" id="4zwXph4P0sV" role="1tU5fm">
-          <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
         </node>
       </node>
       <node concept="37vLTG" id="4zwXph4P0sW" role="3clF46">
@@ -2638,7 +2656,7 @@
                     <ref role="3cqZAo" node="4zwXph4P0l$" resolve="mySeverities" />
                   </node>
                   <node concept="liA8E" id="4zwXph4PJ7Q" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~AbstractCollection.remove(java.lang.Object)" resolve="remove" />
+                    <ref role="37wK5l" to="33ny:~Set.remove(java.lang.Object)" resolve="remove" />
                     <node concept="37vLTw" id="4zwXph4PJ7R" role="37wK5m">
                       <ref role="3cqZAo" node="4zwXph4P0sU" resolve="severity" />
                     </node>
@@ -2654,7 +2672,7 @@
                   <ref role="3cqZAo" node="4zwXph4P0l$" resolve="mySeverities" />
                 </node>
                 <node concept="liA8E" id="4zwXph4QGwB" role="2OqNvi">
-                  <ref role="37wK5l" to="33ny:~AbstractCollection.add(java.lang.Object)" resolve="add" />
+                  <ref role="37wK5l" to="33ny:~Set.add(java.lang.Object)" resolve="add" />
                   <node concept="37vLTw" id="4zwXph4QGwC" role="37wK5m">
                     <ref role="3cqZAo" node="4zwXph4P0sU" resolve="severity" />
                   </node>
@@ -2753,8 +2771,8 @@
               <ref role="3cqZAo" node="4zwXph4P0lv" resolve="myQuery" />
             </node>
             <node concept="2YIFZM" id="4zwXph4PdAl" role="37vLTx">
-              <ref role="1Pybhc" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
-              <ref role="37wK5l" to="81hl:4zwXph4x7zF" resolve="parse" />
+              <ref role="1Pybhc" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
+              <ref role="37wK5l" to="mv3g:4zwXph4x7zF" resolve="parse" />
               <node concept="2OqwBi" id="4zwXph4RPYf" role="37wK5m">
                 <node concept="37vLTw" id="4zwXph4PdAn" role="2Oq$k0">
                   <ref role="3cqZAo" node="4zwXph4P0lG" resolve="myFilterField" />
@@ -2770,11 +2788,11 @@
           <node concept="3cpWsn" id="4zwXph4P0tw" role="3cpWs9">
             <property role="TrG5h" value="outcome" />
             <node concept="3uibUv" id="4zwXph4P0ty" role="1tU5fm">
-              <ref role="3uigEE" to="81hl:4zwXph4xw9l" resolve="IssueFilter.Outcome" />
+              <ref role="3uigEE" to="mv3g:4zwXph4xw9l" resolve="Outcome" />
             </node>
             <node concept="2YIFZM" id="4zwXph4Pen1" role="33vP2m">
-              <ref role="1Pybhc" to="81hl:4zwXph4qC$h" resolve="IssueFilter" />
-              <ref role="37wK5l" to="81hl:4zwXph4xwad" resolve="apply" />
+              <ref role="1Pybhc" to="mv3g:4zwXph4qC$h" resolve="IssueFilter" />
+              <ref role="37wK5l" to="mv3g:4zwXph4xwad" resolve="apply" />
               <node concept="37vLTw" id="4zwXph4Pen2" role="37wK5m">
                 <ref role="3cqZAo" node="4zwXph4P0lq" resolve="myAll" />
               </node>
@@ -2802,14 +2820,14 @@
               <ref role="3uigEE" to="rgfa:~DefaultMutableTreeNode" resolve="DefaultMutableTreeNode" />
             </node>
             <node concept="2YIFZM" id="4zwXph4PdAE" role="33vP2m">
-              <ref role="1Pybhc" to="81hl:4zwXph4qC_c" resolve="IssueTreeBuilder" />
-              <ref role="37wK5l" to="81hl:4zwXph4wNyK" resolve="build" />
+              <ref role="1Pybhc" to="mv3g:4zwXph4qC_c" resolve="IssueTreeBuilder" />
+              <ref role="37wK5l" to="mv3g:4zwXph4wNyK" resolve="build" />
               <node concept="2OqwBi" id="4zwXph4QvTz" role="37wK5m">
                 <node concept="37vLTw" id="4zwXph4PdAG" role="2Oq$k0">
                   <ref role="3cqZAo" node="4zwXph4P0tw" resolve="outcome" />
                 </node>
                 <node concept="liA8E" id="4zwXph4QvT$" role="2OqNvi">
-                  <ref role="37wK5l" to="81hl:4zwXph4xw9K" resolve="getVisible" />
+                  <ref role="37wK5l" to="mv3g:4zwXph4xw9K" resolve="getVisible" />
                 </node>
               </node>
             </node>
@@ -2836,7 +2854,7 @@
                   <ref role="3cqZAo" node="4zwXph4P0tw" resolve="outcome" />
                 </node>
                 <node concept="liA8E" id="4zwXph4PoOi" role="2OqNvi">
-                  <ref role="37wK5l" to="81hl:4zwXph4xw9K" resolve="getVisible" />
+                  <ref role="37wK5l" to="mv3g:4zwXph4xw9K" resolve="getVisible" />
                 </node>
               </node>
               <node concept="liA8E" id="4zwXph4QW_x" role="2OqNvi">
@@ -2980,7 +2998,7 @@
       <node concept="37vLTG" id="4zwXph4P0uf" role="3clF46">
         <property role="TrG5h" value="outcome" />
         <node concept="3uibUv" id="4zwXph4P0ug" role="1tU5fm">
-          <ref role="3uigEE" to="81hl:4zwXph4xw9l" resolve="IssueFilter.Outcome" />
+          <ref role="3uigEE" to="mv3g:4zwXph4xw9l" resolve="Outcome" />
         </node>
       </node>
       <node concept="3clFbS" id="4zwXph4P0uh" role="3clF47">
@@ -2988,26 +3006,26 @@
           <node concept="3cpWsn" id="4zwXph4P0ui" role="3cpWs9">
             <property role="TrG5h" value="stats" />
             <node concept="3uibUv" id="4zwXph4P0uk" role="1tU5fm">
-              <ref role="3uigEE" to="81hl:4zwXph4qCzF" resolve="FilterStats" />
+              <ref role="3uigEE" to="mv3g:4zwXph4qCzF" resolve="FilterStats" />
             </node>
             <node concept="2OqwBi" id="4zwXph4QrNc" role="33vP2m">
               <node concept="37vLTw" id="4zwXph4Pc0B" role="2Oq$k0">
                 <ref role="3cqZAo" node="4zwXph4P0uf" resolve="outcome" />
               </node>
               <node concept="liA8E" id="4zwXph4QrNd" role="2OqNvi">
-                <ref role="37wK5l" to="81hl:4zwXph4xw9R" resolve="getStats" />
+                <ref role="37wK5l" to="mv3g:4zwXph4xw9R" resolve="getStats" />
               </node>
             </node>
           </node>
         </node>
         <node concept="1DcWWT" id="4zwXph4P0um" role="3cqZAp">
           <node concept="uiWXb" id="4zwXph57Gqo" role="1DdaDG">
-            <ref role="uiZuM" to="81hl:4zwXph4qF6O" resolve="Severity" />
+            <ref role="uiZuM" to="mv3g:4zwXph4qF6O" resolve="Severity" />
           </node>
           <node concept="3cpWsn" id="4zwXph4P0uD" role="1Duv9x">
             <property role="TrG5h" value="s" />
             <node concept="3uibUv" id="4zwXph4P0uF" role="1tU5fm">
-              <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+              <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
             </node>
           </node>
           <node concept="3clFbS" id="4zwXph4P0uo" role="2LFqv$">
@@ -3037,7 +3055,7 @@
                               <ref role="3cqZAo" node="4zwXph4P0uD" resolve="s" />
                             </node>
                             <node concept="liA8E" id="4zwXph4UYSV" role="2OqNvi">
-                              <ref role="37wK5l" to="81hl:4zwXph4x5mn" resolve="getPluralLabel" />
+                              <ref role="37wK5l" to="mv3g:4zwXph4x5mn" resolve="getPluralLabel" />
                             </node>
                           </node>
                           <node concept="Xl_RD" id="4zwXph4UYSW" role="3uHU7w">
@@ -3049,7 +3067,7 @@
                             <ref role="3cqZAo" node="4zwXph4P0ui" resolve="stats" />
                           </node>
                           <node concept="liA8E" id="4zwXph4UYSZ" role="2OqNvi">
-                            <ref role="37wK5l" to="81hl:4zwXph4xiCJ" resolve="getMatches" />
+                            <ref role="37wK5l" to="mv3g:4zwXph4xiCJ" resolve="getMatches" />
                             <node concept="37vLTw" id="4zwXph4UYT0" role="37wK5m">
                               <ref role="3cqZAo" node="4zwXph4P0uD" resolve="s" />
                             </node>
@@ -3065,7 +3083,7 @@
                         <ref role="3cqZAo" node="4zwXph4P0ui" resolve="stats" />
                       </node>
                       <node concept="liA8E" id="4zwXph4UYT4" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4xiC_" resolve="getTotal" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4xiC_" resolve="getTotal" />
                         <node concept="37vLTw" id="4zwXph4UYT5" role="37wK5m">
                           <ref role="3cqZAo" node="4zwXph4P0uD" resolve="s" />
                         </node>
@@ -3087,7 +3105,7 @@
                   <ref role="3cqZAo" node="4zwXph4P0uf" resolve="outcome" />
                 </node>
                 <node concept="liA8E" id="4zwXph4PWy9" role="2OqNvi">
-                  <ref role="37wK5l" to="81hl:4zwXph4xw9K" resolve="getVisible" />
+                  <ref role="37wK5l" to="mv3g:4zwXph4xw9K" resolve="getVisible" />
                 </node>
               </node>
               <node concept="liA8E" id="4zwXph4R51k" role="2OqNvi">
@@ -3113,7 +3131,7 @@
                       <ref role="3cqZAo" node="4zwXph4P0ui" resolve="stats" />
                     </node>
                     <node concept="liA8E" id="4zwXph4T$b2" role="2OqNvi">
-                      <ref role="37wK5l" to="81hl:4zwXph4xiCT" resolve="getTotalAll" />
+                      <ref role="37wK5l" to="mv3g:4zwXph4xiCT" resolve="getTotalAll" />
                     </node>
                   </node>
                 </node>
@@ -3150,7 +3168,7 @@
                         <ref role="3cqZAo" node="4zwXph4P0ui" resolve="stats" />
                       </node>
                       <node concept="liA8E" id="4zwXph4T$bh" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4xiCT" resolve="getTotalAll" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4xiCT" resolve="getTotalAll" />
                       </node>
                     </node>
                   </node>
@@ -3746,7 +3764,7 @@
                       </node>
                     </node>
                     <node concept="3uibUv" id="4zwXph4P0xl" role="2ZW6by">
-                      <ref role="3uigEE" to="81hl:4zwXph4wNxh" resolve="IssueTreeBuilder.Group" />
+                      <ref role="3uigEE" to="mv3g:4zwXph4wNxh" resolve="Group" />
                     </node>
                   </node>
                   <node concept="3clFbS" id="4zwXph4P0xo" role="3clFbx">
@@ -4055,7 +4073,7 @@
                 </node>
               </node>
               <node concept="3uibUv" id="4zwXph4P0yU" role="2ZW6by">
-                <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+                <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
               </node>
             </node>
           </node>
@@ -4084,7 +4102,7 @@
                     </node>
                   </node>
                   <node concept="3uibUv" id="4zwXph59E4U" role="10QFUM">
-                    <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+                    <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
                   </node>
                 </node>
               </node>
@@ -4118,7 +4136,7 @@
               <property role="Xl_RC" value="Run the model checker again on the same scope" />
             </node>
             <node concept="10M0yZ" id="4zwXph4Rx7B" role="37wK5m">
-              <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="AllIcons.Actions" />
+              <ref role="1PxDUh" to="z2i8:~AllIcons$Actions" resolve="Actions" />
               <ref role="3cqZAo" to="z2i8:~AllIcons$Actions.Rerun" resolve="Rerun" />
             </node>
           </node>
@@ -4161,7 +4179,7 @@
             <node concept="2OqwBi" id="4zwXph4Q0TM" role="3clFbG">
               <node concept="2ShNRf" id="4zwXph4Pc0S" role="2Oq$k0">
                 <node concept="1pGfFk" id="4zwXph4Pc17" role="2ShVmc">
-                  <ref role="37wK5l" to="az2z:4zwXph4$r4Z" resolve="CheckTask" />
+                  <ref role="37wK5l" to="az2z:4zwXph4$r4Z" />
                   <node concept="37vLTw" id="4zwXph4Pc18" role="37wK5m">
                     <ref role="3cqZAo" node="4zwXph4P0li" resolve="myProject" />
                   </node>
@@ -4438,7 +4456,7 @@
       <node concept="3uibUv" id="4zwXph4ZliV" role="1tU5fm">
         <ref role="3uigEE" to="82uw:~Supplier" resolve="Supplier" />
         <node concept="3uibUv" id="4zwXph4ZliW" role="11_B2D">
-          <ref role="3uigEE" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
         </node>
       </node>
       <node concept="3Tm6S6" id="4zwXph4ZliX" role="1B3o_S" />
@@ -4458,7 +4476,7 @@
         <node concept="3uibUv" id="4zwXph4Zlj5" role="1tU5fm">
           <ref role="3uigEE" to="82uw:~Supplier" resolve="Supplier" />
           <node concept="3uibUv" id="4zwXph4Zlj6" role="11_B2D">
-            <ref role="3uigEE" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
+            <ref role="3uigEE" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
           </node>
         </node>
       </node>
@@ -4643,7 +4661,7 @@
               <ref role="3cqZAo" node="4zwXph4ZljB" resolve="userObject" />
             </node>
             <node concept="3uibUv" id="4zwXph4ZljQ" role="2ZW6by">
-              <ref role="3uigEE" to="81hl:4zwXph4wNxh" resolve="IssueTreeBuilder.Group" />
+              <ref role="3uigEE" to="mv3g:4zwXph4wNxh" resolve="Group" />
             </node>
           </node>
           <node concept="3clFbS" id="4zwXph4ZljT" role="3clFbx">
@@ -4651,14 +4669,14 @@
               <node concept="3cpWsn" id="4zwXph4ZljU" role="3cpWs9">
                 <property role="TrG5h" value="group" />
                 <node concept="3uibUv" id="4zwXph4ZljW" role="1tU5fm">
-                  <ref role="3uigEE" to="81hl:4zwXph4wNxh" resolve="IssueTreeBuilder.Group" />
+                  <ref role="3uigEE" to="mv3g:4zwXph4wNxh" resolve="Group" />
                 </node>
                 <node concept="10QFUN" id="4zwXph4ZljX" role="33vP2m">
                   <node concept="37vLTw" id="4zwXph4ZljY" role="10QFUP">
                     <ref role="3cqZAo" node="4zwXph4ZljB" resolve="userObject" />
                   </node>
                   <node concept="3uibUv" id="4zwXph4ZljZ" role="10QFUM">
-                    <ref role="3uigEE" to="81hl:4zwXph4wNxh" resolve="IssueTreeBuilder.Group" />
+                    <ref role="3uigEE" to="mv3g:4zwXph4wNxh" resolve="Group" />
                   </node>
                 </node>
               </node>
@@ -4713,7 +4731,7 @@
                         <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                       </node>
                       <node concept="liA8E" id="4zwXph4ZvGn" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4wNy2" resolve="getIcon" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4wNy2" resolve="getIcon" />
                       </node>
                     </node>
                     <node concept="3uibUv" id="4zwXph4Zlk3" role="2ZW6by">
@@ -4726,7 +4744,7 @@
                         <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                       </node>
                       <node concept="liA8E" id="4zwXph4ZtaS" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4wNy2" resolve="getIcon" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4wNy2" resolve="getIcon" />
                       </node>
                     </node>
                     <node concept="3uibUv" id="4zwXph4Zlk7" role="10QFUM">
@@ -4740,7 +4758,7 @@
                         <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                       </node>
                       <node concept="liA8E" id="4zwXph4ZrFi" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4wNyb" resolve="getKind" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4wNyb" resolve="getKind" />
                       </node>
                     </node>
                   </node>
@@ -4755,7 +4773,7 @@
                     <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                   </node>
                   <node concept="liA8E" id="4zwXph4Zw3v" role="2OqNvi">
-                    <ref role="37wK5l" to="81hl:4zwXph4wNyh" resolve="getName" />
+                    <ref role="37wK5l" to="mv3g:4zwXph4wNyh" resolve="getName" />
                   </node>
                 </node>
                 <node concept="10M0yZ" id="4zwXph4Zqc8" role="37wK5m">
@@ -4777,7 +4795,7 @@
                         <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                       </node>
                       <node concept="liA8E" id="4zwXph4Zvdj" role="2OqNvi">
-                        <ref role="37wK5l" to="81hl:4zwXph4wNyn" resolve="getCount" />
+                        <ref role="37wK5l" to="mv3g:4zwXph4wNyn" resolve="getCount" />
                       </node>
                     </node>
                   </node>
@@ -4789,7 +4807,7 @@
                             <ref role="3cqZAo" node="4zwXph4ZljU" resolve="group" />
                           </node>
                           <node concept="liA8E" id="4zwXph4Zzw4" role="2OqNvi">
-                            <ref role="37wK5l" to="81hl:4zwXph4wNyn" resolve="getCount" />
+                            <ref role="37wK5l" to="mv3g:4zwXph4wNyn" resolve="getCount" />
                           </node>
                         </node>
                         <node concept="3cmrfG" id="4zwXph4Zlkn" role="3uHU7w">
@@ -4820,7 +4838,7 @@
               <ref role="3cqZAo" node="4zwXph4ZljB" resolve="userObject" />
             </node>
             <node concept="3uibUv" id="4zwXph4Zlkw" role="2ZW6by">
-              <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+              <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
             </node>
           </node>
           <node concept="3clFbS" id="4zwXph4Zlkz" role="3clFbx">
@@ -4828,14 +4846,14 @@
               <node concept="3cpWsn" id="4zwXph4Zlk$" role="3cpWs9">
                 <property role="TrG5h" value="issue" />
                 <node concept="3uibUv" id="4zwXph4ZlkA" role="1tU5fm">
-                  <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+                  <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
                 </node>
                 <node concept="10QFUN" id="4zwXph4ZlkB" role="33vP2m">
                   <node concept="37vLTw" id="4zwXph4ZlkC" role="10QFUP">
                     <ref role="3cqZAo" node="4zwXph4ZljB" resolve="userObject" />
                   </node>
                   <node concept="3uibUv" id="4zwXph4ZlkD" role="10QFUM">
-                    <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+                    <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
                   </node>
                 </node>
               </node>
@@ -4867,7 +4885,7 @@
                       <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                     </node>
                     <node concept="liA8E" id="4zwXph4ZuQw" role="2OqNvi">
-                      <ref role="37wK5l" to="81hl:4zwXph4vlZs" resolve="getRuleName" />
+                      <ref role="37wK5l" to="mv3g:4zwXph4vlZs" resolve="getRuleName" />
                     </node>
                   </node>
                   <node concept="10Nm6u" id="4zwXph4ZlkN" role="3uHU7w" />
@@ -4887,7 +4905,7 @@
                             <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                           </node>
                           <node concept="liA8E" id="4zwXph4Zs09" role="2OqNvi">
-                            <ref role="37wK5l" to="81hl:4zwXph4vlZs" resolve="getRuleName" />
+                            <ref role="37wK5l" to="mv3g:4zwXph4vlZs" resolve="getRuleName" />
                           </node>
                         </node>
                       </node>
@@ -4913,7 +4931,7 @@
                       <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                     </node>
                     <node concept="liA8E" id="4zwXph4ZrhK" role="2OqNvi">
-                      <ref role="37wK5l" to="81hl:4zwXph4vlZF" resolve="getMessage" />
+                      <ref role="37wK5l" to="mv3g:4zwXph4vlZF" resolve="getMessage" />
                     </node>
                   </node>
                 </node>
@@ -4934,7 +4952,7 @@
                     <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                   </node>
                   <node concept="liA8E" id="4zwXph4ZsJv" role="2OqNvi">
-                    <ref role="37wK5l" to="81hl:4zwXph4vm0i" resolve="getNodeText" />
+                    <ref role="37wK5l" to="mv3g:4zwXph4vm0i" resolve="getNodeText" />
                   </node>
                 </node>
                 <node concept="10Nm6u" id="4zwXph4Zll6" role="3uHU7w" />
@@ -4954,7 +4972,7 @@
                             <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                           </node>
                           <node concept="liA8E" id="4zwXph4ZwTQ" role="2OqNvi">
-                            <ref role="37wK5l" to="81hl:4zwXph4vm0i" resolve="getNodeText" />
+                            <ref role="37wK5l" to="mv3g:4zwXph4vm0i" resolve="getNodeText" />
                           </node>
                         </node>
                       </node>
@@ -4978,7 +4996,7 @@
                     <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                   </node>
                   <node concept="liA8E" id="4zwXph4Ztvb" role="2OqNvi">
-                    <ref role="37wK5l" to="81hl:4zwXph4vlZU" resolve="getIssueType" />
+                    <ref role="37wK5l" to="mv3g:4zwXph4vlZU" resolve="getIssueType" />
                   </node>
                 </node>
               </node>
@@ -4990,7 +5008,7 @@
                     <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                   </node>
                   <node concept="liA8E" id="4zwXph4Zxh_" role="2OqNvi">
-                    <ref role="37wK5l" to="81hl:4zwXph4vlZs" resolve="getRuleName" />
+                    <ref role="37wK5l" to="mv3g:4zwXph4vlZs" resolve="getRuleName" />
                   </node>
                 </node>
                 <node concept="10Nm6u" id="4zwXph4Zlln" role="3uHU7w" />
@@ -5033,7 +5051,7 @@
                           <ref role="3cqZAo" node="4zwXph4Zlk$" resolve="issue" />
                         </node>
                         <node concept="liA8E" id="4zwXph4ZuvO" role="2OqNvi">
-                          <ref role="37wK5l" to="81hl:4zwXph4vlZs" resolve="getRuleName" />
+                          <ref role="37wK5l" to="mv3g:4zwXph4vlZs" resolve="getRuleName" />
                         </node>
                       </node>
                     </node>
@@ -5066,7 +5084,7 @@
       <node concept="37vLTG" id="4zwXph4ZllM" role="3clF46">
         <property role="TrG5h" value="query" />
         <node concept="3uibUv" id="4zwXph4ZllN" role="1tU5fm">
-          <ref role="3uigEE" to="81hl:4zwXph4qur2" resolve="FilterQuery" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qur2" resolve="FilterQuery" />
         </node>
       </node>
       <node concept="3clFbS" id="4zwXph4ZllO" role="3clF47">
@@ -5080,8 +5098,8 @@
               </node>
             </node>
             <node concept="2YIFZM" id="4zwXph4ZpMs" role="33vP2m">
-              <ref role="1Pybhc" to="81hl:4zwXph4qC$h" resolve="IssueFilter" />
-              <ref role="37wK5l" to="81hl:4zwXph4xwbW" resolve="matchRanges" />
+              <ref role="1Pybhc" to="mv3g:4zwXph4qC$h" resolve="IssueFilter" />
+              <ref role="37wK5l" to="mv3g:4zwXph4xwbW" resolve="matchRanges" />
               <node concept="37vLTw" id="4zwXph4ZpMt" role="37wK5m">
                 <ref role="3cqZAo" node="4zwXph4ZllK" resolve="text" />
               </node>
@@ -5343,41 +5361,41 @@
       <node concept="37vLTG" id="4zwXph4Zlna" role="3clF46">
         <property role="TrG5h" value="issue" />
         <node concept="3uibUv" id="4zwXph4Zlnb" role="1tU5fm">
-          <ref role="3uigEE" to="81hl:4zwXph4qC$J" resolve="IssueRecord" />
+          <ref role="3uigEE" to="mv3g:4zwXph4qC$J" resolve="IssueRecord" />
         </node>
       </node>
       <node concept="3clFbS" id="4zwXph4Zlnc" role="3clF47">
         <node concept="3KaCP$" id="4zwXph4Zlne" role="3cqZAp">
           <node concept="10QFUN" id="4zwXph5chl9" role="3KbGdf">
             <node concept="3uibUv" id="4zwXph5ckVC" role="10QFUM">
-              <ref role="3uigEE" to="81hl:4zwXph4qF6O" resolve="Severity" />
+              <ref role="3uigEE" to="mv3g:4zwXph4qF6O" resolve="Severity" />
             </node>
             <node concept="2OqwBi" id="4zwXph4ZxDG" role="10QFUP">
               <node concept="37vLTw" id="4zwXph4ZqbM" role="2Oq$k0">
                 <ref role="3cqZAo" node="4zwXph4Zlna" resolve="issue" />
               </node>
               <node concept="liA8E" id="4zwXph4ZSza" role="2OqNvi">
-                <ref role="37wK5l" to="81hl:4zwXph4vlZ_" resolve="getSeverity" />
+                <ref role="37wK5l" to="mv3g:4zwXph4vlZ_" resolve="getSeverity" />
               </node>
             </node>
           </node>
           <node concept="3clFbS" id="4zwXph4Zlnf" role="3Kb1Dw">
             <node concept="3cpWs6" id="4zwXph4Zlnq" role="3cqZAp">
               <node concept="10M0yZ" id="4zwXph4Zqbn" role="3cqZAk">
-                <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="AllIcons.General" />
+                <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="General" />
                 <ref role="3cqZAo" to="z2i8:~AllIcons$General.Information" resolve="Information" />
               </node>
             </node>
           </node>
           <node concept="3KbdKl" id="4zwXph4Zlnh" role="3KbHQx">
             <node concept="Rm8GO" id="4zwXph5cBum" role="3Kbmr1">
-              <ref role="Rm8GQ" to="81hl:4zwXph4x4WT" resolve="ERROR" />
-              <ref role="1Px2BO" to="81hl:4zwXph4qF6O" resolve="Severity" />
+              <ref role="Rm8GQ" to="mv3g:4zwXph4x4WT" resolve="ERROR" />
+              <ref role="1Px2BO" to="mv3g:4zwXph4qF6O" resolve="Severity" />
             </node>
             <node concept="3clFbS" id="4zwXph4Zlni" role="3Kbo56">
               <node concept="3cpWs6" id="4zwXph4Zlnj" role="3cqZAp">
                 <node concept="10M0yZ" id="4zwXph4ZnBJ" role="3cqZAk">
-                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="AllIcons.General" />
+                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="General" />
                   <ref role="3cqZAo" to="z2i8:~AllIcons$General.Error" resolve="Error" />
                 </node>
               </node>
@@ -5385,13 +5403,13 @@
           </node>
           <node concept="3KbdKl" id="4zwXph4Zlnm" role="3KbHQx">
             <node concept="Rm8GO" id="4zwXph5cmh_" role="3Kbmr1">
-              <ref role="1Px2BO" to="81hl:4zwXph4qF6O" resolve="Severity" />
-              <ref role="Rm8GQ" to="81hl:4zwXph4x4Z8" resolve="WARNING" />
+              <ref role="1Px2BO" to="mv3g:4zwXph4qF6O" resolve="Severity" />
+              <ref role="Rm8GQ" to="mv3g:4zwXph4x4Z8" resolve="WARNING" />
             </node>
             <node concept="3clFbS" id="4zwXph4Zlnn" role="3Kbo56">
               <node concept="3cpWs6" id="4zwXph4Zlno" role="3cqZAp">
                 <node concept="10M0yZ" id="4zwXph4ZqbJ" role="3cqZAk">
-                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="AllIcons.General" />
+                  <ref role="1PxDUh" to="z2i8:~AllIcons$General" resolve="General" />
                   <ref role="3cqZAo" to="z2i8:~AllIcons$General.Warning" resolve="Warning" />
                 </node>
               </node>
@@ -5409,7 +5427,7 @@
       <node concept="37vLTG" id="4zwXph4Zlnv" role="3clF46">
         <property role="TrG5h" value="kind" />
         <node concept="3uibUv" id="4zwXph4Zlnw" role="1tU5fm">
-          <ref role="3uigEE" to="81hl:4zwXph4wNxj" resolve="IssueTreeBuilder.Group.Kind" />
+          <ref role="3uigEE" to="mv3g:4zwXph4wNxj" resolve="Kind" />
         </node>
       </node>
       <node concept="3clFbS" id="4zwXph4Zlnx" role="3clF47">
@@ -5424,8 +5442,8 @@
           </node>
           <node concept="3KbdKl" id="4zwXph4ZlnA" role="3KbHQx">
             <node concept="Rm8GO" id="4zwXph4ZmOd" role="3Kbmr1">
-              <ref role="1Px2BO" to="81hl:4zwXph4wNxj" resolve="IssueTreeBuilder.Group.Kind" />
-              <ref role="Rm8GQ" to="81hl:4zwXph4wNxo" resolve="MODULE" />
+              <ref role="1Px2BO" to="mv3g:4zwXph4wNxj" resolve="Kind" />
+              <ref role="Rm8GQ" to="mv3g:4zwXph4wNxo" resolve="MODULE" />
             </node>
             <node concept="3clFbS" id="4zwXph4ZlnB" role="3Kbo56">
               <node concept="3cpWs6" id="4zwXph4ZlnC" role="3cqZAp">
@@ -5438,8 +5456,8 @@
           </node>
           <node concept="3KbdKl" id="4zwXph4ZlnF" role="3KbHQx">
             <node concept="Rm8GO" id="4zwXph4ZmOe" role="3Kbmr1">
-              <ref role="1Px2BO" to="81hl:4zwXph4wNxj" resolve="IssueTreeBuilder.Group.Kind" />
-              <ref role="Rm8GQ" to="81hl:4zwXph4wNxq" resolve="MODEL" />
+              <ref role="1Px2BO" to="mv3g:4zwXph4wNxj" resolve="Kind" />
+              <ref role="Rm8GQ" to="mv3g:4zwXph4wNxq" resolve="MODEL" />
             </node>
             <node concept="3clFbS" id="4zwXph4ZlnG" role="3Kbo56">
               <node concept="3cpWs6" id="4zwXph4ZlnH" role="3cqZAp">
@@ -5452,8 +5470,8 @@
           </node>
           <node concept="3KbdKl" id="4zwXph4ZlnK" role="3KbHQx">
             <node concept="Rm8GO" id="4zwXph4ZmOf" role="3Kbmr1">
-              <ref role="1Px2BO" to="81hl:4zwXph4wNxj" resolve="IssueTreeBuilder.Group.Kind" />
-              <ref role="Rm8GQ" to="81hl:4zwXph4wNxs" resolve="ROOT" />
+              <ref role="1Px2BO" to="mv3g:4zwXph4wNxj" resolve="Kind" />
+              <ref role="Rm8GQ" to="mv3g:4zwXph4wNxs" resolve="ROOT" />
             </node>
             <node concept="3clFbS" id="4zwXph4ZlnL" role="3Kbo56">
               <node concept="3cpWs6" id="4zwXph4ZlnM" role="3cqZAp">

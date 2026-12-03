@@ -123,12 +123,12 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createSideTransformationSectionCell_0() {
     List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
-    menuParts.add(new GenericMenuPart_a0a0a0a_1());
+    menuParts.add(new GenericMenuPart_a0a0a0a_2());
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "flag 'flagA'", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_u2u03x_a0a0a");
     return editorCell;
   }
-  private class GenericMenuPart_a0a0a0a_1 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0a0a0a_2 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override

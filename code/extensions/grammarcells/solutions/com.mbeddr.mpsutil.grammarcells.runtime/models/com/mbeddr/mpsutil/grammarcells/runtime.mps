@@ -456,6 +456,7 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
+      <concept id="7400021826771268254" name="jetbrains.mps.lang.smodel.structure.SNodePointerType" flags="ig" index="2sp9CU" />
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="1173122760281" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorsOperation" flags="nn" index="z$bX8" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
@@ -32978,14 +32979,13 @@
     <node concept="312cEg" id="2yFW2a6C5po" role="jymVt">
       <property role="TrG5h" value="menuParts" />
       <node concept="3Tm6S6" id="2yFW2a6C5pu" role="1B3o_S" />
-      <node concept="3uibUv" id="2yFW2a6CbKN" role="1tU5fm">
-        <ref role="3uigEE" to="33ny:~List" resolve="List" />
-        <node concept="3uibUv" id="2yFW2a6CbKO" role="11_B2D">
+      <node concept="_YKpA" id="2yFW2ahYWy3" role="1tU5fm">
+        <node concept="3uibUv" id="2yFW2ahYWy4" role="_ZDj9">
           <ref role="3uigEE" to="v95p:~MenuPart" resolve="MenuPart" />
-          <node concept="3uibUv" id="2yFW2a6CbKP" role="11_B2D">
+          <node concept="3uibUv" id="2yFW2ahYWy5" role="11_B2D">
             <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
           </node>
-          <node concept="3uibUv" id="2yFW2a6CbKQ" role="11_B2D">
+          <node concept="3uibUv" id="2yFW2ahYWy6" role="11_B2D">
             <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
           </node>
         </node>
@@ -33091,15 +33091,11 @@
       </node>
       <node concept="37vLTG" id="2yFW2a6CbL1" role="3clF46">
         <property role="TrG5h" value="node" />
-        <node concept="3uibUv" id="2yFW2a6CbL2" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-        </node>
+        <node concept="3Tqbb2" id="6LraPYDQ9NO" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="2yFW2a6CbL3" role="3clF46">
         <property role="TrG5h" value="trace" />
-        <node concept="3uibUv" id="2yFW2a6CbL4" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
-        </node>
+        <node concept="2sp9CU" id="6LraPYDQ9NP" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="2yFW2a6CbL5" role="3clF46">
         <property role="TrG5h" value="description" />
@@ -33107,14 +33103,13 @@
       </node>
       <node concept="37vLTG" id="2yFW2a6CbL7" role="3clF46">
         <property role="TrG5h" value="menuParts" />
-        <node concept="3uibUv" id="2yFW2a6P9va" role="1tU5fm">
-          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-          <node concept="3uibUv" id="2yFW2a6P9vb" role="11_B2D">
+        <node concept="_YKpA" id="2yFW2ahYWyJ" role="1tU5fm">
+          <node concept="3uibUv" id="2yFW2ahYWyK" role="_ZDj9">
             <ref role="3uigEE" to="v95p:~MenuPart" resolve="MenuPart" />
-            <node concept="3uibUv" id="2yFW2a6P9vc" role="11_B2D">
+            <node concept="3uibUv" id="2yFW2ahYWyL" role="11_B2D">
               <ref role="3uigEE" to="uddc:~TransformationMenuItem" resolve="TransformationMenuItem" />
             </node>
-            <node concept="3uibUv" id="2yFW2a6P9vd" role="11_B2D">
+            <node concept="3uibUv" id="2yFW2ahYWyM" role="11_B2D">
               <ref role="3uigEE" to="uddc:~TransformationMenuContext" resolve="TransformationMenuContext" />
             </node>
           </node>

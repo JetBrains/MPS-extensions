@@ -103,18 +103,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_2(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
-          LogContext.with(OptionalProperty_EditorBuilder.class, null, null, null).debug("EditorContext" + getEditorContext());
-          LogContext.with(OptionalProperty_EditorBuilder.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
-          return true;
-        }).invoke())) {
-          return false;
-        }
-        return myNode.getProperty(PROPS.intProperty$EBD9) != null;
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -125,6 +114,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
+      LogContext.with(OptionalProperty_EditorBuilder.class, null, null, null).debug("EditorContext" + getEditorContext());
+      LogContext.with(OptionalProperty_EditorBuilder.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
+      return true;
+    }).invoke())) {
+      return false;
+    }
+    return myNode.getProperty(PROPS.intProperty$EBD9) != null;
   }
   private EditorCell createCustomFactory_3() {
     return createCustomFactory_2(getEditorContext(), getNode());

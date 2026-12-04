@@ -11,6 +11,7 @@ import java.util.Collection;
 import com.google.common.collect.Lists;
 import jetbrains.mps.smodel.tempmodel.TemporaryModels;
 import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
@@ -59,7 +60,7 @@ public class ModelMergingRunner {
    * @return a temporary model
    */
   public static SModel run(SNode policy, SModel left, SModel right) {
-    SModel resultModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+    SModel resultModel = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.nonReloadableModule(SNodeOperations.getModel(policy).getRepository()));
     run(left, right, policy, resultModel);
     return resultModel;
   }

@@ -50,7 +50,7 @@ public class PropertyMergeExecution_Test extends BaseTransformationTest {
     public void test_testPropertyMerge() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy("SimplePropertyMerger"));
+        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy("SimplePropertyMerger"), myProject);
         merger.addToLeft(getAnnotatedNode("left"));
         merger.addToRight(getAnnotatedNode("right"));
 

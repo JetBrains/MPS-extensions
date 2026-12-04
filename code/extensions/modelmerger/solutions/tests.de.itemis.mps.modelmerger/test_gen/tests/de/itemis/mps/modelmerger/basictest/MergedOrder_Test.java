@@ -10,9 +10,9 @@ import jetbrains.mps.lang.test.runtime.TestParametersCacheBuilder;
 import org.junit.jupiter.api.Test;
 import jetbrains.mps.lang.test.runtime.BaseTestBody;
 import jetbrains.mps.lang.test.runtime.TransformationTest;
+import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
 import org.jetbrains.mps.openapi.model.SModel;
 import jetbrains.mps.smodel.tempmodel.TemporaryModels;
-import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import java.util.Map;
 import org.jetbrains.mps.openapi.language.SConcept;
@@ -62,10 +62,11 @@ public class MergedOrder_Test extends BaseTransformationTest {
     public void test_childSequenceTest() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
+        TempModuleOptions tempModule = TempModuleOptions.nonReloadableModule(myProject.getRepository());
         // Create test models with the test objects as respective roots
-        SModel testMdlSource = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+        SModel testMdlSource = TemporaryModels.getInstance().createEditable(false, tempModule);
         // To inspect the results in the IDE, use a resolved model-ptr to an existing model in the current repository, such as:
-        SModel testMdlDestination = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+        SModel testMdlDestination = TemporaryModels.getInstance().createEditable(false, tempModule);
         SModelOperations.addRootNode(testMdlSource, getAnnotatedNode("testSource"));
         SModelOperations.addRootNode(testMdlDestination, getAnnotatedNode("testDestination"));
 

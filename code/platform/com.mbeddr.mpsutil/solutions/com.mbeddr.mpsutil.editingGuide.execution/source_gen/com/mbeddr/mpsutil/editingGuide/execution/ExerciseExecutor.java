@@ -155,7 +155,7 @@ public class ExerciseExecutor {
 
   public SNode getSandboxExercise() {
     if (mySandboxExercise == null) {
-      SModel tempModel = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.forDefaultModule());
+      SModel tempModel = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.nonReloadableModule(myMpsProject.getRepository()));
 
       copyModelProperties(SNodeOperations.getModel(myOriginalExercise), tempModel);
       copyModuleDependencies(SNodeOperations.getModel(myOriginalExercise).getModule(), tempModel.getModule());

@@ -40,8 +40,10 @@ public class DiffView {
       final Wrappers._T<SNode> actualCleaned = new Wrappers._T<SNode>();
 
       repo.getModelAccess().runReadAction(() -> {
-        expectedCleaned.value = cloneNode(expected);
-        actualCleaned.value = cloneNode(actual);
+        // FWIW, repo here is MPSModuleRepository (see templates that generate usages of this method), the same as the one
+        // in use for TempModuleOption.forDefaultModule(), which implies write access here, and this read action {} being no-op
+        expectedCleaned.value = cloneNode(expected, repo);
+        actualCleaned.value = cloneNode(actual, repo);
       });
 
       final SModel expectedModel = SNodeOperations.getModel(expectedCleaned.value);
@@ -70,8 +72,9 @@ public class DiffView {
       final Wrappers._T<SNode> actualCleaned = new Wrappers._T<SNode>();
 
       repo.getModelAccess().runReadAction(() -> {
-        expectedCleaned.value = cloneNode(expected);
-        actualCleaned.value = cloneNode(actual);
+        // see comment about similar read action, above.
+        expectedCleaned.value = cloneNode(expected, repo);
+        actualCleaned.value = cloneNode(actual, repo);
       });
 
       final SModel expectedModel = SNodeOperations.getModel(expectedCleaned.value);
@@ -120,14 +123,14 @@ public class DiffView {
    * @return Clone of expected model placed in temp. model
    */
   @Nullable
-  public static SNode cloneNode(SNode expected) {
+  public static SNode cloneNode(SNode expected, SRepository repo4temp) {
     SNode copy = SNodeOperations.copyNode(expected);
 
     if ((new IAttributeDescriptor.NodeAttribute(CONCEPTS.TestNodeAnnotation$27).get(expected) != null)) {
       // remove test label from diff view
       SNodeOperations.deleteNode(new IAttributeDescriptor.NodeAttribute(CONCEPTS.TestNodeAnnotation$27).get(copy));
     }
-    addToTempModel(copy);
+    addToTempModel(copy, repo4temp);
     return copy;
   }
 
@@ -137,16 +140,16 @@ public class DiffView {
    * @param node nodes in assert
    */
   @Nullable
-  private static SModel addToTempModel(SNode node) {
+  private static SModel addToTempModel(SNode node, SRepository repo4temp) {
     // in memory ast
     if (node.getModel() == null) {
-      SModel tmp = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.forDefaultModule());
+      SModel tmp = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.nonReloadableModule(repo4temp));
       SModelOperations.addRootNode(tmp, node);
       return tmp;
     }
     // in generator output
     if (node.getModel().getModule() instanceof TransientSModule) {
-      SModel tmp = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.forDefaultModule());
+      SModel tmp = TemporaryModels.getInstance().createEditable(true, TempModuleOptions.nonReloadableModule(repo4temp));
       SModelOperations.addRootNode(tmp, node);
       return tmp;
     }

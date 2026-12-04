@@ -2528,6 +2528,7 @@
             <node concept="2YIFZM" id="5hEfjVnB_8R" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tOK1" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod3Pf" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLHxOo" resolve="testSource" />
               </node>
@@ -2543,6 +2544,7 @@
             <node concept="2YIFZM" id="5hEfjVnB_95" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tOUx" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod3Zv" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLHxOu" resolve="testDestination" />
               </node>
@@ -2776,6 +2778,7 @@
             <node concept="2YIFZM" id="5hEfjVnBAoy" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tR8G" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVocVgR" role="37wK5m">
                 <ref role="3xOPvv" node="5hEfjVnAZUr" resolve="testSource" />
               </node>
@@ -2791,6 +2794,7 @@
             <node concept="2YIFZM" id="5hEfjVnBAoK" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tRlY" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVocV6A" role="37wK5m">
                 <ref role="3xOPvv" node="5hEfjVnAZUy" resolve="testDestination" />
               </node>
@@ -3053,6 +3057,7 @@
             <node concept="2YIFZM" id="5hEfjVnB_yY" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tPvP" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod3mI" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLInPv" resolve="testSource" />
               </node>
@@ -3068,6 +3073,7 @@
             <node concept="2YIFZM" id="5hEfjVnB_zc" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tPOR" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod3x0" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLInP_" resolve="testDestination" />
               </node>
@@ -3323,6 +3329,7 @@
             <node concept="2YIFZM" id="3O6HwxRT2u8" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tRJS" role="37wK5m" />
               <node concept="3xONca" id="3O6HwxRT2u9" role="37wK5m">
                 <ref role="3xOPvv" node="3O6HwxRT2vp" resolve="testSource" />
               </node>
@@ -3338,6 +3345,7 @@
             <node concept="2YIFZM" id="3O6HwxRT2ud" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tRXa" role="37wK5m" />
               <node concept="3xONca" id="3O6HwxRT2ue" role="37wK5m">
                 <ref role="3xOPvv" node="3O6HwxRT2vw" resolve="testDestination" />
               </node>
@@ -3617,6 +3625,7 @@
             <node concept="2YIFZM" id="5hEfjVnB$pO" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tLDv" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod4Mf" role="37wK5m">
                 <ref role="3xOPvv" node="6IWRPdWGWrl" resolve="testSource" />
               </node>
@@ -3630,6 +3639,7 @@
             <node concept="2YIFZM" id="5hEfjVnB$q2" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tMLN" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod5mZ" role="37wK5m">
                 <ref role="3xOPvv" node="6IWRPdWGVTC" resolve="testDestination" />
               </node>
@@ -4196,9 +4206,17 @@
               <node concept="liA8E" id="5hEfjVnBdTr" role="2OqNvi">
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
                 <node concept="3clFbT" id="5hEfjVnBdTs" role="37wK5m" />
-                <node concept="2YIFZM" id="5hEfjVnBdTt" role="37wK5m">
+                <node concept="2YIFZM" id="41fiVc$tIqS" role="37wK5m">
+                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                   <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                  <node concept="2OqwBi" id="41fiVc$tJ31" role="37wK5m">
+                    <node concept="37vLTw" id="41fiVc$tIK9" role="2Oq$k0">
+                      <ref role="3cqZAo" node="41fiVc$tHRt" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="41fiVc$tJE6" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
@@ -4269,6 +4287,12 @@
       </node>
       <node concept="3uibUv" id="5hEfjVnBdTk" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+      </node>
+      <node concept="37vLTG" id="41fiVc$tHRt" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="41fiVc$tHRu" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+        </node>
       </node>
       <node concept="37vLTG" id="5hEfjVnBdTi" role="3clF46">
         <property role="TrG5h" value="tSystem" />
@@ -4353,6 +4377,7 @@
             <node concept="2YIFZM" id="5hEfjVnBA1E" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tQxw" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod2Sf" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLJoXc" resolve="testSource" />
               </node>
@@ -4368,6 +4393,7 @@
             <node concept="2YIFZM" id="5hEfjVnBA1S" role="33vP2m">
               <ref role="37wK5l" node="5hEfjVnBdTg" resolve="makeTempModelFrom" />
               <ref role="1Pybhc" node="5hEfjVnBcMg" resolve="TestUtil" />
+              <node concept="1jxXqW" id="41fiVc$tQIM" role="37wK5m" />
               <node concept="3xONca" id="5hEfjVod32v" role="37wK5m">
                 <ref role="3xOPvv" node="4JVExmLJoXj" resolve="testDestination" />
               </node>

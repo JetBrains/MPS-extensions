@@ -382,6 +382,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rqVy" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -448,6 +449,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rr0c" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -540,6 +542,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rqOX" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -635,6 +638,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rnQs" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -727,6 +731,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rr75" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -844,6 +849,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="1jxXqW" id="41fiVc$rreW" role="37wK5m" />
               </node>
             </node>
           </node>
@@ -1021,6 +1027,26 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="41fiVc$ru3m" role="3cqZAp">
+          <node concept="3cpWsn" id="41fiVc$ru3n" role="3cpWs9">
+            <property role="TrG5h" value="tempModule" />
+            <node concept="3uibUv" id="41fiVc$rtY1" role="1tU5fm">
+              <ref role="3uigEE" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+            </node>
+            <node concept="2YIFZM" id="41fiVc$ru3o" role="33vP2m">
+              <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
+              <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+              <node concept="2OqwBi" id="41fiVc$ru3p" role="37wK5m">
+                <node concept="37vLTw" id="41fiVc$ru3q" role="2Oq$k0">
+                  <ref role="3cqZAo" node="41fiVc$rpGp" resolve="project" />
+                </node>
+                <node concept="liA8E" id="41fiVc$ru3r" role="2OqNvi">
+                  <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="uhx_ua7AFZ" role="3cqZAp">
           <node concept="37vLTI" id="uhx_ua7AG0" role="3clFbG">
             <node concept="2OqwBi" id="uhx_ua7AG1" role="37vLTx">
@@ -1031,9 +1057,8 @@
               <node concept="liA8E" id="uhx_ua7AG3" role="2OqNvi">
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
                 <node concept="3clFbT" id="uhx_ua7AG4" role="37wK5m" />
-                <node concept="2YIFZM" id="uhx_ua7AG5" role="37wK5m">
-                  <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <node concept="37vLTw" id="41fiVc$ru3s" role="37wK5m">
+                  <ref role="3cqZAo" node="41fiVc$ru3n" resolve="tempModule" />
                 </node>
               </node>
             </node>
@@ -1052,9 +1077,8 @@
               <node concept="liA8E" id="uhx_ua7AGb" role="2OqNvi">
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
                 <node concept="3clFbT" id="uhx_ua7AGc" role="37wK5m" />
-                <node concept="2YIFZM" id="uhx_ua7AGd" role="37wK5m">
-                  <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <node concept="37vLTw" id="41fiVc$ruxO" role="37wK5m">
+                  <ref role="3cqZAo" node="41fiVc$ru3n" resolve="tempModule" />
                 </node>
               </node>
             </node>
@@ -1073,9 +1097,8 @@
               <node concept="liA8E" id="uhx_ua7AGj" role="2OqNvi">
                 <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
                 <node concept="3clFbT" id="uhx_ua7AGk" role="37wK5m" />
-                <node concept="2YIFZM" id="uhx_ua7AGl" role="37wK5m">
-                  <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
-                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                <node concept="37vLTw" id="41fiVc$rvAZ" role="37wK5m">
+                  <ref role="3cqZAo" node="41fiVc$ru3n" resolve="tempModule" />
                 </node>
               </node>
             </node>
@@ -1089,6 +1112,12 @@
         <property role="TrG5h" value="policy" />
         <node concept="3Tqbb2" id="uhx_ua7AGo" role="1tU5fm">
           <ref role="ehGHo" to="mopj:1EbzjT2RcU7" resolve="ModelMergingPolicy" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="41fiVc$rpGp" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="41fiVc$rpGq" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
         </node>
       </node>
     </node>

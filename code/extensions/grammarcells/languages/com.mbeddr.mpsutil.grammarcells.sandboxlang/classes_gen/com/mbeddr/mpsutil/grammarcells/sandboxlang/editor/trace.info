@@ -423,7 +423,7 @@
     </file>
     <file name="IncludeBeforeAfterTransformations.java">
       <unit at="35,0,43,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a0" />
-      <unit at="43,0,51,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a1_0" />
+      <unit at="43,0,51,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations$GenericMenuPart_a1_1" />
       <unit at="17,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.IncludeBeforeAfterTransformations" />
     </file>
     <file name="template_GrammarCellsSideTransformationsMenu.java">
@@ -4291,7 +4291,7 @@
       <unit id="3414362762583102233" at="211,0,214,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$CONCEPTS" />
       <unit id="3414362762583102233" at="215,0,218,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$LINKS" />
       <unit id="3414362762583102233" at="126,50,131,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$1" />
-      <unit id="3414362762583102233" at="135,0,145,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$GenericMenuPart_a0a0a0a_0" />
+      <unit id="3414362762583102233" at="135,0,145,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$GenericMenuPart_a0a0a0a_1" />
       <unit id="3414362762583102233" at="149,0,200,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder$childASingleRoleHandler_u2u03x_b0a" />
       <unit id="3414362762583102233" at="36,0,219,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_DisabledFlagSubstitution_EditorBuilder" />
     </file>
@@ -10269,7 +10269,7 @@
       <unit id="5465812603479727100" at="215,0,218,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$CONCEPTS" />
       <unit id="5465812603479727100" at="219,0,222,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$LINKS" />
       <unit id="5465812603479727100" at="130,50,135,5" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$1" />
-      <unit id="5465812603479727100" at="139,0,149,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$GenericMenuPart_a0a0a0a_1" />
+      <unit id="5465812603479727100" at="139,0,149,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$GenericMenuPart_a0a0a0a_0" />
       <unit id="5465812603479727100" at="153,0,204,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder$childASingleRoleHandler_ml3ukb_b0a" />
       <unit id="5465812603479727100" at="38,0,223,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.TEST_FlagNextToChild_EditorBuilder" />
     </file>
@@ -12527,7 +12527,7 @@
       </scope>
       <unit id="6709378149504660762" at="68,0,71,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$CONCEPTS" />
       <unit id="6709378149504660762" at="38,0,52,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a0_1" />
-      <unit id="6709378149504660762" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a1_1" />
+      <unit id="6709378149504660762" at="52,0,67,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0$GenericMenuPart_a1_0" />
       <unit id="6709378149504660762" at="20,0,72,0" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.BracketsCell_SideTransformations_BracketsExpression_a0" />
     </file>
     <file name="BracketsExpression_Editor.java">

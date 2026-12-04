@@ -20,7 +20,6 @@ import java.util.List;
 import jetbrains.mps.lang.editor.menus.MenuPart;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
 import com.mbeddr.mpsutil.grammarcells.runtime.OptionalCellUtil;
 import jetbrains.mps.nodeEditor.cellProviders.AbstractCellListHandler;
@@ -97,16 +96,13 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     return editorCell;
   }
   private EditorCell createSideTransformationSectionCell_0() {
-    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for TEST_OptionalWithoutText_Multiple.child") {
-      @Override
-      public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0b0a());
-      }
-    };
+    List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
+    menuParts.add(new GenericMenuPart_a0b0a_0());
+    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for TEST_OptionalWithoutText_Multiple.child", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_8l7c1u_b0a");
     return editorCell;
   }
-  private class GenericMenuPart_a0b0a implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0b0a_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override
@@ -116,24 +112,23 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
-          LogContext.with(TEST_OptionalWithoutText_Multiple_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
-          LogContext.with(TEST_OptionalWithoutText_Multiple_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
-          return true;
-        }).invoke())) {
-          return false;
-        }
-        return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.child$zJ0)).isNotEmpty();
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return jetbrains.mps.nodeEditor.cells.EditorCell_Collection.createVertical(editorContext, node);
     }
 
     final EditorCell cell = createRefNodeList_0();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> cell).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
+      LogContext.with(TEST_OptionalWithoutText_Multiple_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
+      LogContext.with(TEST_OptionalWithoutText_Multiple_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
+      return true;
+    }).invoke())) {
+      return false;
+    }
+    return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.child$zJ0)).isNotEmpty();
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());

@@ -56,13 +56,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
-        LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
-        return true;
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -70,24 +64,28 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> cell).invoke();
     return editorCell;
   }
+  private boolean showWrapped_0() {
+    LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
+    LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
+    return true;
+  }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
   }
   private EditorCell createCustomFactory_2(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
-        LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
-        return true;
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_1())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
     final EditorCell cell = createSplittableCell_0();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> cell).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_1() {
+    LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("EditorContext" + getEditorContext());
+    LogContext.with(IntLiteral_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
+    return true;
   }
   private EditorCell createCustomFactory_3() {
     return createCustomFactory_2(getEditorContext(), getNode());

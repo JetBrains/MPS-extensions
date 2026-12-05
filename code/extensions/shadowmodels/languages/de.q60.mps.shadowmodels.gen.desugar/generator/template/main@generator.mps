@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:aa3dfe70-f94f-48c3-901d-49c9a952f502(main@generator)">
+<model ref="r:aa3dfe70-f94f-48c3-901d-49c9a952f502(de.q60.mps.shadowmodels.gen.desugar.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />

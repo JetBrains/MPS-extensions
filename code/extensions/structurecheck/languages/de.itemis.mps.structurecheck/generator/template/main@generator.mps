@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:c46cda72-c4ea-4697-bc78-94cc192adb34(de.slisson.mps.structurecheck.generator.template.main@generator)">
+<model ref="r:c46cda72-c4ea-4697-bc78-94cc192adb34(de.itemis.mps.structurecheck.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="b401a680-8325-4110-8fd3-84331ff25bef" name="jetbrains.mps.lang.generator" version="4" />

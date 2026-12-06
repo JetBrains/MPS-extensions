@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:86e5b406-daab-41a3-9a8d-885e22836214(main@generator)">
+<model ref="r:86e5b406-daab-41a3-9a8d-885e22836214(de.q60.mps.shadowmodels.transformation.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="bc963c22-d419-49b6-8543-ea411eb9d3a1" name="de.q60.mps.polymorphicfunctions" version="-1" />

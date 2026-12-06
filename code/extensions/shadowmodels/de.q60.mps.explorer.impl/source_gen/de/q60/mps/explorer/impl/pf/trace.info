@@ -535,7 +535,7 @@
       <node id="3835579364261373417" at="468,101,469,23" concept="8" />
       <node id="3835579364261371234" at="470,9,471,20" concept="8" />
       <node id="3835579364261434759" at="473,93,474,200" concept="7" />
-      <node id="3835579364261374371" at="474,200,475,194" concept="8" />
+      <node id="3835579364261374371" at="474,200,475,218" concept="8" />
       <node id="3835579364261371234" at="478,59,479,32" concept="8" />
       <node id="3835579364261371234" at="482,47,483,26" concept="8" />
       <node id="3835579364261371234" at="486,53,487,24" concept="8" />
@@ -751,9 +751,9 @@
       <node id="5040817937620983591" at="900,0,903,0" concept="6" trace="execute#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Ljava/lang/Object;" />
       <node id="5040817937620984713" at="924,99,927,9" concept="5" />
       <node id="5040817937620984709" at="930,0,933,0" concept="6" trace="execute#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Ljava/lang/Object;" />
-      <node id="3835579364261452179" at="947,77,950,5" concept="5" />
-      <node id="3835579364261451621" at="953,86,956,5" concept="5" />
-      <node id="3835579364261450405" at="959,89,962,5" concept="5" />
+      <node id="3835579364261452179" at="947,85,950,5" concept="5" />
+      <node id="3835579364261451621" at="953,94,956,5" concept="5" />
+      <node id="3835579364261450405" at="959,97,962,5" concept="5" />
       <node id="7947335862488529154" at="70,0,74,0" concept="6" trace="getId#()Ljava/lang/String;" />
       <node id="7947335862488529154" at="87,0,91,0" concept="6" trace="getParameterTypes#()Ljava/lang/Iterable;" />
       <node id="7947335862488529154" at="91,0,95,0" concept="6" trace="getContextIds#()Ljava/lang/Iterable;" />
@@ -890,9 +890,9 @@
       <node id="5040817937620982513" at="864,0,870,0" concept="6" trace="isApplicable#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Z" />
       <node id="5040817937620983591" at="894,0,900,0" concept="6" trace="isApplicable#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Z" />
       <node id="5040817937620984709" at="924,0,930,0" concept="6" trace="isApplicable#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Z" />
-      <node id="3835579364261452179" at="947,0,953,0" concept="11" trace="check_sog9z1_a0a0a1a91#(Lorg/jetbrains/mps/openapi/language/SProperty;)Ljava/lang/String;" />
-      <node id="3835579364261451621" at="953,0,959,0" concept="11" trace="check_sog9z1_a0a0a0a1a91#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Ljava/lang/String;" />
-      <node id="3835579364261450405" at="959,0,965,0" concept="11" trace="check_sog9z1_a0a0a0a0b0t#(Lorg/jetbrains/mps/openapi/language/SProperty;)Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="3835579364261452179" at="947,0,953,0" concept="11" trace="check_sog9z1_a0a0a1a5a0b0a11a1#(Lorg/jetbrains/mps/openapi/language/SProperty;)Ljava/lang/String;" />
+      <node id="3835579364261451621" at="953,0,959,0" concept="11" trace="check_sog9z1_a0a0a0a1a5a0b0a11a1#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Ljava/lang/String;" />
+      <node id="3835579364261450405" at="959,0,965,0" concept="11" trace="check_sog9z1_a0a0a0a0b0f0a1a0l0b#(Lorg/jetbrains/mps/openapi/language/SProperty;)Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="7947335862488529154" at="80,0,87,0" concept="6" trace="execute#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Ljava/lang/Object;" />
       <node id="7947335862488823985" at="218,0,225,0" concept="6" trace="execute#(Lde/q60/mps/polymorphicfunctions/runtime/IPFContext;Lde/q60/mps/polymorphicfunctions/runtime/ParameterList;)Ljava/lang/Object;" />
       <node id="4443288655418898864" at="55,103,63,5" concept="13" />
@@ -1095,7 +1095,7 @@
       <scope id="3563759348667560133" at="176,117,178,56">
         <var name="action" id="4269470121466988960" />
       </scope>
-      <scope id="3835579364261371234" at="473,93,475,194">
+      <scope id="3835579364261371234" at="473,93,475,218">
         <var name="role" id="3835579364261434760" />
       </scope>
       <scope id="3835579364261507348" at="538,93,540,277">
@@ -1323,9 +1323,9 @@
       <scope id="5040817937620984709" at="933,0,937,0" />
       <scope id="5040817937620984709" at="937,0,941,0" />
       <scope id="5040817937620984709" at="941,0,945,0" />
-      <scope id="3835579364261452179" at="947,77,951,16" />
-      <scope id="3835579364261451621" at="953,86,957,16" />
-      <scope id="3835579364261450405" at="959,89,963,16" />
+      <scope id="3835579364261452179" at="947,85,951,16" />
+      <scope id="3835579364261451621" at="953,94,957,16" />
+      <scope id="3835579364261450405" at="959,97,963,16" />
       <scope id="4443288655418898864" at="58,5,63,5">
         <var name="ex" id="4443288655418898864" />
       </scope>

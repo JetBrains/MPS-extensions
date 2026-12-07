@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:5eb5860d-3154-4806-99cf-23c69cadec14(main@generator)">
+<model ref="r:5eb5860d-3154-4806-99cf-23c69cadec14(de.q60.mps.virtualinterfaces.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="bc963c22-d419-49b6-8543-ea411eb9d3a1" name="de.q60.mps.polymorphicfunctions" version="0" />

@@ -5,6 +5,17 @@ All notable changes to the mbeddr platform will be documented in this file.
 The format is _loosely_ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). The project does _not_ follow
 Semantic Versioning and the changes are simply documented in reverse chronological order, grouped by calendar month.
 
+# December 2026
+
+## Removed
+
+- `com.mbeddr.doc.aspect`: `IDocumentationHandler` and `TabbedDocViewer.addOnShowListener()`/`removeOnShowListener()` were removed.
+
+## Fixed
+
+- `com.mbeddr.mpsutil.contextactions`: The "Context Actions 2" tool window no longer fails to register, with a `NullPointerException` in `ContextActionsTool_Tool`, when the selection changes before tool windows are initialized.
+- `com.mbeddr.doc.aspect`: Various improvements to the documentation tool window. It is now called "Language Documentation" to avoid a conflict with the "Documentation" tool window of MPS, follows the selection and the open editors more reliably, no longer reacts to other projects, keeps the selected tab, and opens links on Ctrl/Cmd+click.
+
 # November 2026
 
 ## Changed
@@ -22,6 +33,9 @@ Semantic Versioning and the changes are simply documented in reverse chronologic
 
 - `com.mbeddr.mpsutil.review`: The `RemoveComments` intention no longer leaves an empty comment container behind.
 - `com.mbeddr.mpsutil.review`: The `RemoveComments` intention also removes the replies to a removed note instead of leaving them with a dangling reference.
+- `com.mbeddr.doc.gen_xhtml`: Line breaks in text are turned into `<br/>` elements on Windows too ([#2063](https://github.com/JetBrains/MPS-extensions/issues/2063)).
+- `com.mbeddr.doc.gen_xhtml`, `com.mbeddr.doc.gen_markdown`: Relative paths of images and links between documents use forward slashes on Windows too ([#1985](https://github.com/JetBrains/MPS-extensions/issues/1985)).
+- `com.mbeddr.doc.gen_latex`: The path of the default prolog in `\input` uses forward slashes on Windows too.
 
 # September 2026
 

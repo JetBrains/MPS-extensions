@@ -2,7 +2,7 @@
 <model ref="r:12584d60-2d80-4ca9-9c6e-b79d499da0cf(de.itemis.mps.editor.celllayout.layout)">
   <persistence version="9" />
   <languages>
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="5dc5fc0d-37ef-4782-8192-8b5ce1f69f80" name="jetbrains.mps.baseLanguage.extensionMethods" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
@@ -290,15 +290,9 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
       </concept>
     </language>
     <language id="760a0a8c-eabb-4521-8bfd-65db761a9ba3" name="jetbrains.mps.baseLanguage.logging">
@@ -1113,9 +1107,42 @@
         </node>
       </node>
       <node concept="P$JXv" id="40e1npHndgs" role="lGtFl">
-        <node concept="TZ5HA" id="40e1npHndgt" role="TZ5H$">
-          <node concept="1dT_AC" id="40e1npHndgu" role="1dT_Ay">
-            <property role="1dT_AB" value="The ascent this layoutable would have, if it had the given size" />
+        <node concept="1PaTwC" id="L0S2CpU65Z" role="1Vez_I">
+          <node concept="3oM_SD" id="L0S2CpU660" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU661" role="1PaTwD">
+            <property role="3oM_SC" value="ascent" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU662" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU663" role="1PaTwD">
+            <property role="3oM_SC" value="layoutable" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU664" role="1PaTwD">
+            <property role="3oM_SC" value="would" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU665" role="1PaTwD">
+            <property role="3oM_SC" value="have," />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU666" role="1PaTwD">
+            <property role="3oM_SC" value="if" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU667" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU668" role="1PaTwD">
+            <property role="3oM_SC" value="had" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU669" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU66a" role="1PaTwD">
+            <property role="3oM_SC" value="given" />
+          </node>
+          <node concept="3oM_SD" id="L0S2CpU66b" role="1PaTwD">
+            <property role="3oM_SC" value="size" />
           </node>
         </node>
       </node>
@@ -9660,14 +9687,92 @@
         </node>
       </node>
       <node concept="P$JXv" id="4dQfcXcYvHg" role="lGtFl">
-        <node concept="TZ5HA" id="4dQfcXcYvHh" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvHi" role="1dT_Ay">
-            <property role="1dT_AB" value="Returns the index of the word after which the line is best wrapped, from &lt;code&gt;from&lt;/code&gt; to &lt;code&gt;to&lt;/code&gt;, or -1" />
+        <node concept="1PaTwC" id="2x7lgTwEk9m" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEk9n" role="1PaTwD">
+            <property role="3oM_SC" value="Returns" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9o" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9p" role="1PaTwD">
+            <property role="3oM_SC" value="index" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9q" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9r" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9s" role="1PaTwD">
+            <property role="3oM_SC" value="word" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9t" role="1PaTwD">
+            <property role="3oM_SC" value="after" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9u" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9v" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9w" role="1PaTwD">
+            <property role="3oM_SC" value="line" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9x" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9y" role="1PaTwD">
+            <property role="3oM_SC" value="best" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9z" role="1PaTwD">
+            <property role="3oM_SC" value="wrapped," />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9$" role="1PaTwD">
+            <property role="3oM_SC" value="from" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9_" role="1PaTwD">
+            <property role="3oM_SC" value="&lt;code&gt;from&lt;/code&gt;" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9A" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9B" role="1PaTwD">
+            <property role="3oM_SC" value="&lt;code&gt;to&lt;/code&gt;," />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9C" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9D" role="1PaTwD">
+            <property role="3oM_SC" value="-1" />
           </node>
         </node>
-        <node concept="TZ5HA" id="4dQfcXcYvHj" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvHk" role="1dT_Ay">
-            <property role="1dT_AB" value="if no-wrap forbids all of them (see {@link #isWrapAllowedBefore(ILayoutable)})." />
+        <node concept="1PaTwC" id="2x7lgTwEk9E" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEk9F" role="1PaTwD">
+            <property role="3oM_SC" value="if" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9G" role="1PaTwD">
+            <property role="3oM_SC" value="no-wrap" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9H" role="1PaTwD">
+            <property role="3oM_SC" value="forbids" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9I" role="1PaTwD">
+            <property role="3oM_SC" value="all" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9J" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9K" role="1PaTwD">
+            <property role="3oM_SC" value="them" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9L" role="1PaTwD">
+            <property role="3oM_SC" value="(see" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9M" role="1PaTwD">
+            <property role="3oM_SC" value="{@link" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9N" role="1PaTwD">
+            <property role="3oM_SC" value="#isWrapAllowedBefore(ILayoutable)})." />
           </node>
         </node>
       </node>
@@ -9758,24 +9863,183 @@
       <node concept="3Tmbuc" id="4dQfcXcYvqJ" role="1B3o_S" />
       <node concept="10P_77" id="4dQfcXcYvqK" role="3clF45" />
       <node concept="P$JXv" id="4dQfcXcYvqL" role="lGtFl">
-        <node concept="TZ5HA" id="4dQfcXcYvqM" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvqN" role="1dT_Ay">
-            <property role="1dT_AB" value="Whether a line may wrap before the given word." />
+        <node concept="1PaTwC" id="2x7lgTwEk9O" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEk9P" role="1PaTwD">
+            <property role="3oM_SC" value="Whether" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9Q" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9R" role="1PaTwD">
+            <property role="3oM_SC" value="line" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9S" role="1PaTwD">
+            <property role="3oM_SC" value="may" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9T" role="1PaTwD">
+            <property role="3oM_SC" value="wrap" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9U" role="1PaTwD">
+            <property role="3oM_SC" value="before" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9V" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9W" role="1PaTwD">
+            <property role="3oM_SC" value="given" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEk9X" role="1PaTwD">
+            <property role="3oM_SC" value="word." />
           </node>
         </node>
-        <node concept="TZ5HA" id="4dQfcXcYvqO" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvqP" role="1dT_Ay">
-            <property role="1dT_AB" value="This follows the meaning of indent-layout-no-wrap in the MPS indent layout (CellLayout_Indent): a cell with no-wrap" />
+        <node concept="1PaTwC" id="2x7lgTwEk9Y" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEk9Z" role="1PaTwD">
+            <property role="3oM_SC" value="This" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka0" role="1PaTwD">
+            <property role="3oM_SC" value="follows" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka1" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka2" role="1PaTwD">
+            <property role="3oM_SC" value="meaning" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka3" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka4" role="1PaTwD">
+            <property role="3oM_SC" value="indent-layout-no-wrap" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka5" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka6" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka7" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka8" role="1PaTwD">
+            <property role="3oM_SC" value="indent" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka9" role="1PaTwD">
+            <property role="3oM_SC" value="layout" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaa" role="1PaTwD">
+            <property role="3oM_SC" value="(CellLayout_Indent):" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkab" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkac" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkad" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkae" role="1PaTwD">
+            <property role="3oM_SC" value="no-wrap" />
           </node>
         </node>
-        <node concept="TZ5HA" id="4dQfcXcYvqQ" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvqR" role="1dT_Ay">
-            <property role="1dT_AB" value="does not start a wrapped line, and neither does the first cell of a collection with no-wrap, at any depth. The other" />
+        <node concept="1PaTwC" id="2x7lgTwEkaf" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEkag" role="1PaTwD">
+            <property role="3oM_SC" value="does" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkah" role="1PaTwD">
+            <property role="3oM_SC" value="not" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkai" role="1PaTwD">
+            <property role="3oM_SC" value="start" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaj" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkak" role="1PaTwD">
+            <property role="3oM_SC" value="wrapped" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkal" role="1PaTwD">
+            <property role="3oM_SC" value="line," />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkam" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkan" role="1PaTwD">
+            <property role="3oM_SC" value="neither" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkao" role="1PaTwD">
+            <property role="3oM_SC" value="does" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkap" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaq" role="1PaTwD">
+            <property role="3oM_SC" value="first" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkar" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkas" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkat" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkau" role="1PaTwD">
+            <property role="3oM_SC" value="collection" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkav" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaw" role="1PaTwD">
+            <property role="3oM_SC" value="no-wrap," />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkax" role="1PaTwD">
+            <property role="3oM_SC" value="at" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkay" role="1PaTwD">
+            <property role="3oM_SC" value="any" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaz" role="1PaTwD">
+            <property role="3oM_SC" value="depth." />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka$" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEka_" role="1PaTwD">
+            <property role="3oM_SC" value="other" />
           </node>
         </node>
-        <node concept="TZ5HA" id="4dQfcXcYvqS" role="TZ5H$">
-          <node concept="1dT_AC" id="4dQfcXcYvqT" role="1dT_Ay">
-            <property role="1dT_AB" value="cells of such a collection can start a wrapped line." />
+        <node concept="1PaTwC" id="2x7lgTwEkaA" role="1Vez_I">
+          <node concept="3oM_SD" id="2x7lgTwEkaB" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaC" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaD" role="1PaTwD">
+            <property role="3oM_SC" value="such" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaE" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaF" role="1PaTwD">
+            <property role="3oM_SC" value="collection" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaG" role="1PaTwD">
+            <property role="3oM_SC" value="can" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaH" role="1PaTwD">
+            <property role="3oM_SC" value="start" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaI" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaJ" role="1PaTwD">
+            <property role="3oM_SC" value="wrapped" />
+          </node>
+          <node concept="3oM_SD" id="2x7lgTwEkaK" role="1PaTwD">
+            <property role="3oM_SC" value="line." />
           </node>
         </node>
       </node>
@@ -11745,19 +12009,163 @@
           </node>
         </node>
         <node concept="P$JXv" id="1jjIdHJffR1" role="lGtFl">
-          <node concept="TZ5HA" id="1jjIdHJffR2" role="TZ5H$">
-            <node concept="1dT_AC" id="1jjIdHJffR3" role="1dT_Ay">
-              <property role="1dT_AB" value="If a wrap is done at the beginning of a line it can happen that the content after the wrap is to long." />
+          <node concept="1PaTwC" id="L0S2CpU66c" role="1Vez_I">
+            <node concept="3oM_SD" id="L0S2CpU66d" role="1PaTwD">
+              <property role="3oM_SC" value="If" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66e" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66f" role="1PaTwD">
+              <property role="3oM_SC" value="wrap" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66g" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66h" role="1PaTwD">
+              <property role="3oM_SC" value="done" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66i" role="1PaTwD">
+              <property role="3oM_SC" value="at" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66j" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66k" role="1PaTwD">
+              <property role="3oM_SC" value="beginning" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66l" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66m" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66n" role="1PaTwD">
+              <property role="3oM_SC" value="line" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66o" role="1PaTwD">
+              <property role="3oM_SC" value="it" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66p" role="1PaTwD">
+              <property role="3oM_SC" value="can" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66q" role="1PaTwD">
+              <property role="3oM_SC" value="happen" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66r" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66s" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66t" role="1PaTwD">
+              <property role="3oM_SC" value="content" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66u" role="1PaTwD">
+              <property role="3oM_SC" value="after" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66v" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66w" role="1PaTwD">
+              <property role="3oM_SC" value="wrap" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66x" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66y" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66z" role="1PaTwD">
+              <property role="3oM_SC" value="long." />
             </node>
           </node>
-          <node concept="TZ5HA" id="1jjIdHJfkHd" role="TZ5H$">
-            <node concept="1dT_AC" id="1jjIdHJfkHe" role="1dT_Ay">
-              <property role="1dT_AB" value="This usually happens when the first word has a smaller width than the last word." />
+          <node concept="1PaTwC" id="L0S2CpU66$" role="1Vez_I">
+            <node concept="3oM_SD" id="L0S2CpU66_" role="1PaTwD">
+              <property role="3oM_SC" value="This" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66A" role="1PaTwD">
+              <property role="3oM_SC" value="usually" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66B" role="1PaTwD">
+              <property role="3oM_SC" value="happens" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66C" role="1PaTwD">
+              <property role="3oM_SC" value="when" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66D" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66E" role="1PaTwD">
+              <property role="3oM_SC" value="first" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66F" role="1PaTwD">
+              <property role="3oM_SC" value="word" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66G" role="1PaTwD">
+              <property role="3oM_SC" value="has" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66H" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66I" role="1PaTwD">
+              <property role="3oM_SC" value="smaller" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66J" role="1PaTwD">
+              <property role="3oM_SC" value="width" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66K" role="1PaTwD">
+              <property role="3oM_SC" value="than" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66L" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66M" role="1PaTwD">
+              <property role="3oM_SC" value="last" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66N" role="1PaTwD">
+              <property role="3oM_SC" value="word." />
             </node>
           </node>
-          <node concept="TZ5HA" id="1jjIdHJfkLs" role="TZ5H$">
-            <node concept="1dT_AC" id="1jjIdHJfkLt" role="1dT_Ay">
-              <property role="1dT_AB" value="In that case we have to avoid a wrap after the first word." />
+          <node concept="1PaTwC" id="L0S2CpU66O" role="1Vez_I">
+            <node concept="3oM_SD" id="L0S2CpU66P" role="1PaTwD">
+              <property role="3oM_SC" value="In" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66Q" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66R" role="1PaTwD">
+              <property role="3oM_SC" value="case" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66S" role="1PaTwD">
+              <property role="3oM_SC" value="we" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66T" role="1PaTwD">
+              <property role="3oM_SC" value="have" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66U" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66V" role="1PaTwD">
+              <property role="3oM_SC" value="avoid" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66W" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66X" role="1PaTwD">
+              <property role="3oM_SC" value="wrap" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66Y" role="1PaTwD">
+              <property role="3oM_SC" value="after" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU66Z" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU670" role="1PaTwD">
+              <property role="3oM_SC" value="first" />
+            </node>
+            <node concept="3oM_SD" id="L0S2CpU671" role="1PaTwD">
+              <property role="3oM_SC" value="word." />
             </node>
           </node>
         </node>

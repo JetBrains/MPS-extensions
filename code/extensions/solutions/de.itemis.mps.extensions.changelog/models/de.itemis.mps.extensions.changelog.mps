@@ -238,10 +238,1931 @@
         </node>
       </node>
     </node>
+    <node concept="15bmVD" id="2yFW2a6XNsH" role="15bmVC">
+      <node concept="15ShDW" id="2yFW2a6XNsI" role="15bq2Y">
+        <property role="15ShDY" value="Po4Z58IgBx/December" />
+        <property role="15ShDw" value="2026" />
+      </node>
+      <node concept="15bAme" id="2yFW2a6XNsJ" role="15bAlL">
+        <property role="15bAli" value="Po4Z58tnOF/changed" />
+        <node concept="2DRihI" id="2yFW2a6XNsL" role="15bAlk">
+          <node concept="15Ami3" id="2yFW2a6XNsN" role="1PaTwD">
+            <node concept="37shsh" id="2yFW2a6XNsO" role="15Aodc">
+              <node concept="1dCxOk" id="2yFW2a6XNsP" role="37shsm">
+                <property role="1XweGW" value="52733268-be24-4f5f-ab84-a73b7c0c03b0" />
+                <property role="1XxBO9" value="de.slisson.mps.richtext.customcell" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsQ" role="1PaTwD">
+            <property role="3oM_SC" value="A" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsR" role="1PaTwD">
+            <property role="3oM_SC" value="custom" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsS" role="1PaTwD">
+            <property role="3oM_SC" value="factory" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsT" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsU" role="1PaTwD">
+            <property role="3oM_SC" value="whose" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsV" role="1PaTwD">
+            <property role="3oM_SC" value="wrapped" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsW" role="1PaTwD">
+            <property role="3oM_SC" value="child" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsX" role="1PaTwD">
+            <property role="3oM_SC" value="has" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsY" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNsZ" role="1PaTwD">
+            <property role="3oM_SC" value="rendering" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt0" role="1PaTwD">
+            <property role="3oM_SC" value="condition" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt1" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt2" role="1PaTwD">
+            <property role="3oM_SC" value="generates" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt3" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt4" role="1PaTwD">
+            <property role="3oM_SC" value="condition" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt5" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt6" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt7" role="1PaTwD">
+            <property role="3oM_SC" value="private" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt8" role="1PaTwD">
+            <property role="3oM_SC" value="method" />
+          </node>
+          <node concept="1RqHR4" id="2yFW2a6XNt9" role="1PaTwD">
+            <property role="3oM_SC" value="showWrapped_N()" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNta" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtb" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtc" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtd" role="1PaTwD">
+            <property role="3oM_SC" value="builder" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNte" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtf" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtg" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNth" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNti" role="1PaTwD">
+            <property role="3oM_SC" value="class" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtj" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtk" role="1PaTwD">
+            <property role="3oM_SC" value="cell." />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtl" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtm" role="1PaTwD">
+            <property role="3oM_SC" value="condition" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtn" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNto" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtp" role="1PaTwD">
+            <property role="3oM_SC" value="behavior" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtq" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtr" role="1PaTwD">
+            <property role="3oM_SC" value="unchanged." />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNts" role="1PaTwD">
+            <property role="3oM_SC" value="Grammar" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtt" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtu" role="1PaTwD">
+            <property role="3oM_SC" value="wraps" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtv" role="1PaTwD">
+            <property role="3oM_SC" value="every" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtw" role="1PaTwD">
+            <property role="3oM_SC" value="optional" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtx" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNty" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtz" role="1PaTwD">
+            <property role="3oM_SC" value="way," />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt$" role="1PaTwD">
+            <property role="3oM_SC" value="so" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNt_" role="1PaTwD">
+            <property role="3oM_SC" value="editors" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtA" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtB" role="1PaTwD">
+            <property role="3oM_SC" value="optional" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtC" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtD" role="1PaTwD">
+            <property role="3oM_SC" value="get" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtE" role="1PaTwD">
+            <property role="3oM_SC" value="one" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtF" role="1PaTwD">
+            <property role="3oM_SC" value="class" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtG" role="1PaTwD">
+            <property role="3oM_SC" value="file" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtH" role="1PaTwD">
+            <property role="3oM_SC" value="less" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtI" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtJ" role="1PaTwD">
+            <property role="3oM_SC" value="optional" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtK" role="1PaTwD">
+            <property role="3oM_SC" value="cell." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="2yFW2a6XNtL" role="15bAlk">
+          <node concept="15Ami3" id="2yFW2a6XNtN" role="1PaTwD">
+            <node concept="37shsh" id="2yFW2a6XNtO" role="15Aodc">
+              <node concept="1dCxOk" id="2yFW2a6XNtP" role="37shsm">
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtQ" role="1PaTwD">
+            <property role="3oM_SC" value="Optional" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtR" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtS" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtT" role="1PaTwD">
+            <property role="3oM_SC" value="flags" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtU" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtV" role="1PaTwD">
+            <property role="3oM_SC" value="pass" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtW" role="1PaTwD">
+            <property role="3oM_SC" value="their" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtX" role="1PaTwD">
+            <property role="3oM_SC" value="side" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtY" role="1PaTwD">
+            <property role="3oM_SC" value="transformation" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNtZ" role="1PaTwD">
+            <property role="3oM_SC" value="menu" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu0" role="1PaTwD">
+            <property role="3oM_SC" value="parts" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu1" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu2" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu3" role="1PaTwD">
+            <property role="3oM_SC" value="new" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu4" role="1PaTwD">
+            <property role="3oM_SC" value="constructor" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu5" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="1RqHR4" id="2yFW2a6XNu6" role="1PaTwD">
+            <property role="3oM_SC" value="SideTransformationHolderCell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu7" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu8" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu9" role="1PaTwD">
+            <property role="3oM_SC" value="generating" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNua" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNub" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuc" role="1PaTwD">
+            <property role="3oM_SC" value="subclass" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNud" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNue" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuf" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNug" role="1PaTwD">
+            <property role="3oM_SC" value="cell," />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuh" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNui" role="1PaTwD">
+            <property role="3oM_SC" value="removes" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuj" role="1PaTwD">
+            <property role="3oM_SC" value="one" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuk" role="1PaTwD">
+            <property role="3oM_SC" value="class" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNul" role="1PaTwD">
+            <property role="3oM_SC" value="file" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNum" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNun" role="1PaTwD">
+            <property role="3oM_SC" value="optional" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuo" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNup" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuq" role="1PaTwD">
+            <property role="3oM_SC" value="flag." />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNur" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNus" role="1PaTwD">
+            <property role="3oM_SC" value="menu" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNut" role="1PaTwD">
+            <property role="3oM_SC" value="parts" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuu" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuv" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuw" role="1PaTwD">
+            <property role="3oM_SC" value="created" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNux" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuy" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuz" role="1PaTwD">
+            <property role="3oM_SC" value="cell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu$" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNu_" role="1PaTwD">
+            <property role="3oM_SC" value="built" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuA" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuB" role="1PaTwD">
+            <property role="3oM_SC" value="reused" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuC" role="1PaTwD">
+            <property role="3oM_SC" value="each" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuD" role="1PaTwD">
+            <property role="3oM_SC" value="time" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuE" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuF" role="1PaTwD">
+            <property role="3oM_SC" value="menu" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuG" role="1PaTwD">
+            <property role="3oM_SC" value="opens." />
+          </node>
+          <node concept="1RqHR4" id="2yFW2a6XNuH" role="1PaTwD">
+            <property role="3oM_SC" value="SideTransformationHolderCell" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuI" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuJ" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuK" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuL" role="1PaTwD">
+            <property role="3oM_SC" value="abstract;" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuM" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuN" role="1PaTwD">
+            <property role="3oM_SC" value="generated" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuO" role="1PaTwD">
+            <property role="3oM_SC" value="by" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuP" role="1PaTwD">
+            <property role="3oM_SC" value="earlier" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuQ" role="1PaTwD">
+            <property role="3oM_SC" value="versions" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuR" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuS" role="1PaTwD">
+            <property role="3oM_SC" value="subclasses" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuT" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuU" role="1PaTwD">
+            <property role="3oM_SC" value="still" />
+          </node>
+          <node concept="3oM_SD" id="2yFW2a6XNuV" role="1PaTwD">
+            <property role="3oM_SC" value="works." />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="15bmVD" id="itfOcEu8bO" role="15bmVC">
       <node concept="15ShDW" id="itfOcEu8bP" role="15bq2Y">
         <property role="15ShDY" value="Po4Z58IgBl/November" />
         <property role="15ShDw" value="2026" />
+      </node>
+      <node concept="15bAme" id="_FvQT4_9QA" role="15bAlL">
+        <property role="15bAli" value="Po4Z58tnOF/changed" />
+        <node concept="2DRihI" id="_FvQT4_9Q_" role="15bAlk">
+          <node concept="15Ami3" id="_FvQT4_9Pw" role="1PaTwD">
+            <node concept="37shsh" id="_FvQT4_9Px" role="15Aodc">
+              <node concept="1dCxOk" id="_FvQT4_9Py" role="37shsm">
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Pz" role="1PaTwD">
+            <property role="3oM_SC" value="Flag" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9P$" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9P_" role="1PaTwD">
+            <property role="3oM_SC" value="without" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PA" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PB" role="1PaTwD">
+            <property role="3oM_SC" value="substitute" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PC" role="1PaTwD">
+            <property role="3oM_SC" value="condition," />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PD" role="1PaTwD">
+            <property role="3oM_SC" value="description" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PE" role="1PaTwD">
+            <property role="3oM_SC" value="text" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PF" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="1RqHR4" id="_FvQT4_9PG" role="1PaTwD">
+            <property role="3oM_SC" value="doNotGenerateNodeSubstituteAction" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PH" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PI" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PJ" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PK" role="1PaTwD">
+            <property role="3oM_SC" value="single" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PL" role="1PaTwD">
+            <property role="3oM_SC" value="call" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PM" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PN" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PO" role="1PaTwD">
+            <property role="3oM_SC" value="new" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PP" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PQ" role="1PaTwD">
+            <property role="3oM_SC" value="helper" />
+          </node>
+          <node concept="1RqHR4" id="_FvQT4_9PR" role="1PaTwD">
+            <property role="3oM_SC" value="GrammarCellsUtil.createFlagSubstituteMenuItems" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PS" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="1RqHR4" id="_FvQT4_9PT" role="1PaTwD">
+            <property role="3oM_SC" value="GrammarActionsDescriptor" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PU" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PV" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PW" role="1PaTwD">
+            <property role="3oM_SC" value="two" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PX" role="1PaTwD">
+            <property role="3oM_SC" value="nested" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PY" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9PZ" role="1PaTwD">
+            <property role="3oM_SC" value="classes" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q0" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q1" role="1PaTwD">
+            <property role="3oM_SC" value="flag." />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q2" role="1PaTwD">
+            <property role="3oM_SC" value="For" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q3" role="1PaTwD">
+            <property role="3oM_SC" value="editors" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q4" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q5" role="1PaTwD">
+            <property role="3oM_SC" value="several" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q6" role="1PaTwD">
+            <property role="3oM_SC" value="flags" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q7" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q8" role="1PaTwD">
+            <property role="3oM_SC" value="makes" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q9" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qa" role="1PaTwD">
+            <property role="3oM_SC" value="generated" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qb" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qc" role="1PaTwD">
+            <property role="3oM_SC" value="much" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qd" role="1PaTwD">
+            <property role="3oM_SC" value="smaller" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qe" role="1PaTwD">
+            <property role="3oM_SC" value="(e.g." />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qf" role="1PaTwD">
+            <property role="3oM_SC" value="-44%" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qg" role="1PaTwD">
+            <property role="3oM_SC" value="lines" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qh" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qi" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qj" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qk" role="1PaTwD">
+            <property role="3oM_SC" value="classes" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Ql" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qm" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qn" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qo" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qp" role="1PaTwD">
+            <property role="3oM_SC" value="3" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qq" role="1PaTwD">
+            <property role="3oM_SC" value="flags)." />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qr" role="1PaTwD">
+            <property role="3oM_SC" value="Flags" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qs" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qt" role="1PaTwD">
+            <property role="3oM_SC" value="custom" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qu" role="1PaTwD">
+            <property role="3oM_SC" value="configuration" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qv" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qw" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qx" role="1PaTwD">
+            <property role="3oM_SC" value="same" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qy" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Qz" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="_FvQT4_9Q$" role="1PaTwD">
+            <property role="3oM_SC" value="before." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="a6$2l_m88E" role="15bAlk">
+          <node concept="15Ami3" id="a6$2l_m88G" role="1PaTwD">
+            <node concept="37shsh" id="a6$2l_m88H" role="15Aodc">
+              <node concept="1dCxOk" id="a6$2l_m88I" role="37shsm">
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88J" role="1PaTwD">
+            <property role="3oM_SC" value="Optional" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88K" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88L" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88M" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88N" role="1PaTwD">
+            <property role="3oM_SC" value="their" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88O" role="1PaTwD">
+            <property role="3oM_SC" value="BACKSPACE/DELETE" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88P" role="1PaTwD">
+            <property role="3oM_SC" value="actions" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88Q" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88R" role="1PaTwD">
+            <property role="3oM_SC" value="calls" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88S" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88T" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88U" role="1PaTwD">
+            <property role="3oM_SC" value="new" />
+          </node>
+          <node concept="1RqHR4" id="a6$2l_m88V" role="1PaTwD">
+            <property role="3oM_SC" value="OptionalCellUtil" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88W" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88X" role="1PaTwD">
+            <property role="3oM_SC" value="helpers" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88Y" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m88Z" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m890" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m891" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m892" role="1PaTwD">
+            <property role="3oM_SC" value="classes," />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m893" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m894" role="1PaTwD">
+            <property role="3oM_SC" value="makes" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m895" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m896" role="1PaTwD">
+            <property role="3oM_SC" value="generated" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m897" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m898" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="a6$2l_m899" role="1PaTwD">
+            <property role="3oM_SC" value="smaller." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="4dZSpkueh4w" role="15bAlk">
+          <node concept="15Ami3" id="4dZSpkueh4y" role="1PaTwD">
+            <node concept="37shsh" id="4dZSpkueh4z" role="15Aodc">
+              <node concept="1dCxOk" id="4dZSpkueh4$" role="37shsm">
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4_" role="1PaTwD">
+            <property role="3oM_SC" value="Optional" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4A" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4B" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4C" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4D" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4E" role="1PaTwD">
+            <property role="3oM_SC" value="menu" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4F" role="1PaTwD">
+            <property role="3oM_SC" value="items" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4G" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4H" role="1PaTwD">
+            <property role="3oM_SC" value="inserting" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4I" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4J" role="1PaTwD">
+            <property role="3oM_SC" value="optional" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4K" role="1PaTwD">
+            <property role="3oM_SC" value="child" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4L" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4M" role="1PaTwD">
+            <property role="3oM_SC" value="calls" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4N" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4O" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4P" role="1PaTwD">
+            <property role="3oM_SC" value="new" />
+          </node>
+          <node concept="1RqHR4" id="4dZSpkueh4Q" role="1PaTwD">
+            <property role="3oM_SC" value="OptionalCellUtil" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4R" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4S" role="1PaTwD">
+            <property role="3oM_SC" value="helpers" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4T" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4U" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4V" role="1PaTwD">
+            <property role="3oM_SC" value="inlined" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4W" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4X" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4Y" role="1PaTwD">
+            <property role="3oM_SC" value="anonymous" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh4Z" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh50" role="1PaTwD">
+            <property role="3oM_SC" value="item" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh51" role="1PaTwD">
+            <property role="3oM_SC" value="classes," />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh52" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh53" role="1PaTwD">
+            <property role="3oM_SC" value="makes" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh54" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh55" role="1PaTwD">
+            <property role="3oM_SC" value="generated" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh56" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh57" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="4dZSpkueh58" role="1PaTwD">
+            <property role="3oM_SC" value="smaller." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="2XygduEmatc" role="15bAlk">
+          <node concept="15Ami3" id="2XygduEmate" role="1PaTwD">
+            <node concept="37shsh" id="2XygduEmatf" role="15Aodc">
+              <node concept="1dCxOk" id="2XygduEmatg" role="37shsm">
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2XygduEmath" role="1PaTwD">
+            <property role="3oM_SC" value="Flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmati" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatj" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatk" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatl" role="1PaTwD">
+            <property role="3oM_SC" value="shared" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatm" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatn" role="1PaTwD">
+            <property role="3oM_SC" value="helper" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmato" role="1PaTwD">
+            <property role="3oM_SC" value="call" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatp" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatq" role="1PaTwD">
+            <property role="3oM_SC" value="DELETE" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatr" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmats" role="1PaTwD">
+            <property role="3oM_SC" value="BACKSPACE" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatt" role="1PaTwD">
+            <property role="3oM_SC" value="actions," />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatu" role="1PaTwD">
+            <property role="3oM_SC" value="reducing" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatv" role="1PaTwD">
+            <property role="3oM_SC" value="repeated" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatw" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatx" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmaty" role="1PaTwD">
+            <property role="3oM_SC" value="while" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatz" role="1PaTwD">
+            <property role="3oM_SC" value="preserving" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmat$" role="1PaTwD">
+            <property role="3oM_SC" value="flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmat_" role="1PaTwD">
+            <property role="3oM_SC" value="inversion" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatA" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatB" role="1PaTwD">
+            <property role="3oM_SC" value="caret" />
+          </node>
+          <node concept="3oM_SD" id="2XygduEmatC" role="1PaTwD">
+            <property role="3oM_SC" value="movement." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="2XygduGXrUE" role="15bAlk">
+          <node concept="15Ami3" id="2XygduGXrUG" role="1PaTwD">
+            <node concept="37shsh" id="2XygduGXrUH" role="15Aodc">
+              <node concept="1dCxOk" id="2XygduGXrUI" role="37shsm">
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUJ" role="1PaTwD">
+            <property role="3oM_SC" value="Flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUK" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUL" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUM" role="1PaTwD">
+            <property role="3oM_SC" value="cannot" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUN" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUO" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUP" role="1PaTwD">
+            <property role="3oM_SC" value="substitution" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUQ" role="1PaTwD">
+            <property role="3oM_SC" value="actions" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUR" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUS" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUT" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUU" role="1PaTwD">
+            <property role="3oM_SC" value="empty" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUV" role="1PaTwD">
+            <property role="3oM_SC" value="substitution" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUW" role="1PaTwD">
+            <property role="3oM_SC" value="factories." />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUX" role="1PaTwD">
+            <property role="3oM_SC" value="Rendering" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUY" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrUZ" role="1PaTwD">
+            <property role="3oM_SC" value="side" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrV0" role="1PaTwD">
+            <property role="3oM_SC" value="transformations" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrV1" role="1PaTwD">
+            <property role="3oM_SC" value="remain" />
+          </node>
+          <node concept="3oM_SD" id="2XygduGXrV2" role="1PaTwD">
+            <property role="3oM_SC" value="unchanged." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="2XygduKXCxr" role="15bAlk">
+          <node concept="15Ami3" id="2XygduKXCxt" role="1PaTwD">
+            <node concept="37shsh" id="2XygduKXCxu" role="15Aodc">
+              <node concept="1dCxOk" id="2XygduKXCxv" role="37shsm">
+                <property role="1XxBO9" value="com.mbeddr.mpsutil.grammarcells" />
+                <property role="1XweGW" value="9d69e719-78c8-4286-90db-fb19c107d049" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxw" role="1PaTwD">
+            <property role="3oM_SC" value="Flag" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxx" role="1PaTwD">
+            <property role="3oM_SC" value="cells" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxy" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxz" role="1PaTwD">
+            <property role="3oM_SC" value="share" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCx$" role="1PaTwD">
+            <property role="3oM_SC" value="runtime" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCx_" role="1PaTwD">
+            <property role="3oM_SC" value="side" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxA" role="1PaTwD">
+            <property role="3oM_SC" value="transformation" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxB" role="1PaTwD">
+            <property role="3oM_SC" value="menu" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxC" role="1PaTwD">
+            <property role="3oM_SC" value="code." />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxD" role="1PaTwD">
+            <property role="3oM_SC" value="Custom" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxE" role="1PaTwD">
+            <property role="3oM_SC" value="conditions" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxF" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxG" role="1PaTwD">
+            <property role="3oM_SC" value="ordinary" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxH" role="1PaTwD">
+            <property role="3oM_SC" value="methods," />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxI" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxJ" role="1PaTwD">
+            <property role="3oM_SC" value="custom" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxK" role="1PaTwD">
+            <property role="3oM_SC" value="descriptions" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxL" role="1PaTwD">
+            <property role="3oM_SC" value="override" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxM" role="1PaTwD">
+            <property role="3oM_SC" value="only" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxN" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2XygduKXCxO" role="1PaTwD">
+            <property role="3oM_SC" value="description" />
+          </node>
+          <node concept="3oM_SD" id="2XygduLfArJ" role="1PaTwD">
+            <property role="3oM_SC" value="method," />
+          </node>
+          <node concept="3oM_SD" id="2XygduLfArK" role="1PaTwD">
+            <property role="3oM_SC" value="reducing" />
+          </node>
+          <node concept="3oM_SD" id="2XygduLfArL" role="1PaTwD">
+            <property role="3oM_SC" value="generated" />
+          </node>
+          <node concept="3oM_SD" id="2XygduLfArM" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="2XygduLfArN" role="1PaTwD">
+            <property role="3oM_SC" value="code." />
+          </node>
+        </node>
+      </node>
+      <node concept="15bAme" id="itfOcEu8bQ" role="15bAlL">
+        <node concept="2DRihI" id="itfOcEu8bR" role="15bAlk">
+          <node concept="15Ami3" id="itfOcEu8bS" role="1PaTwD">
+            <node concept="37shsh" id="itfOcEu8bT" role="15Aodc">
+              <node concept="1dCxOk" id="itfOcEu8bU" role="37shsm">
+                <property role="1XweGW" value="1144260c-e9a5-49a2-9add-39a1a1a7077e" />
+                <property role="1XxBO9" value="de.itemis.mps.editor.diagram.runtime" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8bV" role="1PaTwD">
+            <property role="3oM_SC" value="Fix" />
+          </node>
+          <node concept="1RqHR4" id="itfOcEu8bW" role="1PaTwD">
+            <property role="3oM_SC" value="IllegalStateException: Editor is already disposed" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8bX" role="1PaTwD">
+            <property role="3oM_SC" value="logged" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8bY" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8bZ" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c0" role="1PaTwD">
+            <property role="3oM_SC" value="diagram" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c1" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c2" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c3" role="1PaTwD">
+            <property role="3oM_SC" value="closed" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c4" role="1PaTwD">
+            <property role="3oM_SC" value="while" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c5" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c6" role="1PaTwD">
+            <property role="3oM_SC" value="automatic" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c7" role="1PaTwD">
+            <property role="3oM_SC" value="layout" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c8" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8c9" role="1PaTwD">
+            <property role="3oM_SC" value="still" />
+          </node>
+          <node concept="3oM_SD" id="itfOcEu8ca" role="1PaTwD">
+            <property role="3oM_SC" value="running." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="6qTundS1i3G" role="15bAlk">
+          <node concept="15Ami3" id="6qTundS1i3H" role="1PaTwD">
+            <node concept="37shsh" id="6qTundS1i3I" role="15Aodc">
+              <node concept="1dCxOk" id="6qTundS1i3J" role="37shsm">
+                <property role="1XweGW" value="e52a4835-844d-46a1-99f8-c06129db796f" />
+                <property role="1XxBO9" value="de.q60.mps.shadowmodels.runtime" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i40" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i41" role="1PaTwD">
+            <property role="3oM_SC" value="IDE" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i42" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i43" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i44" role="1PaTwD">
+            <property role="3oM_SC" value="freezes" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i45" role="1PaTwD">
+            <property role="3oM_SC" value="during" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i46" role="1PaTwD">
+            <property role="3oM_SC" value="Make" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i47" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i48" role="1PaTwD">
+            <property role="3oM_SC" value="shadow" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i49" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4a" role="1PaTwD">
+            <property role="3oM_SC" value="react" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4b" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4c" role="1PaTwD">
+            <property role="3oM_SC" value="repository" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4d" role="1PaTwD">
+            <property role="3oM_SC" value="changes." />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4e" role="1PaTwD">
+            <property role="3oM_SC" value="Shadow" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4f" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4g" role="1PaTwD">
+            <property role="3oM_SC" value="applied" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4h" role="1PaTwD">
+            <property role="3oM_SC" value="these" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4i" role="1PaTwD">
+            <property role="3oM_SC" value="changes" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4j" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4k" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4l" role="1PaTwD">
+            <property role="3oM_SC" value="write" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4m" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4n" role="1PaTwD">
+            <property role="3oM_SC" value="from" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4o" role="1PaTwD">
+            <property role="3oM_SC" value="inside" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4p" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4q" role="1PaTwD">
+            <property role="3oM_SC" value="modal" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4r" role="1PaTwD">
+            <property role="3oM_SC" value="Make" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4s" role="1PaTwD">
+            <property role="3oM_SC" value="progress," />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4t" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4u" role="1PaTwD">
+            <property role="3oM_SC" value="had" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4v" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4w" role="1PaTwD">
+            <property role="3oM_SC" value="wait" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4x" role="1PaTwD">
+            <property role="3oM_SC" value="until" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4y" role="1PaTwD">
+            <property role="3oM_SC" value="generation" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4z" role="1PaTwD">
+            <property role="3oM_SC" value="finished." />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4$" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4_" role="1PaTwD">
+            <property role="3oM_SC" value="changes" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4A" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4B" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4C" role="1PaTwD">
+            <property role="3oM_SC" value="applied" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4D" role="1PaTwD">
+            <property role="3oM_SC" value="after" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4E" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4F" role="1PaTwD">
+            <property role="3oM_SC" value="modal" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4G" role="1PaTwD">
+            <property role="3oM_SC" value="progress" />
+          </node>
+          <node concept="3oM_SD" id="6qTundS1i4H" role="1PaTwD">
+            <property role="3oM_SC" value="closes." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="61n9Iza_ghv" role="15bAlk">
+          <node concept="15Ami3" id="61n9Iza_ghw" role="1PaTwD">
+            <node concept="37shsh" id="61n9Iza_ghx" role="15Aodc">
+              <node concept="1dCxOk" id="61n9Iza_ghy" role="37shsm">
+                <property role="1XweGW" value="e52a4835-844d-46a1-99f8-c06129db796f" />
+                <property role="1XxBO9" value="de.q60.mps.shadowmodels.runtime" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gih" role="1PaTwD">
+            <property role="3oM_SC" value="Shadow" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gii" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gij" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gik" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gil" role="1PaTwD">
+            <property role="3oM_SC" value="log" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gim" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;deadlock" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gin" role="1PaTwD">
+            <property role="3oM_SC" value="prevention:" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gio" role="1PaTwD">
+            <property role="3oM_SC" value="can" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gip" role="1PaTwD">
+            <property role="3oM_SC" value="not" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giq" role="1PaTwD">
+            <property role="3oM_SC" value="elevate" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gir" role="1PaTwD">
+            <property role="3oM_SC" value="model" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gis" role="1PaTwD">
+            <property role="3oM_SC" value="read" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_git" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giu" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giv" role="1PaTwD">
+            <property role="3oM_SC" value="command&quot;" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giw" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gix" role="1PaTwD">
+            <property role="3oM_SC" value="they" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giy" role="1PaTwD">
+            <property role="3oM_SC" value="react" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giz" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gi$" role="1PaTwD">
+            <property role="3oM_SC" value="repository" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gi_" role="1PaTwD">
+            <property role="3oM_SC" value="changes" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giA" role="1PaTwD">
+            <property role="3oM_SC" value="while" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giB" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giC" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giD" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giE" role="1PaTwD">
+            <property role="3oM_SC" value="being" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giF" role="1PaTwD">
+            <property role="3oM_SC" value="opened." />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giG" role="1PaTwD">
+            <property role="3oM_SC" value="Opening" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giH" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giI" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giJ" role="1PaTwD">
+            <property role="3oM_SC" value="inside" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giK" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giL" role="1PaTwD">
+            <property role="3oM_SC" value="read" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giM" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giN" role="1PaTwD">
+            <property role="3oM_SC" value="lets" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giO" role="1PaTwD">
+            <property role="3oM_SC" value="other" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giP" role="1PaTwD">
+            <property role="3oM_SC" value="EDT" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giQ" role="1PaTwD">
+            <property role="3oM_SC" value="events" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giR" role="1PaTwD">
+            <property role="3oM_SC" value="run," />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giS" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giT" role="1PaTwD">
+            <property role="3oM_SC" value="shadow" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giU" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giV" role="1PaTwD">
+            <property role="3oM_SC" value="tried" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giW" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giX" role="1PaTwD">
+            <property role="3oM_SC" value="start" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giY" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_giZ" role="1PaTwD">
+            <property role="3oM_SC" value="command" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj0" role="1PaTwD">
+            <property role="3oM_SC" value="there." />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj1" role="1PaTwD">
+            <property role="3oM_SC" value="They" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj2" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj3" role="1PaTwD">
+            <property role="3oM_SC" value="wait" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj4" role="1PaTwD">
+            <property role="3oM_SC" value="until" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj5" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj6" role="1PaTwD">
+            <property role="3oM_SC" value="read" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj7" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="61n9Iza_gj8" role="1PaTwD">
+            <property role="3oM_SC" value="ends." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="3P9KDYhDFeV" role="15bAlk">
+          <node concept="15Ami3" id="3P9KDYhDFeW" role="1PaTwD">
+            <node concept="37shsh" id="3P9KDYhDFeX" role="15Aodc">
+              <node concept="1dCxOk" id="3P9KDYhDFeY" role="37shsm">
+                <property role="1XweGW" value="2af4e160-40bc-45d5-9078-9e2dabc7e7c0" />
+                <property role="1XxBO9" value="com.dslfoundry.langvis.plugin" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfR" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfS" role="1PaTwD">
+            <property role="3oM_SC" value="Language" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfT" role="1PaTwD">
+            <property role="3oM_SC" value="Vis" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfU" role="1PaTwD">
+            <property role="3oM_SC" value="tool" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfV" role="1PaTwD">
+            <property role="3oM_SC" value="window" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfW" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfX" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfY" role="1PaTwD">
+            <property role="3oM_SC" value="fails" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFfZ" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg0" role="1PaTwD">
+            <property role="3oM_SC" value="`NullPointerException:" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg1" role="1PaTwD">
+            <property role="3oM_SC" value="Parameter" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg2" role="1PaTwD">
+            <property role="3oM_SC" value="specified" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg3" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg4" role="1PaTwD">
+            <property role="3oM_SC" value="non-null" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg5" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg6" role="1PaTwD">
+            <property role="3oM_SC" value="null`" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg7" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg8" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFg9" role="1PaTwD">
+            <property role="3oM_SC" value="project" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFga" role="1PaTwD">
+            <property role="3oM_SC" value="opens." />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgb" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgc" role="1PaTwD">
+            <property role="3oM_SC" value="tool" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgd" role="1PaTwD">
+            <property role="3oM_SC" value="asked" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFge" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgf" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgg" role="1PaTwD">
+            <property role="3oM_SC" value="toolbar" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgh" role="1PaTwD">
+            <property role="3oM_SC" value="action" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgi" role="1PaTwD">
+            <property role="3oM_SC" value="group" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgj" role="1PaTwD">
+            <property role="3oM_SC" value="before" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgk" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgl" role="1PaTwD">
+            <property role="3oM_SC" value="had" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgm" role="1PaTwD">
+            <property role="3oM_SC" value="registered" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgn" role="1PaTwD">
+            <property role="3oM_SC" value="it." />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgo" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgp" role="1PaTwD">
+            <property role="3oM_SC" value="toolbar" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgq" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgr" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgs" role="1PaTwD">
+            <property role="3oM_SC" value="added" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgt" role="1PaTwD">
+            <property role="3oM_SC" value="after" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgu" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgv" role="1PaTwD">
+            <property role="3oM_SC" value="tool" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgw" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="3P9KDYhDFgx" role="1PaTwD">
+            <property role="3oM_SC" value="initialized." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="2CC9uRiwakZ" role="15bAlk">
+          <node concept="15Ami3" id="2CC9uRiwal0" role="1PaTwD">
+            <node concept="37shsh" id="2CC9uRiwal1" role="15Aodc">
+              <node concept="1dCxOk" id="2CC9uRiwal2" role="37shsm">
+                <property role="1XweGW" value="fd8b81ba-e4f1-4a7a-891a-b50df98beabd" />
+                <property role="1XxBO9" value="com.jetbrains.mpsext.viewmodel.runtime" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanx" role="1PaTwD">
+            <property role="3oM_SC" value="Writing" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwany" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanz" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwan$" role="1PaTwD">
+            <property role="3oM_SC" value="view" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwan_" role="1PaTwD">
+            <property role="3oM_SC" value="model" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanA" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanB" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanC" role="1PaTwD">
+            <property role="3oM_SC" value="headless" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanD" role="1PaTwD">
+            <property role="3oM_SC" value="run" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanE" role="1PaTwD">
+            <property role="3oM_SC" value="without" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanF" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanG" role="1PaTwD">
+            <property role="3oM_SC" value="IDE" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanH" role="1PaTwD">
+            <property role="3oM_SC" value="(such" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanI" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanJ" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanK" role="1PaTwD">
+            <property role="3oM_SC" value="Ant" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanL" role="1PaTwD">
+            <property role="3oM_SC" value="generate" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanM" role="1PaTwD">
+            <property role="3oM_SC" value="task)" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanN" role="1PaTwD">
+            <property role="3oM_SC" value="failed" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanO" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanP" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanQ" role="1PaTwD">
+            <property role="3oM_SC" value="NullPointerException" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanR" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanS" role="1PaTwD">
+            <property role="3oM_SC" value="ViewModels.findProject," />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanT" role="1PaTwD">
+            <property role="3oM_SC" value="which" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanU" role="1PaTwD">
+            <property role="3oM_SC" value="broke" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanV" role="1PaTwD">
+            <property role="3oM_SC" value="code" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanW" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanX" role="1PaTwD">
+            <property role="3oM_SC" value="stores" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanY" role="1PaTwD">
+            <property role="3oM_SC" value="check" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwanZ" role="1PaTwD">
+            <property role="3oM_SC" value="results" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao0" role="1PaTwD">
+            <property role="3oM_SC" value="during" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao1" role="1PaTwD">
+            <property role="3oM_SC" value="generation." />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao2" role="1PaTwD">
+            <property role="3oM_SC" value="View" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao3" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao4" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao5" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao6" role="1PaTwD">
+            <property role="3oM_SC" value="need" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao7" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao8" role="1PaTwD">
+            <property role="3oM_SC" value="project" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwao9" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoa" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaob" role="1PaTwD">
+            <property role="3oM_SC" value="IDE:" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoc" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaod" role="1PaTwD">
+            <property role="3oM_SC" value="write" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoe" role="1PaTwD">
+            <property role="3oM_SC" value="stores" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaof" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaog" role="1PaTwD">
+            <property role="3oM_SC" value="value" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoh" role="1PaTwD">
+            <property role="3oM_SC" value="at" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoi" role="1PaTwD">
+            <property role="3oM_SC" value="once," />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoj" role="1PaTwD">
+            <property role="3oM_SC" value="so" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaok" role="1PaTwD">
+            <property role="3oM_SC" value="reading" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaol" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaom" role="1PaTwD">
+            <property role="3oM_SC" value="back" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaon" role="1PaTwD">
+            <property role="3oM_SC" value="returns" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoo" role="1PaTwD">
+            <property role="3oM_SC" value="it," />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaop" role="1PaTwD">
+            <property role="3oM_SC" value="also" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaoq" role="1PaTwD">
+            <property role="3oM_SC" value="while" />
+          </node>
+          <node concept="3oM_SD" id="2CC9uRiwaor" role="1PaTwD">
+            <property role="3oM_SC" value="generating." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="5KoHaApeXTn" role="15bAlk">
+          <node concept="15Ami3" id="5KoHaApeXTo" role="1PaTwD">
+            <node concept="37shsh" id="5KoHaApeXTp" role="15Aodc">
+              <node concept="1dCxOk" id="5KoHaApeXTq" role="37shsm">
+                <property role="1XweGW" value="953e4089-c643-455b-8629-636de7085d1c" />
+                <property role="1XxBO9" value="nl.f1re.testing" />
+              </node>
+            </node>
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTr" role="1PaTwD">
+            <property role="3oM_SC" value="`fileNodeEditor`" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTs" role="1PaTwD">
+            <property role="3oM_SC" value="returned" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTt" role="1PaTwD">
+            <property role="3oM_SC" value="null" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTu" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTv" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTw" role="1PaTwD">
+            <property role="3oM_SC" value="tests" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTx" role="1PaTwD">
+            <property role="3oM_SC" value="ran" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTy" role="1PaTwD">
+            <property role="3oM_SC" value="headless," />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTz" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXT$" role="1PaTwD">
+            <property role="3oM_SC" value="example" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXT_" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTA" role="1PaTwD">
+            <property role="3oM_SC" value="CI." />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTB" role="1PaTwD">
+            <property role="3oM_SC" value="It" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTC" role="1PaTwD">
+            <property role="3oM_SC" value="now" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTD" role="1PaTwD">
+            <property role="3oM_SC" value="reads" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTE" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTF" role="1PaTwD">
+            <property role="3oM_SC" value="file" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTG" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTH" role="1PaTwD">
+            <property role="3oM_SC" value="from" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTI" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTJ" role="1PaTwD">
+            <property role="3oM_SC" value="data" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTK" role="1PaTwD">
+            <property role="3oM_SC" value="context" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTL" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTM" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTN" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTO" role="1PaTwD">
+            <property role="3oM_SC" value="component," />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTP" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTQ" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTR" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTS" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTT" role="1PaTwD">
+            <property role="3oM_SC" value="tests" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTU" role="1PaTwD">
+            <property role="3oM_SC" value="do." />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTV" role="1PaTwD">
+            <property role="3oM_SC" value="Use" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTW" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTX" role="1PaTwD">
+            <property role="3oM_SC" value="only" />
+          </node>
+          <node concept="3oM_SD" id="5KoHaApeXTY" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="7321$VEeN2s" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="7321$VEeN2t" role="1PaTwD">
+            <property role="3oM_SC" value="event" />
+          </node>
+          <node concept="3oM_SD" id="7321$VEeN2u" role="1PaTwD">
+            <property role="3oM_SC" value="dispatch" />
+          </node>
+          <node concept="3oM_SD" id="7321$VEeN2v" role="1PaTwD">
+            <property role="3oM_SC" value="thread" />
+          </node>
+          <node concept="3oM_SD" id="7321$VEeN2w" role="1PaTwD">
+            <property role="3oM_SC" value="(EDT)." />
+          </node>
+        </node>
       </node>
       <node concept="15bAme" id="2zySNzg9Xwo" role="15bAlL">
         <property role="15bAli" value="Po4Z58tnOF/changed" />
@@ -781,515 +2702,6 @@
             <property role="3oM_SC" value="dependencies)." />
           </node>
         </node>
-        <node concept="2DRihI" id="6mpWvU1yA_d" role="15bAlk">
-          <node concept="15Ami3" id="6mpWvU1yA_e" role="1PaTwD">
-            <node concept="37shsh" id="6mpWvU1yA_f" role="15Aodc">
-              <node concept="1dCxOk" id="6mpWvU1yA_g" role="37shsm">
-                <property role="1XweGW" value="fd8b81ba-e4f1-4a7a-891a-b50df98beabd" />
-                <property role="1XxBO9" value="com.jetbrains.mpsext.viewmodel.runtime" />
-              </node>
-            </node>
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAH" role="1PaTwD">
-            <property role="3oM_SC" value="The" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAI" role="1PaTwD">
-            <property role="3oM_SC" value="dependencies" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAJ" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAK" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAL" role="1PaTwD">
-            <property role="3oM_SC" value="value" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAM" role="1PaTwD">
-            <property role="3oM_SC" value="are" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAN" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAO" role="1PaTwD">
-            <property role="3oM_SC" value="Dependencies" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAP" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAQ" role="1PaTwD">
-            <property role="3oM_SC" value="three" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAR" role="1PaTwD">
-            <property role="3oM_SC" value="kinds" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAS" role="1PaTwD">
-            <property role="3oM_SC" value="(single" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAT" role="1PaTwD">
-            <property role="3oM_SC" value="nodes," />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAU" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAV" role="1PaTwD">
-            <property role="3oM_SC" value="roots" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAW" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAX" role="1PaTwD">
-            <property role="3oM_SC" value="models" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAY" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAAZ" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB0" role="1PaTwD">
-            <property role="3oM_SC" value="subtrees" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB1" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB2" role="1PaTwD">
-            <property role="3oM_SC" value="roots)" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB3" role="1PaTwD">
-            <property role="3oM_SC" value="instead" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB4" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB5" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB6" role="1PaTwD">
-            <property role="3oM_SC" value="set&lt;SNodeReference&gt;," />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB7" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB8" role="1PaTwD">
-            <property role="3oM_SC" value="RootDependency" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB9" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABa" role="1PaTwD">
-            <property role="3oM_SC" value="no" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABb" role="1PaTwD">
-            <property role="3oM_SC" value="longer" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABc" role="1PaTwD">
-            <property role="3oM_SC" value="an" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABd" role="1PaTwD">
-            <property role="3oM_SC" value="SNodeReference." />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABe" role="1PaTwD">
-            <property role="3oM_SC" value="Computed.getDependencies" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABf" role="1PaTwD">
-            <property role="3oM_SC" value="returns" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABg" role="1PaTwD">
-            <property role="3oM_SC" value="them," />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABh" role="1PaTwD">
-            <property role="3oM_SC" value="write" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABi" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABj" role="1PaTwD">
-            <property role="3oM_SC" value="writePath" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABk" role="1PaTwD">
-            <property role="3oM_SC" value="take" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABl" role="1PaTwD">
-            <property role="3oM_SC" value="them," />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABm" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABn" role="1PaTwD">
-            <property role="3oM_SC" value="union" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABo" role="1PaTwD">
-            <property role="3oM_SC" value="merges" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABp" role="1PaTwD">
-            <property role="3oM_SC" value="those" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABq" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABr" role="1PaTwD">
-            <property role="3oM_SC" value="several" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABs" role="1PaTwD">
-            <property role="3oM_SC" value="computations." />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABt" role="1PaTwD">
-            <property role="3oM_SC" value="write" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABu" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABv" role="1PaTwD">
-            <property role="3oM_SC" value="writePath" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABw" role="1PaTwD">
-            <property role="3oM_SC" value="keep" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABx" role="1PaTwD">
-            <property role="3oM_SC" value="an" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABy" role="1PaTwD">
-            <property role="3oM_SC" value="overload" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABz" role="1PaTwD">
-            <property role="3oM_SC" value="that" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB$" role="1PaTwD">
-            <property role="3oM_SC" value="takes" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAB_" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABA" role="1PaTwD">
-            <property role="3oM_SC" value="set&lt;node-ptr&lt;&gt;&gt;" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABB" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABC" role="1PaTwD">
-            <property role="3oM_SC" value="single" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABD" role="1PaTwD">
-            <property role="3oM_SC" value="nodes." />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABE" role="1PaTwD">
-            <property role="3oM_SC" value="Removed:" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABF" role="1PaTwD">
-            <property role="3oM_SC" value="ViewModels.rootsOf" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABG" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABH" role="1PaTwD">
-            <property role="3oM_SC" value="isRootsOf." />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABI" role="1PaTwD">
-            <property role="3oM_SC" value="Code" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABJ" role="1PaTwD">
-            <property role="3oM_SC" value="that" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABK" role="1PaTwD">
-            <property role="3oM_SC" value="passes" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABL" role="1PaTwD">
-            <property role="3oM_SC" value="Computed.getDependencies()" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABM" role="1PaTwD">
-            <property role="3oM_SC" value="on" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABN" role="1PaTwD">
-            <property role="3oM_SC" value="as" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABO" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABP" role="1PaTwD">
-            <property role="3oM_SC" value="set" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABQ" role="1PaTwD">
-            <property role="3oM_SC" value="has" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABR" role="1PaTwD">
-            <property role="3oM_SC" value="to" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABS" role="1PaTwD">
-            <property role="3oM_SC" value="be" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABT" role="1PaTwD">
-            <property role="3oM_SC" value="changed" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABU" role="1PaTwD">
-            <property role="3oM_SC" value="and" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABV" role="1PaTwD">
-            <property role="3oM_SC" value="compiled" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABW" role="1PaTwD">
-            <property role="3oM_SC" value="again." />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABX" role="1PaTwD">
-            <property role="3oM_SC" value="A" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABY" role="1PaTwD">
-            <property role="3oM_SC" value="literal" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yABZ" role="1PaTwD">
-            <property role="3oM_SC" value="null" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC0" role="1PaTwD">
-            <property role="3oM_SC" value="as" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC1" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC2" role="1PaTwD">
-            <property role="3oM_SC" value="dependencies" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC3" role="1PaTwD">
-            <property role="3oM_SC" value="of" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC4" role="1PaTwD">
-            <property role="3oM_SC" value="write" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC5" role="1PaTwD">
-            <property role="3oM_SC" value="or" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC6" role="1PaTwD">
-            <property role="3oM_SC" value="writePath" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC7" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC8" role="1PaTwD">
-            <property role="3oM_SC" value="ambiguous" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yAC9" role="1PaTwD">
-            <property role="3oM_SC" value="now;" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yACa" role="1PaTwD">
-            <property role="3oM_SC" value="Dependencies.NONE" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yACb" role="1PaTwD">
-            <property role="3oM_SC" value="stands" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yACc" role="1PaTwD">
-            <property role="3oM_SC" value="for" />
-          </node>
-          <node concept="3oM_SD" id="6mpWvU1yACd" role="1PaTwD">
-            <property role="3oM_SC" value="none." />
-          </node>
-        </node>
-      </node>
-      <node concept="15bAme" id="2CC9uRiwajD" role="15bAlL">
-        <node concept="2DRihI" id="itfOcEu8bR" role="15bAlk">
-          <node concept="15Ami3" id="itfOcEu8bS" role="1PaTwD">
-            <node concept="37shsh" id="itfOcEu8bT" role="15Aodc">
-              <node concept="1dCxOk" id="itfOcEu8bU" role="37shsm">
-                <property role="1XweGW" value="1144260c-e9a5-49a2-9add-39a1a1a7077e" />
-                <property role="1XxBO9" value="de.itemis.mps.editor.diagram.runtime" />
-              </node>
-            </node>
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8bV" role="1PaTwD">
-            <property role="3oM_SC" value="Fix" />
-          </node>
-          <node concept="1RqHR4" id="itfOcEu8bW" role="1PaTwD">
-            <property role="3oM_SC" value="IllegalStateException: Editor is already disposed" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8bX" role="1PaTwD">
-            <property role="3oM_SC" value="logged" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8bY" role="1PaTwD">
-            <property role="3oM_SC" value="when" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8bZ" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c0" role="1PaTwD">
-            <property role="3oM_SC" value="diagram" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c1" role="1PaTwD">
-            <property role="3oM_SC" value="editor" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c2" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c3" role="1PaTwD">
-            <property role="3oM_SC" value="closed" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c4" role="1PaTwD">
-            <property role="3oM_SC" value="while" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c5" role="1PaTwD">
-            <property role="3oM_SC" value="its" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c6" role="1PaTwD">
-            <property role="3oM_SC" value="automatic" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c7" role="1PaTwD">
-            <property role="3oM_SC" value="layout" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c8" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8c9" role="1PaTwD">
-            <property role="3oM_SC" value="still" />
-          </node>
-          <node concept="3oM_SD" id="itfOcEu8ca" role="1PaTwD">
-            <property role="3oM_SC" value="running." />
-          </node>
-        </node>
-        <node concept="2DRihI" id="6qTundS1i3G" role="15bAlk">
-          <node concept="15Ami3" id="6qTundS1i3H" role="1PaTwD">
-            <node concept="37shsh" id="6qTundS1i3I" role="15Aodc">
-              <node concept="1dCxOk" id="6qTundS1i3J" role="37shsm">
-                <property role="1XweGW" value="e52a4835-844d-46a1-99f8-c06129db796f" />
-                <property role="1XxBO9" value="de.q60.mps.shadowmodels.runtime" />
-              </node>
-            </node>
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i40" role="1PaTwD">
-            <property role="3oM_SC" value="The" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i41" role="1PaTwD">
-            <property role="3oM_SC" value="IDE" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i42" role="1PaTwD">
-            <property role="3oM_SC" value="no" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i43" role="1PaTwD">
-            <property role="3oM_SC" value="longer" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i44" role="1PaTwD">
-            <property role="3oM_SC" value="freezes" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i45" role="1PaTwD">
-            <property role="3oM_SC" value="during" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i46" role="1PaTwD">
-            <property role="3oM_SC" value="Make" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i47" role="1PaTwD">
-            <property role="3oM_SC" value="when" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i48" role="1PaTwD">
-            <property role="3oM_SC" value="shadow" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i49" role="1PaTwD">
-            <property role="3oM_SC" value="models" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4a" role="1PaTwD">
-            <property role="3oM_SC" value="react" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4b" role="1PaTwD">
-            <property role="3oM_SC" value="to" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4c" role="1PaTwD">
-            <property role="3oM_SC" value="repository" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4d" role="1PaTwD">
-            <property role="3oM_SC" value="changes." />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4e" role="1PaTwD">
-            <property role="3oM_SC" value="Shadow" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4f" role="1PaTwD">
-            <property role="3oM_SC" value="models" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4g" role="1PaTwD">
-            <property role="3oM_SC" value="applied" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4h" role="1PaTwD">
-            <property role="3oM_SC" value="these" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4i" role="1PaTwD">
-            <property role="3oM_SC" value="changes" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4j" role="1PaTwD">
-            <property role="3oM_SC" value="in" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4k" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4l" role="1PaTwD">
-            <property role="3oM_SC" value="write" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4m" role="1PaTwD">
-            <property role="3oM_SC" value="action" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4n" role="1PaTwD">
-            <property role="3oM_SC" value="from" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4o" role="1PaTwD">
-            <property role="3oM_SC" value="inside" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4p" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4q" role="1PaTwD">
-            <property role="3oM_SC" value="modal" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4r" role="1PaTwD">
-            <property role="3oM_SC" value="Make" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4s" role="1PaTwD">
-            <property role="3oM_SC" value="progress," />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4t" role="1PaTwD">
-            <property role="3oM_SC" value="which" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4u" role="1PaTwD">
-            <property role="3oM_SC" value="had" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4v" role="1PaTwD">
-            <property role="3oM_SC" value="to" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4w" role="1PaTwD">
-            <property role="3oM_SC" value="wait" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4x" role="1PaTwD">
-            <property role="3oM_SC" value="until" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4y" role="1PaTwD">
-            <property role="3oM_SC" value="generation" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4z" role="1PaTwD">
-            <property role="3oM_SC" value="finished." />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4$" role="1PaTwD">
-            <property role="3oM_SC" value="The" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4_" role="1PaTwD">
-            <property role="3oM_SC" value="changes" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4A" role="1PaTwD">
-            <property role="3oM_SC" value="are" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4B" role="1PaTwD">
-            <property role="3oM_SC" value="now" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4C" role="1PaTwD">
-            <property role="3oM_SC" value="applied" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4D" role="1PaTwD">
-            <property role="3oM_SC" value="after" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4E" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4F" role="1PaTwD">
-            <property role="3oM_SC" value="modal" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4G" role="1PaTwD">
-            <property role="3oM_SC" value="progress" />
-          </node>
-          <node concept="3oM_SD" id="6qTundS1i4H" role="1PaTwD">
-            <property role="3oM_SC" value="closes." />
-          </node>
-        </node>
         <node concept="2DRihI" id="4dQfcXdjKkU" role="15bAlk">
           <node concept="15Ami3" id="4dQfcXdjKkV" role="1PaTwD">
             <node concept="37shsh" id="4dQfcXdjKkW" role="15Aodc">
@@ -1631,324 +3043,305 @@
             <property role="3oM_SC" value="collection." />
           </node>
         </node>
-        <node concept="2DRihI" id="2CC9uRiwakZ" role="15bAlk">
-          <node concept="15Ami3" id="2CC9uRiwal0" role="1PaTwD">
-            <node concept="37shsh" id="2CC9uRiwal1" role="15Aodc">
-              <node concept="1dCxOk" id="2CC9uRiwal2" role="37shsm">
+        <node concept="2DRihI" id="6mpWvU1yA_d" role="15bAlk">
+          <node concept="15Ami3" id="6mpWvU1yA_e" role="1PaTwD">
+            <node concept="37shsh" id="6mpWvU1yA_f" role="15Aodc">
+              <node concept="1dCxOk" id="6mpWvU1yA_g" role="37shsm">
                 <property role="1XweGW" value="fd8b81ba-e4f1-4a7a-891a-b50df98beabd" />
                 <property role="1XxBO9" value="com.jetbrains.mpsext.viewmodel.runtime" />
               </node>
             </node>
           </node>
-          <node concept="3oM_SD" id="2CC9uRiwanx" role="1PaTwD">
-            <property role="3oM_SC" value="Writing" />
+          <node concept="3oM_SD" id="6mpWvU1yAAH" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
           </node>
-          <node concept="3oM_SD" id="2CC9uRiwany" role="1PaTwD">
-            <property role="3oM_SC" value="to" />
+          <node concept="3oM_SD" id="6mpWvU1yAAI" role="1PaTwD">
+            <property role="3oM_SC" value="dependencies" />
           </node>
-          <node concept="3oM_SD" id="2CC9uRiwanz" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwan$" role="1PaTwD">
-            <property role="3oM_SC" value="view" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwan_" role="1PaTwD">
-            <property role="3oM_SC" value="model" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanA" role="1PaTwD">
-            <property role="3oM_SC" value="in" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanB" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanC" role="1PaTwD">
-            <property role="3oM_SC" value="headless" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanD" role="1PaTwD">
-            <property role="3oM_SC" value="run" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanE" role="1PaTwD">
-            <property role="3oM_SC" value="without" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanF" role="1PaTwD">
-            <property role="3oM_SC" value="an" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanG" role="1PaTwD">
-            <property role="3oM_SC" value="IDE" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanH" role="1PaTwD">
-            <property role="3oM_SC" value="(such" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanI" role="1PaTwD">
-            <property role="3oM_SC" value="as" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanJ" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanK" role="1PaTwD">
-            <property role="3oM_SC" value="Ant" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanL" role="1PaTwD">
-            <property role="3oM_SC" value="generate" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanM" role="1PaTwD">
-            <property role="3oM_SC" value="task)" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanN" role="1PaTwD">
-            <property role="3oM_SC" value="failed" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanO" role="1PaTwD">
-            <property role="3oM_SC" value="with" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanP" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanQ" role="1PaTwD">
-            <property role="3oM_SC" value="NullPointerException" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanR" role="1PaTwD">
-            <property role="3oM_SC" value="in" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanS" role="1PaTwD">
-            <property role="3oM_SC" value="ViewModels.findProject," />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanT" role="1PaTwD">
-            <property role="3oM_SC" value="which" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanU" role="1PaTwD">
-            <property role="3oM_SC" value="broke" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanV" role="1PaTwD">
-            <property role="3oM_SC" value="code" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanW" role="1PaTwD">
-            <property role="3oM_SC" value="that" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanX" role="1PaTwD">
-            <property role="3oM_SC" value="stores" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanY" role="1PaTwD">
-            <property role="3oM_SC" value="check" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwanZ" role="1PaTwD">
-            <property role="3oM_SC" value="results" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao0" role="1PaTwD">
-            <property role="3oM_SC" value="during" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao1" role="1PaTwD">
-            <property role="3oM_SC" value="generation." />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao2" role="1PaTwD">
-            <property role="3oM_SC" value="View" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao3" role="1PaTwD">
-            <property role="3oM_SC" value="models" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao4" role="1PaTwD">
-            <property role="3oM_SC" value="no" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao5" role="1PaTwD">
-            <property role="3oM_SC" value="longer" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao6" role="1PaTwD">
-            <property role="3oM_SC" value="need" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao7" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao8" role="1PaTwD">
-            <property role="3oM_SC" value="project" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwao9" role="1PaTwD">
-            <property role="3oM_SC" value="or" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoa" role="1PaTwD">
-            <property role="3oM_SC" value="an" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaob" role="1PaTwD">
-            <property role="3oM_SC" value="IDE:" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoc" role="1PaTwD">
-            <property role="3oM_SC" value="a" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaod" role="1PaTwD">
-            <property role="3oM_SC" value="write" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoe" role="1PaTwD">
-            <property role="3oM_SC" value="stores" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaof" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaog" role="1PaTwD">
-            <property role="3oM_SC" value="value" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoh" role="1PaTwD">
-            <property role="3oM_SC" value="at" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoi" role="1PaTwD">
-            <property role="3oM_SC" value="once," />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoj" role="1PaTwD">
-            <property role="3oM_SC" value="so" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaok" role="1PaTwD">
-            <property role="3oM_SC" value="reading" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaol" role="1PaTwD">
-            <property role="3oM_SC" value="it" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaom" role="1PaTwD">
-            <property role="3oM_SC" value="back" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaon" role="1PaTwD">
-            <property role="3oM_SC" value="returns" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoo" role="1PaTwD">
-            <property role="3oM_SC" value="it," />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaop" role="1PaTwD">
-            <property role="3oM_SC" value="also" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaoq" role="1PaTwD">
-            <property role="3oM_SC" value="while" />
-          </node>
-          <node concept="3oM_SD" id="2CC9uRiwaor" role="1PaTwD">
-            <property role="3oM_SC" value="generating." />
-          </node>
-        </node>
-        <node concept="2DRihI" id="5KoHaApeXTn" role="15bAlk">
-          <node concept="15Ami3" id="5KoHaApeXTo" role="1PaTwD">
-            <node concept="37shsh" id="5KoHaApeXTp" role="15Aodc">
-              <node concept="1dCxOk" id="5KoHaApeXTq" role="37shsm">
-                <property role="1XweGW" value="953e4089-c643-455b-8629-636de7085d1c" />
-                <property role="1XxBO9" value="nl.f1re.testing" />
-              </node>
-            </node>
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTr" role="1PaTwD">
-            <property role="3oM_SC" value="`fileNodeEditor`" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTs" role="1PaTwD">
-            <property role="3oM_SC" value="returned" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTt" role="1PaTwD">
-            <property role="3oM_SC" value="null" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTu" role="1PaTwD">
-            <property role="3oM_SC" value="when" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTv" role="1PaTwD">
-            <property role="3oM_SC" value="editor" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTw" role="1PaTwD">
-            <property role="3oM_SC" value="tests" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTx" role="1PaTwD">
-            <property role="3oM_SC" value="ran" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTy" role="1PaTwD">
-            <property role="3oM_SC" value="headless," />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTz" role="1PaTwD">
-            <property role="3oM_SC" value="for" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXT$" role="1PaTwD">
-            <property role="3oM_SC" value="example" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXT_" role="1PaTwD">
-            <property role="3oM_SC" value="on" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTA" role="1PaTwD">
-            <property role="3oM_SC" value="CI." />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTB" role="1PaTwD">
-            <property role="3oM_SC" value="It" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTC" role="1PaTwD">
-            <property role="3oM_SC" value="now" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTD" role="1PaTwD">
-            <property role="3oM_SC" value="reads" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTE" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTF" role="1PaTwD">
-            <property role="3oM_SC" value="file" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTG" role="1PaTwD">
-            <property role="3oM_SC" value="editor" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTH" role="1PaTwD">
-            <property role="3oM_SC" value="from" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTI" role="1PaTwD">
-            <property role="3oM_SC" value="the" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTJ" role="1PaTwD">
-            <property role="3oM_SC" value="data" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTK" role="1PaTwD">
-            <property role="3oM_SC" value="context" />
-          </node>
-          <node concept="3oM_SD" id="5KoHaApeXTL" role="1PaTwD">
+          <node concept="3oM_SD" id="6mpWvU1yAAJ" role="1PaTwD">
             <property role="3oM_SC" value="of" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTM" role="1PaTwD">
+          <node concept="3oM_SD" id="6mpWvU1yAAK" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAL" role="1PaTwD">
+            <property role="3oM_SC" value="value" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAM" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAN" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAO" role="1PaTwD">
+            <property role="3oM_SC" value="Dependencies" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAP" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAQ" role="1PaTwD">
+            <property role="3oM_SC" value="three" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAR" role="1PaTwD">
+            <property role="3oM_SC" value="kinds" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAS" role="1PaTwD">
+            <property role="3oM_SC" value="(single" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAT" role="1PaTwD">
+            <property role="3oM_SC" value="nodes," />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAU" role="1PaTwD">
             <property role="3oM_SC" value="the" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTN" role="1PaTwD">
-            <property role="3oM_SC" value="editor" />
+          <node concept="3oM_SD" id="6mpWvU1yAAV" role="1PaTwD">
+            <property role="3oM_SC" value="roots" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTO" role="1PaTwD">
-            <property role="3oM_SC" value="component," />
+          <node concept="3oM_SD" id="6mpWvU1yAAW" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTP" role="1PaTwD">
-            <property role="3oM_SC" value="as" />
+          <node concept="3oM_SD" id="6mpWvU1yAAX" role="1PaTwD">
+            <property role="3oM_SC" value="models" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTQ" role="1PaTwD">
+          <node concept="3oM_SD" id="6mpWvU1yAAY" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAAZ" role="1PaTwD">
             <property role="3oM_SC" value="the" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTR" role="1PaTwD">
-            <property role="3oM_SC" value="MPS" />
+          <node concept="3oM_SD" id="6mpWvU1yAB0" role="1PaTwD">
+            <property role="3oM_SC" value="subtrees" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTS" role="1PaTwD">
-            <property role="3oM_SC" value="editor" />
+          <node concept="3oM_SD" id="6mpWvU1yAB1" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTT" role="1PaTwD">
-            <property role="3oM_SC" value="tests" />
+          <node concept="3oM_SD" id="6mpWvU1yAB2" role="1PaTwD">
+            <property role="3oM_SC" value="roots)" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTU" role="1PaTwD">
-            <property role="3oM_SC" value="do." />
+          <node concept="3oM_SD" id="6mpWvU1yAB3" role="1PaTwD">
+            <property role="3oM_SC" value="instead" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTV" role="1PaTwD">
-            <property role="3oM_SC" value="Use" />
+          <node concept="3oM_SD" id="6mpWvU1yAB4" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTW" role="1PaTwD">
-            <property role="3oM_SC" value="it" />
+          <node concept="3oM_SD" id="6mpWvU1yAB5" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTX" role="1PaTwD">
-            <property role="3oM_SC" value="only" />
+          <node concept="3oM_SD" id="6mpWvU1yAB6" role="1PaTwD">
+            <property role="3oM_SC" value="set&lt;SNodeReference&gt;," />
           </node>
-          <node concept="3oM_SD" id="5KoHaApeXTY" role="1PaTwD">
+          <node concept="3oM_SD" id="6mpWvU1yAB7" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAB8" role="1PaTwD">
+            <property role="3oM_SC" value="RootDependency" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAB9" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABa" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABb" role="1PaTwD">
+            <property role="3oM_SC" value="longer" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABc" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABd" role="1PaTwD">
+            <property role="3oM_SC" value="SNodeReference." />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABe" role="1PaTwD">
+            <property role="3oM_SC" value="Computed.getDependencies" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABf" role="1PaTwD">
+            <property role="3oM_SC" value="returns" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABg" role="1PaTwD">
+            <property role="3oM_SC" value="them," />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABh" role="1PaTwD">
+            <property role="3oM_SC" value="write" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABi" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABj" role="1PaTwD">
+            <property role="3oM_SC" value="writePath" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABk" role="1PaTwD">
+            <property role="3oM_SC" value="take" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABl" role="1PaTwD">
+            <property role="3oM_SC" value="them," />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABm" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABn" role="1PaTwD">
+            <property role="3oM_SC" value="union" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABo" role="1PaTwD">
+            <property role="3oM_SC" value="merges" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABp" role="1PaTwD">
+            <property role="3oM_SC" value="those" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABq" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABr" role="1PaTwD">
+            <property role="3oM_SC" value="several" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABs" role="1PaTwD">
+            <property role="3oM_SC" value="computations." />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABt" role="1PaTwD">
+            <property role="3oM_SC" value="write" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABu" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABv" role="1PaTwD">
+            <property role="3oM_SC" value="writePath" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABw" role="1PaTwD">
+            <property role="3oM_SC" value="keep" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABx" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABy" role="1PaTwD">
+            <property role="3oM_SC" value="overload" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABz" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAB$" role="1PaTwD">
+            <property role="3oM_SC" value="takes" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAB_" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABA" role="1PaTwD">
+            <property role="3oM_SC" value="set&lt;node-ptr&lt;&gt;&gt;" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABB" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABC" role="1PaTwD">
+            <property role="3oM_SC" value="single" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABD" role="1PaTwD">
+            <property role="3oM_SC" value="nodes." />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABE" role="1PaTwD">
+            <property role="3oM_SC" value="Removed:" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABF" role="1PaTwD">
+            <property role="3oM_SC" value="ViewModels.rootsOf" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABG" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABH" role="1PaTwD">
+            <property role="3oM_SC" value="isRootsOf." />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABI" role="1PaTwD">
+            <property role="3oM_SC" value="Code" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABJ" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABK" role="1PaTwD">
+            <property role="3oM_SC" value="passes" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABL" role="1PaTwD">
+            <property role="3oM_SC" value="Computed.getDependencies()" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABM" role="1PaTwD">
             <property role="3oM_SC" value="on" />
           </node>
-          <node concept="3oM_SD" id="7321$VEeN2s" role="1PaTwD">
+          <node concept="3oM_SD" id="6mpWvU1yABN" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABO" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABP" role="1PaTwD">
+            <property role="3oM_SC" value="set" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABQ" role="1PaTwD">
+            <property role="3oM_SC" value="has" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABR" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABS" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABT" role="1PaTwD">
+            <property role="3oM_SC" value="changed" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABU" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABV" role="1PaTwD">
+            <property role="3oM_SC" value="compiled" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABW" role="1PaTwD">
+            <property role="3oM_SC" value="again." />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABX" role="1PaTwD">
+            <property role="3oM_SC" value="A" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABY" role="1PaTwD">
+            <property role="3oM_SC" value="literal" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yABZ" role="1PaTwD">
+            <property role="3oM_SC" value="null" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC0" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC1" role="1PaTwD">
             <property role="3oM_SC" value="the" />
           </node>
-          <node concept="3oM_SD" id="7321$VEeN2t" role="1PaTwD">
-            <property role="3oM_SC" value="event" />
+          <node concept="3oM_SD" id="6mpWvU1yAC2" role="1PaTwD">
+            <property role="3oM_SC" value="dependencies" />
           </node>
-          <node concept="3oM_SD" id="7321$VEeN2u" role="1PaTwD">
-            <property role="3oM_SC" value="dispatch" />
+          <node concept="3oM_SD" id="6mpWvU1yAC3" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
           </node>
-          <node concept="3oM_SD" id="7321$VEeN2v" role="1PaTwD">
-            <property role="3oM_SC" value="thread" />
+          <node concept="3oM_SD" id="6mpWvU1yAC4" role="1PaTwD">
+            <property role="3oM_SC" value="write" />
           </node>
-          <node concept="3oM_SD" id="7321$VEeN2w" role="1PaTwD">
-            <property role="3oM_SC" value="(EDT)." />
+          <node concept="3oM_SD" id="6mpWvU1yAC5" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC6" role="1PaTwD">
+            <property role="3oM_SC" value="writePath" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC7" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC8" role="1PaTwD">
+            <property role="3oM_SC" value="ambiguous" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yAC9" role="1PaTwD">
+            <property role="3oM_SC" value="now;" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yACa" role="1PaTwD">
+            <property role="3oM_SC" value="Dependencies.NONE" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yACb" role="1PaTwD">
+            <property role="3oM_SC" value="stands" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yACc" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="6mpWvU1yACd" role="1PaTwD">
+            <property role="3oM_SC" value="none." />
           </node>
         </node>
       </node>
@@ -7639,6 +9032,64 @@
           </node>
           <node concept="3oM_SD" id="7Ub7KQvMMhr" role="1PaTwD">
             <property role="3oM_SC" value="`version`." />
+          </node>
+        </node>
+      </node>
+      <node concept="15bAme" id="5MqMjndObm6" role="15bAlL">
+        <property role="15bAli" value="Po4Z58tnOM/removed" />
+        <node concept="2DRihI" id="5MqMjndObm7" role="15bAlk">
+          <node concept="3oM_SD" id="5MqMjndObm8" role="1PaTwD">
+            <property role="3oM_SC" value="MPS.ThirdParty" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObm9" role="1PaTwD">
+            <property role="3oM_SC" value="has" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObma" role="1PaTwD">
+            <property role="3oM_SC" value="been" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObmb" role="1PaTwD">
+            <property role="3oM_SC" value="removed" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObmc" role="1PaTwD">
+            <property role="3oM_SC" value="completely." />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObmd" role="1PaTwD">
+            <property role="3oM_SC" value="MPS.IDEA" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrP" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrQ" role="1PaTwD">
+            <property role="3oM_SC" value="MPS.IDEA.Modules" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrR" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrS" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrT" role="1PaTwD">
+            <property role="3oM_SC" value="used" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrU" role="1PaTwD">
+            <property role="3oM_SC" value="instead." />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObrV" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+        </node>
+      </node>
+      <node concept="15bAme" id="5MqMjndObme" role="15bAlL">
+        <property role="15bAli" value="Po4Z58tnOI/deprecated" />
+        <node concept="2DRihI" id="5MqMjndObmf" role="15bAlk">
+          <node concept="3oM_SD" id="5MqMjndObmg" role="1PaTwD">
+            <property role="3oM_SC" value="MPS.Kotlin" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObmh" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="5MqMjndObmi" role="1PaTwD">
+            <property role="3oM_SC" value="deprecated." />
           </node>
         </node>
       </node>

@@ -26,6 +26,7 @@ repos:
       # languages without a generator.
       - id: mps-check-orphan-models
         args:
+          - --exclude=code/extensions/alias-customization/languages/test.nl.f1re.mps.aliascustomization.demolang/generator/templates/test.nl.f1re.mps.aliascustomization.demolang.generator.templates@generator.mps
           - --exclude=code/extensions/celllayout/languages/de.itemis.mps.celllayout/generator/template/main@generator.mps
           - --exclude=code/extensions/celllayout/languages/de.itemis.mps.editor.celllayout.sandboxlang/generator/template/main@generator.mps
           - --exclude=code/extensions/celllayout/languages/test.de.itemis.mps.editor.celllayout.lang/generator/template/main@generator.mps
@@ -128,6 +129,7 @@ repos:
           - --exclude=code/platform/com.mbeddr.doc/solutions/com.mbeddr.spreadsheet.sandbox/com.mbeddr.spreadsheet.sandbox.msd
           - --exclude=code/platform/com.mbeddr.mpsutil/languages/EcoreImporter_TestLanguage1/EcoreImporter_TestLanguage1.mpl
           - --exclude=code/platform/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.editor.displayControl.sandbox/sandbox/com.mbeddr.mpsutil.editor.displayControl.sandbox.sandbox.msd
+          - --exclude=code/platform/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.genplandiagram.sandbox/com.mbeddr.mpsutil.genplandiagram.sandbox.msd
           - --exclude=code/platform/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.graphstream.example/sandbox/com.mbeddr.mpsutil.graphstream.example.sandbox.msd
           - --exclude=code/platform/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.incrementalcomputation.example/sandbox/com.mbeddr.mpsutil.incrementalcomputation.example.sandbox.msd
           - --exclude=code/platform/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.margincell.sandbox/com.mbeddr.mpsutil.margincell.sandbox.mpl
@@ -245,6 +247,8 @@ repos:
             code/extensions/grammarcells/languages/com\.mbeddr\.mpsutil\.grammarcells/models/com/mbeddr/mpsutil/grammarcells/behavior\.mps|
             code/extensions/grammarcells/solutions/com\.mbeddr\.mpsutil\.grammarcells\.runtime/com\.mbeddr\.mpsutil\.grammarcells\.runtime\.msd|
             code/extensions/grammarcells/solutions/com\.mbeddr\.mpsutil\.grammarcells\.runtime/models/com/mbeddr/mpsutil/grammarcells/runtime\.mps|
+            code/extensions/intentionsmenu/com\.mbeddr\.mpsutil\.intentions\.runtime/com\.mbeddr\.mpsutil\.intentions\.runtime\.msd|
+            code/extensions/intentionsmenu/com\.mbeddr\.mpsutil\.intentions\.runtime/models/com/mbeddr/mpsutil/intentions/runtime\.mps|
             code/extensions/langvis/languages/com\.dslfoundry\.langvis\.demolang/com\.dslfoundry\.langvis\.demolang\.mpl|
             code/extensions/langvis/languages/com\.dslfoundry\.langvis\.demolang/generator/template/main@generator\.mps|
             code/extensions/math/solutions/de\.itemis\.mps\.editor\.math\.runtime/de\.itemis\.mps\.editor\.math\.runtime\.msd|
@@ -440,6 +444,8 @@ repos:
             code/platform/com\.mbeddr\.mpsutil/solutions/com\.mbeddr\.mpsutil\.targetchooser/models/com/mbeddr/mpsutil/targetchooser\.mps|
             code/platform/com\.mbeddr\.mpsutil/solutions/com\.mbeddr\.mpsutil\.traceExplorer/com\.mbeddr\.mpsutil\.traceExplorer\.msd|
             code/platform/com\.mbeddr\.mpsutil/solutions/com\.mbeddr\.mpsutil\.traceExplorer/models/com\.mbeddr\.mpsutil\.traceExplorer\.plugin\.mps|
+            code/platform/com\.mbeddr\.mpsutil/tests/test\.assessments/models/test\.assessments@tests\.mps|
+            code/platform/com\.mbeddr\.mpsutil/tests/test\.assessments/test\.assessments\.msd|
             code/platform/com\.mbeddr\.mpsutil/tests/test\.com\.mbeddr\.mpsutil\.asynccell/models/manualTest\.mps|
             code/platform/com\.mbeddr\.mpsutil/tests/test\.com\.mbeddr\.mpsutil\.asynccell/models/test@tests\.mps|
             code/platform/com\.mbeddr\.mpsutil/tests/test\.com\.mbeddr\.mpsutil\.asynccell/test\.com\.mbeddr\.mpsutil\.asynccell\.msd|

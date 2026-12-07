@@ -19748,6 +19748,11 @@
             <ref role="3bR37D" node="1yenN3vQXqG" resolve="test.de.slisson.mps.tables.lang" />
           </node>
         </node>
+        <node concept="1SiIV0" id="2Z1i4cy0yGt" role="3bR37C">
+          <node concept="3bR9La" id="2Z1i4cy0yGu" role="1SiIV1">
+            <ref role="3bR37D" node="5mH$9t6eAsB" resolve="test.de.itemis.mps.editor.celllayout" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="2f7xPXzHwm6" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -24347,6 +24352,11 @@
             <node concept="3qWCbU" id="7q24334ZKQT" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2Z1i4cydRLG" role="3bR37C">
+          <node concept="3bR9La" id="2Z1i4cydRLH" role="1SiIV1">
+            <ref role="3bR37D" node="7qi8mU1OzZt" resolve="de.itemis.mps.editor.celllayout.sandboxlang" />
           </node>
         </node>
       </node>

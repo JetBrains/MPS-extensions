@@ -47,6 +47,7 @@
     <import index="frfr" ref="r:c22a2a11-d9e5-4b5d-b52e-a1da1ba3ad31(test.de.slisson.mps.tables.lang.structure)" />
     <import index="nlpl" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.editor.runtime.commands(MPS.Editor/)" />
     <import index="jan3" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt.image(JDK/)" />
+    <import index="4ahf" ref="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)" />
     <import index="z1c3" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project(MPS.Core/)" implicit="true" />
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" implicit="true" />
   </imports>
@@ -352,6 +353,12 @@
       </concept>
       <concept id="1172028177041" name="jetbrains.mps.baseLanguage.unitTest.structure.AssertIsNull" flags="nn" index="3ykFI1">
         <child id="1172028236559" name="expression" index="3ykU8v" />
+      </concept>
+      <concept id="1172073500303" name="jetbrains.mps.baseLanguage.unitTest.structure.Message" flags="ng" index="3_1$Yv">
+        <child id="1172073511101" name="message" index="3_1BAH" />
+      </concept>
+      <concept id="1172075514136" name="jetbrains.mps.baseLanguage.unitTest.structure.MessageHolder" flags="ngI" index="3_9gw8">
+        <child id="1172075534298" name="message" index="3_9lra" />
       </concept>
     </language>
     <language id="2d56439e-634d-4d25-9d30-963e89ecda48" name="de.slisson.mps.tables.demolang">
@@ -9384,6 +9391,72 @@
         </node>
         <node concept="3xLA65" id="5EfXx88gwQm" role="lGtFl">
           <property role="TrG5h" value="table" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2Z1i4crCCj4">
+    <property role="TrG5h" value="Layout_ChangedTableMatchesFreshLayout" />
+    <property role="3YCmrE" value="A table replaces its cells without requesting a relayout of the collections around them. The new cells are laid out as a layout from scratch would." />
+    <property role="3GE5qa" value="layout" />
+    <node concept="1qefOq" id="2Z1i4crCCj5" role="25YQCW">
+      <node concept="2r114T" id="2Z1i4crCCj7" role="1qenE9">
+        <node concept="2r114E" id="2Z1i4crCCj8" role="2r1ock">
+          <property role="2r114l" value="R1" />
+          <node concept="1UFI08" id="2Z1i4crCCjb" role="1UFgUr">
+            <node concept="1UFh5B" id="2Z1i4crCCjd" role="1UFh5U">
+              <property role="1UFh5$" value="Abcd" />
+              <node concept="LIFWc" id="2Z1i4crCCje" role="lGtFl">
+                <property role="LIFWd" value="property_chars" />
+                <property role="ZRATv" value="true" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="2" />
+                <property role="p6zMs" value="2" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2r114E" id="2Z1i4crCCjf" role="2r1ock">
+          <property role="2r114l" value="R2" />
+          <node concept="1UFI08" id="2Z1i4crCCji" role="1UFgUr">
+            <node concept="1UFh5B" id="2Z1i4crCCjk" role="1UFh5U">
+              <property role="1UFh5$" value="soHardToUse" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="2Z1i4crCCjl" role="LjaKd">
+      <node concept="3cpWs8" id="2Z1i4crCCjm" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4crCCjp" role="3cpWs9">
+          <property role="TrG5h" value="editorComponent" />
+          <node concept="3uibUv" id="2Z1i4crCCjr" role="1tU5fm">
+            <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+          </node>
+          <node concept="369mXd" id="2Z1i4crCCjs" role="33vP2m" />
+        </node>
+      </node>
+      <node concept="3clFbH" id="2Z1i4crCCjt" role="3cqZAp" />
+      <node concept="2HxZob" id="2Z1i4crCCju" role="3cqZAp">
+        <node concept="1iFQzN" id="2Z1i4crCCjw" role="3iKnsn">
+          <ref role="1iFR8X" to="3bri:7IUya7cjqn5" resolve="InsertTableRowAfter" />
+        </node>
+      </node>
+      <node concept="3vlDli" id="2Z1i4crCCjx" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4crCCj$" role="3tpDZA">
+          <ref role="1Pybhc" to="4ahf:2Z1i4cryYgk" resolve="LayoutSnapshot" />
+          <ref role="37wK5l" to="4ahf:2Z1i4crAVkw" resolve="differencesToFreshLayout" />
+          <node concept="37vLTw" id="2Z1i4crCCj_" role="37wK5m">
+            <ref role="3cqZAo" node="2Z1i4crCCjp" resolve="editorComponent" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="2Z1i4crCCjA" role="3tpDZB">
+          <property role="Xl_RC" value="" />
+        </node>
+        <node concept="3_1$Yv" id="2Z1i4cy1LeU" role="3_9lra">
+          <node concept="Xl_RD" id="2Z1i4cy1LeV" role="3_1BAH">
+            <property role="Xl_RC" value="cells placed differently from a layout from scratch, as [x, y, width, height, ascent, descent]" />
+          </node>
         </node>
       </node>
     </node>

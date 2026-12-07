@@ -8,7 +8,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
-- *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor.
+- *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout are visited.
 
 ## November 2026
 

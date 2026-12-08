@@ -17,7 +17,7 @@
         <property id="6666499814681415862" name="tagName" index="2pNNFO" />
         <child id="1622293396948928802" name="content" index="3o6s8t" />
       </concept>
-      <concept id="1622293396948952339" name="jetbrains.mps.core.xml.structure.XmlText" flags="nn" index="3o6iSG">
+      <concept id="1622293396948952339" name="jetbrains.mps.core.xml.structure.XmlText" flags="ng" index="3o6iSG">
         <property id="1622293396948953704" name="value" index="3o6i5n" />
       </concept>
     </language>
@@ -25,11 +25,11 @@
       <concept id="4560297596904469355" name="jetbrains.mps.build.mps.tests.structure.BuildMps_TestModuleGroup" flags="ng" index="22LTRF">
         <reference id="4560297596904469356" name="group" index="22LTRG" />
       </concept>
-      <concept id="4560297596904469357" name="jetbrains.mps.build.mps.tests.structure.BuildAspect_MpsTestModules" flags="nn" index="22LTRH">
+      <concept id="4560297596904469357" name="jetbrains.mps.build.mps.tests.structure.BuildAspect_MpsTestModules" flags="ng" index="22LTRH">
         <child id="4560297596904469360" name="modules" index="22LTRK" />
         <child id="6593674873639474544" name="options" index="24cAkG" />
       </concept>
-      <concept id="4560297596904469362" name="jetbrains.mps.build.mps.tests.structure.BuildMps_TestModule" flags="nn" index="22LTRM">
+      <concept id="4560297596904469362" name="jetbrains.mps.build.mps.tests.structure.BuildMps_TestModule" flags="ng" index="22LTRM">
         <reference id="4560297596904469363" name="module" index="22LTRN" />
       </concept>
       <concept id="6593674873639474400" name="jetbrains.mps.build.mps.tests.structure.BuildMps_TestModules_Options" flags="ng" index="24cAiW">
@@ -69,7 +69,7 @@
       <concept id="4380385936562003279" name="jetbrains.mps.build.structure.BuildString" flags="ng" index="NbPM2">
         <child id="4903714810883783243" name="parts" index="3MwsjC" />
       </concept>
-      <concept id="8618885170173601777" name="jetbrains.mps.build.structure.BuildCompositePath" flags="nn" index="2Ry0Ak">
+      <concept id="8618885170173601777" name="jetbrains.mps.build.structure.BuildCompositePath" flags="ng" index="2Ry0Ak">
         <property id="8618885170173601779" name="head" index="2Ry0Am" />
         <child id="8618885170173601778" name="tail" index="2Ry0An" />
       </concept>
@@ -232,7 +232,7 @@
         <property id="322010710375892619" name="uuid" index="3LESm3" />
         <child id="322010710375956261" name="path" index="3LF7KH" />
       </concept>
-      <concept id="7259033139236285166" name="jetbrains.mps.build.mps.structure.BuildMps_ExtractedModuleDependency" flags="nn" index="1SiIV0">
+      <concept id="7259033139236285166" name="jetbrains.mps.build.mps.structure.BuildMps_ExtractedModuleDependency" flags="ng" index="1SiIV0">
         <child id="7259033139236285167" name="dependency" index="1SiIV1" />
       </concept>
     </language>
@@ -27319,6 +27319,12 @@
       <node concept="L2wRC" id="55VuGTPNe_x" role="39821P">
         <ref role="L2wRA" node="55VuGTP$hiD" resolve="test.com.jetbrains.mpsext.viewmodel" />
       </node>
+      <node concept="L2wRC" id="7y8azpdWZIR" role="39821P">
+        <ref role="L2wRA" node="7y8azpdWZ5X" resolve="de.itemis.filteredchecker.core" />
+      </node>
+      <node concept="L2wRC" id="7y8azpdWZIS" role="39821P">
+        <ref role="L2wRA" node="7y8azpdWZ62" resolve="test.de.itemis.filteredchecker" />
+      </node>
     </node>
     <node concept="2igEWh" id="H43MYuxQDj" role="1hWBAP">
       <property role="3UIfUI" value="2024" />
@@ -27426,6 +27432,9 @@
       </node>
       <node concept="22LTRM" id="55VuGTP$hPJ" role="22LTRK">
         <ref role="22LTRN" node="55VuGTP$hiD" resolve="test.com.jetbrains.mpsext.viewmodel" />
+      </node>
+      <node concept="22LTRM" id="7y8azpdWZIT" role="22LTRK">
+        <ref role="22LTRN" node="7y8azpdWZ62" resolve="test.de.itemis.filteredchecker" />
       </node>
     </node>
     <node concept="2igEWh" id="1OMGwhrtizD" role="1hWBAP">
@@ -27599,6 +27608,107 @@
                 </node>
               </node>
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2G$12M" id="7y8azpdWZ5W" role="3989C9">
+      <property role="TrG5h" value="filteredchecker" />
+      <node concept="1E1JtA" id="7y8azpdWZ5X" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="de.itemis.filteredchecker.core" />
+        <property role="3LESm3" value="3d5940fd-594f-437d-89eb-b40e61ae6094" />
+        <node concept="398BVA" id="7y8azpdWZ5Z" role="3LF7KH">
+          <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+          <node concept="2Ry0Ak" id="7y8azpdWZ60" role="iGT6I">
+            <property role="2Ry0Am" value="de.itemis.filteredchecker.core" />
+            <node concept="2Ry0Ak" id="7y8azpdWZ61" role="2Ry0An">
+              <property role="2Ry0Am" value="de.itemis.filteredchecker.core.msd" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7y8azpdWZHN" role="3bR37C">
+          <node concept="3bR9La" id="7y8azpdWZHO" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="7y8azpdWZI2" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="7y8azpdWZI3" role="1HemKq">
+            <node concept="398BVA" id="7y8azpdWZHP" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="7y8azpdWZHQ" role="iGT6I">
+                <property role="2Ry0Am" value="de.itemis.filteredchecker.core" />
+                <node concept="2Ry0Ak" id="7y8azpdWZHR" role="2Ry0An">
+                  <property role="2Ry0Am" value="models" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7y8azpdWZI4" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="7y8azpdWZ62" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="test.de.itemis.filteredchecker" />
+        <property role="3LESm3" value="404ddb9e-81be-475e-b1f0-8b25bcd042c3" />
+        <property role="aoJFB" value="eYcmk9QOlj/sources_and_tests" />
+        <node concept="398BVA" id="7y8azpdWZ64" role="3LF7KH">
+          <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+          <node concept="2Ry0Ak" id="7y8azpdWZ65" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7y8azpdWZ66" role="2Ry0An">
+              <property role="2Ry0Am" value="test.de.itemis.filteredchecker" />
+              <node concept="2Ry0Ak" id="7y8azpdWZ67" role="2Ry0An">
+                <property role="2Ry0Am" value="test.de.itemis.filteredchecker.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7y8azpdWZI5" role="3bR37C">
+          <node concept="3bR9La" id="7y8azpdWZI6" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7y8azpdWZI7" role="3bR37C">
+          <node concept="3bR9La" id="7y8azpdWZI8" role="1SiIV1">
+            <ref role="3bR37D" node="7y8azpdWZ5X" resolve="de.itemis.filteredchecker.core" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="7y8azpdWZIp" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="7y8azpdWZIq" role="1HemKq">
+            <node concept="398BVA" id="7y8azpdWZI9" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="7y8azpdWZIa" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7y8azpdWZIb" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.de.itemis.filteredchecker" />
+                  <node concept="2Ry0Ak" id="7y8azpdWZIc" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7y8azpdWZIr" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7y8azpe8cuE" role="3bR37C">
+          <node concept="3bR9La" id="7y8azpe8cuF" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:ymnOULAU1u" resolve="jetbrains.mps.lang.test.runtime" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7y8azpe8cuG" role="3bR37C">
+          <node concept="3bR9La" id="7y8azpe8cuH" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
           </node>
         </node>
       </node>

@@ -780,6 +780,506 @@
       <unit id="2761584144437325734" at="13,0,63,0" name="test.de.itemis.mps.editor.celllayout.editor.LayoutProbeContainer" />
     </file>
   </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043349931028">
+    <file name="LayoutSnapshot.java">
+      <node id="3441111043349931031" at="19,0,20,0" concept="4" trace="myBounds" />
+      <node id="3441111043349931069" at="22,108,23,155" concept="3" />
+      <node id="3441111043350967594" at="27,88,28,71" concept="11" />
+      <node id="3441111043350967612" at="28,71,29,79" concept="9" />
+      <node id="3441111043350967632" at="30,44,31,47" concept="9" />
+      <node id="3441111043350967641" at="31,47,32,56" concept="3" />
+      <node id="3441111043350967653" at="32,56,33,33" concept="3" />
+      <node id="3441111043350967660" at="34,7,35,77" concept="9" />
+      <node id="3441111043350967674" at="35,77,36,40" concept="10" />
+      <node id="3441111043349931115" at="39,56,40,85" concept="11" />
+      <node id="3441111043349931135" at="40,85,41,47" concept="9" />
+      <node id="3441111043349931155" at="42,89,43,61" concept="9" />
+      <node id="3441111043349931168" at="43,61,44,69" concept="9" />
+      <node id="3441111043349931204" at="45,61,46,150" concept="3" />
+      <node id="3441111043349931240" at="48,5,49,29" concept="10" />
+      <node id="3441111043349931257" at="52,51,53,111" concept="9" />
+      <node id="3441111043349931294" at="53,111,54,75" concept="10" />
+      <node id="3441111043349931059" at="21,46,24,5" concept="6" />
+      <node id="3441111043349931185" at="44,69,47,7" concept="7" />
+      <node id="3441111043349931247" at="52,0,56,0" concept="14" trace="describe#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljava/lang/String;" />
+      <node id="3441111043349931050" at="21,0,26,0" concept="1" trace="LayoutSnapshot#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)V" />
+      <node id="3441111043350967626" at="29,79,34,7" concept="3" />
+      <node id="3441111043349931144" at="41,47,48,5" concept="6" />
+      <node id="3441111043350967584" at="27,0,38,0" concept="14" trace="differencesToFreshLayout#(Ljetbrains/mps/nodeEditor/EditorComponent;)Ljava/lang/String;" />
+      <node id="3441111043349931105" at="39,0,51,0" concept="8" trace="differencesTo#(Ltest/de/itemis/mps/editor/celllayout/editor/LayoutSnapshot;)Ljava/lang/String;" />
+      <scope id="3441111043349931068" at="22,108,23,155" />
+      <scope id="3441111043349931203" at="45,61,46,150" />
+      <scope id="3441111043349931256" at="52,51,54,75">
+        <var name="text" id="3441111043349931260" />
+      </scope>
+      <scope id="3441111043349931058" at="21,46,24,5" />
+      <scope id="3441111043349931059" at="21,46,24,5">
+        <var name="cell" id="3441111043349931063" />
+      </scope>
+      <scope id="3441111043350967631" at="30,44,33,33">
+        <var name="engine" id="3441111043350967635" />
+      </scope>
+      <scope id="3441111043349931247" at="52,0,56,0">
+        <var name="cell" id="3441111043349931253" />
+      </scope>
+      <scope id="3441111043349931050" at="21,0,26,0">
+        <var name="rootCell" id="3441111043349931055" />
+      </scope>
+      <scope id="3441111043349931154" at="42,89,47,7">
+        <var name="actual" id="3441111043349931158" />
+        <var name="other" id="3441111043349931171" />
+      </scope>
+      <scope id="3441111043349931144" at="41,47,48,5">
+        <var name="cell" id="3441111043349931148" />
+      </scope>
+      <scope id="3441111043350967593" at="27,88,36,40">
+        <var name="current" id="3441111043350967615" />
+        <var name="fresh" id="3441111043350967663" />
+      </scope>
+      <scope id="3441111043349931114" at="39,56,49,29">
+        <var name="result" id="3441111043349931138" />
+      </scope>
+      <scope id="3441111043350967584" at="27,0,38,0">
+        <var name="editorComponent" id="3441111043350967590" />
+      </scope>
+      <scope id="3441111043349931105" at="39,0,51,0">
+        <var name="expected" id="3441111043349931111" />
+      </scope>
+      <unit id="3441111043349931028" at="18,0,57,0" name="test.de.itemis.mps.editor.celllayout.editor.LayoutSnapshot" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043350153026">
+    <file name="GridRelayoutKeepsGapsInsideUnchangedCells_Test.java">
+      <node id="3441111043350153026" at="23,59,24,60" concept="15" />
+      <node id="3441111043350153026" at="28,81,29,36" concept="3" />
+      <node id="3441111043350153026" at="34,52,35,19" concept="15" />
+      <node id="3441111043350153026" at="39,51,40,53" concept="3" />
+      <node id="3441111043350153032" at="40,53,41,67" concept="9" />
+      <node id="3441111043352071716" at="42,46,43,60" concept="3" />
+      <node id="3441111043352071720" at="43,60,44,35" concept="3" />
+      <node id="3441111043350153053" at="45,9,46,0" concept="12" />
+      <node id="3441111043350153054" at="46,0,47,79" concept="11" />
+      <node id="3441111043350153073" at="47,79,48,111" concept="3" />
+      <node id="3441111043350153090" at="48,111,49,73" concept="3" />
+      <node id="3441111043350153103" at="49,73,50,0" concept="12" />
+      <node id="3441111043351087440" at="50,0,51,186" concept="3" />
+      <node id="3441111043350153026" at="20,0,22,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043350153026" at="23,0,26,0" concept="1" trace="GridRelayoutKeepsGapsInsideUnchangedCells_Test#()V" />
+      <node id="3441111043350153026" at="34,0,37,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043350153026" at="27,0,31,0" concept="8" trace="test_GridRelayoutKeepsGapsInsideUnchangedCells#()V" />
+      <node id="3441111043352071710" at="41,67,45,9" concept="3" />
+      <node id="3441111043350153026" at="38,0,53,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043350153026" at="23,59,24,60" />
+      <scope id="3441111043350153026" at="28,81,29,36" />
+      <scope id="3441111043350153026" at="34,52,35,19" />
+      <scope id="3441111043352071715" at="42,46,44,35" />
+      <scope id="3441111043350153026" at="23,0,26,0" />
+      <scope id="3441111043350153026" at="34,0,37,0">
+        <var name="owner" id="3441111043350153026" />
+      </scope>
+      <scope id="3441111043350153026" at="27,0,31,0" />
+      <scope id="3441111043350153026" at="39,51,51,186">
+        <var name="editorComponent" id="3441111043350153035" />
+      </scope>
+      <scope id="3441111043350153026" at="38,0,53,0" />
+      <unit id="3441111043350153026" at="32,0,54,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRelayoutKeepsGapsInsideUnchangedCells_Test$TestBody" />
+      <unit id="3441111043350153026" at="18,0,55,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRelayoutKeepsGapsInsideUnchangedCells_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043365227703">
+    <file name="GridRelayoutMovesCellsOfUnchangedRows_Test.java">
+      <node id="3441111043365227703" at="25,55,26,60" concept="15" />
+      <node id="3441111043365227703" at="30,77,31,36" concept="3" />
+      <node id="3441111043365227703" at="36,52,37,19" concept="15" />
+      <node id="3441111043365227703" at="41,51,42,53" concept="3" />
+      <node id="3441111043365227709" at="42,53,43,67" concept="9" />
+      <node id="3441111043365227722" at="44,46,45,60" concept="3" />
+      <node id="3441111043365227726" at="45,60,46,35" concept="3" />
+      <node id="3441111043365227733" at="47,9,48,110" concept="9" />
+      <node id="3441111043365227750" at="48,110,49,31" concept="9" />
+      <node id="3441111043365227761" at="49,31,50,0" concept="12" />
+      <node id="3441111043365227768" at="51,46,52,139" concept="9" />
+      <node id="3441111043365227789" at="52,139,53,56" concept="3" />
+      <node id="3441111043365227797" at="53,56,54,32" concept="3" />
+      <node id="3441111043365227804" at="54,32,55,35" concept="3" />
+      <node id="3441111043365227811" at="56,9,57,0" concept="12" />
+      <node id="3441111043365227812" at="57,0,58,55" concept="11" />
+      <node id="3441111043365227828" at="58,55,59,151" concept="3" />
+      <node id="3441111043365227839" at="59,151,60,186" concept="3" />
+      <node id="3441111043365227703" at="22,0,24,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043365227703" at="25,0,28,0" concept="1" trace="GridRelayoutMovesCellsOfUnchangedRows_Test#()V" />
+      <node id="3441111043365227703" at="36,0,39,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043365227703" at="29,0,33,0" concept="8" trace="test_GridRelayoutMovesCellsOfUnchangedRows#()V" />
+      <node id="3441111043365227716" at="43,67,47,9" concept="3" />
+      <node id="3441111043365227762" at="50,0,56,9" concept="3" />
+      <node id="3441111043365227703" at="40,0,62,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043365227703" at="25,55,26,60" />
+      <scope id="3441111043365227703" at="30,77,31,36" />
+      <scope id="3441111043365227703" at="36,52,37,19" />
+      <scope id="3441111043365227721" at="44,46,46,35" />
+      <scope id="3441111043365227703" at="25,0,28,0" />
+      <scope id="3441111043365227703" at="36,0,39,0">
+        <var name="owner" id="3441111043365227703" />
+      </scope>
+      <scope id="3441111043365227703" at="29,0,33,0" />
+      <scope id="3441111043365227767" at="51,46,55,35">
+        <var name="wider" id="3441111043365227771" />
+      </scope>
+      <scope id="3441111043365227703" at="41,51,60,186">
+        <var name="editorComponent" id="3441111043365227712" />
+        <var name="eee" id="3441111043365227736" />
+        <var name="xBefore" id="3441111043365227753" />
+      </scope>
+      <scope id="3441111043365227703" at="40,0,62,0" />
+      <unit id="3441111043365227703" at="34,0,63,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRelayoutMovesCellsOfUnchangedRows_Test$TestBody" />
+      <unit id="3441111043365227703" at="20,0,64,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRelayoutMovesCellsOfUnchangedRows_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043365250954">
+    <file name="GridRowGetsTallerWithItsCell_Test.java">
+      <node id="3441111043365250954" at="25,46,26,60" concept="15" />
+      <node id="3441111043365250954" at="30,68,31,36" concept="3" />
+      <node id="3441111043365250954" at="36,52,37,19" concept="15" />
+      <node id="3441111043365250954" at="41,51,42,53" concept="3" />
+      <node id="3441111043365250960" at="42,53,43,67" concept="9" />
+      <node id="3441111043365250973" at="44,46,45,60" concept="3" />
+      <node id="3441111043365250977" at="45,60,46,35" concept="3" />
+      <node id="3441111043365250984" at="47,9,48,119" concept="9" />
+      <node id="3441111043365251001" at="48,119,49,44" concept="9" />
+      <node id="3441111043365251012" at="49,44,50,0" concept="12" />
+      <node id="3441111043365251019" at="51,46,52,61" concept="3" />
+      <node id="3441111043365251032" at="52,61,53,33" concept="3" />
+      <node id="3441111043365251039" at="53,33,54,35" concept="3" />
+      <node id="3441111043365251046" at="55,9,56,0" concept="12" />
+      <node id="3441111043365251047" at="56,0,57,169" concept="3" />
+      <node id="3441111043365251058" at="57,169,58,186" concept="3" />
+      <node id="3441111043365250954" at="22,0,24,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043365250954" at="25,0,28,0" concept="1" trace="GridRowGetsTallerWithItsCell_Test#()V" />
+      <node id="3441111043365250954" at="36,0,39,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043365250954" at="29,0,33,0" concept="8" trace="test_GridRowGetsTallerWithItsCell#()V" />
+      <node id="3441111043365250967" at="43,67,47,9" concept="3" />
+      <node id="3441111043365251013" at="50,0,55,9" concept="3" />
+      <node id="3441111043365250954" at="40,0,60,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043365250954" at="25,46,26,60" />
+      <scope id="3441111043365250954" at="30,68,31,36" />
+      <scope id="3441111043365250954" at="36,52,37,19" />
+      <scope id="3441111043365250972" at="44,46,46,35" />
+      <scope id="3441111043365250954" at="25,0,28,0" />
+      <scope id="3441111043365250954" at="36,0,39,0">
+        <var name="owner" id="3441111043365250954" />
+      </scope>
+      <scope id="3441111043365251018" at="51,46,54,35" />
+      <scope id="3441111043365250954" at="29,0,33,0" />
+      <scope id="3441111043365250954" at="41,51,58,186">
+        <var name="editorComponent" id="3441111043365250963" />
+        <var name="heightBefore" id="3441111043365251004" />
+        <var name="taller" id="3441111043365250987" />
+      </scope>
+      <scope id="3441111043365250954" at="40,0,60,0" />
+      <unit id="3441111043365250954" at="34,0,61,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRowGetsTallerWithItsCell_Test$TestBody" />
+      <unit id="3441111043365250954" at="20,0,62,0" name="test.de.itemis.mps.editor.celllayout.editor.GridRowGetsTallerWithItsCell_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043365486311">
+    <file name="MovedIndentCollectionMovesItsNestedCells_Test.java">
+      <node id="3441111043365486311" at="29,58,30,60" concept="15" />
+      <node id="3441111043365486311" at="34,80,35,36" concept="3" />
+      <node id="3441111043365486311" at="40,52,41,19" concept="15" />
+      <node id="3441111043365486311" at="45,51,46,53" concept="3" />
+      <node id="3441111043365486317" at="46,53,47,67" concept="9" />
+      <node id="3441111043365486324" at="47,67,48,58" concept="9" />
+      <node id="3441111043365486335" at="48,58,49,28" concept="9" />
+      <node id="3441111043365486342" at="49,28,50,30" concept="9" />
+      <node id="3441111043365486395" at="52,121,53,21" concept="3" />
+      <node id="3441111043365486438" at="55,125,56,23" concept="3" />
+      <node id="3441111043365486445" at="58,7,59,62" concept="9" />
+      <node id="3441111043365486456" at="59,62,60,33" concept="9" />
+      <node id="3441111043365486467" at="60,33,61,157" concept="9" />
+      <node id="3441111043365486481" at="61,157,62,0" concept="12" />
+      <node id="3441111043365486482" at="62,0,63,75" concept="11" />
+      <node id="3441111043365486504" at="64,46,65,48" concept="3" />
+      <node id="3441111043365486517" at="65,48,66,36" concept="3" />
+      <node id="3441111043365486524" at="66,36,67,35" concept="3" />
+      <node id="3441111043365486531" at="68,9,69,0" concept="12" />
+      <node id="3441111043365486532" at="69,0,70,163" concept="3" />
+      <node id="3441111043365486543" at="70,163,71,186" concept="3" />
+      <node id="3441111043365486311" at="26,0,28,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043365486311" at="29,0,32,0" concept="1" trace="MovedIndentCollectionMovesItsNestedCells_Test#()V" />
+      <node id="3441111043365486311" at="40,0,43,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043365486359" at="51,110,54,9" concept="7" />
+      <node id="3441111043365486402" at="54,9,57,9" concept="7" />
+      <node id="3441111043365486311" at="33,0,37,0" concept="8" trace="test_MovedIndentCollectionMovesItsNestedCells#()V" />
+      <node id="3441111043365486498" at="63,75,68,9" concept="3" />
+      <node id="3441111043365486349" at="50,30,58,7" concept="6" />
+      <node id="3441111043365486311" at="44,0,73,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043365486311" at="29,58,30,60" />
+      <scope id="3441111043365486311" at="34,80,35,36" />
+      <scope id="3441111043365486311" at="40,52,41,19" />
+      <scope id="3441111043365486394" at="52,121,53,21" />
+      <scope id="3441111043365486437" at="55,125,56,23" />
+      <scope id="3441111043365486311" at="29,0,32,0" />
+      <scope id="3441111043365486311" at="40,0,43,0">
+        <var name="owner" id="3441111043365486311" />
+      </scope>
+      <scope id="3441111043365486503" at="64,46,67,35" />
+      <scope id="3441111043365486311" at="33,0,37,0" />
+      <scope id="3441111043365486358" at="51,110,57,9" />
+      <scope id="3441111043365486349" at="50,30,58,7">
+        <var name="cell" id="3441111043365486353" />
+      </scope>
+      <scope id="3441111043365486311" at="45,51,71,186">
+        <var name="editorComponent" id="3441111043365486320" />
+        <var name="marginTop" id="3441111043365486470" />
+        <var name="rootCell" id="3441111043365486327" />
+        <var name="state" id="3441111043365486345" />
+        <var name="statement" id="3441111043365486448" />
+        <var name="val" id="3441111043365486338" />
+        <var name="yBefore" id="3441111043365486459" />
+      </scope>
+      <scope id="3441111043365486311" at="44,0,73,0" />
+      <unit id="3441111043365486311" at="38,0,74,0" name="test.de.itemis.mps.editor.celllayout.editor.MovedIndentCollectionMovesItsNestedCells_Test$TestBody" />
+      <unit id="3441111043365486311" at="24,0,75,0" name="test.de.itemis.mps.editor.celllayout.editor.MovedIndentCollectionMovesItsNestedCells_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043365513406">
+    <file name="WiderCollectionResizesItsUnchangedChildren_Test.java">
+      <node id="3441111043365513406" at="27,60,28,60" concept="15" />
+      <node id="3441111043365513406" at="32,82,33,36" concept="3" />
+      <node id="3441111043365513406" at="38,52,39,19" concept="15" />
+      <node id="3441111043365513406" at="43,51,44,53" concept="3" />
+      <node id="3441111043365513412" at="44,53,45,67" concept="9" />
+      <node id="3441111043365513425" at="46,46,47,60" concept="3" />
+      <node id="3441111043365513429" at="47,60,48,35" concept="3" />
+      <node id="3441111043365513436" at="49,9,50,58" concept="9" />
+      <node id="3441111043365513447" at="50,58,51,34" concept="9" />
+      <node id="3441111043365513500" at="53,128,54,27" concept="3" />
+      <node id="3441111043365513507" at="56,7,57,72" concept="9" />
+      <node id="3441111043365513518" at="57,72,58,44" concept="9" />
+      <node id="3441111043365513529" at="58,44,59,53" concept="9" />
+      <node id="3441111043365513554" at="60,37,61,25" concept="3" />
+      <node id="3441111043365513562" at="62,7,63,0" concept="12" />
+      <node id="3441111043365513569" at="64,46,65,39" concept="3" />
+      <node id="3441111043365513581" at="65,39,66,32" concept="3" />
+      <node id="3441111043365513588" at="66,32,67,35" concept="3" />
+      <node id="3441111043365513595" at="68,9,69,0" concept="12" />
+      <node id="3441111043365513596" at="69,0,70,171" concept="3" />
+      <node id="3441111043365513607" at="70,171,71,186" concept="3" />
+      <node id="3441111043365513406" at="24,0,26,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043365513406" at="27,0,30,0" concept="1" trace="WiderCollectionResizesItsUnchangedChildren_Test#()V" />
+      <node id="3441111043365513406" at="38,0,41,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043365513464" at="52,110,55,9" concept="7" />
+      <node id="3441111043365513538" at="59,53,62,7" concept="5" />
+      <node id="3441111043365513406" at="31,0,35,0" concept="8" trace="test_WiderCollectionResizesItsUnchangedChildren#()V" />
+      <node id="3441111043365513419" at="45,67,49,9" concept="3" />
+      <node id="3441111043365513454" at="51,34,56,7" concept="6" />
+      <node id="3441111043365513563" at="63,0,68,9" concept="3" />
+      <node id="3441111043365513406" at="42,0,73,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043365513406" at="27,60,28,60" />
+      <scope id="3441111043365513406" at="32,82,33,36" />
+      <scope id="3441111043365513406" at="38,52,39,19" />
+      <scope id="3441111043365513499" at="53,128,54,27" />
+      <scope id="3441111043365513553" at="60,37,61,25" />
+      <scope id="3441111043365513424" at="46,46,48,35" />
+      <scope id="3441111043365513406" at="27,0,30,0" />
+      <scope id="3441111043365513406" at="38,0,41,0">
+        <var name="owner" id="3441111043365513406" />
+      </scope>
+      <scope id="3441111043365513463" at="52,110,55,9" />
+      <scope id="3441111043365513538" at="59,53,62,7">
+        <var name="i" id="3441111043365513541" />
+      </scope>
+      <scope id="3441111043365513568" at="64,46,67,35" />
+      <scope id="3441111043365513406" at="31,0,35,0" />
+      <scope id="3441111043365513454" at="51,34,56,7">
+        <var name="cell" id="3441111043365513458" />
+      </scope>
+      <scope id="3441111043365513406" at="43,51,71,186">
+        <var name="editorComponent" id="3441111043365513415" />
+        <var name="nameLabel" id="3441111043365513450" />
+        <var name="rootCell" id="3441111043365513439" />
+        <var name="text" id="3441111043365513532" />
+        <var name="wider" id="3441111043365513510" />
+        <var name="widthBefore" id="3441111043365513521" />
+      </scope>
+      <scope id="3441111043365513406" at="42,0,73,0" />
+      <unit id="3441111043365513406" at="36,0,74,0" name="test.de.itemis.mps.editor.celllayout.editor.WiderCollectionResizesItsUnchangedChildren_Test$TestBody" />
+      <unit id="3441111043365513406" at="22,0,75,0" name="test.de.itemis.mps.editor.celllayout.editor.WiderCollectionResizesItsUnchangedChildren_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043367114495">
+    <file name="WiderIndentCollectionGetsTheAscentOfItsNewFirstLine_Test.java">
+      <node id="3441111043367114495" at="28,69,29,60" concept="15" />
+      <node id="3441111043367114495" at="33,91,34,36" concept="3" />
+      <node id="3441111043367114495" at="39,52,40,19" concept="15" />
+      <node id="3441111043367114495" at="44,51,45,53" concept="3" />
+      <node id="3441111043367114501" at="45,53,46,67" concept="9" />
+      <node id="3441111043367114508" at="46,67,47,58" concept="9" />
+      <node id="3441111043367114519" at="47,58,48,33" concept="9" />
+      <node id="3441111043367114526" at="48,33,49,32" concept="9" />
+      <node id="3441111043367114571" at="51,111,52,26" concept="3" />
+      <node id="3441111043367114606" at="54,127,55,25" concept="3" />
+      <node id="3441111043367114613" at="57,7,58,42" concept="9" />
+      <node id="3441111043367114620" at="58,42,59,135" concept="9" />
+      <node id="3441111043367114641" at="59,135,60,0" concept="12" />
+      <node id="3441111043367114648" at="61,46,62,63" concept="3" />
+      <node id="3441111043367114661" at="62,63,63,35" concept="3" />
+      <node id="3441111043367114668" at="63,35,64,35" concept="3" />
+      <node id="3441111043367248098" at="65,9,66,61" concept="11" />
+      <node id="3441111043367114735" at="66,61,67,171" concept="3" />
+      <node id="3441111043367114750" at="67,171,68,0" concept="12" />
+      <node id="3441111043367114757" at="69,46,70,35" concept="3" />
+      <node id="3441111043367114765" at="70,35,71,35" concept="3" />
+      <node id="3441111043367114772" at="71,35,72,35" concept="3" />
+      <node id="3441111043367114839" at="73,9,74,0" concept="12" />
+      <node id="3441111043367114840" at="74,0,75,196" concept="3" />
+      <node id="3441111043367114855" at="75,196,76,186" concept="3" />
+      <node id="3441111043367114495" at="25,0,27,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043367114495" at="28,0,31,0" concept="1" trace="WiderIndentCollectionGetsTheAscentOfItsNewFirstLine_Test#()V" />
+      <node id="3441111043367114495" at="39,0,42,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043367114543" at="50,110,53,9" concept="7" />
+      <node id="3441111043367114578" at="53,9,56,9" concept="7" />
+      <node id="3441111043367114495" at="32,0,36,0" concept="8" trace="test_WiderIndentCollectionGetsTheAscentOfItsNewFirstLine#()V" />
+      <node id="3441111043367114642" at="60,0,65,9" concept="3" />
+      <node id="3441111043367114751" at="68,0,73,9" concept="3" />
+      <node id="3441111043367114533" at="49,32,57,7" concept="6" />
+      <node id="3441111043367114495" at="43,0,78,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043367114495" at="28,69,29,60" />
+      <scope id="3441111043367114495" at="33,91,34,36" />
+      <scope id="3441111043367114495" at="39,52,40,19" />
+      <scope id="3441111043367114570" at="51,111,52,26" />
+      <scope id="3441111043367114605" at="54,127,55,25" />
+      <scope id="3441111043367114495" at="28,0,31,0" />
+      <scope id="3441111043367114495" at="39,0,42,0">
+        <var name="owner" id="3441111043367114495" />
+      </scope>
+      <scope id="3441111043367114647" at="61,46,64,35" />
+      <scope id="3441111043367114756" at="69,46,72,35" />
+      <scope id="3441111043367114495" at="32,0,36,0" />
+      <scope id="3441111043367114542" at="50,110,56,9" />
+      <scope id="3441111043367114533" at="49,32,57,7">
+        <var name="cell" id="3441111043367114537" />
+      </scope>
+      <scope id="3441111043367114495" at="44,51,76,186">
+        <var name="editorComponent" id="3441111043367114504" />
+        <var name="function" id="3441111043367114522" />
+        <var name="longCell" id="3441111043367114623" />
+        <var name="rootCell" id="3441111043367114511" />
+        <var name="slashes" id="3441111043367114529" />
+        <var name="tallWord" id="3441111043367114616" />
+      </scope>
+      <scope id="3441111043367114495" at="43,0,78,0" />
+      <unit id="3441111043367114495" at="37,0,79,0" name="test.de.itemis.mps.editor.celllayout.editor.WiderIndentCollectionGetsTheAscentOfItsNewFirstLine_Test$TestBody" />
+      <unit id="3441111043367114495" at="23,0,80,0" name="test.de.itemis.mps.editor.celllayout.editor.WiderIndentCollectionGetsTheAscentOfItsNewFirstLine_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043368001417">
+    <file name="InsertedNodeMovesTheCellsBelow_Test.java">
+      <node id="3441111043368001417" at="30,48,31,60" concept="15" />
+      <node id="3441111043368001417" at="35,70,36,36" concept="3" />
+      <node id="3441111043368001417" at="41,52,42,19" concept="15" />
+      <node id="3441111043368001417" at="46,51,47,53" concept="3" />
+      <node id="3441111043368001425" at="47,53,48,67" concept="9" />
+      <node id="3441111043368001438" at="49,46,50,60" concept="3" />
+      <node id="3441111043368001442" at="50,60,51,35" concept="3" />
+      <node id="3441111043368001449" at="52,9,53,0" concept="12" />
+      <node id="3441111043460098546" at="55,98,56,110" concept="9" />
+      <node id="3441111043460098561" at="56,110,57,116" concept="9" />
+      <node id="3441111043460098576" at="57,116,58,97" concept="3" />
+      <node id="3441111043368001517" at="59,11,60,35" concept="3" />
+      <node id="3441111043368001524" at="61,9,62,0" concept="12" />
+      <node id="3441111043368001525" at="62,0,63,186" concept="3" />
+      <node id="3441111043368001417" at="68,0,69,0" concept="13" trace="LinesContainer$QK" />
+      <node id="3441111043368001417" at="72,0,73,0" concept="13" trace="lines$3mR6" />
+      <node id="3441111043368001417" at="27,0,29,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3441111043368001417" at="30,0,33,0" concept="1" trace="InsertedNodeMovesTheCellsBelow_Test#()V" />
+      <node id="3441111043368001417" at="41,0,44,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043368001417" at="34,0,38,0" concept="8" trace="test_InsertedNodeMovesTheCellsBelow#()V" />
+      <node id="3441111043368001432" at="48,67,52,9" concept="3" />
+      <node id="3441111043460098531" at="54,46,59,11" concept="3" />
+      <node id="3441111043368001450" at="53,0,61,9" concept="3" />
+      <node id="3441111043368001417" at="45,0,65,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3441111043368001417" at="30,48,31,60" />
+      <scope id="3441111043368001417" at="35,70,36,36" />
+      <scope id="3441111043368001417" at="41,52,42,19" />
+      <scope id="3441111043368001437" at="49,46,51,35" />
+      <scope id="3441111043368001417" at="30,0,33,0" />
+      <scope id="3441111043368001417" at="41,0,44,0">
+        <var name="owner" id="3441111043368001417" />
+      </scope>
+      <scope id="3441111043460098545" at="55,98,58,97">
+        <var name="container" id="3441111043460098549" />
+        <var name="firstLine" id="3441111043460098564" />
+      </scope>
+      <scope id="3441111043368001417" at="34,0,38,0" />
+      <scope id="3441111043368001455" at="54,46,60,35" />
+      <scope id="3441111043368001417" at="46,51,63,186">
+        <var name="editorComponent" id="3441111043368001428" />
+      </scope>
+      <scope id="3441111043368001417" at="45,0,65,0" />
+      <unit id="3441111043368001417" at="67,0,70,0" name="test.de.itemis.mps.editor.celllayout.editor.InsertedNodeMovesTheCellsBelow_Test$CONCEPTS" />
+      <unit id="3441111043368001417" at="71,0,74,0" name="test.de.itemis.mps.editor.celllayout.editor.InsertedNodeMovesTheCellsBelow_Test$LINKS" />
+      <unit id="3441111043368001417" at="39,0,66,0" name="test.de.itemis.mps.editor.celllayout.editor.InsertedNodeMovesTheCellsBelow_Test$TestBody" />
+      <unit id="3441111043368001417" at="25,0,75,0" name="test.de.itemis.mps.editor.celllayout.editor.InsertedNodeMovesTheCellsBelow_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3697331699229294945">
+    <file name="OverflowProbeEngine.java">
+      <node id="3697331699229294958" at="9,54,10,44" concept="10" />
+      <node id="3697331699229294948" at="9,0,12,0" concept="8" trace="fixOverflow#(Lde/itemis/mps/editor/celllayout/layout/ILayoutable;)Z" />
+      <scope id="3697331699229294957" at="9,54,10,44" />
+      <scope id="3697331699229294948" at="9,0,12,0">
+        <var name="layoutable" id="3697331699229294954" />
+      </scope>
+      <unit id="3697331699229294945" at="8,0,13,0" name="test.de.itemis.mps.editor.celllayout.editor.OverflowProbeEngine" />
+    </file>
+  </root>
+  <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3697331699229333439">
+    <file name="OverflowGrowsAncestorsOfOverflowingCollection_Test.java">
+      <node id="3697331699229333439" at="25,63,26,60" concept="15" />
+      <node id="3697331699229333439" at="30,85,31,36" concept="3" />
+      <node id="3697331699229333439" at="36,52,37,19" concept="15" />
+      <node id="3697331699229333439" at="41,51,42,53" concept="3" />
+      <node id="3697331699229333445" at="42,53,43,61" concept="9" />
+      <node id="3697331699229333452" at="43,61,44,155" concept="9" />
+      <node id="3697331699229333473" at="44,155,45,151" concept="9" />
+      <node id="3697331699229333487" at="45,151,46,50" concept="3" />
+      <node id="3697331699229333500" at="46,50,47,36" concept="3" />
+      <node id="3697331699229451191" at="47,36,48,61" concept="9" />
+      <node id="3697331699229333514" at="48,61,49,55" concept="3" />
+      <node id="3697331699229333530" at="49,55,50,58" concept="3" />
+      <node id="3697331699229451215" at="50,58,51,87" concept="3" />
+      <node id="3697331699229333545" at="51,87,52,62" concept="9" />
+      <node id="3697331699229333590" at="53,121,54,139" concept="3" />
+      <node id="3697331699229333439" at="22,0,24,0" concept="13" trace="ourParametersCacheExtension" />
+      <node id="3697331699229333439" at="25,0,28,0" concept="1" trace="OverflowGrowsAncestorsOfOverflowingCollection_Test#()V" />
+      <node id="3697331699229333439" at="36,0,39,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3697331699229333564" at="52,62,55,7" concept="5" />
+      <node id="3697331699229333439" at="29,0,33,0" concept="8" trace="test_OverflowGrowsAncestorsOfOverflowingCollection#()V" />
+      <node id="3697331699229333439" at="40,0,57,0" concept="8" trace="testMethodImpl#()V" />
+      <scope id="3697331699229333439" at="25,63,26,60" />
+      <scope id="3697331699229333439" at="30,85,31,36" />
+      <scope id="3697331699229333439" at="36,52,37,19" />
+      <scope id="3697331699229333589" at="53,121,54,139" />
+      <scope id="3697331699229333439" at="25,0,28,0" />
+      <scope id="3697331699229333439" at="36,0,39,0">
+        <var name="owner" id="3697331699229333439" />
+      </scope>
+      <scope id="3697331699229333564" at="52,62,55,7">
+        <var name="ancestor" id="3697331699229333567" />
+      </scope>
+      <scope id="3697331699229333439" at="29,0,33,0" />
+      <scope id="3697331699229333439" at="41,51,55,7">
+        <var name="editorComponent" id="3697331699229333448" />
+        <var name="engine" id="3697331699229451194" />
+        <var name="overflowX" id="3697331699229333476" />
+        <var name="overflowing" id="3697331699229333455" />
+        <var name="right" id="3697331699229333548" />
+      </scope>
+      <scope id="3697331699229333439" at="40,0,57,0" />
+      <unit id="3697331699229333439" at="34,0,58,0" name="test.de.itemis.mps.editor.celllayout.editor.OverflowGrowsAncestorsOfOverflowingCollection_Test$TestBody" />
+      <unit id="3697331699229333439" at="20,0,59,0" name="test.de.itemis.mps.editor.celllayout.editor.OverflowGrowsAncestorsOfOverflowingCollection_Test" />
+    </file>
+  </root>
   <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/4365782633937911698">
     <file name="EditorCellBoxModelClonePreservesIndependentFrames_Test.java">
       <node id="4365782633937911698" at="24,67,25,60" concept="15" />

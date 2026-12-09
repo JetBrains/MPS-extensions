@@ -251,6 +251,94 @@
       <unit id="3263015289314261960" at="47,0,228,0" name="test.de.slisson.mps.tables.StateMachineCopyPaste_Test" />
     </file>
   </root>
+  <root nodeRef="r:53747654-8f0d-48ae-96f3-1e68e62f0a2f(test.de.slisson.mps.tables@tests)/3441111043351413956">
+    <file name="Layout_ChangedTableMatchesFreshLayout_Test.java">
+      <node id="3441111043351413956" at="22,55,23,60" concept="13" />
+      <node id="3441111043351413956" at="27,77,28,36" concept="2" />
+      <node id="3441111043351413956" at="33,52,34,19" concept="13" />
+      <node id="3441111043351413956" at="38,51,39,53" concept="2" />
+      <node id="3441111043351413974" at="39,53,40,61" concept="7" />
+      <node id="3441111043351413981" at="40,61,41,0" concept="10" />
+      <node id="3441111043351413982" at="41,0,42,86" concept="2" />
+      <node id="3441111043351413985" at="42,86,43,186" concept="2" />
+      <node id="3441111043351413956" at="19,0,21,0" concept="11" trace="ourParametersCacheExtension" />
+      <node id="3441111043351413956" at="22,0,25,0" concept="1" trace="Layout_ChangedTableMatchesFreshLayout_Test#()V" />
+      <node id="3441111043351413956" at="33,0,36,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043351413956" at="26,0,30,0" concept="6" trace="test_Layout_ChangedTableMatchesFreshLayout#()V" />
+      <node id="3441111043351413956" at="37,0,45,0" concept="6" trace="testMethodImpl#()V" />
+      <scope id="3441111043351413956" at="22,55,23,60" />
+      <scope id="3441111043351413956" at="27,77,28,36" />
+      <scope id="3441111043351413956" at="33,52,34,19" />
+      <scope id="3441111043351413956" at="22,0,25,0" />
+      <scope id="3441111043351413956" at="33,0,36,0">
+        <var name="owner" id="3441111043351413956" />
+      </scope>
+      <scope id="3441111043351413956" at="26,0,30,0" />
+      <scope id="3441111043351413956" at="38,51,43,186">
+        <var name="editorComponent" id="3441111043351413977" />
+      </scope>
+      <scope id="3441111043351413956" at="37,0,45,0" />
+      <unit id="3441111043351413956" at="31,0,46,0" name="test.de.slisson.mps.tables.Layout_ChangedTableMatchesFreshLayout_Test$TestBody" />
+      <unit id="3441111043351413956" at="17,0,47,0" name="test.de.slisson.mps.tables.Layout_ChangedTableMatchesFreshLayout_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:53747654-8f0d-48ae-96f3-1e68e62f0a2f(test.de.slisson.mps.tables@tests)/3441111043365527147">
+    <file name="Layout_TypingInNewRowMatchesFreshLayout_Test.java">
+      <node id="3441111043365527147" at="26,57,27,60" concept="13" />
+      <node id="3441111043365527147" at="31,79,32,36" concept="2" />
+      <node id="3441111043365527147" at="37,52,38,19" concept="13" />
+      <node id="3441111043365527147" at="42,51,43,53" concept="2" />
+      <node id="3441111043365527165" at="43,53,44,61" concept="7" />
+      <node id="3441111043365527172" at="44,61,45,0" concept="10" />
+      <node id="3441111043365527173" at="45,0,46,86" concept="2" />
+      <node id="3441111043367267576" at="46,86,47,0" concept="10" />
+      <node id="3441111043367267577" at="47,0,48,28" concept="7" />
+      <node id="3441111043367267611" at="50,42,51,57" concept="2" />
+      <node id="3441111043367267630" at="53,7,54,106" concept="2" />
+      <node id="3441111043367267635" at="54,106,55,0" concept="10" />
+      <node id="3441111043365527176" at="55,0,56,50" concept="2" />
+      <node id="3441111043365527177" at="56,50,57,0" concept="10" />
+      <node id="3441111043365527178" at="57,0,58,28" concept="7" />
+      <node id="3441111043365527231" at="60,126,61,23" concept="2" />
+      <node id="3441111043365527238" at="63,7,64,95" concept="2" />
+      <node id="3441111043365527241" at="64,95,65,186" concept="2" />
+      <node id="3441111043365527147" at="23,0,25,0" concept="11" trace="ourParametersCacheExtension" />
+      <node id="3441111043365527147" at="26,0,29,0" concept="1" trace="Layout_TypingInNewRowMatchesFreshLayout_Test#()V" />
+      <node id="3441111043365527147" at="37,0,40,0" concept="1" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="3441111043367267602" at="49,152,52,9" concept="5" />
+      <node id="3441111043365527203" at="59,152,62,9" concept="5" />
+      <node id="3441111043365527147" at="30,0,34,0" concept="6" trace="test_Layout_TypingInNewRowMatchesFreshLayout#()V" />
+      <node id="3441111043367267584" at="48,28,53,7" concept="4" />
+      <node id="3441111043365527185" at="58,28,63,7" concept="4" />
+      <node id="3441111043365527147" at="41,0,67,0" concept="6" trace="testMethodImpl#()V" />
+      <scope id="3441111043365527147" at="26,57,27,60" />
+      <scope id="3441111043365527147" at="31,79,32,36" />
+      <scope id="3441111043365527147" at="37,52,38,19" />
+      <scope id="3441111043367267610" at="50,42,51,57" />
+      <scope id="3441111043365527230" at="60,126,61,23" />
+      <scope id="3441111043365527147" at="26,0,29,0" />
+      <scope id="3441111043365527147" at="37,0,40,0">
+        <var name="owner" id="3441111043365527147" />
+      </scope>
+      <scope id="3441111043367267601" at="49,152,52,9" />
+      <scope id="3441111043365527202" at="59,152,62,9" />
+      <scope id="3441111043365527147" at="30,0,34,0" />
+      <scope id="3441111043367267584" at="48,28,53,7">
+        <var name="cell" id="3441111043367267588" />
+      </scope>
+      <scope id="3441111043365527185" at="58,28,63,7">
+        <var name="cell" id="3441111043365527189" />
+      </scope>
+      <scope id="3441111043365527147" at="42,51,65,186">
+        <var name="editorComponent" id="3441111043365527168" />
+        <var name="requested" id="3441111043367267580" />
+        <var name="typed" id="3441111043365527181" />
+      </scope>
+      <scope id="3441111043365527147" at="41,0,67,0" />
+      <unit id="3441111043365527147" at="35,0,68,0" name="test.de.slisson.mps.tables.Layout_TypingInNewRowMatchesFreshLayout_Test$TestBody" />
+      <unit id="3441111043365527147" at="21,0,69,0" name="test.de.slisson.mps.tables.Layout_TypingInNewRowMatchesFreshLayout_Test" />
+    </file>
+  </root>
   <root nodeRef="r:53747654-8f0d-48ae-96f3-1e68e62f0a2f(test.de.slisson.mps.tables@tests)/4098331544878542503">
     <file name="PartialTable_RowHeaderQuery_Test.java">
       <node id="4098331544878542503" at="33,45,34,60" concept="13" />

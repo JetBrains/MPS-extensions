@@ -117,14 +117,18 @@ public class GridLayout extends AbstractGridLayout implements ILayouter {
     }
     return (isVertical(layoutable) || isHorizontal(layoutable)) && ((ILayoutableContainer) layoutable).isFlattenInGrid();
   }
+  public boolean isFlattened(ILayoutable layoutable) {
+    // Whether the grid lays out the children of the collection as cells of its own
+    return isIntermediate(layoutable);
+  }
 
   protected boolean isVertical(ILayoutable layoutable) {
-    ILayouter layouter = check_kg35zs_a0a0r(as_kg35zs_a0a0a0r(layoutable, ILayoutableContainer.class));
+    ILayouter layouter = check_kg35zs_a0a0s(as_kg35zs_a0a0a0s(layoutable, ILayoutableContainer.class));
     return layouter instanceof VerticalLayout || layouter instanceof GridLayout;
   }
 
   protected boolean isHorizontal(ILayoutable layoutable) {
-    return check_kg35zs_a0a0t(as_kg35zs_a0a0a0t(layoutable, ILayoutableContainer.class)) instanceof HorizontalLayout;
+    return check_kg35zs_a0a0u(as_kg35zs_a0a0a0u(layoutable, ILayoutableContainer.class)) instanceof HorizontalLayout;
   }
 
   public void layoutIntermediateCollections(ILayoutableContainer gridRoot) {
@@ -168,22 +172,22 @@ public class GridLayout extends AbstractGridLayout implements ILayouter {
     }
     return null;
   }
-  private static ILayouter check_kg35zs_a0a0r(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_kg35zs_a0a0s(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }
     return null;
   }
-  private static ILayouter check_kg35zs_a0a0t(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_kg35zs_a0a0u(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }
     return null;
   }
-  private static <T> T as_kg35zs_a0a0a0r(Object o, Class<T> type) {
+  private static <T> T as_kg35zs_a0a0a0s(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
-  private static <T> T as_kg35zs_a0a0a0t(Object o, Class<T> type) {
+  private static <T> T as_kg35zs_a0a0a0u(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

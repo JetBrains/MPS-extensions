@@ -20398,6 +20398,76 @@
         </node>
       </node>
     </node>
+    <node concept="3clFb_" id="2$osyWcfrhr" role="jymVt">
+      <property role="TrG5h" value="isFlattened" />
+      <node concept="3Tm1VV" id="2$osyWcfrhv" role="1B3o_S" />
+      <node concept="10P_77" id="2$osyWcfrhw" role="3clF45" />
+      <node concept="37vLTG" id="2$osyWcfrhx" role="3clF46">
+        <property role="TrG5h" value="layoutable" />
+        <node concept="3uibUv" id="2$osyWcfrhz" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2$osyWcfrh$" role="3clF47">
+        <node concept="3SKdUt" id="2$osyWcfrh_" role="3cqZAp">
+          <node concept="1PaTwC" id="2$osyWcfrhD" role="1aUNEU">
+            <node concept="3oM_SD" id="2$osyWcfrhF" role="1PaTwD">
+              <property role="3oM_SC" value="Whether" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhG" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhH" role="1PaTwD">
+              <property role="3oM_SC" value="grid" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhI" role="1PaTwD">
+              <property role="3oM_SC" value="lays" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhJ" role="1PaTwD">
+              <property role="3oM_SC" value="out" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhK" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhL" role="1PaTwD">
+              <property role="3oM_SC" value="children" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhM" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhN" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhO" role="1PaTwD">
+              <property role="3oM_SC" value="collection" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhP" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhQ" role="1PaTwD">
+              <property role="3oM_SC" value="cells" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhR" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhS" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="2$osyWcfrhT" role="1PaTwD">
+              <property role="3oM_SC" value="own" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2$osyWcfrhU" role="3cqZAp">
+          <node concept="1rXfSq" id="2$osyWcfrhV" role="3cqZAk">
+            <ref role="37wK5l" node="6qxMGmObYhl" resolve="isIntermediate" />
+            <node concept="37vLTw" id="2$osyWcfrhW" role="37wK5m">
+              <ref role="3cqZAo" node="2$osyWcfrhx" resolve="layoutable" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2tJIrI" id="6qxMGmObXJW" role="jymVt" />
     <node concept="3clFb_" id="6qxMGmOaDyo" role="jymVt">
       <property role="TrG5h" value="isVertical" />

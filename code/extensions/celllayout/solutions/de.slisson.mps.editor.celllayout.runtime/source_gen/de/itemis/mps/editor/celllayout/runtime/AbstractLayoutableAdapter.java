@@ -6,9 +6,11 @@ import de.itemis.mps.editor.celllayout.layout.AbstractLayoutable;
 import de.itemis.mps.editor.celllayout.layout.ILayoutable;
 import jetbrains.mps.openapi.editor.style.StyleAttribute;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
+import java.util.List;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import de.itemis.mps.editor.celllayout.boxmodel.EditorCellBoxModel;
 import jetbrains.mps.nodeEditor.cellLayout.PunctuationUtil;
+import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxListener;
 import org.jetbrains.annotations.Nullable;
 import de.itemis.mps.editor.celllayout.layout.ILayoutableContainer;
 import de.itemis.mps.editor.celllayout.boxmodel.Size;
@@ -16,6 +18,7 @@ import de.itemis.mps.editor.celllayout.boxmodel.BoxModel;
 import org.jetbrains.annotations.NotNull;
 import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxExtensions;
 import de.itemis.mps.editor.celllayout.boxmodel.DefaultBoxModel;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
 import de.itemis.mps.editor.celllayout.styles.editor.LayoutStylesUtil;
 import jetbrains.mps.openapi.editor.TextBuilder;
 
@@ -30,6 +33,10 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private static final StyleAttribute<Boolean> PUSH_Y = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-y");
   private static final StyleAttribute<Integer> GRID_LAYOUT_COLUMN_SPAN = StyleAttributes.getInstance().<Integer>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-column-span");
 
+  private static List<AbstractLayoutableAdapter> ourModificationRecorder;
+  private List<AbstractLayoutableAdapter> myRecordedIn;
+  private boolean mySynchronized;
+  private boolean myResized;
   private LayoutableCollectionAdapter myParent;
   protected final EditorCell myCell;
   protected EditorCellBoxModel myBoxModel;
@@ -39,6 +46,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private boolean myIsPushY;
   private boolean myIsOverflowX;
   private boolean myIsOverflowY;
+  private boolean myMayHaveOverflow = true;
   private Boolean myHasIndent;
   private boolean myHasBorderLeft;
   private boolean myHasBorderRight;
@@ -61,6 +69,26 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myBoxModel = EditorCellBoxModel.getInstance(cell);
     myHasPunctuationLeft = PunctuationUtil.hasPunctuationLeft(cell);
     myHasPunctuationRight = PunctuationUtil.hasPunctuationRight(cell);
+    myBoxModel.getMarginBox().setListener(new LayoutBoxListener() {
+      public void xChanged(int delta) {
+        recordModification();
+      }
+      public void yChanged(int delta) {
+        recordModification();
+      }
+      public void widthChanged(int delta) {
+        myResized = true;
+        recordModification();
+      }
+      public void heightChanged(int delta) {
+        myResized = true;
+        recordModification();
+      }
+      public void descentChanged(int delta) {
+        myResized = true;
+        recordModification();
+      }
+    });
   }
 
   @Override
@@ -167,7 +195,8 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public void readSyncAll() {
-    if (myCell.wasRelayoutRequested()) {
+    if (myCell.wasRelayoutRequested() || !(mySynchronized)) {
+      // A new adapter is changed, even if its cell doesn't request a relayout (the cells of a table are laid out by MPS before)
       setChanged(true);
     }
 
@@ -200,6 +229,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myIsPushY = calcIsPushY();
     myIsOverflowX = calcIsOverflowX();
     myIsOverflowY = calcIsOverflowY();
+    myMayHaveOverflow = calcMayHaveOverflow();
     myColumnSpan = calcColumnSpan();
     myRowSpan = calcRowSpan();
     myIsBaselineCell = calcBaseLineCell();
@@ -207,6 +237,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myIsGrowY.invalidate();
 
     myHasIndent = null;
+    mySynchronized = true;
   }
 
   protected void readSyncChildren() {
@@ -214,7 +245,31 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public void writeSyncAll() {
+    writeSync();
+  }
+  public static List<AbstractLayoutableAdapter> recordModifications(List<AbstractLayoutableAdapter> recorder) {
+    // Until called again, collects the layoutables whose box model changes, each once.
+    // Returns the previous recorder, which the caller has to restore.
+    List<AbstractLayoutableAdapter> previous = ourModificationRecorder;
+    ourModificationRecorder = recorder;
+    return previous;
+  }
+  public void writeSync() {
     myBoxModel.writeSync(false);
+  }
+  private void recordModification() {
+    List<AbstractLayoutableAdapter> recorder = ourModificationRecorder;
+    if (recorder != null && recorder != myRecordedIn) {
+      myRecordedIn = recorder;
+      ListSequence.fromList(recorder).addElement(this);
+    }
+  }
+  public void clearResized() {
+    myResized = false;
+  }
+  public boolean wasResized() {
+    // Whether the size of the box model changed since the last layout wrote it back
+    return myResized;
   }
 
   public boolean hasPunctuationLeft() {
@@ -285,6 +340,13 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   protected boolean calcIsOverflowY() {
     return myCell.getStyle().get(OVERFLOW_Y);
+  }
+  public boolean mayHaveOverflow() {
+    return myMayHaveOverflow;
+  }
+  protected boolean calcMayHaveOverflow() {
+    // Whether this cell or a collection cell below it overflows, see CellLayoutUtil.fixBoundsForOverflow
+    return myIsOverflowX || myIsOverflowY || CellLayoutUtil.hasOverflowingCollectionBelow(myCell);
   }
 
   @Override

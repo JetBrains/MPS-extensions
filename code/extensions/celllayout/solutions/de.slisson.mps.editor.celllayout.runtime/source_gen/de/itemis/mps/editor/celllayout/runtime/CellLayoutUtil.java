@@ -207,26 +207,41 @@ public class CellLayoutUtil {
       }
 
       if (needsFix) {
-        int minX = collection.getX();
-        int maxX = minX + collection.getWidth();
-        int minY = collection.getY();
-        int maxY = minY + collection.getHeight();
-
-        for (EditorCell child : Sequence.fromIterable(collection)) {
-          minX = Math.min(minX, child.getX());
-          maxX = Math.max(maxX, child.getX() + child.getWidth());
-          minY = Math.min(minY, child.getY());
-          maxY = Math.max(maxY, child.getY() + child.getHeight());
-        }
-
-        collection.setX(minX);
-        collection.setY(minY);
-        collection.setWidth(maxX - minX);
-        collection.setHeight(maxY - minY);
+        growToChildren(collection);
       }
     }
     needsFix |= cell.getStyle().get(OVERFLOW_X) || cell.getStyle().get(OVERFLOW_Y);
     return needsFix;
+  }
+  public static boolean hasOverflowingCollectionBelow(EditorCell cell) {
+    if (cell instanceof EditorCell_Collection) {
+      for (EditorCell child : Sequence.fromIterable(((EditorCell_Collection) cell))) {
+        if (child instanceof EditorCell_Collection) {
+          if (child.getStyle().get(OVERFLOW_X) || child.getStyle().get(OVERFLOW_Y) || hasOverflowingCollectionBelow(child)) {
+            return true;
+          }
+        }
+      }
+    }
+    return false;
+  }
+  public static void growToChildren(EditorCell_Collection collection) {
+    int minX = collection.getX();
+    int maxX = minX + collection.getWidth();
+    int minY = collection.getY();
+    int maxY = minY + collection.getHeight();
+
+    for (EditorCell child : Sequence.fromIterable(collection)) {
+      minX = Math.min(minX, child.getX());
+      maxX = Math.max(maxX, child.getX() + child.getWidth());
+      minY = Math.min(minY, child.getY());
+      maxY = Math.max(maxY, child.getY() + child.getHeight());
+    }
+
+    collection.setX(minX);
+    collection.setY(minY);
+    collection.setWidth(maxX - minX);
+    collection.setHeight(maxY - minY);
   }
 
   public static List<Rectangle> closeGaps(List<Rectangle> boundsList) {

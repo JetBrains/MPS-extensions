@@ -380,13 +380,31 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
 
   @Override
   public void readSyncAll() {
+    List<ILayoutable> previousChildren = myChildren;
     myChildren = null;
+    if (previousChildren != null && !(isChanged()) && !(hasChildrenOf(previousChildren))) {
+      setChanged(true);
+    }
     super.readSyncAll();
     if (isChanged()) {
       myCellGap = calcCellGap();
       myIsFlattenInGrid = calcIsFlattenInGrid();
     }
     myDefaultBaseLine = myCollectionCell.getStyle().get(StyleAttributes.DEFAULT_BASE_LINE);
+  }
+  private boolean hasChildrenOf(List<ILayoutable> children) {
+    // Whether the children are those of the cell. Some cells replace their children without requesting a relayout (a table).
+    if (ListSequence.fromList(children).count() != myCollectionCell.getCellsCount()) {
+      return false;
+    }
+    int i = 0;
+    for (EditorCell cell : Sequence.fromIterable(myCollectionCell)) {
+      if (CellLayoutUtil.getEditorCell(ListSequence.fromList(children).getElement(i)) != cell) {
+        return false;
+      }
+      i++;
+    }
+    return true;
   }
 
   @Override
@@ -429,7 +447,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     }
     if (ListSequence.fromList(getChildren()).count() > 0) {
       ILayoutable child = (left ? ListSequence.fromList(getChildren()).first() : ListSequence.fromList(getChildren()).last());
-      if (check_z1h9za_a1a1a39(as_z1h9za_a0a1a1a49(child, AbstractLayoutableAdapter.class), left)) {
+      if (check_z1h9za_a1a1a49(as_z1h9za_a0a1a1a59(child, AbstractLayoutableAdapter.class), left)) {
         return true;
       }
     }
@@ -453,6 +471,10 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
 
   protected boolean calcIsFlattenInGrid() {
     return myCollectionCell.getStyle().get(GRID_LAYOUT_FLATTEN);
+  }
+  @Override
+  protected boolean calcMayHaveOverflow() {
+    return isOverflowX() || isOverflowY() || ListSequence.fromList(getChildren()).any((it) -> !(it instanceof AbstractLayoutableAdapter) || ((AbstractLayoutableAdapter) it).mayHaveOverflow());
   }
 
   @Override
@@ -486,13 +508,13 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public TextBuilder toText() {
     return myLayouter.toText(this);
   }
-  private static boolean check_z1h9za_a1a1a39(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
+  private static boolean check_z1h9za_a1a1a49(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.hasBorder(left);
     }
     return false;
   }
-  private static <T> T as_z1h9za_a0a1a1a49(Object o, Class<T> type) {
+  private static <T> T as_z1h9za_a0a1a1a59(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

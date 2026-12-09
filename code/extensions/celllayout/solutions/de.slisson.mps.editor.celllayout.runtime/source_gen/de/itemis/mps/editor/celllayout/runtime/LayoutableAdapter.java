@@ -19,7 +19,7 @@ public class LayoutableAdapter extends AbstractLayoutableAdapter {
   }
 
   @Override
-  public void writeSyncAll() {
+  public void writeSync() {
     int oldX = myCell.getX();
     int oldY = myCell.getY();
     myBoxModel.writeSync(true);

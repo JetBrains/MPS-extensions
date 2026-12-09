@@ -12,20 +12,24 @@ import de.itemis.mps.editor.celllayout.boxmodel.Size;
 import jetbrains.mps.openapi.editor.style.Style;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
 import jetbrains.mps.baseLanguage.closures.runtime._FunctionTypes;
+import java.util.List;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import java.util.ArrayList;
 import de.itemis.mps.editor.celllayout.layout.LayoutableExtensions;
-import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxFrame;
+import java.util.Set;
+import jetbrains.mps.internal.collections.runtime.SetSequence;
+import java.util.HashSet;
 import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxExtensions;
 import jetbrains.mps.openapi.editor.cells.EditorCell_Collection;
 import de.itemis.mps.editor.celllayout.boxmodel.EditorCellBoxModel;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.nodeEditor.EditorSettings;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Label;
-import java.util.List;
+import jetbrains.mps.nodeEditor.cells.EditorCell_Basic;
 import de.itemis.mps.editor.celllayout.layout.ILayoutableContainer;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
-import java.util.ArrayList;
 import de.itemis.mps.editor.celllayout.boxmodel.BoxModel;
 import de.itemis.mps.editor.celllayout.layout.GridLayout;
+import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxFrame;
 import de.itemis.mps.editor.celllayout.styles.editor.LayoutStylesUtil;
 import de.itemis.mps.editor.celllayout.layout.ILayouter;
 
@@ -100,31 +104,109 @@ public class LayoutEngine {
     }
   }
 
+  private boolean myRepeatingLayout;
   protected void layoutSubtreeUnsafe(final EditorCell rootCell, final _FunctionTypes._void_P1_E0<? super ILayoutable> boundsSetter) {
+    final List<AbstractLayoutableAdapter> unreached = ListSequence.fromList(new ArrayList<AbstractLayoutableAdapter>());
     LayoutWatchdog.enter(LayoutWatchdog.DEFAULT_MAX_LAYOUTING_OPERATIONS, () -> {
       preprocessAllCells(rootCell);
 
       IEditorCellBasedLayoutable rootLayoutable = LayoutableAdapters.getAdapter(rootCell);
-      rootLayoutable.readSyncAll();
+      List<AbstractLayoutableAdapter> modified = ListSequence.fromList(new ArrayList<AbstractLayoutableAdapter>());
+      List<AbstractLayoutableAdapter> previousRecorder = AbstractLayoutableAdapter.recordModifications(modified);
       try {
-        preprocessLayoutables(rootLayoutable);
+        rootLayoutable.readSyncAll();
+        // Unchanged layoutables whose box model wasn't modified are still in sync with their cells.
+        final List<ILayoutable> affected = ListSequence.fromList(new ArrayList<ILayoutable>());
+        boolean completed = false;
+        try {
+          preprocessLayoutables(rootLayoutable);
 
-        boundsSetter.invoke(rootLayoutable);
-        rootLayoutable.relayout(LayoutableExtensions.getSize(rootLayoutable));
-        LayoutableExtensions.visitAll(rootLayoutable, (ILayoutable layoutable) -> {
-          LayoutBoxFrame marginBox = layoutable.getBoxModel().getMarginBox();
-          int ascent = layoutable.getAscent(LayoutBoxExtensions.getSize(marginBox));
-          marginBox.setAscent(ascent);
-        });
-      } finally {
-        rootLayoutable.writeSyncAll();
-        LayoutableExtensions.visitAll(rootLayoutable, (ILayoutable layoutable) -> layoutable.setChanged(false));
-        if (rootCell instanceof EditorCell_Collection) {
-          CellLayoutUtil.fixBoundsForOverflow(((EditorCell_Collection) rootCell));
+          boundsSetter.invoke(rootLayoutable);
+          rootLayoutable.relayout(LayoutableExtensions.getSize(rootLayoutable));
+
+          final Set<ILayoutable> reached = SetSequence.fromSet(new HashSet<ILayoutable>());
+          LayoutableExtensions.visitChanged(rootLayoutable, (ILayoutable layoutable) -> {
+            ListSequence.fromList(affected).addElement(layoutable);
+            SetSequence.fromSet(reached).addElement(layoutable);
+          });
+          // Computing an ascent can modify more box models (a table lays out its grid), so they get an ascent too.
+          int collectedModifications = 0;
+          int withAscent = 0;
+          while (true) {
+            for (; collectedModifications < ListSequence.fromList(modified).count(); collectedModifications++) {
+              // A changed layoutable below an unchanged collection is not reached by visitChanged, e.g. a cell a table
+              // added without a relayout request of its parent.
+              if (!(ListSequence.fromList(modified).getElement(collectedModifications).isChanged()) || !(SetSequence.fromSet(reached).contains(ListSequence.fromList(modified).getElement(collectedModifications)))) {
+                ListSequence.fromList(affected).addElement(ListSequence.fromList(modified).getElement(collectedModifications));
+                if (ListSequence.fromList(modified).getElement(collectedModifications).isChanged()) {
+                  ListSequence.fromList(unreached).addElement(ListSequence.fromList(modified).getElement(collectedModifications));
+                }
+              }
+            }
+            if (withAscent == ListSequence.fromList(affected).count()) {
+              break;
+            }
+            int[] ascents = new int[ListSequence.fromList(affected).count() - withAscent];
+            for (int i = 0; i < ascents.length; i++) {
+              ILayoutable layoutable = ListSequence.fromList(affected).getElement(withAscent + i);
+              // The ascent depends on the content and the size only, so a layoutable that was only moved keeps it.
+              if (layoutable.isChanged() || !(layoutable instanceof AbstractLayoutableAdapter) || ((AbstractLayoutableAdapter) layoutable).wasResized()) {
+                ascents[i] = layoutable.getAscent(LayoutBoxExtensions.getSize(layoutable.getBoxModel().getMarginBox()));
+              } else {
+                ascents[i] = Integer.MIN_VALUE;
+              }
+            }
+            for (int i = 0; i < ascents.length; i++) {
+              if (ascents[i] != Integer.MIN_VALUE) {
+                ListSequence.fromList(affected).getElement(withAscent + i).getBoxModel().getMarginBox().setAscent(ascents[i]);
+              }
+            }
+            withAscent += ascents.length;
+          }
+          completed = true;
+        } finally {
+          AbstractLayoutableAdapter.recordModifications(null);
+          if (completed) {
+            for (ILayoutable layoutable : ListSequence.fromList(affected)) {
+              if (layoutable instanceof AbstractLayoutableAdapter) {
+                ((AbstractLayoutableAdapter) layoutable).writeSync();
+                ((AbstractLayoutableAdapter) layoutable).clearResized();
+                // Some cells are added without propagating their relayout request (e.g. the cells of a table)
+                clearRelayoutRequests(((AbstractLayoutableAdapter) layoutable).getEditorCell());
+              }
+              layoutable.setChanged(false);
+            }
+            clearRelayoutRequests(rootCell);
+            if (rootCell instanceof EditorCell_Collection) {
+              fixBoundsForOverflow(rootLayoutable);
+            }
+          } else {
+            rootLayoutable.writeSyncAll();
+            LayoutableExtensions.visitAll(rootLayoutable, (ILayoutable layoutable) -> layoutable.setChanged(false));
+            if (rootCell instanceof EditorCell_Collection) {
+              CellLayoutUtil.fixBoundsForOverflow(((EditorCell_Collection) rootCell));
+            }
+            CellLayoutUtil.clearRelayoutRequests(rootCell);
+          }
         }
-        CellLayoutUtil.clearRelayoutRequests(rootCell);
+      } finally {
+        AbstractLayoutableAdapter.recordModifications(previousRecorder);
       }
     });
+    if (ListSequence.fromList(unreached).isNotEmpty() && !(myRepeatingLayout)) {
+      // These cells were laid out without being prepared (padding, margins), because their collection didn't request a
+      // relayout when they were added (e.g. the cells a table creates while it is laid out). With their requests, the next
+      // layout reaches them.
+      for (AbstractLayoutableAdapter layoutable : ListSequence.fromList(unreached)) {
+        layoutable.getEditorCell().requestRelayout();
+      }
+      myRepeatingLayout = true;
+      try {
+        layoutSubtreeUnsafe(rootCell, boundsSetter);
+      } finally {
+        myRepeatingLayout = false;
+      }
+    }
   }
 
   public void clearCaches(EditorCell cell) {
@@ -142,7 +224,31 @@ public class LayoutEngine {
     return EditorSettings.getInstance().getVerticalBoundWidth();
   }
 
+  protected boolean fixBoundsForOverflow(ILayoutable layoutable) {
+    // Same as CellLayoutUtil.fixBoundsForOverflow, but skips the layoutables without an overflowing collection.
+    if (layoutable instanceof AbstractLayoutableAdapter && !(((AbstractLayoutableAdapter) layoutable).mayHaveOverflow())) {
+      return false;
+    }
+    if (!(layoutable instanceof LayoutableCollectionAdapter)) {
+      return CellLayoutUtil.fixBoundsForOverflow(CellLayoutUtil.getEditorCell(layoutable));
+    }
+    LayoutableCollectionAdapter container = ((LayoutableCollectionAdapter) layoutable);
+    boolean needsFix = false;
+    for (ILayoutable child : ListSequence.fromList(container.getChildren())) {
+      if (CellLayoutUtil.getEditorCell(child) instanceof EditorCell_Collection) {
+        needsFix |= fixBoundsForOverflow(child);
+      }
+    }
+    if (needsFix) {
+      CellLayoutUtil.growToChildren(container.getEditorCell());
+    }
+    return needsFix || container.isOverflowX() || container.isOverflowY();
+  }
   public void preprocessAllCells(EditorCell cell) {
+    // A relayout request is propagated to all ancestors. Cells without one were already processed.
+    if (!(cell.wasRelayoutRequested())) {
+      return;
+    }
     if (cell instanceof EditorCell_Collection) {
       for (EditorCell child : Sequence.fromIterable(((EditorCell_Collection) cell))) {
         preprocessAllCells(child);
@@ -157,6 +263,18 @@ public class LayoutEngine {
       }
     }
   }
+  protected void clearRelayoutRequests(EditorCell cell) {
+    // A relayout request is propagated to all ancestors, so there is none below a cell without one.
+    if (!(cell.wasRelayoutRequested())) {
+      return;
+    }
+    ((EditorCell_Basic) cell).unrequestLayout();
+    if (cell instanceof EditorCell_Collection) {
+      for (EditorCell child : Sequence.fromIterable(((EditorCell_Collection) cell))) {
+        clearRelayoutRequests(child);
+      }
+    }
+  }
 
   public void preprocessLayoutables(ILayoutable root) {
     final List<ILayoutableContainer> changedGridLayouts = ListSequence.fromList(new ArrayList<ILayoutableContainer>());
@@ -166,12 +284,7 @@ public class LayoutEngine {
       Style style = editorCell.getStyle();
       BoxModel boxModel = layoutable.getBoxModel();
 
-      for (ILayoutable child : ListSequence.fromList(check_dlgkye_a4a0a0c0eb(as_dlgkye_a0a0e0b0c0fb(layoutable, ILayoutableContainer.class)))) {
-        if (child.isGrowX() || child.isGrowY()) {
-          child.setChanged(true);
-        }
-      }
-      if (layoutable.isChanged() && check_dlgkye_a0a5a0a0c0eb(as_dlgkye_a0a0a5a1a2a13(layoutable, ILayoutableContainer.class)) instanceof GridLayout) {
+      if (layoutable.isChanged() && check_dlgkye_a0a4a0a0c0hb(as_dlgkye_a0a0a4a1a2a43(layoutable, ILayoutableContainer.class)) instanceof GridLayout) {
         ListSequence.fromList(changedGridLayouts).addElement(((ILayoutableContainer) layoutable));
       }
       initPadding(layoutable);
@@ -194,16 +307,35 @@ public class LayoutEngine {
     });
 
     for (ILayoutableContainer gridLayout : ListSequence.fromList(changedGridLayouts)) {
-      ListSequence.fromList(gridLayout.getChildren()).visitAll((it) -> LayoutableExtensions.visitAll(it, (ILayoutable layoutable) -> initPadding(layoutable)));
+      for (ILayoutable child : ListSequence.fromList(gridLayout.getChildren())) {
+        resetGridPadding(((GridLayout) gridLayout.getLayouter()), child);
+      }
     }
   }
 
   protected void initPadding(ILayoutable layoutable) {
+    initPadding(layoutable, true);
+  }
+  protected void resetGridPadding(GridLayout grid, ILayoutable layoutable) {
+    // The grid sets the gaps between its cells, on the collections it flattens and on its cells. The padding inside a cell
+    // belongs to the cell's own layout, which doesn't run again when the cell is unchanged, so it is left as it is.
+    if (layoutable instanceof ILayoutableContainer && grid.isFlattened(layoutable)) {
+      initPadding(layoutable);
+      for (ILayoutable child : ListSequence.fromList(((ILayoutableContainer) layoutable).getChildren())) {
+        resetGridPadding(grid, child);
+      }
+    } else {
+      initPadding(layoutable, false);
+    }
+  }
+  protected void initPadding(ILayoutable layoutable, boolean resetChildren) {
     EditorCell editorCell = ((IEditorCellBasedLayoutable) layoutable).getEditorCell();
     BoxModel boxModel = layoutable.getBoxModel();
 
-    for (ILayoutable child : ListSequence.fromList(check_dlgkye_a3a23(as_dlgkye_a0a0d0hb(layoutable, ILayoutableContainer.class)))) {
-      ((EditorCellBoxModel) child.getBoxModel()).getAdditionalPadding().setFrameSize(0);
+    if (resetChildren) {
+      for (ILayoutable child : ListSequence.fromList(check_dlgkye_a0a3a73(as_dlgkye_a0a0a0d0mb(layoutable, ILayoutableContainer.class)))) {
+        ((EditorCellBoxModel) child.getBoxModel()).getAdditionalPadding().setFrameSize(0);
+      }
     }
 
     boxModel.getPaddingBox().setFrameSize(0);
@@ -242,31 +374,22 @@ public class LayoutEngine {
       }
     }
   }
-  private static List<ILayoutable> check_dlgkye_a4a0a0c0eb(ILayoutableContainer checkedDotOperand) {
-    if (null != checkedDotOperand) {
-      return checkedDotOperand.getChildren();
-    }
-    return null;
-  }
-  private static ILayouter check_dlgkye_a0a5a0a0c0eb(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_dlgkye_a0a4a0a0c0hb(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }
     return null;
   }
-  private static List<ILayoutable> check_dlgkye_a3a23(ILayoutableContainer checkedDotOperand) {
+  private static List<ILayoutable> check_dlgkye_a0a3a73(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getChildren();
     }
     return null;
   }
-  private static <T> T as_dlgkye_a0a0e0b0c0fb(Object o, Class<T> type) {
+  private static <T> T as_dlgkye_a0a0a4a1a2a43(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
-  private static <T> T as_dlgkye_a0a0a5a1a2a13(Object o, Class<T> type) {
-    return (type.isInstance(o) ? (T) o : null);
-  }
-  private static <T> T as_dlgkye_a0a0d0hb(Object o, Class<T> type) {
+  private static <T> T as_dlgkye_a0a0a0d0mb(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

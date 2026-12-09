@@ -16391,6 +16391,385 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="2Z1i4csujVB">
+    <property role="TrG5h" value="MovedIndentCollectionMovesItsNestedCells" />
+    <property role="3YCmrE" value="An indent collection that only moves moves the cells of the indent collections nested in it, which it lays out itself. They are where a layout from scratch puts them." />
+    <node concept="1qefOq" id="2Z1i4csujVC" role="25YQCW">
+      <node concept="2SpXNv" id="2Z1i4csujVE" role="1qenE9">
+        <node concept="LIFWc" id="2Z1i4csujVF" role="lGtFl">
+          <property role="LIFWd" value="longCell" />
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="2Z1i4csujVG" role="LjaKd">
+      <node concept="3cpWs8" id="2Z1i4csujVH" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujVK" role="3cpWs9">
+          <property role="TrG5h" value="editorComponent" />
+          <node concept="3uibUv" id="2Z1i4csujVM" role="1tU5fm">
+            <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+          </node>
+          <node concept="369mXd" id="2Z1i4csujVN" role="33vP2m" />
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujVO" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujVR" role="3cpWs9">
+          <property role="TrG5h" value="rootCell" />
+          <node concept="3uibUv" id="2Z1i4csujVT" role="1tU5fm">
+            <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+          </node>
+          <node concept="2OqwBi" id="2Z1i4csujVU" role="33vP2m">
+            <node concept="37vLTw" id="2Z1i4csujVX" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4csujVK" resolve="editorComponent" />
+            </node>
+            <node concept="liA8E" id="2Z1i4csujVY" role="2OqNvi">
+              <ref role="37wK5l" to="exr9:~EditorComponent.getRootCell()" resolve="getRootCell" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujVZ" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujW2" role="3cpWs9">
+          <property role="TrG5h" value="val" />
+          <node concept="3uibUv" id="2Z1i4csujW4" role="1tU5fm">
+            <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+          </node>
+          <node concept="10Nm6u" id="2Z1i4csujW5" role="33vP2m" />
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujW6" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujW9" role="3cpWs9">
+          <property role="TrG5h" value="state" />
+          <node concept="3uibUv" id="2Z1i4csujWb" role="1tU5fm">
+            <ref role="3uigEE" to="f4zo:~EditorCell" resolve="EditorCell" />
+          </node>
+          <node concept="10Nm6u" id="2Z1i4csujWc" role="33vP2m" />
+        </node>
+      </node>
+      <node concept="2Gpval" id="2Z1i4csujWd" role="3cqZAp">
+        <node concept="2GrKxI" id="2Z1i4csujWh" role="2Gsz3X">
+          <property role="TrG5h" value="cell" />
+        </node>
+        <node concept="2YIFZM" id="2Z1i4csujWi" role="2GsD0m">
+          <ref role="1Pybhc" to="f4zo:~CellTraversalUtil" resolve="CellTraversalUtil" />
+          <ref role="37wK5l" to="f4zo:~CellTraversalUtil.iterateTree(jetbrains.mps.openapi.editor.cells.EditorCell,jetbrains.mps.openapi.editor.cells.EditorCell,boolean)" resolve="iterateTree" />
+          <node concept="37vLTw" id="2Z1i4csujWj" role="37wK5m">
+            <ref role="3cqZAo" node="2Z1i4csujVR" resolve="rootCell" />
+          </node>
+          <node concept="37vLTw" id="2Z1i4csujWk" role="37wK5m">
+            <ref role="3cqZAo" node="2Z1i4csujVR" resolve="rootCell" />
+          </node>
+          <node concept="3clFbT" id="2Z1i4csujWl" role="37wK5m">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2Z1i4csujWm" role="2LFqv$">
+          <node concept="3clFbJ" id="2Z1i4csujWn" role="3cqZAp">
+            <node concept="1Wc70l" id="2Z1i4csujWq" role="3clFbw">
+              <node concept="1Wc70l" id="2Z1i4csujWt" role="3uHU7B">
+                <node concept="2ZW3vV" id="2Z1i4csujWw" role="3uHU7B">
+                  <node concept="2GrUjf" id="2Z1i4csujWz" role="2ZW6bz">
+                    <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                  </node>
+                  <node concept="3uibUv" id="2Z1i4csujW$" role="2ZW6by">
+                    <ref role="3uigEE" to="g51k:~EditorCell_Constant" resolve="EditorCell_Constant" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="2Z1i4csujW_" role="3uHU7w">
+                  <node concept="Xl_RD" id="2Z1i4csujWC" role="2Oq$k0">
+                    <property role="Xl_RC" value="val" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4csujWD" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="2Z1i4csujWE" role="37wK5m">
+                      <node concept="1eOMI4" id="2Z1i4csujWH" role="2Oq$k0">
+                        <node concept="10QFUN" id="2Z1i4csujWJ" role="1eOMHV">
+                          <node concept="3uibUv" id="2Z1i4csujWM" role="10QFUM">
+                            <ref role="3uigEE" to="g51k:~EditorCell_Constant" resolve="EditorCell_Constant" />
+                          </node>
+                          <node concept="2GrUjf" id="2Z1i4csujWN" role="10QFUP">
+                            <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="2Z1i4csujWO" role="2OqNvi">
+                        <ref role="37wK5l" to="g51k:~EditorCell_Label.getText()" resolve="getText" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbC" id="2Z1i4csujWP" role="3uHU7w">
+                <node concept="37vLTw" id="2Z1i4csujWS" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4csujW2" resolve="val" />
+                </node>
+                <node concept="10Nm6u" id="2Z1i4csujWT" role="3uHU7w" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="2Z1i4csujWU" role="3clFbx">
+              <node concept="3clFbF" id="2Z1i4csujWV" role="3cqZAp">
+                <node concept="37vLTI" id="2Z1i4csujWX" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4csujX0" role="37vLTJ">
+                    <ref role="3cqZAo" node="2Z1i4csujW2" resolve="val" />
+                  </node>
+                  <node concept="2GrUjf" id="2Z1i4csujX1" role="37vLTx">
+                    <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="2Z1i4csujX2" role="3cqZAp">
+            <node concept="1Wc70l" id="2Z1i4csujX5" role="3clFbw">
+              <node concept="1Wc70l" id="2Z1i4csujX8" role="3uHU7B">
+                <node concept="2ZW3vV" id="2Z1i4csujXb" role="3uHU7B">
+                  <node concept="2GrUjf" id="2Z1i4csujXe" role="2ZW6bz">
+                    <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                  </node>
+                  <node concept="3uibUv" id="2Z1i4csujXf" role="2ZW6by">
+                    <ref role="3uigEE" to="g51k:~EditorCell_Constant" resolve="EditorCell_Constant" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="2Z1i4csujXg" role="3uHU7w">
+                  <node concept="Xl_RD" id="2Z1i4csujXj" role="2Oq$k0">
+                    <property role="Xl_RC" value="state" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4csujXk" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="2Z1i4csujXl" role="37wK5m">
+                      <node concept="1eOMI4" id="2Z1i4csujXo" role="2Oq$k0">
+                        <node concept="10QFUN" id="2Z1i4csujXq" role="1eOMHV">
+                          <node concept="3uibUv" id="2Z1i4csujXt" role="10QFUM">
+                            <ref role="3uigEE" to="g51k:~EditorCell_Constant" resolve="EditorCell_Constant" />
+                          </node>
+                          <node concept="2GrUjf" id="2Z1i4csujXu" role="10QFUP">
+                            <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="2Z1i4csujXv" role="2OqNvi">
+                        <ref role="37wK5l" to="g51k:~EditorCell_Label.getText()" resolve="getText" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbC" id="2Z1i4csujXw" role="3uHU7w">
+                <node concept="37vLTw" id="2Z1i4csujXz" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4csujW9" resolve="state" />
+                </node>
+                <node concept="10Nm6u" id="2Z1i4csujX$" role="3uHU7w" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="2Z1i4csujX_" role="3clFbx">
+              <node concept="3clFbF" id="2Z1i4csujXA" role="3cqZAp">
+                <node concept="37vLTI" id="2Z1i4csujXC" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4csujXF" role="37vLTJ">
+                    <ref role="3cqZAo" node="2Z1i4csujW9" resolve="state" />
+                  </node>
+                  <node concept="2GrUjf" id="2Z1i4csujXG" role="37vLTx">
+                    <ref role="2Gs0qQ" node="2Z1i4csujWh" resolve="cell" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujXH" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujXK" role="3cpWs9">
+          <property role="3TUv4t" value="true" />
+          <property role="TrG5h" value="statement" />
+          <node concept="3uibUv" id="2Z1i4csujXM" role="1tU5fm">
+            <ref role="3uigEE" to="f4zo:~EditorCell_Collection" resolve="EditorCell_Collection" />
+          </node>
+          <node concept="2OqwBi" id="2Z1i4csujXN" role="33vP2m">
+            <node concept="37vLTw" id="2Z1i4csujXQ" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4csujW2" resolve="val" />
+            </node>
+            <node concept="liA8E" id="2Z1i4csujXR" role="2OqNvi">
+              <ref role="37wK5l" to="f4zo:~EditorCell.getParent()" resolve="getParent" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujXS" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujXV" role="3cpWs9">
+          <property role="TrG5h" value="yBefore" />
+          <node concept="10Oyi0" id="2Z1i4csujXX" role="1tU5fm" />
+          <node concept="2OqwBi" id="2Z1i4csujXY" role="33vP2m">
+            <node concept="37vLTw" id="2Z1i4csujY1" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4csujW9" resolve="state" />
+            </node>
+            <node concept="liA8E" id="2Z1i4csujY2" role="2OqNvi">
+              <ref role="37wK5l" to="f4zo:~EditorCell.getY()" resolve="getY" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cpWs8" id="2Z1i4csujY3" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4csujY6" role="3cpWs9">
+          <property role="TrG5h" value="marginTop" />
+          <node concept="3uibUv" id="2Z1i4csujY8" role="1tU5fm">
+            <ref role="3uigEE" to="hox0:~StyleAttribute" resolve="StyleAttribute" />
+            <node concept="3uibUv" id="2Z1i4csujY9" role="11_B2D">
+              <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+            </node>
+          </node>
+          <node concept="1Z6Ecs" id="2Z1i4cy8CCf" role="33vP2m">
+            <ref role="1Z6EpT" to="z0fb:vtaHb5XoqY" resolve="_margin-top" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="2Z1i4csujYh" role="3cqZAp" />
+      <node concept="3SKdUt" id="2Z1i4csujYi" role="3cqZAp">
+        <node concept="1PaTwC" id="2Z1i4csujYm" role="1aUNEU">
+          <node concept="3oM_SD" id="2Z1i4csujYo" role="1PaTwD">
+            <property role="3oM_SC" value="moves" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYp" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYq" role="1PaTwD">
+            <property role="3oM_SC" value="indent" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYr" role="1PaTwD">
+            <property role="3oM_SC" value="collections" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYs" role="1PaTwD">
+            <property role="3oM_SC" value="after" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYt" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;=&quot;" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYu" role="1PaTwD">
+            <property role="3oM_SC" value="down," />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYv" role="1PaTwD">
+            <property role="3oM_SC" value="without" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYw" role="1PaTwD">
+            <property role="3oM_SC" value="changing" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4csujYx" role="1PaTwD">
+            <property role="3oM_SC" value="them" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbF" id="2Z1i4csujYy" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4csujY$" role="3clFbG">
+          <ref role="1Pybhc" to="3a50:~ThreadUtils" resolve="ThreadUtils" />
+          <ref role="37wK5l" to="3a50:~ThreadUtils.runInUIThreadAndWait(java.lang.Runnable)" resolve="runInUIThreadAndWait" />
+          <node concept="1bVj0M" id="2Z1i4csujY_" role="37wK5m">
+            <node concept="3clFbS" id="2Z1i4csujYB" role="1bW5cS">
+              <node concept="3clFbF" id="2Z1i4csujYC" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4csujYE" role="3clFbG">
+                  <node concept="2OqwBi" id="2Z1i4csujYH" role="2Oq$k0">
+                    <node concept="37vLTw" id="2Z1i4csujYK" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4csujXK" resolve="statement" />
+                    </node>
+                    <node concept="liA8E" id="2Z1i4csujYL" role="2OqNvi">
+                      <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2Z1i4csujYM" role="2OqNvi">
+                    <ref role="37wK5l" to="hox0:~Style.set(jetbrains.mps.openapi.editor.style.StyleAttribute,java.lang.Object)" resolve="set" />
+                    <node concept="37vLTw" id="2Z1i4csujYN" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4csujY6" resolve="marginTop" />
+                    </node>
+                    <node concept="3cmrfG" id="2Z1i4csujYO" role="37wK5m">
+                      <property role="3cmrfH" value="20" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="2Z1i4csujYP" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4csujYR" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4csujYU" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4csujXK" resolve="statement" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4csujYV" role="2OqNvi">
+                    <ref role="37wK5l" to="f4zo:~EditorCell.requestRelayout()" resolve="requestRelayout" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="2Z1i4csujYW" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4csujYY" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4csujZ1" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4csujVK" resolve="editorComponent" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4csujZ2" role="2OqNvi">
+                    <ref role="37wK5l" to="exr9:~EditorComponent.relayout()" resolve="relayout" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="2Z1i4csujZ3" role="3cqZAp" />
+      <node concept="3vwNmj" id="2Z1i4csujZ4" role="3cqZAp">
+        <node concept="3eOSWO" id="2Z1i4csujZ6" role="3vwVQn">
+          <node concept="2OqwBi" id="2Z1i4csujZ9" role="3uHU7B">
+            <node concept="37vLTw" id="2Z1i4csujZc" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4csujW9" resolve="state" />
+            </node>
+            <node concept="liA8E" id="2Z1i4csujZd" role="2OqNvi">
+              <ref role="37wK5l" to="f4zo:~EditorCell.getY()" resolve="getY" />
+            </node>
+          </node>
+          <node concept="37vLTw" id="2Z1i4csujZe" role="3uHU7w">
+            <ref role="3cqZAo" node="2Z1i4csujXV" resolve="yBefore" />
+          </node>
+        </node>
+        <node concept="3_1$Yv" id="2Z1i4cy2Wus" role="3_9lra">
+          <node concept="3cpWs3" id="2Z1i4cy2Wut" role="3_1BAH">
+            <node concept="3cpWs3" id="2Z1i4cy2Wuw" role="3uHU7B">
+              <node concept="3cpWs3" id="2Z1i4cy2Wuz" role="3uHU7B">
+                <node concept="Xl_RD" id="2Z1i4cy2WuA" role="3uHU7B">
+                  <property role="Xl_RC" value="'state' moves down from y = " />
+                </node>
+                <node concept="37vLTw" id="2Z1i4cy2WuB" role="3uHU7w">
+                  <ref role="3cqZAo" node="2Z1i4csujXV" resolve="yBefore" />
+                </node>
+              </node>
+              <node concept="Xl_RD" id="2Z1i4cy2WuC" role="3uHU7w">
+                <property role="Xl_RC" value=" with the top margin of its statement, but is at y = " />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2Z1i4cy2WuD" role="3uHU7w">
+              <node concept="37vLTw" id="2Z1i4cy2WuG" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4csujW9" resolve="state" />
+              </node>
+              <node concept="liA8E" id="2Z1i4cy2WuH" role="2OqNvi">
+                <ref role="37wK5l" to="f4zo:~EditorCell.getY()" resolve="getY" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3vlDli" id="2Z1i4csujZf" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4csujZi" role="3tpDZA">
+          <ref role="1Pybhc" node="2Z1i4cryYgk" resolve="LayoutSnapshot" />
+          <ref role="37wK5l" node="2Z1i4crAVkw" resolve="differencesToFreshLayout" />
+          <node concept="37vLTw" id="2Z1i4csujZj" role="37wK5m">
+            <ref role="3cqZAo" node="2Z1i4csujVK" resolve="editorComponent" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="2Z1i4csujZk" role="3tpDZB">
+          <property role="Xl_RC" value="" />
+        </node>
+        <node concept="3_1$Yv" id="2Z1i4cy1yJN" role="3_9lra">
+          <node concept="Xl_RD" id="2Z1i4cy1yJO" role="3_1BAH">
+            <property role="Xl_RC" value="cells placed differently from a layout from scratch, as [x, y, width, height, ascent, descent]" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
   <node concept="LiM7Y" id="2Z1i4csBTY9">
     <property role="TrG5h" value="InsertedNodeMovesTheCellsBelow" />
     <property role="3YCmrE" value="A node inserted above unchanged ones moves their cells without laying them out again. The moved cells are where a layout from scratch puts them." />

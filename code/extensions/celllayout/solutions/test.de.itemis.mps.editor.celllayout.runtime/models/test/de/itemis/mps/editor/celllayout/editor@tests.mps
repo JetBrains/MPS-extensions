@@ -15931,6 +15931,166 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="2Z1i4crzOt2">
+    <property role="TrG5h" value="GridRelayoutKeepsGapsInsideUnchangedCells" />
+    <property role="3YCmrE" value="A relayout of a grid keeps the gaps inside its cells that are collections with a layout of their own, also when that collection itself isn't laid out again." />
+    <node concept="1qefOq" id="2Z1i4crzOt3" role="25YQCW">
+      <node concept="1T4jzL" id="2Z1i4crzOt5" role="1qenE9">
+        <node concept="LIFWc" id="2Z1i4crzOt6" role="lGtFl">
+          <property role="LIFWd" value="root" />
+          <property role="LIFWa" value="0" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="2Z1i4crzOt7" role="LjaKd">
+      <node concept="3cpWs8" id="2Z1i4crzOt8" role="3cqZAp">
+        <node concept="3cpWsn" id="2Z1i4crzOtb" role="3cpWs9">
+          <property role="TrG5h" value="editorComponent" />
+          <node concept="3uibUv" id="2Z1i4crzOtd" role="1tU5fm">
+            <ref role="3uigEE" to="exr9:~EditorComponent" resolve="EditorComponent" />
+          </node>
+          <node concept="369mXd" id="2Z1i4crzOte" role="33vP2m" />
+        </node>
+      </node>
+      <node concept="3clFbF" id="2Z1i4crF8Su" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4crF8Sw" role="3clFbG">
+          <ref role="1Pybhc" to="3a50:~ThreadUtils" resolve="ThreadUtils" />
+          <ref role="37wK5l" to="3a50:~ThreadUtils.runInUIThreadAndWait(java.lang.Runnable)" resolve="runInUIThreadAndWait" />
+          <node concept="1bVj0M" id="2Z1i4crF8Sx" role="37wK5m">
+            <node concept="3clFbS" id="2Z1i4crF8Sz" role="1bW5cS">
+              <node concept="3clFbF" id="2Z1i4crF8S$" role="3cqZAp">
+                <node concept="2YIFZM" id="2Z1i4crF8SA" role="3clFbG">
+                  <ref role="1Pybhc" to="qxi4:3Osd_yxgaDz" resolve="LayoutInterceptor" />
+                  <ref role="37wK5l" to="qxi4:3oUU9KDF0DX" resolve="installRecursive" />
+                  <node concept="37vLTw" id="2Z1i4crF8SB" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="2Z1i4crF8SC" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4crF8SE" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4crF8SH" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4crF8SI" role="2OqNvi">
+                    <ref role="37wK5l" to="exr9:~EditorComponent.relayout()" resolve="relayout" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="2Z1i4crzOtt" role="3cqZAp" />
+      <node concept="3SKdUt" id="2Z1i4crzOtu" role="3cqZAp">
+        <node concept="1PaTwC" id="2Z1i4crzOty" role="1aUNEU">
+          <node concept="3oM_SD" id="2Z1i4crzOt$" role="1PaTwD">
+            <property role="3oM_SC" value="changes" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOt_" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtA" role="1PaTwD">
+            <property role="3oM_SC" value="grid," />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtB" role="1PaTwD">
+            <property role="3oM_SC" value="but" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtC" role="1PaTwD">
+            <property role="3oM_SC" value="not" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtD" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtE" role="1PaTwD">
+            <property role="3oM_SC" value="collection" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtF" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;ccc&quot;" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtG" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;ddd&quot;" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtH" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtI" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtJ" role="1PaTwD">
+            <property role="3oM_SC" value="second" />
+          </node>
+          <node concept="3oM_SD" id="2Z1i4crzOtK" role="1PaTwD">
+            <property role="3oM_SC" value="row" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbF" id="2Z1i4crzOtL" role="3cqZAp">
+        <node concept="2OqwBi" id="2Z1i4crzOtN" role="3clFbG">
+          <node concept="2OqwBi" id="2Z1i4crzOtQ" role="2Oq$k0">
+            <node concept="37vLTw" id="2Z1i4crzOtT" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+            </node>
+            <node concept="liA8E" id="2Z1i4crzOtU" role="2OqNvi">
+              <ref role="37wK5l" to="exr9:~EditorComponent.findCellWithId(org.jetbrains.mps.openapi.model.SNode,java.lang.String)" resolve="findCellWithId" />
+              <node concept="2OqwBi" id="2Z1i4crzOtV" role="37wK5m">
+                <node concept="37vLTw" id="2Z1i4crzOtY" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+                </node>
+                <node concept="liA8E" id="2Z1i4crzOtZ" role="2OqNvi">
+                  <ref role="37wK5l" to="exr9:~EditorComponent.getEditedNode()" resolve="getEditedNode" />
+                </node>
+              </node>
+              <node concept="Xl_RD" id="2Z1i4crzOu0" role="37wK5m">
+                <property role="Xl_RC" value="Constant_lb074b_a0a" />
+              </node>
+            </node>
+          </node>
+          <node concept="liA8E" id="2Z1i4crzOu1" role="2OqNvi">
+            <ref role="37wK5l" to="f4zo:~EditorCell.requestRelayout()" resolve="requestRelayout" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbF" id="2Z1i4crzOu2" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4crzOu4" role="3clFbG">
+          <ref role="1Pybhc" to="3a50:~ThreadUtils" resolve="ThreadUtils" />
+          <ref role="37wK5l" to="3a50:~ThreadUtils.runInUIThreadAndWait(java.lang.Runnable)" resolve="runInUIThreadAndWait" />
+          <node concept="1bVj0M" id="2Z1i4crzOu5" role="37wK5m">
+            <node concept="3clFbS" id="2Z1i4crzOu7" role="1bW5cS">
+              <node concept="3clFbF" id="2Z1i4crzOu8" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4crzOua" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4crzOud" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4crzOue" role="2OqNvi">
+                    <ref role="37wK5l" to="exr9:~EditorComponent.relayout()" resolve="relayout" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="2Z1i4crzOuf" role="3cqZAp" />
+      <node concept="3vlDli" id="2Z1i4crBo_g" role="3cqZAp">
+        <node concept="2YIFZM" id="2Z1i4crBo_j" role="3tpDZA">
+          <ref role="1Pybhc" node="2Z1i4cryYgk" resolve="LayoutSnapshot" />
+          <ref role="37wK5l" node="2Z1i4crAVkw" resolve="differencesToFreshLayout" />
+          <node concept="37vLTw" id="2Z1i4crBo_k" role="37wK5m">
+            <ref role="3cqZAo" node="2Z1i4crzOtb" resolve="editorComponent" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="2Z1i4crBo_l" role="3tpDZB">
+          <property role="Xl_RC" value="" />
+        </node>
+        <node concept="3_1$Yv" id="2Z1i4cy1mzZ" role="3_9lra">
+          <node concept="Xl_RD" id="2Z1i4cy1m$0" role="3_1BAH">
+            <property role="Xl_RC" value="cells placed differently from a layout from scratch, as [x, y, width, height, ascent, descent]" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
   <node concept="LiM7Y" id="2Z1i4cstkMR">
     <property role="TrG5h" value="GridRelayoutMovesCellsOfUnchangedRows" />
     <property role="3YCmrE" value="A cell that gets wider widens its grid column. The cells of the other rows move without being laid out again, and are where a layout from scratch puts them." />

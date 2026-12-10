@@ -6,6 +6,10 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ## December 2026
 
+### Added
+
+- *de.itemis.mps.celllayout* Line break groups for the indent layout. The style attributes `_line-break-before-group`, `_line-break-after-group` and `_line-break-closing-group` give a cell a group (any object, usually a node). When a line is too long, the outermost group that reaches past the margin breaks before (or after) each of its cells, and the lines after the first are indented by one level. A closing cell, such as a `)`, starts a line at the indent of the line where the group starts. Cells without a group wrap as before. This allows an editor to define one layout for a single line and one for several lines.
+
 ### Changed
 
 - *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout or contain a collection with `overflow-x` or `overflow-y` are visited.

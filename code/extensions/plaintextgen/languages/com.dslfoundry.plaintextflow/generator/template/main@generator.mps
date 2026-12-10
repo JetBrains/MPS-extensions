@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:e0611dee-93ac-4e51-aacc-8ac9535cad7e(main@generator)">
+<model ref="r:e0611dee-93ac-4e51-aacc-8ac9535cad7e(com.dslfoundry.plaintextflow.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="990507d3-3527-4c54-bfe9-0ca3c9c6247a" name="com.dslfoundry.plaintextgen" version="0" />

@@ -42,11 +42,7 @@ import jetbrains.mps.editor.runtime.style.StyleAttributes;
 
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (myNode != null);
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -65,6 +61,9 @@ import jetbrains.mps.editor.runtime.style.StyleAttributes;
     new DistinguisherStyleClass(this).apply(style, editorCell);
     editorCell.getStyle().putAll(style);
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    return (myNode != null);
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());

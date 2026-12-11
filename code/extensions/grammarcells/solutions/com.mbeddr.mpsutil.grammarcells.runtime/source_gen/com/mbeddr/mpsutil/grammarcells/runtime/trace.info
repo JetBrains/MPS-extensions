@@ -2527,22 +2527,33 @@
       <node id="408197353810630363" at="20,47,21,43" concept="10" />
       <node id="408197353810636365" at="22,5,23,66" concept="10" />
       <node id="408197353810985281" at="26,35,27,97" concept="10" />
+      <node id="5565620891797688743" at="32,48,33,32" concept="10" />
       <node id="408197353811277971" at="13,54,16,5" concept="7" />
       <node id="408197353810623581" at="16,5,19,5" concept="7" />
       <node id="408197353810629474" at="19,5,22,5" concept="7" />
       <node id="408197353810620269" at="26,0,29,0" concept="8" trace="query#()Ljava/lang/Iterable;" />
+      <node id="5565620891797688741" at="32,0,35,0" concept="8" trace="queryStringOrSequence#()Ljava/lang/Object;" />
+      <node id="5565620891797688736" at="30,76,35,14" concept="10" />
+      <node id="5565620891797688732" at="30,0,37,0" concept="14" trace="toSequence#(Ljava/lang/Object;)Ljava/lang/Iterable;" />
       <node id="408197353810982991" at="12,0,25,0" concept="8" trace="querySequence#()Ljava/lang/Iterable;" />
       <scope id="408197353810936177" at="10,0,11,0" />
       <scope id="408197353811277973" at="14,35,15,68" />
       <scope id="408197353810623583" at="17,45,18,69" />
       <scope id="408197353810629476" at="20,47,21,43" />
       <scope id="408197353810620273" at="26,35,27,97" />
+      <scope id="5565620891797688742" at="32,48,33,32" />
       <scope id="408197353810620269" at="26,0,29,0" />
+      <scope id="5565620891797688741" at="32,0,35,0" />
+      <scope id="5565620891797688735" at="30,76,35,14" />
+      <scope id="5565620891797688732" at="30,0,37,0">
+        <var name="stringOrSequence" id="5565620891797688733" />
+      </scope>
       <scope id="408197353810982995" at="12,46,23,66">
         <var name="stringOrSequence" id="408197353810623319" />
       </scope>
       <scope id="408197353810982991" at="12,0,25,0" />
-      <unit id="408197353810935859" at="8,0,31,0" name="com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery" />
+      <unit id="5565620891797688740" at="31,15,35,5" name="com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery$1" />
+      <unit id="408197353810935859" at="8,0,39,0" name="com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery" />
     </file>
   </root>
   <root nodeRef="r:e8e03ffa-3c1e-4997-9f51-6f8ca9be2f23(com.mbeddr.mpsutil.grammarcells.runtime)/408197353817976059">
@@ -5270,12 +5281,24 @@
       <node id="3414362762632774809" at="443,21,444,129" concept="3" />
       <node id="3414362762632774820" at="445,5,446,18" concept="10" />
       <node id="3414362762632774637" at="449,100,450,147" concept="10" />
-      <node id="1921496562447289194" at="454,36,455,52" concept="10" />
-      <node id="1921496562447289194" at="456,5,457,16" concept="10" />
-      <node id="334096402142995158" at="459,55,460,43" concept="10" />
-      <node id="994107119628477507" at="464,0,465,0" concept="13" trace="specializedLink$7ZCN" />
-      <node id="994107119628477507" at="465,0,466,0" concept="13" trace="target$m40F" />
-      <node id="994107119628477507" at="469,0,470,0" concept="13" trace="Attribute$g1" />
+      <node id="5565620891752617241" at="458,202,459,41" concept="9" />
+      <node id="5565620891752617420" at="459,41,460,46" concept="11" />
+      <node id="5565620891752617245" at="460,46,461,159" concept="9" />
+      <node id="5565620891752617262" at="462,29,463,42" concept="10" />
+      <node id="5565620891752617431" at="464,5,465,77" concept="11" />
+      <node id="5565620891752617266" at="465,77,466,57" concept="9" />
+      <node id="5565620891752617294" at="467,310,468,38" concept="10" />
+      <node id="5565620891752617297" at="469,5,470,16" concept="10" />
+      <node id="5565620891752617317" at="478,208,479,178" concept="9" />
+      <node id="5565620891752617340" at="480,107,481,18" concept="10" />
+      <node id="5565620891752617371" at="483,119,484,18" concept="10" />
+      <node id="5565620891752617373" at="485,5,486,68" concept="10" />
+      <node id="1921496562447289194" at="489,36,490,52" concept="10" />
+      <node id="1921496562447289194" at="491,5,492,16" concept="10" />
+      <node id="334096402142995158" at="494,55,495,43" concept="10" />
+      <node id="994107119628477507" at="499,0,500,0" concept="13" trace="specializedLink$7ZCN" />
+      <node id="994107119628477507" at="500,0,501,0" concept="13" trace="target$m40F" />
+      <node id="994107119628477507" at="504,0,505,0" concept="13" trace="Attribute$g1" />
       <node id="8128582796165816077" at="118,10,120,5" concept="0" />
       <node id="8128582796166204810" at="129,10,131,5" concept="0" />
       <node id="8128582796166254142" at="142,10,144,5" concept="0" />
@@ -5324,8 +5347,12 @@
       <node id="6488710515925395057" at="418,159,421,7" concept="7" />
       <node id="3414362762632774806" at="442,78,445,5" concept="7" />
       <node id="3414362762632774629" at="449,0,452,0" concept="14" trace="isFlagSideTransformLocationApplicable#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
-      <node id="1921496562447289194" at="453,80,456,5" concept="7" />
-      <node id="334096402142995158" at="459,0,462,0" concept="14" trace="isNotEmptyString#(Ljava/lang/String;)Z" />
+      <node id="5565620891752617256" at="461,159,464,5" concept="7" />
+      <node id="5565620891752617269" at="466,57,469,5" concept="7" />
+      <node id="5565620891752617327" at="479,178,482,5" concept="7" />
+      <node id="5565620891752617365" at="482,5,485,5" concept="7" />
+      <node id="1921496562447289194" at="488,80,491,5" concept="7" />
+      <node id="334096402142995158" at="494,0,497,0" concept="14" trace="isNotEmptyString#(Ljava/lang/String;)Z" />
       <node id="994107119628503838" at="65,0,69,0" concept="14" trace="getDescriptor#(Lorg/jetbrains/mps/openapi/module/SModule;)Lcom/mbeddr/mpsutil/grammarcells/runtime/IGrammarActionsDescriptor;" />
       <node id="5083944728300309173" at="70,0,74,0" concept="14" trace="getVisibleDescriptors#(Lorg/jetbrains/mps/openapi/model/SModel;)Ljava/util/List;" />
       <node id="2312097807571576818" at="90,0,94,0" concept="14" trace="getVisibleSubconceptsNonAbstract#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljava/util/Set;)Ljava/util/List;" />
@@ -5348,7 +5375,7 @@
       <node id="5034441409978714335" at="396,0,402,0" concept="14" trace="isNonSyntaxWrapper#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
       <node id="3414362762519396252" at="425,109,431,7" concept="3" />
       <node id="3414362762519396272" at="431,7,437,7" concept="3" />
-      <node id="1921496562447289194" at="453,0,459,0" concept="14" trace="check_1c6hsm_a0f0gc#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
+      <node id="1921496562447289194" at="488,0,494,0" concept="14" trace="check_1c6hsm_a0f0gc#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="8128582796166660797" at="161,63,168,5" concept="19" />
       <node id="6418684662171379240" at="171,0,178,0" concept="14" trace="getSubstitutionText#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Ljava/lang/String;" />
       <node id="1489706700977543914" at="273,36,280,5" concept="19" />
@@ -5361,6 +5388,7 @@
       <node id="8128582796166201351" at="112,0,122,0" concept="14" trace="selectNextLeaf#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8128582796166204775" at="123,0,133,0" concept="14" trace="selectPrevLeaf#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="972783402994068114" at="217,0,227,0" concept="14" trace="getLinkFromSubstituteContext#(Ljetbrains/mps/smodel/action/NodeSubstituteActionsFactoryContext;)Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
+      <node id="5565620891752617304" at="478,0,488,0" concept="14" trace="redirectToParentOfListElement#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Z)Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;" />
       <node id="1489706700977621141" at="272,0,283,0" concept="14" trace="canBeAncestor#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
       <node id="4351467201257004831" at="284,0,295,0" concept="14" trace="canBeAncestorForSubstitute#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
       <node id="1908308397402204406" at="343,0,354,0" concept="14" trace="isProperty#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
@@ -5372,6 +5400,7 @@
       <node id="1254811767345477353" at="367,0,380,0" concept="14" trace="isSyntaxCell#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
       <node id="5034441409978858353" at="381,0,395,0" concept="14" trace="getUnwrappedChildren#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljava/lang/Iterable;" />
       <node id="3414362762519396244" at="425,0,439,0" concept="14" trace="setFlagDeleteActions#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Lcom/mbeddr/mpsutil/grammarcells/runtime/IFlagModelAccess;)V" />
+      <node id="5565620891752617228" at="458,0,472,0" concept="14" trace="redirectToParentOfChild#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Z)Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;" />
       <node id="910290744985235062" at="296,0,311,0" concept="14" trace="getSpecializedTargetConcept#(Lorg/jetbrains/mps/openapi/language/SContainmentLink;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="8128582796166651265" at="154,0,170,0" concept="14" trace="selectCellWithText#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
       <node id="2711078148146521963" at="228,0,245,0" concept="14" trace="canBeChild#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/openapi/editor/menus/substitute/SubstituteMenuContext;)Z" />
@@ -5432,8 +5461,12 @@
       <scope id="6488710515925395062" at="419,44,420,178" />
       <scope id="3414362762632774808" at="443,21,444,129" />
       <scope id="3414362762632774636" at="449,100,450,147" />
-      <scope id="1921496562447289194" at="454,36,455,52" />
-      <scope id="334096402142995158" at="459,55,460,43" />
+      <scope id="5565620891752617261" at="462,29,463,42" />
+      <scope id="5565620891752617293" at="467,310,468,38" />
+      <scope id="5565620891752617339" at="480,107,481,18" />
+      <scope id="5565620891752617370" at="483,119,484,18" />
+      <scope id="1921496562447289194" at="489,36,490,52" />
+      <scope id="334096402142995158" at="494,55,495,43" />
       <scope id="5083944728300300979" at="70,92,72,125">
         <var name="langs" id="5083944728300304046" />
       </scope>
@@ -5486,7 +5519,7 @@
       <scope id="3414362762632774629" at="449,0,452,0">
         <var name="ctx" id="3414362762632774634" />
       </scope>
-      <scope id="334096402142995158" at="459,0,462,0">
+      <scope id="334096402142995158" at="494,0,497,0">
         <var name="str" id="334096402142995158" />
       </scope>
       <scope id="994107119628503838" at="65,0,69,0">
@@ -5530,7 +5563,7 @@
       <scope id="3414362762519397078" at="433,0,437,0">
         <var name="editorContext" id="3414362762519397079" />
       </scope>
-      <scope id="1921496562447289194" at="453,80,457,16" />
+      <scope id="1921496562447289194" at="488,80,492,16" />
       <scope id="8128582796166660799" at="162,26,167,49" />
       <scope id="6418684662171371164" at="171,70,176,29">
         <var name="alias" id="6418684662171375567" />
@@ -5564,7 +5597,7 @@
       <scope id="3414362762632774793" at="440,254,446,18">
         <var name="result" id="3414362762632774795" />
       </scope>
-      <scope id="1921496562447289194" at="453,0,459,0">
+      <scope id="1921496562447289194" at="488,0,494,0">
         <var name="checkedDotOperand" id="1921496562447289194" />
       </scope>
       <scope id="6418684662171379240" at="171,0,178,0">
@@ -5602,6 +5635,9 @@
         <var name="modelAccess" id="3414362762619197943" />
         <var name="outputConcept" id="3414362762619197937" />
       </scope>
+      <scope id="5565620891752617315" at="478,208,486,68">
+        <var name="listElement" id="5565620891752617316" />
+      </scope>
       <scope id="1489706700977499949" at="272,112,281,16">
         <var name="ancestorNode" id="1489706700977525791" />
       </scope>
@@ -5637,6 +5673,13 @@
       </scope>
       <scope id="6488710515925395047" at="413,282,423,18">
         <var name="result" id="6488710515925395048" />
+      </scope>
+      <scope id="5565620891752617304" at="478,0,488,0">
+        <var name="childConcept" id="5565620891752617311" />
+        <var name="context" id="5565620891752617305" />
+        <var name="left" id="5565620891752617313" />
+        <var name="link" id="5565620891752617307" />
+        <var name="parentConcept" id="5565620891752617309" />
       </scope>
       <scope id="1489706700977621141" at="272,0,283,0">
         <var name="childConcept" id="1489706700977558546" />
@@ -5676,6 +5719,11 @@
         <var name="outputConcept" id="6488710515925395035" />
       </scope>
       <scope id="3414362762519396251" at="425,109,437,7" />
+      <scope id="5565620891752617239" at="458,202,470,16">
+        <var name="parent" id="5565620891752617265" />
+        <var name="parentNode" id="5565620891752617244" />
+        <var name="sourceNode" id="5565620891752617240" />
+      </scope>
       <scope id="910290744985230150" at="296,116,309,42">
         <var name="conceptDecl" id="910290744985272433" />
         <var name="linkDecl" id="910290744985375426" />
@@ -5695,6 +5743,13 @@
         <var name="access" id="3414362762519396249" />
         <var name="cell" id="3414362762519396245" />
         <var name="node" id="3414362762519396247" />
+      </scope>
+      <scope id="5565620891752617228" at="458,0,472,0">
+        <var name="childConcept" id="5565620891752617235" />
+        <var name="context" id="5565620891752617229" />
+        <var name="left" id="5565620891752617237" />
+        <var name="link" id="5565620891752617231" />
+        <var name="parentConcept" id="5565620891752617233" />
       </scope>
       <scope id="2711078148146521968" at="228,104,243,16">
         <var name="parentNode" id="7463174232468354014" />
@@ -5735,11 +5790,11 @@
         <var name="parentConcept" id="5279164003700685049" />
         <var name="substituteConcept" id="5279164003700811700" />
       </scope>
-      <unit id="994107119628477507" at="468,0,471,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$CONCEPTS" />
-      <unit id="994107119628477507" at="463,0,467,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$LINKS" />
+      <unit id="994107119628477507" at="503,0,506,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$CONCEPTS" />
+      <unit id="994107119628477507" at="498,0,502,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$LINKS" />
       <unit id="3414362762519397048" at="426,46,431,5" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$1" />
       <unit id="3414362762519397077" at="432,49,437,5" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil$2" />
-      <unit id="994107119628477507" at="61,0,472,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil" />
+      <unit id="994107119628477507" at="61,0,507,0" name="com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil" />
     </file>
   </root>
   <root nodeRef="r:e8e03ffa-3c1e-4997-9f51-6f8ca9be2f23(com.mbeddr.mpsutil.grammarcells.runtime)/994107119628541089">

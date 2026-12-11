@@ -27,4 +27,12 @@ public abstract class StringOrSequenceQuery {
     return Sequence.fromIterable(querySequence()).where((it) -> (it != null && it.length() > 0));
   }
 
+  public static Iterable<String> toSequence(final Object stringOrSequence) {
+    return new StringOrSequenceQuery() {
+      protected Object queryStringOrSequence() {
+        return stringOrSequence;
+      }
+    }.query();
+  }
+
 }

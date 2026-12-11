@@ -68,6 +68,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptTEST_InvertedFlag = createDescriptorForTEST_InvertedFlag();
   /*package*/ final ConceptDescriptor myConceptTEST_LayoutOfChildInOptional = createDescriptorForTEST_LayoutOfChildInOptional();
   /*package*/ final ConceptDescriptor myConceptTEST_OptionalNextToRenderingConditon = createDescriptorForTEST_OptionalNextToRenderingConditon();
+  /*package*/ final ConceptDescriptor myConceptTEST_OptionalPropertyNextToChild = createDescriptorForTEST_OptionalPropertyNextToChild();
+  /*package*/ final ConceptDescriptor myConceptTEST_OptionalPropertyNextToChildList = createDescriptorForTEST_OptionalPropertyNextToChildList();
   /*package*/ final ConceptDescriptor myConceptTEST_OptionalReadOnlyModelAccessorCell_Single = createDescriptorForTEST_OptionalReadOnlyModelAccessorCell_Single();
   /*package*/ final ConceptDescriptor myConceptTEST_OptionalWithoutText_Multiple = createDescriptorForTEST_OptionalWithoutText_Multiple();
   /*package*/ final ConceptDescriptor myConceptTEST_OptionalWithoutText_Reference = createDescriptorForTEST_OptionalWithoutText_Reference();
@@ -102,7 +104,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptAType, myConceptArrayType, myConceptBType, myConceptBinaryExpression, myConceptBlockExpression, myConceptBracketsExpression, myConceptDemoOptionalCellsCapability, myConceptDemoRoot, myConceptDivExpression, myConceptEmpty, myConceptEmptyModuleContent, myConceptEmptyStatement, myConceptFloatLiteral, myConceptFractionExpression, myConceptFunction, myConceptIDemoContent, myConceptIExpression, myConceptIModuleContent, myConceptIStatement, myConceptIntLiteral, myConceptIntType, myConceptLocalVariableDeclaration, myConceptMinusExpression, myConceptModule, myConceptMulExpression, myConceptOptionalProperty, myConceptOptionalType, myConceptParenthesesExpression, myConceptPlusExpression, myConceptPostIncrement, myConceptPreIncrementExpression, myConceptPrivateVisibility, myConceptPublicVisibility, myConceptStatementList, myConceptStmtContainerAncestor, myConceptStmtContainerAncestorWhitelisting, myConceptStmtContainerParent, myConceptStmtContainerParentWhitelisting, myConceptStringLiteral, myConceptStringType, myConceptTEST_AnnotationOnRootProperty_Annotation, myConceptTEST_AnnotationOnRootProperty_Property, myConceptTEST_CellModelTraversal, myConceptTEST_DisabledFlagSubstitution, myConceptTEST_EnumWrapper, myConceptTEST_FlagAndTooltip, myConceptTEST_FlagNextToChild, myConceptTEST_InvertedFlag, myConceptTEST_LayoutOfChildInOptional, myConceptTEST_OptionalNextToRenderingConditon, myConceptTEST_OptionalReadOnlyModelAccessorCell_Single, myConceptTEST_OptionalWithoutText_Multiple, myConceptTEST_OptionalWithoutText_Reference, myConceptTEST_OptionalWithoutText_Single, myConceptTEST_SetOptionalNextToChild, myConceptTEST_optionalInComponent, myConceptTernaryExpression, myConceptType, myConceptUnaryExpression, myConceptUnitExpression, myConceptVariableDeclaration, myConceptVisibility, myConceptWrapStmtAncestor, myConceptWrapStmtAncestorWhitelisting, myConceptWrapStmtParent, myConceptWrapStmtParentWhitelisting, myConceptWrapType);
+    return Arrays.asList(myConceptAType, myConceptArrayType, myConceptBType, myConceptBinaryExpression, myConceptBlockExpression, myConceptBracketsExpression, myConceptDemoOptionalCellsCapability, myConceptDemoRoot, myConceptDivExpression, myConceptEmpty, myConceptEmptyModuleContent, myConceptEmptyStatement, myConceptFloatLiteral, myConceptFractionExpression, myConceptFunction, myConceptIDemoContent, myConceptIExpression, myConceptIModuleContent, myConceptIStatement, myConceptIntLiteral, myConceptIntType, myConceptLocalVariableDeclaration, myConceptMinusExpression, myConceptModule, myConceptMulExpression, myConceptOptionalProperty, myConceptOptionalType, myConceptParenthesesExpression, myConceptPlusExpression, myConceptPostIncrement, myConceptPreIncrementExpression, myConceptPrivateVisibility, myConceptPublicVisibility, myConceptStatementList, myConceptStmtContainerAncestor, myConceptStmtContainerAncestorWhitelisting, myConceptStmtContainerParent, myConceptStmtContainerParentWhitelisting, myConceptStringLiteral, myConceptStringType, myConceptTEST_AnnotationOnRootProperty_Annotation, myConceptTEST_AnnotationOnRootProperty_Property, myConceptTEST_CellModelTraversal, myConceptTEST_DisabledFlagSubstitution, myConceptTEST_EnumWrapper, myConceptTEST_FlagAndTooltip, myConceptTEST_FlagNextToChild, myConceptTEST_InvertedFlag, myConceptTEST_LayoutOfChildInOptional, myConceptTEST_OptionalNextToRenderingConditon, myConceptTEST_OptionalPropertyNextToChild, myConceptTEST_OptionalPropertyNextToChildList, myConceptTEST_OptionalReadOnlyModelAccessorCell_Single, myConceptTEST_OptionalWithoutText_Multiple, myConceptTEST_OptionalWithoutText_Reference, myConceptTEST_OptionalWithoutText_Single, myConceptTEST_SetOptionalNextToChild, myConceptTEST_optionalInComponent, myConceptTernaryExpression, myConceptType, myConceptUnaryExpression, myConceptUnitExpression, myConceptVariableDeclaration, myConceptVisibility, myConceptWrapStmtAncestor, myConceptWrapStmtAncestorWhitelisting, myConceptWrapStmtParent, myConceptWrapStmtParentWhitelisting, myConceptWrapType);
   }
 
   @Override
@@ -209,6 +211,10 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptTEST_LayoutOfChildInOptional;
       case LanguageConceptSwitch.TEST_OptionalNextToRenderingConditon:
         return myConceptTEST_OptionalNextToRenderingConditon;
+      case LanguageConceptSwitch.TEST_OptionalPropertyNextToChild:
+        return myConceptTEST_OptionalPropertyNextToChild;
+      case LanguageConceptSwitch.TEST_OptionalPropertyNextToChildList:
+        return myConceptTEST_OptionalPropertyNextToChildList;
       case LanguageConceptSwitch.TEST_OptionalReadOnlyModelAccessorCell_Single:
         return myConceptTEST_OptionalReadOnlyModelAccessorCell_Single;
       case LanguageConceptSwitch.TEST_OptionalWithoutText_Multiple:
@@ -737,6 +743,26 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.aggregate("expr", 0x338fb5e3490a35b3L).target(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x6630b01532857226L).optional(true).ordered(true).multiple(false).origin("3715388205391558067").done();
     b.aggregate("expr2", 0x338fb5e349104699L).target(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x6630b01532857226L).optional(true).ordered(true).multiple(false).origin("3715388205391955609").done();
     b.aggregate("arguments", 0x62df464ba1f885c5L).target(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x6630b01532857226L).optional(true).ordered(true).multiple(true).origin("7124490426177324485").done();
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForTEST_OptionalPropertyNextToChild() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("com.mbeddr.mpsutil.grammarcells.sandboxlang", "TEST_OptionalPropertyNextToChild", 0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x4d3d0eb690220c6eL);
+    b.class_(false, false, false);
+    b.parent(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x184626659437e982L);
+    b.origin("r:ad27d4b4-fc2c-4b6d-9e22-455eb0ccf354(com.mbeddr.mpsutil.grammarcells.sandboxlang.structure)/5565620891764788334");
+    b.version(3);
+    b.property("intProperty", 0x4d3d0eb690220c70L).type(PrimitiveTypeId.INTEGER).origin("5565620891764788336").done();
+    b.aggregate("expr", 0x4d3d0eb690220c71L).target(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x6630b01532857226L).optional(true).ordered(true).multiple(false).origin("5565620891764788337").done();
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForTEST_OptionalPropertyNextToChildList() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("com.mbeddr.mpsutil.grammarcells.sandboxlang", "TEST_OptionalPropertyNextToChildList", 0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x4d3d0eb690220c6fL);
+    b.class_(false, false, false);
+    b.parent(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x184626659437e982L);
+    b.origin("r:ad27d4b4-fc2c-4b6d-9e22-455eb0ccf354(com.mbeddr.mpsutil.grammarcells.sandboxlang.structure)/5565620891764788335");
+    b.version(3);
+    b.property("intProperty", 0x4d3d0eb690220c73L).type(PrimitiveTypeId.INTEGER).origin("5565620891764788339").done();
+    b.aggregate("exprs", 0x4d3d0eb690220c74L).target(0xa257f68c93a347b0L, 0x838b6905dd9c20f6L, 0x6630b01532857226L).optional(true).ordered(true).multiple(true).origin("5565620891764788340").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForTEST_OptionalReadOnlyModelAccessorCell_Single() {

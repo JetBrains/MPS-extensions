@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:97d56114-1dce-45d8-861d-a7c3e9a761c6(main@generator)">
+<model ref="r:97d56114-1dce-45d8-861d-a7c3e9a761c6(com.mbeddr.mpsutil.blutil.genutil.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />

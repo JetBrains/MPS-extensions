@@ -8,7 +8,7 @@ import jetbrains.mps.smodel.language.LanguageRuntime;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.mps.openapi.module.SModuleReference;
 import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
-import main.QueriesGenerated;
+import de.q60.mps.shadowmodels.util.generator.template.main.QueriesGenerated;
 import jetbrains.mps.generator.runtime.TemplateModuleBase;
 import java.util.Collection;
 import org.jetbrains.mps.openapi.language.SLanguage;
@@ -50,6 +50,6 @@ public class Generator extends TemplateModuleInterpreted2 {
 
   @Override
   public Collection<TemplateMappingPriorityRule> getPriorities() {
-    return TemplateUtil.asCollection(TemplateUtil.createStrictlyTogetherRule(TemplateUtil.createRefExternal("42497c02-ace0-492d-a777-83706c8c516a(de.q60.mps.shadowmodels.util#01)", TemplateUtil.createRefNormal("r:65a53ed7-8d56-4f41-9871-25871cd061d3(main@generator)", "2490242408670609649", "mc_customFactory")), TemplateUtil.createRefExternal("0647eca7-da98-422a-8a8b-6ebc0bd014ea(jetbrains.mps.lang.editor#1129914002149)", TemplateUtil.createRefNormal("r:00000000-0000-4000-0000-011c8959029f(jetbrains.mps.lang.editor.generator.baseLanguage.template.main@generator)", "1096629760203", "MAPPING_main"))));
+    return TemplateUtil.asCollection(TemplateUtil.createStrictlyTogetherRule(TemplateUtil.createRefExternal("42497c02-ace0-492d-a777-83706c8c516a(de.q60.mps.shadowmodels.util#01)", TemplateUtil.createRefNormal("r:65a53ed7-8d56-4f41-9871-25871cd061d3(de.q60.mps.shadowmodels.util.generator.template.main@generator)", "2490242408670609649", "mc_customFactory")), TemplateUtil.createRefExternal("0647eca7-da98-422a-8a8b-6ebc0bd014ea(jetbrains.mps.lang.editor#1129914002149)", TemplateUtil.createRefNormal("r:00000000-0000-4000-0000-011c8959029f(jetbrains.mps.lang.editor.generator.baseLanguage.template.main@generator)", "1096629760203", "MAPPING_main"))));
   }
 }

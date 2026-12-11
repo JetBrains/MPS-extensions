@@ -133,22 +133,18 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       List<TransformationMenuItem> items = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(node));
-                  LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("EditorContext:" + editorContext);
-                  return "abc";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(node));
+              LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("EditorContext:" + editorContext);
+              return "abc";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
       final boolean isApplicable = ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(ctx.getNode(), CONCEPTS.TEST_optionalInComponent$pX), LINKS.optionalChildren$R4TJ)).isEmpty();
 
       if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
@@ -202,22 +198,18 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       jetbrains.mps.openapi.editor.cells.EditorCell_Collection collection = as_9neuby_a0a0a0a0a0e0r(cell, jetbrains.mps.openapi.editor.cells.EditorCell_Collection.class);
       if (collection != null) {
         final SNode sourceNode = myNode;
-        final List<String> matchingTexts = Sequence.fromIterable(new StringOrSequenceQuery() {
-          public Object queryStringOrSequence() {
-            return new Object() {
-              public Iterable<String> query(SNode node) {
-                return new StringOrSequenceQuery() {
-                  public Object queryStringOrSequence() {
-                    LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
-                    LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("EditorContext:" + editorContext);
-                    return "abc";
-                  }
-                }.query();
+        final List<String> matchingTexts = Sequence.fromIterable(StringOrSequenceQuery.toSequence(new Object() {
+          public Iterable<String> query(SNode node) {
+            return new StringOrSequenceQuery() {
+              public Object queryStringOrSequence() {
+                LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("Node:" + SNodeOperations.present(myNode));
+                LogContext.with(TEST_optionalInComponent_EditorBuilder_a.class, null, null, null).debug("EditorContext:" + editorContext);
+                return "abc";
               }
-
-            }.query(sourceNode);
+            }.query();
           }
-        }.query()).toList();
+
+        }.query(sourceNode))).toList();
         for (EditorCell child : Sequence.fromIterable(GrammarCellsUtil.getUnwrappedChildren(collection))) {
           if (Objects.equals(child.getSNode().getContainmentLink(), LINKS.optionalChildren$R4TJ)) {
             final String parentCellId = collection.getCellId();

@@ -327,11 +327,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("=child");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("=child"));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -484,11 +480,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("=child");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("=child"));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -690,20 +682,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  return "=child-alt";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              return "=child-alt";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -849,20 +837,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  return "=child-alt";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              return "=child-alt";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -1582,11 +1566,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("=children");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("=children"));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -1739,11 +1719,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("=children");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("=children"));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -1945,20 +1921,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  return "=children-alt";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              return "=children-alt";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {
@@ -2104,20 +2076,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  return "=children-alt";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              return "=children-alt";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

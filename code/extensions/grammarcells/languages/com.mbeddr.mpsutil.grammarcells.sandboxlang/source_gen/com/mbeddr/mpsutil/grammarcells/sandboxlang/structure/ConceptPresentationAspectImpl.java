@@ -59,6 +59,8 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_TEST_InvertedFlag;
   private ConceptPresentation props_TEST_LayoutOfChildInOptional;
   private ConceptPresentation props_TEST_OptionalNextToRenderingConditon;
+  private ConceptPresentation props_TEST_OptionalPropertyNextToChild;
+  private ConceptPresentation props_TEST_OptionalPropertyNextToChildList;
   private ConceptPresentation props_TEST_OptionalReadOnlyModelAccessorCell_Single;
   private ConceptPresentation props_TEST_OptionalWithoutText_Multiple;
   private ConceptPresentation props_TEST_OptionalWithoutText_Reference;
@@ -430,6 +432,22 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_TEST_OptionalNextToRenderingConditon = cpb.create();
         }
         return props_TEST_OptionalNextToRenderingConditon;
+      case LanguageConceptSwitch.TEST_OptionalPropertyNextToChild:
+        if (props_TEST_OptionalPropertyNextToChild == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("optional property right of a single child");
+          cpb.rawPresentation("TEST_OptionalPropertyNextToChild");
+          props_TEST_OptionalPropertyNextToChild = cpb.create();
+        }
+        return props_TEST_OptionalPropertyNextToChild;
+      case LanguageConceptSwitch.TEST_OptionalPropertyNextToChildList:
+        if (props_TEST_OptionalPropertyNextToChildList == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("optional property right of a child list");
+          cpb.rawPresentation("TEST_OptionalPropertyNextToChildList");
+          props_TEST_OptionalPropertyNextToChildList = cpb.create();
+        }
+        return props_TEST_OptionalPropertyNextToChildList;
       case LanguageConceptSwitch.TEST_OptionalReadOnlyModelAccessorCell_Single:
         if (props_TEST_OptionalReadOnlyModelAccessorCell_Single == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

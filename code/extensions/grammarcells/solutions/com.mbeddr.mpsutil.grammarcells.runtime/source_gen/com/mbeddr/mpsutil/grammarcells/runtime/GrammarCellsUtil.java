@@ -450,6 +450,41 @@ public class GrammarCellsUtil {
     return !(GrammarCellsUtil.isProperty(ctx.getEditorContext().getSelectedCell())) || ctx.getMenuLocation() != MenuLocations.RIGHT_SIDE_TRANSFORM;
   }
 
+  /**
+   * Redirects a side transformation on a child in a single-valued containment link to its parent.
+   * 
+   * @param left whether the child's cell is at the left end of the parent's editor (as in the side transformation cell)
+   */
+  public static TransformationMenuContext redirectToParentOfChild(TransformationMenuContext context, SContainmentLink link, SAbstractConcept parentConcept, SAbstractConcept childConcept, boolean left) {
+    SNode sourceNode = context.getNode();
+    // Use the grammar rules for a deep search
+    SNode parentNode = new Parser(context.getModel()).isEndOf(sourceNode, context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, parentConcept, link);
+    if (parentNode != null) {
+      return context.withNode(parentNode);
+    }
+    // There might be no grammar for some concepts. Try a single level check.
+    SNode parent = SNodeOperations.getParent(sourceNode);
+    if (SNodeOperations.isInstanceOf(sourceNode, SNodeOperations.asSConcept(childConcept)) && SNodeOperations.isInstanceOf(parent, SNodeOperations.asSConcept(parentConcept)) && Objects.equals(sourceNode.getContainmentLink(), link) && (context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) == left) {
+      return context.withNode(parent);
+    }
+    return null;
+  }
+
+  /**
+   * Redirects a side transformation on the first (or last, if {@code left} ) element of a multi-valued containment link to its parent.
+   * 
+   * @param left whether the list's cell is at the left end of the parent's editor (as in the side transformation cell)
+   */
+  public static TransformationMenuContext redirectToParentOfListElement(TransformationMenuContext context, SContainmentLink link, SAbstractConcept parentConcept, SAbstractConcept childConcept, boolean left) {
+    SNode listElement = getListElementForSideTransformation(context.getNode(), link, parentConcept, childConcept, context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM);
+    if (listElement == null || (context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) != left) {
+      return null;
+    }
+    if (((left ? SNodeOperations.getNextSibling(listElement) : SNodeOperations.getPrevSibling(listElement))) != null) {
+      return null;
+    }
+    return context.withNode(SNodeOperations.getParent(listElement));
+  }
   private static SContainmentLink check_1c6hsm_a0f0gc(SNode checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getContainmentLink();

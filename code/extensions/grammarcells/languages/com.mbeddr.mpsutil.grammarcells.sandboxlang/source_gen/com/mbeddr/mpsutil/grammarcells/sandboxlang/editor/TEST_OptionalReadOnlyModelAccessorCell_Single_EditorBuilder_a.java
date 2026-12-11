@@ -216,15 +216,11 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.fromIterable(Sequence.<String>singleton(new Object() {
-            public String query(EditorContext editorContext, SNode node) {
-              return "accessor_" + editorContext.getSelectedNode().getConcept().getConceptAlias() + "_" + SConceptOperations.conceptAlias(SNodeOperations.getConcept(node));
-            }
-          }.query(editorContext, sourceNode))).where((it) -> (it != null && it.length() > 0));
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.fromIterable(Sequence.<String>singleton(new Object() {
+        public String query(EditorContext editorContext, SNode node) {
+          return "accessor_" + editorContext.getSelectedNode().getConcept().getConceptAlias() + "_" + SConceptOperations.conceptAlias(SNodeOperations.getConcept(node));
         }
-      }.query();
+      }.query(editorContext, sourceNode))).where((it) -> (it != null && it.length() > 0)));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

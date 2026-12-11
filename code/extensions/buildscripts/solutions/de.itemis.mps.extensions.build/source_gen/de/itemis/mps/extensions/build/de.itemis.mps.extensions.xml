@@ -15412,7 +15412,7 @@
         <module file="${extensions.code}/kotlin/solutions/MPS.Kotlin/MPS.Kotlin.msd" />
         <module file="${extensions.code}/langvis/solutions/com.dslfoundry.langvis.plugin/com.dslfoundry.langvis.plugin.msd" />
         <module file="${extensions.code}/langvis/solutions/com.jetbrains.mpsext.langvis.plantuml/com.jetbrains.mpsext.langvis.plantuml.msd" />
-        <module file="${extensions.code}/jcef/solutions/com.jetbrains.mpsext.stubs.jcef.msd" />
+        <module file="${extensions.code}/jcef/solutions/com.jetbrains.mpsext.stubs.jcef/com.jetbrains.mpsext.stubs.jcef.msd" />
         <module file="${extensions.code}/viewmodel/languages/com.jetbrains.mpsext.viewmodel.storage/com.jetbrains.mpsext.viewmodel.storage.mpl" />
         <module file="${extensions.code}/blutil/languages/com.mbeddr.mpsutil.blutil/solutions/com.mbeddr.mpsutil.blutil.rt.msd" />
         <module file="${extensions.code}/modellisteners/com.mbeddr.mpsutil.modellisteners/com.mbeddr.mpsutil.modellisteners.mpl" />

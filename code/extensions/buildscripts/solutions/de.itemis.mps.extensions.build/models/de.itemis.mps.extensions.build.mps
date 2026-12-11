@@ -13687,8 +13687,11 @@
             <property role="2Ry0Am" value="jcef" />
             <node concept="2Ry0Ak" id="7jcf0018" role="2Ry0An">
               <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="75qazh4TUVS" role="2Ry0An">
-                <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef.msd" />
+              <node concept="2Ry0Ak" id="7jcf0019" role="2Ry0An">
+                <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef" />
+                <node concept="2Ry0Ak" id="75qazh4TUVS" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef.msd" />
+                </node>
               </node>
             </node>
           </node>

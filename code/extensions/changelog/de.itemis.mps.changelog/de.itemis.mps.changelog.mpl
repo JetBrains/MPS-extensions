@@ -87,7 +87,7 @@
           <lesser-priority-mapping>
             <generator generatorUID="736153ab-0665-4767-a720-756ab69c61f0(com.dslfoundry.plaintextflow#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e0611dee-93ac-4e51-aacc-8ac9535cad7e(main@generator)" nodeID="7578858899714625060" />
+              <mapping-node modelUID="r:e0611dee-93ac-4e51-aacc-8ac9535cad7e(com.dslfoundry.plaintextflow.generator.template.main@generator)" nodeID="7578858899714625060" />
             </external-mapping>
           </lesser-priority-mapping>
         </mapping-priority-rule>

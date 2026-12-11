@@ -8,7 +8,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Added
 
-- *de.itemis.mps.celllayout* Line break groups for the indent layout. The style attributes `_line-break-before-group`, `_line-break-after-group` and `_line-break-closing-group` give a cell a group (any object, usually a node). When a line is too long, the outermost group that reaches past the margin breaks before (or after) each of its cells, and the lines after the first are indented by one level. A closing cell, such as a `)`, starts a line at the indent of the line where the group starts. Cells without a group wrap as before. This allows an editor to define one layout for a single line and one for several lines.
+- *de.itemis.mps.celllayout* Line break groups for the indent layout. The style attributes `_line-break-before-group`, `_line-break-after-group`, `_line-break-closing-group` and `_line-break-block-group` give a cell a group (any object, usually a node). When a line is too long, the outermost group that reaches past the margin breaks before (or after) each of its cells, and the lines after the first are indented by one level. A closing cell, such as a `)`, starts a line at the indent of the line where the group starts. A block cell aligns the lines of its group with its first column instead; if they don't fit there, the line breaks before the block. Cells without a group wrap as before. This allows an editor to define one layout for a single line and one for several lines.
 
 ## November 2026
 

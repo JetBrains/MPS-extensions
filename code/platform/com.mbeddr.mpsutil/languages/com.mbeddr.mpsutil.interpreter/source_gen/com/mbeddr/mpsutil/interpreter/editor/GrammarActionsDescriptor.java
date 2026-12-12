@@ -124,7 +124,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("com.mbeddr.mpsutil.interpreter.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      sideTransformActions_4835629990618737661(_context, result);
+      sideTransformActions_4115421877582838319(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
@@ -132,7 +132,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
 
-  private void sideTransformActions_4835629990618737661(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_4115421877582838319(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;

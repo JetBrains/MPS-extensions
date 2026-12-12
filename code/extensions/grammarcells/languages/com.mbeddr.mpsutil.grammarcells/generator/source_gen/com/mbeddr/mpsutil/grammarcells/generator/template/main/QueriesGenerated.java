@@ -278,7 +278,7 @@ public class QueriesGenerated extends QueryProviderBase {
     return _context.getOriginalInputModel().getName().getLongName() + ".GrammarActionsDescriptor.doGetSideTransformActions";
   }
   public static Object propertyMacro_GetValue_4_4(final PropertyMacroContext _context) {
-    return "sideTransformActions_" + ((SNode) _context.getNode()).getNodeId().toString().replaceAll("[^A-Za-z0-9]", "_");
+    return "sideTransformActions_" + _context.getNode().getNodeId().toString().replaceAll("[^A-Za-z0-9]", "_");
   }
   public static Object propertyMacro_GetValue_5_0(final PropertyMacroContext _context) {
     return (String) FlagCell__BehaviorDescriptor.getFlagText_id6ASs6LmXZEr.invoke(_context.getNode());
@@ -699,7 +699,7 @@ public class QueriesGenerated extends QueryProviderBase {
     return (SNode) AbstractComponent__BehaviorDescriptor.getConceptDeclaration_id67EYkym$wx3.invoke(SNodeOperations.getNodeAncestor(_context.getNode(), CONCEPTS.AbstractComponent$YR, false, false));
   }
   public static Object referenceMacro_GetReferent_4_0(final ReferenceMacroContext _context) {
-    return "sideTransformActions_" + ((SNode) _context.getNode()).getNodeId().toString().replaceAll("[^A-Za-z0-9]", "_");
+    return _context.getOutputNodeByInputNodeAndMappingLabel(_context.getNode(), "sideTransformActionsMethod");
   }
   public static Object referenceMacro_GetReferent_4_1(final ReferenceMacroContext _context) {
     return (SNode) AbstractComponent__BehaviorDescriptor.getConceptDeclaration_id67EYkym$wx3.invoke(SNodeOperations.getNodeAncestor(_context.getNode(), CONCEPTS.AbstractComponent$YR, false, false));

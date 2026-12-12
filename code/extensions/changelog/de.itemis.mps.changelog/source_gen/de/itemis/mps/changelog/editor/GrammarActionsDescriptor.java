@@ -65,7 +65,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("de.itemis.mps.changelog.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      sideTransformActions_8272597847679961948(_context, result);
+      sideTransformActions_3064571327856151290(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
@@ -73,7 +73,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
 
-  private void sideTransformActions_8272597847679961948(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_3064571327856151290(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());

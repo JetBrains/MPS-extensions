@@ -118,6 +118,7 @@ public class GeneratorUtils {
   }
 
   public static boolean generatesSideTransformActions(SNode cell) {
+    // Must stay in sync with the cases and conditions of switch_sideTransformations in the main@generator template model.
     if (SNodeOperations.isInstanceOf(cell, CONCEPTS.BracketsCell$_l) || SNodeOperations.isInstanceOf(cell, CONCEPTS.SideTransformationSectionCell$Pu) || SNodeOperations.isInstanceOf(cell, CONCEPTS.SplittableCell$4C) || SNodeOperations.isInstanceOf(cell, CONCEPTS.SubstituteCell$S0)) {
       return false;
     }

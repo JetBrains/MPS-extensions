@@ -294,6 +294,14 @@
         <property id="7956405648081552650" name="flagAndTooltip" index="1oIH72" />
         <child id="7956405648081552652" name="expr" index="1oIH74" />
       </concept>
+      <concept id="5565620891764788334" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.structure.TEST_OptionalPropertyNextToChild" flags="ng" index="3t7Kbo">
+        <property id="5565620891764788336" name="intProperty" index="3t7Kb6" />
+        <child id="5565620891764788337" name="expr" index="3t7Kb7" />
+      </concept>
+      <concept id="5565620891764788335" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.structure.TEST_OptionalPropertyNextToChildList" flags="ng" index="3t7Kbp">
+        <property id="5565620891764788339" name="intProperty" index="3t7Kb5" />
+        <child id="5565620891764788340" name="exprs" index="3t7Kb2" />
+      </concept>
       <concept id="6380604244808845044" name="com.mbeddr.mpsutil.grammarcells.sandboxlang.structure.TEST_OptionalWithoutText_Reference" flags="ng" index="1wCzcP">
         <reference id="6380604244808845047" name="refTarget" index="1wCzcQ" />
       </concept>
@@ -4946,6 +4954,122 @@
           <node concept="yzEQG" id="2XygduLaBzl" role="yzEPe" />
         </node>
         <node concept="2cssZD" id="2XygduLaBzm" role="2cssWm" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="4OX3FqgdMLY">
+    <property role="TrG5h" value="OptionalPropertyNextToChild" />
+    <node concept="3clFbS" id="4OX3FqgdMLZ" role="LjaKd">
+      <node concept="2TK7Tu" id="4OX3FqgdMM0" role="3cqZAp">
+        <property role="2TTd_B" value="[5" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="4OX3FqgdMM1" role="25YQCW">
+      <node concept="2cssWn" id="4OX3FqgdMM2" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="4OX3FqgdMM3" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="4OX3FqgdMM4" role="2cssWr">
+            <node concept="3t7Kbo" id="4OX3Fqge6HB" role="2cssZA">
+              <node concept="ywmH7" id="4OX3Fqge6HC" role="3t7Kb7">
+                <node concept="yA7Z4" id="4OX3Fqge6HD" role="ywYUd">
+                  <property role="yA7Zo" value="1" />
+                </node>
+                <node concept="yA7Z4" id="4OX3Fqge6HE" role="ywYU2">
+                  <property role="yA7Zo" value="2" />
+                  <node concept="LIFWc" id="4OX3Fqge6HF" role="lGtFl">
+                    <property role="LIFWd" value="property_value" />
+                    <property role="ZRATv" value="true" />
+                    <property role="OXtK3" value="true" />
+                    <property role="p6zMq" value="1" />
+                    <property role="p6zMs" value="1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQC" id="4OX3FqgdMMc" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="4OX3FqgdMMd" role="2cssWm" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="4OX3FqgdMMe" role="25YQFr">
+      <node concept="2cssWn" id="4OX3FqgdMMf" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="4OX3FqgdMMg" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="4OX3FqgdMMh" role="2cssWr">
+            <node concept="3t7Kbo" id="4OX3Fqge6HG" role="2cssZA">
+              <property role="3t7Kb6" value="5" />
+              <node concept="ywmH7" id="4OX3Fqge6HH" role="3t7Kb7">
+                <node concept="yA7Z4" id="4OX3Fqge6HI" role="ywYUd">
+                  <property role="yA7Zo" value="1" />
+                </node>
+                <node concept="yA7Z4" id="4OX3Fqge6HJ" role="ywYU2">
+                  <property role="yA7Zo" value="2" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQC" id="4OX3FqgdMMp" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="4OX3FqgdMMq" role="2cssWm" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="4OX3FqgdX5U">
+    <property role="TrG5h" value="OptionalPropertyNextToChildList_Last" />
+    <node concept="3clFbS" id="4OX3FqgdX5V" role="LjaKd">
+      <node concept="2TK7Tu" id="4OX3FqgdX5W" role="3cqZAp">
+        <property role="2TTd_B" value="[5" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="4OX3FqgdX5X" role="25YQCW">
+      <node concept="2cssWn" id="4OX3FqgdX5Y" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="4OX3FqgdX5Z" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="4OX3FqgdX60" role="2cssWr">
+            <node concept="3t7Kbp" id="4OX3Fqge6HK" role="2cssZA">
+              <node concept="yA7Z4" id="4OX3Fqge6HL" role="3t7Kb2">
+                <property role="yA7Zo" value="1" />
+              </node>
+              <node concept="yA7Z4" id="4OX3Fqge6HM" role="3t7Kb2">
+                <property role="yA7Zo" value="2" />
+                <node concept="LIFWc" id="4OX3Fqge6HN" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="ZRATv" value="true" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="1" />
+                  <property role="p6zMs" value="1" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQC" id="4OX3FqgdX68" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="4OX3FqgdX69" role="2cssWm" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="4OX3FqgdX6a" role="25YQFr">
+      <node concept="2cssWn" id="4OX3FqgdX6b" role="1qenE9">
+        <property role="TrG5h" value="m" />
+        <node concept="2cssWt" id="4OX3FqgdX6c" role="2cssWm">
+          <property role="TrG5h" value="f" />
+          <node concept="2cssWo" id="4OX3FqgdX6d" role="2cssWr">
+            <node concept="3t7Kbp" id="4OX3Fqge6HO" role="2cssZA">
+              <property role="3t7Kb5" value="5" />
+              <node concept="yA7Z4" id="4OX3Fqge6HP" role="3t7Kb2">
+                <property role="yA7Zo" value="1" />
+              </node>
+              <node concept="yA7Z4" id="4OX3Fqge6HQ" role="3t7Kb2">
+                <property role="yA7Zo" value="2" />
+              </node>
+            </node>
+          </node>
+          <node concept="yzEQC" id="4OX3FqgdX6l" role="yzEPe" />
+        </node>
+        <node concept="2cssZD" id="4OX3FqgdX6m" role="2cssWm" />
       </node>
     </node>
   </node>

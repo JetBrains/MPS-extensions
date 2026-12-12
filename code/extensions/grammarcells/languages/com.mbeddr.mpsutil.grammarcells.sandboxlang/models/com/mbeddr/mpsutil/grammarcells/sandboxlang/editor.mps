@@ -34,6 +34,7 @@
       <concept id="1176897764478" name="jetbrains.mps.lang.editor.structure.QueryFunction_NodeFactory" flags="in" index="4$FPG" />
       <concept id="1597643335227097138" name="jetbrains.mps.lang.editor.structure.QueryFunctionParameter_TransformationMenu_node" flags="ng" index="7Obwk" />
       <concept id="1140524381322" name="jetbrains.mps.lang.editor.structure.CellModel_ListWithRole" flags="ng" index="2czfm3">
+        <property id="1140524450554" name="vertical" index="2czwfN" />
         <property id="1140524450557" name="separatorText" index="2czwfO" />
         <child id="1176897874615" name="nodeFactory" index="4_6I_" />
         <child id="1140524464360" name="cellLayout" index="2czzBx" />
@@ -4247,6 +4248,66 @@
           <ref role="1NtTu8" to="ibwz:4JqtTEfgLJM" resolve="flagA" />
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="4OX3Fqg8$$L">
+    <ref role="1XX52x" to="ibwz:4OX3Fqg8wLJ" resolve="TEST_OptionalPropertyNextToChildList" />
+    <node concept="3EZMnI" id="4OX3Fqg8$$M" role="2wV5jI">
+      <node concept="3F0ifn" id="4OX3Fqg8$$N" role="3EZMnx">
+        <property role="3F0ifm" value="TEST_OptionalPropertyNextToChildList" />
+      </node>
+      <node concept="3F2HdR" id="4OX3Fqg8$$O" role="3EZMnx">
+        <property role="2czwfN" value="false" />
+        <ref role="1NtTu8" to="ibwz:4OX3Fqg8wLO" resolve="exprs" />
+        <node concept="l2Vlx" id="4OX3Fqg8$$P" role="2czzBx" />
+      </node>
+      <node concept="_tjkj" id="4OX3Fqg8$$Q" role="3EZMnx">
+        <node concept="3EZMnI" id="4OX3Fqg8$$R" role="_tjki">
+          <node concept="3F0ifn" id="4OX3Fqg8$$S" role="3EZMnx">
+            <property role="3F0ifm" value="[" />
+          </node>
+          <node concept="3F0A7n" id="4OX3Fqg8$$T" role="3EZMnx">
+            <ref role="1NtTu8" to="ibwz:4OX3Fqg8wLN" resolve="intProperty" />
+          </node>
+          <node concept="3F0ifn" id="4OX3Fqg8$$U" role="3EZMnx">
+            <property role="3F0ifm" value="]" />
+          </node>
+          <node concept="l2Vlx" id="4OX3Fqg8$$V" role="2iSdaV" />
+          <node concept="VPM3Z" id="4OX3Fqg8$$W" role="3F10Kt">
+            <property role="VOm3f" value="false" />
+          </node>
+        </node>
+      </node>
+      <node concept="l2Vlx" id="4OX3Fqg8$$X" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="4OX3Fqg8$_0">
+    <ref role="1XX52x" to="ibwz:4OX3Fqg8wLI" resolve="TEST_OptionalPropertyNextToChild" />
+    <node concept="3EZMnI" id="4OX3Fqg8$_1" role="2wV5jI">
+      <node concept="3F0ifn" id="4OX3Fqg8$_2" role="3EZMnx">
+        <property role="3F0ifm" value="TEST_OptionalPropertyNextToChild" />
+      </node>
+      <node concept="3F1sOY" id="4OX3Fqg8$_3" role="3EZMnx">
+        <ref role="1NtTu8" to="ibwz:4OX3Fqg8wLL" resolve="expr" />
+      </node>
+      <node concept="_tjkj" id="4OX3Fqg8$_4" role="3EZMnx">
+        <node concept="3EZMnI" id="4OX3Fqg8$_5" role="_tjki">
+          <node concept="3F0ifn" id="4OX3Fqg8$_6" role="3EZMnx">
+            <property role="3F0ifm" value="[" />
+          </node>
+          <node concept="3F0A7n" id="4OX3Fqg8$_7" role="3EZMnx">
+            <ref role="1NtTu8" to="ibwz:4OX3Fqg8wLK" resolve="intProperty" />
+          </node>
+          <node concept="3F0ifn" id="4OX3Fqg8$_8" role="3EZMnx">
+            <property role="3F0ifm" value="]" />
+          </node>
+          <node concept="l2Vlx" id="4OX3Fqg8$_9" role="2iSdaV" />
+          <node concept="VPM3Z" id="4OX3Fqg8$_a" role="3F10Kt">
+            <property role="VOm3f" value="false" />
+          </node>
+        </node>
+      </node>
+      <node concept="l2Vlx" id="4OX3Fqg8$_b" role="2iSdaV" />
     </node>
   </node>
 </model>

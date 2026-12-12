@@ -423,6 +423,7 @@
       </concept>
       <concept id="1202776937179" name="jetbrains.mps.lang.generator.structure.AbandonInput_RuleConsequence" flags="lg" index="b5Tf3" />
       <concept id="1095416546421" name="jetbrains.mps.lang.generator.structure.MappingConfiguration" flags="ig" index="bUwia">
+        <child id="1200911492601" name="mappingLabel" index="2rTMjI" />
         <child id="1167088157977" name="createRootRule" index="2VS0gm" />
         <child id="1167172143858" name="weavingMappingRule" index="30SoJX" />
         <child id="1167328349397" name="reductionMappingRule" index="3acgRq" />
@@ -447,6 +448,10 @@
       </concept>
       <concept id="1095672379244" name="jetbrains.mps.lang.generator.structure.TemplateFragment" flags="ng" index="raruj">
         <reference id="1200916687663" name="labelDeclaration" index="2sdACS" />
+      </concept>
+      <concept id="1200911316486" name="jetbrains.mps.lang.generator.structure.MappingLabelDeclaration" flags="lg" index="2rT7sh">
+        <reference id="1200911342686" name="sourceConcept" index="2rTdP9" />
+        <reference id="1200913004646" name="targetConcept" index="2rZz_L" />
       </concept>
       <concept id="5005282049925926521" name="jetbrains.mps.lang.generator.structure.TemplateArgumentParameterExpression" flags="nn" index="v3LJS">
         <reference id="5005282049925926522" name="parameter" index="v3LJV" />
@@ -478,6 +483,9 @@
       </concept>
       <concept id="1087833241328" name="jetbrains.mps.lang.generator.structure.PropertyMacro" flags="lg" index="17Uvod">
         <child id="1167756362303" name="propertyValueFunction" index="3zH0cK" />
+      </concept>
+      <concept id="1087833466690" name="jetbrains.mps.lang.generator.structure.NodeMacro" flags="lg" index="17VmuZ">
+        <reference id="1200912223215" name="mappingLabel" index="2rW$FS" />
       </concept>
       <concept id="1167327847730" name="jetbrains.mps.lang.generator.structure.Reduction_MappingRule" flags="lg" index="3aamgX">
         <child id="1169672767469" name="ruleConsequence" index="1lVwrX" />
@@ -7786,6 +7794,11 @@
     <node concept="2VPoh5" id="DnjeuksvMv" role="2VS0gm">
       <ref role="2VPoh2" node="DnjeukswAW" resolve="template_IncludeBeforeAfterTransformations" />
     </node>
+    <node concept="2rT7sh" id="4OX3FqjnWgC" role="2rTMjI">
+      <property role="TrG5h" value="sideTransformActionsMethod" />
+      <ref role="2rTdP9" to="teg0:6oKG1kMyAVO" resolve="IActionGeneratingCell" />
+      <ref role="2rZz_L" to="tpee:fzclF8t" resolve="InstanceMethodDeclaration" />
+    </node>
   </node>
   <node concept="jVnub" id="6oKG1kMyAVF">
     <property role="TrG5h" value="switch_substitutions" />
@@ -12194,38 +12207,11 @@
                       <node concept="3$xsQk" id="4OX3Fq58KJf" role="3$ytzL">
                         <node concept="3clFbS" id="4OX3Fq58KJg" role="2VODD2">
                           <node concept="3cpWs6" id="4OX3Fq58KJX" role="3cqZAp">
-                            <node concept="3cpWs3" id="4OX3Fq58KJY" role="3cqZAk">
-                              <node concept="Xl_RD" id="4OX3Fq58KJZ" role="3uHU7B">
-                                <property role="Xl_RC" value="sideTransformActions_" />
-                              </node>
-                              <node concept="2OqwBi" id="4OX3Fq58KM5" role="3uHU7w">
-                                <node concept="liA8E" id="4OX3Fq58KM6" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~String.replaceAll(java.lang.String,java.lang.String)" resolve="replaceAll" />
-                                  <node concept="Xl_RD" id="4OX3Fq58KM7" role="37wK5m">
-                                    <property role="Xl_RC" value="[^A-Za-z0-9]" />
-                                  </node>
-                                  <node concept="Xl_RD" id="4OX3Fq58KM8" role="37wK5m">
-                                    <property role="Xl_RC" value="_" />
-                                  </node>
-                                </node>
-                                <node concept="2OqwBi" id="4OX3Fq5kTel" role="2Oq$k0">
-                                  <node concept="2OqwBi" id="4OX3Fq5kTdV" role="2Oq$k0">
-                                    <node concept="1eOMI4" id="4OX3Fq5kTdl" role="2Oq$k0">
-                                      <node concept="10QFUN" id="4OX3Fq5kTdi" role="1eOMHV">
-                                        <node concept="30H73N" id="4OX3Fq5l2EK" role="10QFUP" />
-                                        <node concept="3uibUv" id="4OX3Fq5kTdk" role="10QFUM">
-                                          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-                                        </node>
-                                      </node>
-                                    </node>
-                                    <node concept="liA8E" id="4OX3Fq5kTdW" role="2OqNvi">
-                                      <ref role="37wK5l" to="mhbf:~SNode.getNodeId()" resolve="getNodeId" />
-                                    </node>
-                                  </node>
-                                  <node concept="liA8E" id="4OX3Fq5kTem" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
-                                  </node>
-                                </node>
+                            <node concept="2OqwBi" id="4OX3FqjnWlg" role="3cqZAk">
+                              <node concept="1iwH7S" id="4OX3FqjnWlh" role="2Oq$k0" />
+                              <node concept="1iwH70" id="4OX3FqjnWli" role="2OqNvi">
+                                <ref role="1iwH77" node="4OX3FqjnWgC" resolve="sideTransformActionsMethod" />
+                                <node concept="30H73N" id="4OX3FqjnWlj" role="1iwH7V" />
                               </node>
                             </node>
                           </node>
@@ -12399,13 +12385,8 @@
                   </node>
                   <node concept="2OqwBi" id="4OX3Fq5kAzd" role="2Oq$k0">
                     <node concept="2OqwBi" id="4OX3Fq5kAyN" role="2Oq$k0">
-                      <node concept="1eOMI4" id="4OX3Fq5kAyd" role="2Oq$k0">
-                        <node concept="10QFUN" id="4OX3Fq5kAya" role="1eOMHV">
-                          <node concept="30H73N" id="4OX3Fq5kJPQ" role="10QFUP" />
-                          <node concept="3uibUv" id="4OX3Fq5kAyc" role="10QFUM">
-                            <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-                          </node>
-                        </node>
+                      <node concept="2JrnkZ" id="4OX3FqjnWk3" role="2Oq$k0">
+                        <node concept="30H73N" id="4OX3FqjnWk4" role="2JrQYb" />
                       </node>
                       <node concept="liA8E" id="4OX3Fq5kAyO" role="2OqNvi">
                         <ref role="37wK5l" to="mhbf:~SNode.getNodeId()" resolve="getNodeId" />
@@ -12422,6 +12403,7 @@
         </node>
       </node>
       <node concept="1WS0z7" id="4OX3Fq58uy3" role="lGtFl">
+        <ref role="2rW$FS" node="4OX3FqjnWgC" resolve="sideTransformActionsMethod" />
         <node concept="3JmXsc" id="4OX3Fq58uy4" role="3Jn$fo">
           <node concept="3clFbS" id="4OX3Fq58uy5" role="2VODD2">
             <node concept="3clFbF" id="4OX3Fq58uy6" role="3cqZAp">

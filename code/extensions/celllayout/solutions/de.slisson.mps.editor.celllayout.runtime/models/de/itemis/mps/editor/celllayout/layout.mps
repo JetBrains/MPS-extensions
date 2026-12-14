@@ -9813,31 +9813,36 @@
         </node>
         <node concept="TZ5HA" id="2Z1i4c$SY0S" role="TZ5H$">
           <node concept="1dT_AC" id="2Z1i4c$SY0T" role="1dT_Ay">
-            <property role="1dT_AB" value="or, if they don't fit there, the line is broken before the block first. The parts between the opening and closing" />
+            <property role="1dT_AB" value="or, if they don't fit there and a line break before the block would move it to the left, the line is broken before" />
           </node>
         </node>
         <node concept="TZ5HA" id="2jwXzmg5W29" role="TZ5H$">
           <node concept="1dT_AC" id="2jwXzmg5W2a" role="1dT_Ay">
-            <property role="1dT_AB" value="part of a bracketed group are filled into lines if they are short and simple (see {@link #isFillable})." />
+            <property role="1dT_AB" value="the block first. The parts between the opening and closing" />
           </node>
         </node>
         <node concept="TZ5HA" id="2jwXzmhw8XQ" role="TZ5H$">
           <node concept="1dT_AC" id="2jwXzmhw8XR" role="1dT_Ay">
-            <property role="1dT_AB" value="Without a break group the line is wrapped where it gets too long." />
+            <property role="1dT_AB" value="part of a bracketed group are filled into lines if they are short and simple (see {@link #isFillable})." />
           </node>
         </node>
         <node concept="TZ5HA" id="2jwXzmhFR1r" role="TZ5H$">
           <node concept="1dT_AC" id="2jwXzmhFR1s" role="1dT_Ay">
-            <property role="1dT_AB" value="&lt;code&gt;enclosingColumn&lt;/code&gt; is the column the parts of the enclosing broken group are aligned at, or -1. A block that" />
+            <property role="1dT_AB" value="Without a break group the line is wrapped where it gets too long." />
           </node>
         </node>
         <node concept="TZ5HA" id="2jwXzmhFR1t" role="TZ5H$">
           <node concept="1dT_AC" id="2jwXzmhFR1u" role="1dT_Ay">
-            <property role="1dT_AB" value="starts in this column is not aligned with, but indented relative to, so that its lines can be told apart from those" />
+            <property role="1dT_AB" value="&lt;code&gt;enclosingColumn&lt;/code&gt; is the column the parts of the enclosing broken group are aligned at, or -1. A block that" />
           </node>
         </node>
         <node concept="TZ5HA" id="2jwXzmhFR1v" role="TZ5H$">
           <node concept="1dT_AC" id="2jwXzmhFR1w" role="1dT_Ay">
+            <property role="1dT_AB" value="starts in this column is not aligned with, but indented relative to, so that its lines can be told apart from those" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmiHsAg" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmiHsAh" role="1dT_Ay">
             <property role="1dT_AB" value="of the enclosing group." />
           </node>
         </node>
@@ -10098,12 +10103,22 @@
                     </node>
                     <node concept="3clFbJ" id="2jwXzmhFR1I" role="3cqZAp">
                       <node concept="1Wc70l" id="2jwXzmhFR1L" role="3clFbw">
-                        <node concept="3eOSWO" id="2jwXzmhFR1O" role="3uHU7B">
-                          <node concept="37vLTw" id="2jwXzmhFR1R" role="3uHU7B">
-                            <ref role="3cqZAo" node="2jwXzmg5W2p" resolve="blockStart" />
+                        <node concept="1Wc70l" id="2jwXzmiHsAi" role="3uHU7B">
+                          <node concept="3eOSWO" id="2jwXzmiHsAl" role="3uHU7B">
+                            <node concept="37vLTw" id="2jwXzmiHsAo" role="3uHU7B">
+                              <ref role="3cqZAo" node="2jwXzmg5W2p" resolve="blockStart" />
+                            </node>
+                            <node concept="3cmrfG" id="2jwXzmiHsAp" role="3uHU7w">
+                              <property role="3cmrfH" value="0" />
+                            </node>
                           </node>
-                          <node concept="3cmrfG" id="2jwXzmhFR1S" role="3uHU7w">
-                            <property role="3cmrfH" value="0" />
+                          <node concept="3eOVzh" id="2jwXzmiHsAq" role="3uHU7w">
+                            <node concept="37vLTw" id="2jwXzmiHsAt" role="3uHU7B">
+                              <ref role="3cqZAo" node="2jwXzmg5W2e" resolve="continuationIndent" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmiHsAu" role="3uHU7w">
+                              <ref role="3cqZAo" node="2jwXzmg5W2Q" resolve="alignX" />
+                            </node>
                           </node>
                         </node>
                         <node concept="3fqX7Q" id="2jwXzmhFR1T" role="3uHU7w">

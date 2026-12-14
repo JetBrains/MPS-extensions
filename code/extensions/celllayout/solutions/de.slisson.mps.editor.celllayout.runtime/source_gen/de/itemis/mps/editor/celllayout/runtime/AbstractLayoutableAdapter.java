@@ -28,6 +28,10 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private static final StyleAttribute<Boolean> PUSH_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-x");
   private static final StyleAttribute<Boolean> OVERFLOW_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_overflow-x");
   private static final StyleAttribute<Boolean> PUSH_Y = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-y");
+  private static final StyleAttribute<Object> LINE_BREAK_BEFORE_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before-group");
+  private static final StyleAttribute<Object> LINE_BREAK_AFTER_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after-group");
+  private static final StyleAttribute<Object> LINE_BREAK_CLOSING_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing-group");
+  private static final StyleAttribute<Object> LINE_BREAK_BLOCK_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-block-group");
   private static final StyleAttribute<Integer> GRID_LAYOUT_COLUMN_SPAN = StyleAttributes.getInstance().<Integer>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-column-span");
 
   private LayoutableCollectionAdapter myParent;
@@ -322,6 +326,26 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   public int getMaxWidth() {
     Integer maxWidth = myCell.getStyle().get(StyleAttributes.MAX_WIDTH);
     return (maxWidth != null ? maxWidth : Integer.MAX_VALUE);
+  }
+
+  @Override
+  public Object getLineBreakBeforeGroup() {
+    return myCell.getStyle().get(LINE_BREAK_BEFORE_GROUP);
+  }
+
+  @Override
+  public Object getLineBreakAfterGroup() {
+    return myCell.getStyle().get(LINE_BREAK_AFTER_GROUP);
+  }
+
+  @Override
+  public Object getLineBreakClosingGroup() {
+    return myCell.getStyle().get(LINE_BREAK_CLOSING_GROUP);
+  }
+
+  @Override
+  public Object getLineBreakBlockGroup() {
+    return myCell.getStyle().get(LINE_BREAK_BLOCK_GROUP);
   }
 
   @Override

@@ -55,6 +55,30 @@ public interface ILayoutable {
   int getRowSpan();
 
   boolean isNoWrap();
+  /**
+   * Cells with an equal line break group form one group. When a line of an indent layout is too long, the outermost
+   * group on it is broken: every cell of that group that has it as its before-group starts a new line.
+   */
+  @Nullable
+  Object getLineBreakBeforeGroup();
+  /**
+   * Like {@link #getLineBreakBeforeGroup()}, but a broken group starts a new line after this cell.
+   */
+  @Nullable
+  Object getLineBreakAfterGroup();
+  /**
+   * Like {@link #getLineBreakBeforeGroup()}, but the line this cell starts is indented like the line the group starts on,
+   * as for a closing bracket.
+   */
+  @Nullable
+  Object getLineBreakClosingGroup();
+  /**
+   * Makes this cell the block of a line break group. When the group is broken, the lines it starts are aligned with the
+   * first column of this cell. If they don't fit there, the line breaks before this cell instead, and the block starts a
+   * line of its own.
+   */
+  @Nullable
+  Object getLineBreakBlockGroup();
   int getMaxWidth();
   boolean isBaseLineCell();
 

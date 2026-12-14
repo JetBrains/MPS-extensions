@@ -79,6 +79,14 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase imple
         return new InheritableStyleAttribute<Color>("_horizontal-line-color", JBColor.BLACK);
       case "_horizontal-line-width":
         return new InheritableStyleAttribute<Integer>("_horizontal-line-width", 1);
+      case "_line-break-after-group":
+        return new SimpleStyleAttribute<Object>("_line-break-after-group");
+      case "_line-break-before-group":
+        return new SimpleStyleAttribute<Object>("_line-break-before-group");
+      case "_line-break-block-group":
+        return new SimpleStyleAttribute<Object>("_line-break-block-group");
+      case "_line-break-closing-group":
+        return new SimpleStyleAttribute<Object>("_line-break-closing-group");
       case "_margin":
         return new SimpleStyleAttribute<Integer>("_margin", 0);
       case "_margin-bottom":

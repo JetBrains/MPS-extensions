@@ -193,51 +193,54 @@
       <node id="4159435463406300397" at="382,0,383,0" concept="14" trace="GROW_ATTRIBUTES" />
       <node id="4159435463406320842" at="383,0,384,0" concept="14" trace="PUSH_ATTRIBUTES" />
       <node id="4159435463406368438" at="384,0,385,0" concept="14" trace="OVERFLOW_ATTRIBUTES" />
-      <node id="4159435463406162507" at="386,0,387,0" concept="14" trace="REQUIRES_THIS_CELL" />
-      <node id="4159435463406179532" at="387,0,388,0" concept="14" trace="REQUIRES_PARENT_CELL" />
-      <node id="4159435463406187842" at="388,0,389,0" concept="14" trace="REQUIRES_ANCESTOR_CELLS" />
-      <node id="6749349130133898570" at="389,0,390,0" concept="14" trace="ALL_STYLES" />
-      <node id="4159435463406166262" at="391,12,392,98" concept="4" />
-      <node id="4159435463406202401" at="392,98,393,98" concept="4" />
-      <node id="4159435463406196267" at="393,98,394,100" concept="4" />
-      <node id="4159435463406208550" at="394,100,395,100" concept="4" />
-      <node id="4159435463406333216" at="395,100,396,98" concept="4" />
-      <node id="4159435463406353841" at="396,98,397,101" concept="4" />
-      <node id="4159435463406388849" at="397,101,398,105" concept="4" />
-      <node id="6749349130133918888" at="398,105,399,90" concept="4" />
-      <node id="6749349130133960666" at="399,90,400,90" concept="4" />
-      <node id="7571913752968913674" at="400,90,401,88" concept="4" />
-      <node id="6749349130133966157" at="401,88,402,88" concept="4" />
-      <node id="6749349130133968689" at="402,88,403,88" concept="4" />
-      <node id="6749349130133971608" at="403,88,404,92" concept="4" />
-      <node id="6749349130134048977" at="407,61,408,94" concept="10" />
-      <node id="6749349130134081254" at="410,50,411,62" concept="11" />
-      <node id="4159435463406800772" at="416,73,417,75" concept="10" />
-      <node id="4159435463406829044" at="417,75,418,38" concept="4" />
-      <node id="4159435463406806586" at="418,38,419,17" concept="11" />
-      <node id="4159435463406231858" at="424,74,425,52" concept="4" />
-      <node id="6932783159227856574" at="427,76,428,58" concept="10" />
-      <node id="4159435463406256167" at="429,31,430,56" concept="4" />
-      <node id="4159435463406294052" at="434,107,435,58" concept="4" />
-      <node id="4159435463406482974" at="439,107,440,58" concept="4" />
-      <node id="4159435463406524412" at="441,214,442,20" concept="1" />
-      <node id="1677744585721311226" at="446,7,447,0" concept="13" />
-      <node id="1677744585721325210" at="449,119,450,43" concept="4" />
-      <node id="4159435463406515865" at="456,38,457,146" concept="11" />
-      <node id="4159435463406515865" at="458,7,459,19" concept="11" />
-      <node id="4159435463406508614" at="461,77,462,49" concept="11" />
-      <node id="4159435463406490033" at="464,79,465,49" concept="11" />
-      <node id="4159435463405609481" at="474,36,475,49" concept="11" />
-      <node id="4159435463405609481" at="476,5,477,17" concept="11" />
-      <node id="4159435463405609482" at="480,36,481,45" concept="11" />
-      <node id="4159435463405609482" at="482,5,483,16" concept="11" />
-      <node id="4159435463407446578" at="485,67,486,47" concept="11" />
-      <node id="4159435463407281233" at="488,67,489,47" concept="11" />
-      <node id="6749349130132889743" at="491,67,492,47" concept="11" />
-      <node id="4159435463405686917" at="494,67,495,47" concept="11" />
-      <node id="4159435463405609483" at="497,71,498,47" concept="11" />
-      <node id="4101921944313580306" at="500,67,501,47" concept="11" />
-      <node id="5658785992300632158" at="503,67,504,47" concept="11" />
+      <node id="3441111043486092648" at="386,0,387,0" concept="14" trace="LINE_BREAK_ATTRIBUTES" />
+      <node id="4159435463406162507" at="387,0,388,0" concept="14" trace="REQUIRES_THIS_CELL" />
+      <node id="4159435463406179532" at="388,0,389,0" concept="14" trace="REQUIRES_PARENT_CELL" />
+      <node id="4159435463406187842" at="389,0,390,0" concept="14" trace="REQUIRES_ANCESTOR_CELLS" />
+      <node id="6749349130133898570" at="390,0,391,0" concept="14" trace="ALL_STYLES" />
+      <node id="4159435463406166262" at="392,12,393,98" concept="4" />
+      <node id="4159435463406202401" at="393,98,394,98" concept="4" />
+      <node id="4159435463406196267" at="394,98,395,100" concept="4" />
+      <node id="4159435463406208550" at="395,100,396,100" concept="4" />
+      <node id="4159435463406333216" at="396,100,397,98" concept="4" />
+      <node id="4159435463406353841" at="397,98,398,101" concept="4" />
+      <node id="4159435463406388849" at="398,101,399,105" concept="4" />
+      <node id="3441111043486092661" at="399,105,400,107" concept="4" />
+      <node id="6749349130133918888" at="400,107,401,90" concept="4" />
+      <node id="6749349130133960666" at="401,90,402,90" concept="4" />
+      <node id="7571913752968913674" at="402,90,403,88" concept="4" />
+      <node id="6749349130133966157" at="403,88,404,88" concept="4" />
+      <node id="6749349130133968689" at="404,88,405,88" concept="4" />
+      <node id="6749349130133971608" at="405,88,406,92" concept="4" />
+      <node id="3441111043486092670" at="406,92,407,94" concept="4" />
+      <node id="6749349130134048977" at="410,61,411,94" concept="10" />
+      <node id="6749349130134081254" at="413,50,414,62" concept="11" />
+      <node id="4159435463406800772" at="419,73,420,75" concept="10" />
+      <node id="4159435463406829044" at="420,75,421,38" concept="4" />
+      <node id="4159435463406806586" at="421,38,422,17" concept="11" />
+      <node id="4159435463406231858" at="427,74,428,52" concept="4" />
+      <node id="6932783159227856574" at="430,76,431,58" concept="10" />
+      <node id="4159435463406256167" at="432,31,433,56" concept="4" />
+      <node id="4159435463406294052" at="437,107,438,58" concept="4" />
+      <node id="4159435463406482974" at="442,107,443,58" concept="4" />
+      <node id="4159435463406524412" at="444,214,445,20" concept="1" />
+      <node id="1677744585721311226" at="449,7,450,0" concept="13" />
+      <node id="1677744585721325210" at="452,119,453,43" concept="4" />
+      <node id="4159435463406515865" at="459,38,460,146" concept="11" />
+      <node id="4159435463406515865" at="461,7,462,19" concept="11" />
+      <node id="4159435463406508614" at="464,77,465,49" concept="11" />
+      <node id="4159435463406490033" at="467,79,468,49" concept="11" />
+      <node id="4159435463405609481" at="477,36,478,49" concept="11" />
+      <node id="4159435463405609481" at="479,5,480,17" concept="11" />
+      <node id="4159435463405609482" at="483,36,484,45" concept="11" />
+      <node id="4159435463405609482" at="485,5,486,16" concept="11" />
+      <node id="4159435463407446578" at="488,67,489,47" concept="11" />
+      <node id="4159435463407281233" at="491,67,492,47" concept="11" />
+      <node id="6749349130132889743" at="494,67,495,47" concept="11" />
+      <node id="4159435463405686917" at="497,67,498,47" concept="11" />
+      <node id="4159435463405609483" at="500,71,501,47" concept="11" />
+      <node id="4101921944313580306" at="503,67,504,47" concept="11" />
+      <node id="5658785992300632158" at="506,67,507,47" concept="11" />
       <node id="6749349130135398717" at="181,10,183,5" concept="0" />
       <node id="1384150945610825396" at="275,18,277,13" concept="0" />
       <node id="1384150945610825401" at="278,16,280,11" concept="0" />
@@ -285,24 +288,24 @@
       <node id="7368422082089391884" at="352,61,355,11" concept="8" />
       <node id="7368422082089391897" at="355,11,358,11" concept="8" />
       <node id="3477899990460869471" at="367,51,370,9" concept="7" />
-      <node id="6749349130134081252" at="410,0,413,0" concept="9" trace="invoke#(Ljetbrains/mps/openapi/editor/style/StyleAttribute;)Ljava/lang/Boolean;" />
-      <node id="4159435463406220969" at="423,104,426,9" concept="8" />
-      <node id="6932783159227862086" at="428,58,431,11" concept="8" />
-      <node id="4159435463406283253" at="433,79,436,11" concept="6" />
-      <node id="4159435463406482855" at="440,58,443,13" concept="8" />
-      <node id="1677744585721321709" at="448,81,451,9" concept="7" />
-      <node id="4159435463406515865" at="455,94,458,7" concept="8" />
-      <node id="4159435463406508614" at="461,0,464,0" concept="15" trace="as_58rwot_a0a1a0a3a0a91tb#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4159435463406490033" at="464,0,467,0" concept="15" trace="as_58rwot_a0a0a0b0a0d0a0t54#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4159435463405609481" at="473,77,476,5" concept="8" />
-      <node id="4159435463405609482" at="479,95,482,5" concept="8" />
-      <node id="4159435463407446578" at="485,0,488,0" concept="15" trace="as_58rwot_a0a2a72#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4159435463407281233" at="488,0,491,0" concept="15" trace="as_58rwot_a0a1a13#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="6749349130132889743" at="491,0,494,0" concept="15" trace="as_58rwot_a0a4a13#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4159435463405686917" at="494,0,497,0" concept="15" trace="as_58rwot_a0a1a33#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4159435463405609483" at="497,0,500,0" concept="15" trace="as_58rwot_a0a0a1a7a33#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="4101921944313580306" at="500,0,503,0" concept="15" trace="as_58rwot_a0a0a53#(Ljava/lang/Object;Ljava/lang/Class;)null" />
-      <node id="5658785992300632158" at="503,0,506,0" concept="15" trace="as_58rwot_a0a0a93#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="6749349130134081252" at="413,0,416,0" concept="9" trace="invoke#(Ljetbrains/mps/openapi/editor/style/StyleAttribute;)Ljava/lang/Boolean;" />
+      <node id="4159435463406220969" at="426,104,429,9" concept="8" />
+      <node id="6932783159227862086" at="431,58,434,11" concept="8" />
+      <node id="4159435463406283253" at="436,79,439,11" concept="6" />
+      <node id="4159435463406482855" at="443,58,446,13" concept="8" />
+      <node id="1677744585721321709" at="451,81,454,9" concept="7" />
+      <node id="4159435463406515865" at="458,94,461,7" concept="8" />
+      <node id="4159435463406508614" at="464,0,467,0" concept="15" trace="as_58rwot_a0a1a0a3a0a02tb#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4159435463406490033" at="467,0,470,0" concept="15" trace="as_58rwot_a0a0a0b0a0d0a0u54#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4159435463405609481" at="476,77,479,5" concept="8" />
+      <node id="4159435463405609482" at="482,95,485,5" concept="8" />
+      <node id="4159435463407446578" at="488,0,491,0" concept="15" trace="as_58rwot_a0a2a72#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4159435463407281233" at="491,0,494,0" concept="15" trace="as_58rwot_a0a1a13#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="6749349130132889743" at="494,0,497,0" concept="15" trace="as_58rwot_a0a4a13#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4159435463405686917" at="497,0,500,0" concept="15" trace="as_58rwot_a0a1a33#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4159435463405609483" at="500,0,503,0" concept="15" trace="as_58rwot_a0a0a1a7a33#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="4101921944313580306" at="503,0,506,0" concept="15" trace="as_58rwot_a0a0a53#(Ljava/lang/Object;Ljava/lang/Class;)null" />
+      <node id="5658785992300632158" at="506,0,509,0" concept="15" trace="as_58rwot_a0a0a93#(Ljava/lang/Object;Ljava/lang/Class;)null" />
       <node id="4256996352987790400" at="41,0,45,0" concept="15" trace="getOriginalLayout#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)Ljetbrains/mps/openapi/editor/cells/CellLayout;" />
       <node id="4403454289951894195" at="83,0,87,0" concept="9" trace="getAscent#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)I" />
       <node id="4403454289951894202" at="87,0,91,0" concept="9" trace="getDescent#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)I" />
@@ -314,21 +317,21 @@
       <node id="6749349130135305921" at="178,5,183,5" concept="8" />
       <node id="7368422082089566512" at="264,0,269,0" concept="15" trace="getIndentLeafs#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)Ljava/util/List;" />
       <node id="1384150945610825386" at="272,77,277,13" concept="8" />
-      <node id="6749349130134081247" at="408,94,413,9" concept="11" />
-      <node id="4159435463406876275" at="416,0,421,0" concept="15" trace="collectRequiredCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljava/util/Set;" />
-      <node id="4159435463406266230" at="432,9,437,9" concept="8" />
-      <node id="1677744585721314789" at="447,0,452,7" concept="8" />
+      <node id="6749349130134081247" at="411,94,416,9" concept="11" />
+      <node id="4159435463406876275" at="419,0,424,0" concept="15" trace="collectRequiredCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Ljava/util/Set;" />
+      <node id="4159435463406266230" at="435,9,440,9" concept="8" />
+      <node id="1677744585721314789" at="450,0,455,7" concept="8" />
       <node id="7676638524305430053" at="65,5,71,5" concept="19" />
       <node id="3907691384109009533" at="126,0,132,0" concept="15" trace="installRecursive#(Ljetbrains/mps/openapi/editor/EditorComponent;)V" />
       <node id="4159435463407446581" at="140,158,146,5" concept="8" />
       <node id="4159435463407216452" at="149,0,155,0" concept="15" trace="installWhereRequired#(Ljetbrains/mps/openapi/editor/EditorComponent;)Z" />
       <node id="6749349130134761053" at="171,30,177,7" concept="7" />
       <node id="7368422082089384802" at="338,9,344,9" concept="20" />
-      <node id="4159435463406244133" at="426,9,432,9" concept="8" />
-      <node id="4159435463406473326" at="438,71,444,11" concept="6" />
-      <node id="4159435463406515865" at="455,0,461,0" concept="15" trace="check_58rwot_a1a0a3a0a91tb#(Ljetbrains/mps/nodeEditor/cellLayout/CellLayout_Vertical;)Z" />
-      <node id="4159435463405609481" at="473,0,479,0" concept="15" trace="check_58rwot_a0b0h0hb#(Lde/itemis/mps/editor/celllayout/layout/ILayouter;)Z" />
-      <node id="4159435463405609482" at="479,0,485,0" concept="15" trace="check_58rwot_a0a1a7a33#(Lde/itemis/mps/editor/celllayout/runtime/TopDownCellLayoutAdapter;)Lde/itemis/mps/editor/celllayout/layout/ILayouter;" />
+      <node id="4159435463406244133" at="429,9,435,9" concept="8" />
+      <node id="4159435463406473326" at="441,71,447,11" concept="6" />
+      <node id="4159435463406515865" at="458,0,464,0" concept="15" trace="check_58rwot_a1a0a3a0a02tb#(Ljetbrains/mps/nodeEditor/cellLayout/CellLayout_Vertical;)Z" />
+      <node id="4159435463405609481" at="476,0,482,0" concept="15" trace="check_58rwot_a0b0h0hb#(Lde/itemis/mps/editor/celllayout/layout/ILayouter;)Z" />
+      <node id="4159435463405609482" at="482,0,488,0" concept="15" trace="check_58rwot_a0a1a7a33#(Lde/itemis/mps/editor/celllayout/runtime/TopDownCellLayoutAdapter;)Lde/itemis/mps/editor/celllayout/layout/ILayouter;" />
       <node id="4403454289951894209" at="91,0,98,0" concept="9" trace="getSelectionBounds#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)Ljava/util/List;" />
       <node id="3477899990460869462" at="366,0,373,0" concept="15" trace="doLayoutText#(Ljava/lang/Iterable;)Ljetbrains/mps/openapi/editor/TextBuilder;" />
       <node id="4403454289951894226" at="102,0,110,0" concept="9" trace="getSelectionCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)Ljava/util/List;" />
@@ -336,8 +339,8 @@
       <node id="7368422082089570151" at="256,0,264,0" concept="15" trace="getSelectionBounds#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;)Ljava/util/List;" />
       <node id="7368422082089329258" at="306,13,314,13" concept="8" />
       <node id="7368422082089375371" at="323,75,331,9" concept="6" />
-      <node id="6749349130134023926" at="407,0,415,0" concept="15" trace="usesLayoutStyles#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
-      <node id="4159435463406460801" at="437,9,445,9" concept="8" />
+      <node id="6749349130134023926" at="410,0,418,0" concept="15" trace="usesLayoutStyles#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
+      <node id="4159435463406460801" at="440,9,448,9" concept="8" />
       <node id="4159435463405609457" at="201,55,210,5" concept="8" />
       <node id="4403454289951894185" at="73,0,83,0" concept="9" trace="doLayoutText#(Ljava/lang/Iterable;)Ljetbrains/mps/openapi/editor/TextBuilder;" />
       <node id="1384150945610825374" at="270,42,280,11" concept="8" />
@@ -353,11 +356,11 @@
       <node id="7368422082089539022" at="347,0,362,0" concept="15" trace="isNewLineAfter#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
       <node id="7368422082089586774" at="269,0,286,0" concept="15" trace="collectCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell_Collection;Ljava/util/List;Ljava/util/List;)V" />
       <node id="7368422082089329234" at="298,71,319,11" concept="7" />
-      <node id="4159435463406218312" at="422,83,446,7" concept="7" />
+      <node id="4159435463406218312" at="425,83,449,7" concept="7" />
       <node id="4159435463405653212" at="188,0,213,0" concept="15" trace="install#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
       <node id="7368422082089329220" at="295,63,320,9" concept="8" />
       <node id="4159435463407281222" at="156,0,187,0" concept="15" trace="installWhereRequired#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)Z" />
-      <node id="4159435463405869998" at="422,0,454,0" concept="15" trace="collectRequiredCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Ljava/util/Set;)V" />
+      <node id="4159435463405869998" at="425,0,457,0" concept="15" trace="collectRequiredCells#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Ljava/util/Set;)V" />
       <node id="7368422082089554743" at="289,0,323,0" concept="15" trace="doLayoutText#(Ljava/lang/Iterable;)Ljetbrains/mps/openapi/editor/TextBuilder;" />
       <scope id="4403454289951894244" at="112,65,112,65" />
       <scope id="4403454289951898214" at="49,54,50,37" />
@@ -413,24 +416,24 @@
       <scope id="7368422082089391894" at="353,104,354,24" />
       <scope id="7368422082089391906" at="356,63,357,25" />
       <scope id="3477899990460869475" at="368,51,369,108" />
-      <scope id="6749349130134081253" at="410,50,411,62" />
-      <scope id="4159435463406220971" at="424,74,425,52" />
-      <scope id="6932783159227862088" at="429,31,430,56" />
-      <scope id="4159435463406283255" at="434,107,435,58" />
-      <scope id="4159435463406482857" at="441,214,442,20" />
-      <scope id="1677744585721321715" at="449,119,450,43" />
-      <scope id="4159435463406515865" at="456,38,457,146" />
-      <scope id="4159435463406508614" at="461,77,462,49" />
-      <scope id="4159435463406490033" at="464,79,465,49" />
-      <scope id="4159435463405609481" at="474,36,475,49" />
-      <scope id="4159435463405609482" at="480,36,481,45" />
-      <scope id="4159435463407446578" at="485,67,486,47" />
-      <scope id="4159435463407281233" at="488,67,489,47" />
-      <scope id="6749349130132889743" at="491,67,492,47" />
-      <scope id="4159435463405686917" at="494,67,495,47" />
-      <scope id="4159435463405609483" at="497,71,498,47" />
-      <scope id="4101921944313580306" at="500,67,501,47" />
-      <scope id="5658785992300632158" at="503,67,504,47" />
+      <scope id="6749349130134081253" at="413,50,414,62" />
+      <scope id="4159435463406220971" at="427,74,428,52" />
+      <scope id="6932783159227862088" at="432,31,433,56" />
+      <scope id="4159435463406283255" at="437,107,438,58" />
+      <scope id="4159435463406482857" at="444,214,445,20" />
+      <scope id="1677744585721321715" at="452,119,453,43" />
+      <scope id="4159435463406515865" at="459,38,460,146" />
+      <scope id="4159435463406508614" at="464,77,465,49" />
+      <scope id="4159435463406490033" at="467,79,468,49" />
+      <scope id="4159435463405609481" at="477,36,478,49" />
+      <scope id="4159435463405609482" at="483,36,484,45" />
+      <scope id="4159435463407446578" at="488,67,489,47" />
+      <scope id="4159435463407281233" at="491,67,492,47" />
+      <scope id="6749349130132889743" at="494,67,495,47" />
+      <scope id="4159435463405686917" at="497,67,498,47" />
+      <scope id="4159435463405609483" at="500,71,501,47" />
+      <scope id="4101921944313580306" at="503,67,504,47" />
+      <scope id="5658785992300632158" at="506,67,507,47" />
       <scope id="4256996352987787433" at="41,109,43,54">
         <var name="cellLayout" id="4256996352987793335" />
       </scope>
@@ -473,53 +476,53 @@
       <scope id="3477899990460869471" at="367,51,370,9">
         <var name="editorCell" id="3477899990460869473" />
       </scope>
-      <scope id="6749349130134081252" at="410,0,413,0">
+      <scope id="6749349130134081252" at="413,0,416,0">
         <var name="it" id="6749349130134081252" />
       </scope>
-      <scope id="4159435463406706020" at="416,73,419,17">
+      <scope id="4159435463406706020" at="419,73,422,17">
         <var name="acc" id="4159435463406800775" />
       </scope>
-      <scope id="4159435463406266232" at="433,79,436,11" />
-      <scope id="4159435463406283253" at="433,79,436,11">
+      <scope id="4159435463406266232" at="436,79,439,11" />
+      <scope id="4159435463406283253" at="436,79,439,11">
         <var name="ancestor" id="4159435463406283254" />
       </scope>
-      <scope id="1677744585721314791" at="448,81,451,9" />
-      <scope id="1677744585721321709" at="448,81,451,9">
+      <scope id="1677744585721314791" at="451,81,454,9" />
+      <scope id="1677744585721321709" at="451,81,454,9">
         <var name="child" id="1677744585721321711" />
       </scope>
-      <scope id="4159435463406508614" at="461,0,464,0">
+      <scope id="4159435463406508614" at="464,0,467,0">
         <var name="o" id="4159435463406508614" />
         <var name="type" id="4159435463406508614" />
       </scope>
-      <scope id="4159435463406490033" at="464,0,467,0">
+      <scope id="4159435463406490033" at="467,0,470,0">
         <var name="o" id="4159435463406490033" />
         <var name="type" id="4159435463406490033" />
       </scope>
-      <scope id="4159435463407446578" at="485,0,488,0">
+      <scope id="4159435463407446578" at="488,0,491,0">
         <var name="o" id="4159435463407446578" />
         <var name="type" id="4159435463407446578" />
       </scope>
-      <scope id="4159435463407281233" at="488,0,491,0">
+      <scope id="4159435463407281233" at="491,0,494,0">
         <var name="o" id="4159435463407281233" />
         <var name="type" id="4159435463407281233" />
       </scope>
-      <scope id="6749349130132889743" at="491,0,494,0">
+      <scope id="6749349130132889743" at="494,0,497,0">
         <var name="o" id="6749349130132889743" />
         <var name="type" id="6749349130132889743" />
       </scope>
-      <scope id="4159435463405686917" at="494,0,497,0">
+      <scope id="4159435463405686917" at="497,0,500,0">
         <var name="o" id="4159435463405686917" />
         <var name="type" id="4159435463405686917" />
       </scope>
-      <scope id="4159435463405609483" at="497,0,500,0">
+      <scope id="4159435463405609483" at="500,0,503,0">
         <var name="o" id="4159435463405609483" />
         <var name="type" id="4159435463405609483" />
       </scope>
-      <scope id="4101921944313580306" at="500,0,503,0">
+      <scope id="4101921944313580306" at="503,0,506,0">
         <var name="o" id="4101921944313580306" />
         <var name="type" id="4101921944313580306" />
       </scope>
-      <scope id="5658785992300632158" at="503,0,506,0">
+      <scope id="5658785992300632158" at="506,0,509,0">
         <var name="o" id="5658785992300632158" />
         <var name="type" id="5658785992300632158" />
       </scope>
@@ -544,13 +547,13 @@
         <var name="i" id="7368422082089329278" />
       </scope>
       <scope id="7368422082089384787" at="339,30,343,34" />
-      <scope id="4159435463406244135" at="427,76,431,11">
+      <scope id="4159435463406244135" at="430,76,434,11">
         <var name="parent" id="6932783159227856575" />
       </scope>
-      <scope id="4159435463406473332" at="439,107,443,13" />
-      <scope id="4159435463406515865" at="455,94,459,19" />
-      <scope id="4159435463405609481" at="473,77,477,17" />
-      <scope id="4159435463405609482" at="479,95,483,16" />
+      <scope id="4159435463406473332" at="442,107,446,13" />
+      <scope id="4159435463406515865" at="458,94,462,19" />
+      <scope id="4159435463405609481" at="476,77,480,17" />
+      <scope id="4159435463405609482" at="482,95,486,16" />
       <scope id="8796347991407159572" at="116,83,121,5">
         <var name="child" id="8796347991407159574" />
       </scope>
@@ -560,7 +563,7 @@
       <scope id="3477899990460869463" at="366,80,371,22">
         <var name="result" id="3477899990460869482" />
       </scope>
-      <scope id="4159435463406876275" at="416,0,421,0">
+      <scope id="4159435463406876275" at="419,0,424,0">
         <var name="cell" id="4159435463406748377" />
       </scope>
       <scope id="3907691384109009533" at="126,0,132,0">
@@ -582,20 +585,20 @@
       </scope>
       <scope id="7368422082089329265" at="307,65,313,15" />
       <scope id="7368422082089375384" at="324,89,330,11" />
-      <scope id="6749349130134005709" at="407,61,413,9">
+      <scope id="6749349130134005709" at="410,61,416,9">
         <var name="specifiedAttributes" id="6749349130134048978" />
       </scope>
-      <scope id="4159435463406460803" at="438,71,444,11" />
-      <scope id="4159435463406473326" at="438,71,444,11">
+      <scope id="4159435463406460803" at="441,71,447,11" />
+      <scope id="4159435463406473326" at="441,71,447,11">
         <var name="ancestor" id="4159435463406473327" />
       </scope>
-      <scope id="4159435463406515865" at="455,0,461,0">
+      <scope id="4159435463406515865" at="458,0,464,0">
         <var name="checkedDotOperand" id="4159435463406515865" />
       </scope>
-      <scope id="4159435463405609481" at="473,0,479,0">
+      <scope id="4159435463405609481" at="476,0,482,0">
         <var name="checkedDotOperand" id="4159435463405609481" />
       </scope>
-      <scope id="4159435463405609482" at="479,0,485,0">
+      <scope id="4159435463405609482" at="482,0,488,0">
         <var name="checkedDotOperand" id="4159435463405609482" />
       </scope>
       <scope id="4403454289951894192" at="74,68,81,53" />
@@ -618,7 +621,7 @@
       <scope id="7368422082089375371" at="323,75,331,9">
         <var name="current" id="7368422082089375372" />
       </scope>
-      <scope id="6749349130134023926" at="407,0,415,0">
+      <scope id="6749349130134023926" at="410,0,418,0">
         <var name="cell" id="6749349130134029568" />
       </scope>
       <scope id="4403454289951894184" at="62,58,71,5" />
@@ -668,7 +671,6 @@
         <var name="root" id="7368422082089384764" />
       </scope>
       <scope id="7368422082089391856" at="347,78,360,21" />
-      <scope id="4159435463406123680" at="391,12,404,92" />
       <scope id="5658785992300578882" at="133,0,148,0">
         <var name="cell" id="5658785992300578883" />
       </scope>
@@ -683,6 +685,7 @@
         <var name="cell" id="7368422082089391854" />
         <var name="root" id="7368422082089391852" />
       </scope>
+      <scope id="4159435463406123680" at="392,12,407,94" />
       <scope id="7368422082089586774" at="269,0,286,0">
         <var name="collections" id="1384150945610825367" />
         <var name="current" id="1384150945610825362" />
@@ -694,7 +697,7 @@
       <scope id="7368422082089329234" at="298,71,319,11">
         <var name="current" id="7368422082089329317" />
       </scope>
-      <scope id="4159435463406218318" at="423,104,445,9" />
+      <scope id="4159435463406218318" at="426,104,448,9" />
       <scope id="4159435463405590262" at="188,50,211,17">
         <var name="collectionCell" id="4159435463405686915" />
         <var name="layout" id="4159435463405609452" />
@@ -703,7 +706,7 @@
         <var name="newLineAfter" id="7368422082089329224" />
         <var name="rootCell" id="7368422082089329228" />
       </scope>
-      <scope id="4159435463406218312" at="422,83,446,7">
+      <scope id="4159435463406218312" at="425,83,449,7">
         <var name="attribute" id="4159435463406218314" />
       </scope>
       <scope id="4159435463405653212" at="188,0,213,0">
@@ -714,7 +717,7 @@
         <var name="collectionCell" id="4159435463407281231" />
         <var name="requiredAnywhere" id="4159435463407568055" />
       </scope>
-      <scope id="4159435463405727448" at="422,83,452,7" />
+      <scope id="4159435463405727448" at="425,83,455,7" />
       <scope id="4159435463407281222" at="156,0,187,0">
         <var name="cell" id="4159435463407281223" />
       </scope>
@@ -723,20 +726,20 @@
         <var name="iterator" id="7368422082089329215" />
         <var name="result" id="7368422082089329211" />
       </scope>
-      <scope id="4159435463405869998" at="422,0,454,0">
+      <scope id="4159435463405869998" at="425,0,457,0">
         <var name="acc" id="4159435463405775186" />
         <var name="cell" id="4159435463405741421" />
       </scope>
       <scope id="7368422082089554743" at="289,0,323,0">
         <var name="editorCells" id="7368422082089322149" />
       </scope>
-      <unit id="6749349130134081252" at="409,64,413,7" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$StylesRequiringInstall$1" />
-      <unit id="6749349130133796908" at="469,0,473,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$InstallationStatus" />
+      <unit id="6749349130134081252" at="412,64,416,7" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$StylesRequiringInstall$1" />
+      <unit id="6749349130133796908" at="472,0,476,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$InstallationStatus" />
       <unit id="3477899990460867309" at="365,0,374,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$LayoutFixed$HorizontalLayoutFixes" />
-      <unit id="4159435463406025726" at="377,0,468,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$StylesRequiringInstall" />
+      <unit id="4159435463406025726" at="377,0,471,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$StylesRequiringInstall" />
       <unit id="1384150945610815834" at="252,0,364,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$LayoutFixed$IndentLayoutFixes" />
       <unit id="3477899990460826911" at="251,0,376,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor$LayoutFixed" />
-      <unit id="4403454289951894115" at="37,0,507,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor" />
+      <unit id="4403454289951894115" at="37,0,510,0" name="de.itemis.mps.editor.celllayout.runtime.LayoutInterceptor" />
     </file>
   </root>
   <root nodeRef="r:45c19b6d-dd9a-4f15-973f-0267c5e76303(de.itemis.mps.editor.celllayout.runtime)/5284400080031265094">
@@ -2340,342 +2343,362 @@
       <node id="2648070105041712444" at="28,0,29,0" concept="14" trace="PUSH_X" />
       <node id="2648070105041723025" at="29,0,30,0" concept="14" trace="OVERFLOW_X" />
       <node id="2648070105041733623" at="30,0,31,0" concept="14" trace="PUSH_Y" />
-      <node id="2648070105041754977" at="31,0,32,0" concept="14" trace="GRID_LAYOUT_COLUMN_SPAN" />
-      <node id="4403454289948229338" at="33,0,34,0" concept="5" trace="myParent" />
-      <node id="861697192441903606" at="34,0,35,0" concept="5" trace="myCell" />
-      <node id="861697192442193472" at="35,0,36,0" concept="5" trace="myBoxModel" />
-      <node id="7943214583598933565" at="36,0,37,0" concept="5" trace="myHasPunctuationLeft" />
-      <node id="7943214583598937500" at="37,0,38,0" concept="5" trace="myHasPunctuationRight" />
-      <node id="5312212022096033787" at="38,0,39,0" concept="5" trace="myIsPushX" />
-      <node id="5312212022096037168" at="39,0,40,0" concept="5" trace="myIsPushY" />
-      <node id="5312212022096099583" at="40,0,41,0" concept="5" trace="myIsOverflowX" />
-      <node id="5312212022096102973" at="41,0,42,0" concept="5" trace="myIsOverflowY" />
-      <node id="5312212022096515013" at="42,0,43,0" concept="5" trace="myHasIndent" />
-      <node id="2623983396591609472" at="43,0,44,0" concept="5" trace="myHasBorderLeft" />
-      <node id="2623983396591825686" at="44,0,45,0" concept="5" trace="myHasBorderRight" />
-      <node id="1382135219950786374" at="45,0,46,0" concept="5" trace="myIsBaselineCell" />
-      <node id="1382135219950361947" at="46,0,47,0" concept="5" trace="myColumnSpan" />
-      <node id="1382135219950401817" at="47,0,48,0" concept="5" trace="myRowSpan" />
-      <node id="2648070105041222899" at="49,35,50,27" concept="11" />
-      <node id="2648070105041243757" at="54,35,55,27" concept="11" />
-      <node id="861697192441904972" at="59,53,60,18" concept="4" />
-      <node id="861697192442197598" at="60,18,61,54" concept="4" />
-      <node id="7943214583598942637" at="61,54,62,68" concept="4" />
-      <node id="7943214583598944648" at="62,68,63,70" concept="4" />
-      <node id="8660829805224764874" at="67,28,68,23" concept="11" />
-      <node id="4297552911203234677" at="72,43,73,30" concept="4" />
-      <node id="4297552911203246812" at="74,38,75,32" concept="4" />
-      <node id="4403454289948236819" at="81,50,82,20" concept="11" />
-      <node id="4650117196878716872" at="85,54,86,54" concept="4" />
-      <node id="4403454289948317245" at="90,37,91,18" concept="11" />
-      <node id="861697192442199018" at="94,21,95,44" concept="11" />
-      <node id="861697192442200789" at="98,21,99,44" concept="11" />
-      <node id="861697192442201268" at="102,25,103,48" concept="11" />
-      <node id="861697192442201739" at="106,26,107,49" concept="11" />
-      <node id="861697192442202291" at="110,27,111,38" concept="4" />
-      <node id="861697192442205359" at="114,27,115,38" concept="4" />
-      <node id="861697192442206416" at="118,35,119,46" concept="4" />
-      <node id="861697192442207931" at="122,37,123,48" concept="4" />
-      <node id="861697192442216449" at="126,62,127,27" concept="4" />
-      <node id="861697192442215441" at="127,27,128,22" concept="4" />
-      <node id="7943214583597751911" at="131,26,132,56" concept="11" />
-      <node id="861697192442214382" at="135,41,136,38" concept="4" />
-      <node id="861697192442214389" at="136,38,137,38" concept="4" />
-      <node id="4403454289951308312" at="140,33,141,22" concept="11" />
-      <node id="861697192442214894" at="144,46,145,53" concept="4" />
-      <node id="4615632674300208795" at="149,62,150,66" concept="11" />
-      <node id="861697192442232860" at="154,56,155,44" concept="11" />
-      <node id="861697192442233303" at="161,56,162,44" concept="11" />
-      <node id="4851628811718721616" at="170,40,171,23" concept="4" />
-      <node id="5312212022096041611" at="172,5,173,0" concept="13" />
-      <node id="4851628811718764153" at="173,0,174,0" concept="13" />
-      <node id="4851628811718765070" at="175,22,176,15" concept="12" />
-      <node id="4851628811718765076" at="178,54,179,48" concept="4" />
-      <node id="4851628811718765092" at="180,9,181,66" concept="4" />
-      <node id="5312212022096058608" at="182,7,183,0" concept="13" />
-      <node id="4851628811718726817" at="183,0,184,28" concept="4" />
-      <node id="4297552911203207592" at="185,12,186,47" concept="10" />
-      <node id="4297552911203230554" at="186,47,187,28" concept="4" />
-      <node id="4297552911203214625" at="188,38,189,25" concept="4" />
-      <node id="1018313394804582888" at="191,5,192,0" concept="13" />
-      <node id="1018313394804596539" at="193,22,194,25" concept="4" />
-      <node id="1018313394804583899" at="195,5,196,0" concept="13" />
-      <node id="2623983396591624544" at="196,0,197,42" concept="4" />
-      <node id="2623983396591829437" at="197,42,198,44" concept="4" />
-      <node id="5312212022096042881" at="198,44,199,30" concept="4" />
-      <node id="5312212022096045709" at="199,30,200,30" concept="4" />
-      <node id="5312212022096123568" at="200,30,201,38" concept="4" />
-      <node id="5312212022096124323" at="201,38,202,38" concept="4" />
-      <node id="1382135219950553771" at="202,38,203,36" concept="4" />
-      <node id="1382135219950584097" at="203,36,204,30" concept="4" />
-      <node id="1382135219950942302" at="204,30,205,42" concept="4" />
-      <node id="2648070105041248631" at="205,42,206,27" concept="4" />
-      <node id="2648070105041260478" at="206,27,207,27" concept="4" />
-      <node id="5312212022096547003" at="207,27,208,0" concept="13" />
-      <node id="5312212022096548965" at="208,0,209,23" concept="4" />
-      <node id="7759591451298844298" at="216,30,217,32" concept="4" />
-      <node id="7943214583598953491" at="220,39,221,32" concept="11" />
-      <node id="7943214583598948111" at="224,40,225,33" concept="11" />
-      <node id="1018313394804224056" at="228,42,229,55" concept="11" />
-      <node id="3091428616629563222" at="232,49,233,115" concept="11" />
-      <node id="2648070105041274628" at="237,28,238,32" concept="11" />
-      <node id="2648070105041146264" at="241,35,242,128" concept="11" />
-      <node id="2648070105041285574" at="246,28,247,32" concept="11" />
-      <node id="2648070105041181893" at="250,35,251,128" concept="11" />
-      <node id="5312212022096041026" at="255,28,256,21" concept="11" />
-      <node id="5312212022096019096" at="259,35,260,41" concept="11" />
-      <node id="5312212022096041585" at="264,28,265,21" concept="11" />
-      <node id="5312212022096022465" at="268,35,269,41" concept="11" />
-      <node id="5312212022096123542" at="273,32,274,25" concept="11" />
-      <node id="5312212022096099433" at="277,39,278,45" concept="11" />
-      <node id="5312212022096123009" at="282,32,283,25" concept="11" />
-      <node id="5312212022096106327" at="286,39,287,45" concept="11" />
-      <node id="5312212022096528950" at="292,30,293,53" concept="4" />
-      <node id="5312212022096536320" at="294,5,295,23" concept="11" />
-      <node id="1382135219950430577" at="299,30,300,24" concept="11" />
-      <node id="1382135219950266832" at="303,34,304,58" concept="11" />
-      <node id="1382135219950542181" at="308,27,309,21" concept="11" />
-      <node id="1382135219950436708" at="312,31,313,55" concept="11" />
-      <node id="2136888778280446804" at="317,29,318,72" concept="11" />
-      <node id="4012650033817287675" at="322,28,323,72" concept="10" />
-      <node id="4012650033816972353" at="323,72,324,61" concept="11" />
-      <node id="1382135219950937106" at="328,35,329,28" concept="11" />
-      <node id="1382135219950825534" at="332,40,333,65" concept="11" />
-      <node id="6809252184299984486" at="337,31,338,31" concept="11" />
-      <node id="7216279643610652108" at="341,45,342,34" concept="4" />
-      <node id="4615632674300503629" at="157,0,159,0" concept="9" trace="getAscent#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)I" />
-      <node id="1018313394804571782" at="212,0,214,0" concept="9" trace="readSyncChildren#()V" />
-      <node id="2648070105041214289" at="49,0,52,0" concept="9" trace="calculate#()Ljava/lang/Boolean;" />
-      <node id="2648070105041234883" at="54,0,57,0" concept="9" trace="calculate#()Ljava/lang/Boolean;" />
-      <node id="4297552911203244359" at="73,30,76,5" concept="8" />
-      <node id="4650117196878711764" at="85,0,88,0" concept="9" trace="setParent#(Lde/itemis/mps/editor/celllayout/layout/ILayoutableContainer;)V" />
-      <node id="861697192441900374" at="164,0,167,0" concept="9" trace="relayout#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)V" />
-      <node id="4851628811718721614" at="169,29,172,5" concept="8" />
-      <node id="4851628811718765074" at="177,63,180,9" concept="8" />
-      <node id="4297552911203209020" at="187,28,190,7" concept="8" />
-      <node id="1018313394804584949" at="192,0,195,5" concept="8" />
-      <node id="7943214583598926512" at="220,0,223,0" concept="9" trace="hasPunctuationLeft#()Z" />
-      <node id="7943214583598928881" at="224,0,227,0" concept="9" trace="hasPunctuationRight#()Z" />
-      <node id="7943214583602920236" at="228,0,231,0" concept="9" trace="hasBorder#(Z)Z" />
-      <node id="2623983396591613006" at="232,0,235,0" concept="9" trace="calcHasBorder#(Z)Z" />
-      <node id="2648070105041083263" at="241,0,244,0" concept="9" trace="calcIsGrowX#()Z" />
-      <node id="2648070105041171610" at="250,0,253,0" concept="9" trace="calcIsGrowY#()Z" />
-      <node id="5312212022096009548" at="259,0,262,0" concept="9" trace="calcIsPushX#()Z" />
-      <node id="5312212022096022461" at="268,0,271,0" concept="9" trace="calcIsPushY#()Z" />
-      <node id="5312212022096092755" at="277,0,280,0" concept="9" trace="calcIsOverflowX#()Z" />
-      <node id="5312212022096106323" at="286,0,289,0" concept="9" trace="calcIsOverflowY#()Z" />
-      <node id="5312212022096527162" at="291,30,294,5" concept="8" />
-      <node id="1382135219950266828" at="303,0,306,0" concept="9" trace="calcColumnSpan#()I" />
-      <node id="1382135219950436704" at="312,0,315,0" concept="9" trace="calcRowSpan#()I" />
-      <node id="1382135219950825529" at="332,0,335,0" concept="9" trace="calcBaseLineCell#()Z" />
-      <node id="7216279643610627163" at="341,0,344,0" concept="9" trace="cellAndDescendantsWereMoved#()V" />
-      <node id="8660829805224716564" at="66,0,70,0" concept="9" trace="toString#()Ljava/lang/String;" />
-      <node id="4403454289948317241" at="89,0,93,0" concept="9" trace="getEditorCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="861697192441900266" at="93,0,97,0" concept="9" trace="getX#()I" />
-      <node id="861697192441900271" at="97,0,101,0" concept="9" trace="getY#()I" />
-      <node id="861697192441900276" at="101,0,105,0" concept="9" trace="getWidth#()I" />
-      <node id="861697192441900281" at="105,0,109,0" concept="9" trace="getHeight#()I" />
-      <node id="861697192441900286" at="109,0,113,0" concept="9" trace="setX#(I)V" />
-      <node id="861697192441900293" at="113,0,117,0" concept="9" trace="setY#(I)V" />
-      <node id="861697192441900300" at="117,0,121,0" concept="9" trace="setWidth#(I)V" />
-      <node id="861697192441900307" at="121,0,125,0" concept="9" trace="setHeight#(I)V" />
-      <node id="861697192441900327" at="130,0,134,0" concept="9" trace="getAscent#()I" />
-      <node id="4403454289951306014" at="139,0,143,0" concept="9" trace="getBoxModel#()Lde/itemis/mps/editor/celllayout/boxmodel/BoxModel;" />
-      <node id="861697192441900341" at="143,0,147,0" concept="9" trace="setSize#(II)V" />
-      <node id="7759591451298844294" at="215,0,219,0" concept="9" trace="writeSyncAll#()V" />
-      <node id="8464519078425930267" at="236,0,240,0" concept="9" trace="isGrowX#()Z" />
-      <node id="8464519078425930277" at="245,0,249,0" concept="9" trace="isGrowY#()Z" />
-      <node id="8464519078425930287" at="254,0,258,0" concept="9" trace="isPushX#()Z" />
-      <node id="8464519078425930297" at="263,0,267,0" concept="9" trace="isPushY#()Z" />
-      <node id="7112191969006370462" at="272,0,276,0" concept="9" trace="isOverflowX#()Z" />
-      <node id="7112191969006404464" at="281,0,285,0" concept="9" trace="isOverflowY#()Z" />
-      <node id="1059142979230206675" at="298,0,302,0" concept="9" trace="getColumnSpan#()I" />
-      <node id="1059142979230211609" at="307,0,311,0" concept="9" trace="getRowSpan#()I" />
-      <node id="2136888778280436917" at="316,0,320,0" concept="9" trace="isNoWrap#()Z" />
-      <node id="8073436423746939959" at="327,0,331,0" concept="9" trace="isBaseLineCell#()Z" />
-      <node id="6809252184299958859" at="336,0,340,0" concept="9" trace="toText#()Ljetbrains/mps/openapi/editor/TextBuilder;" />
-      <node id="2648070105041008911" at="48,0,53,0" concept="5" trace="myIsGrowX" />
-      <node id="2648070105041040299" at="53,0,58,0" concept="5" trace="myIsGrowY" />
-      <node id="4403454289948234583" at="79,0,84,0" concept="9" trace="getParent#()Lde/itemis/mps/editor/celllayout/runtime/LayoutableCollectionAdapter;" />
-      <node id="861697192441900314" at="125,0,130,0" concept="9" trace="setBounds#(IIII)V" />
-      <node id="861697192441900332" at="134,0,139,0" concept="9" trace="setPosition#(II)V" />
-      <node id="861697192441900350" at="147,0,152,0" concept="9" trace="getPreferredSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
-      <node id="861697192441900358" at="152,0,157,0" concept="9" trace="getMinSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
-      <node id="861697192441900366" at="159,0,164,0" concept="9" trace="getMaxSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
-      <node id="4012650033816953897" at="321,0,326,0" concept="9" trace="getMaxWidth#()I" />
-      <node id="861697192441904964" at="59,0,65,0" concept="2" trace="AbstractLayoutableAdapter#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)V" />
-      <node id="4851628811718765072" at="176,15,182,7" concept="8" />
-      <node id="4851628811718731452" at="185,10,191,5" concept="0" />
-      <node id="4297552911203234663" at="71,0,78,0" concept="9" trace="setChanged#(Z)V" />
-      <node id="5312212022096521173" at="290,0,297,0" concept="9" trace="hasIndent#()Z" />
-      <node id="4851628811718724275" at="174,0,191,5" concept="8" />
-      <node id="7759591451298805947" at="168,0,211,0" concept="9" trace="readSyncAll#()V" />
-      <scope id="861697192441900381" at="165,54,165,54" />
-      <scope id="1018313394804571786" at="212,37,212,37" />
-      <scope id="2648070105041214293" at="49,35,50,27" />
-      <scope id="2648070105041234887" at="54,35,55,27" />
-      <scope id="8660829805224716570" at="67,28,68,23" />
-      <scope id="4297552911203244361" at="74,38,75,32" />
-      <scope id="4403454289948234588" at="81,50,82,20" />
-      <scope id="4650117196878711771" at="85,54,86,54" />
-      <scope id="4403454289948317244" at="90,37,91,18" />
-      <scope id="861697192441900270" at="94,21,95,44" />
-      <scope id="861697192441900275" at="98,21,99,44" />
-      <scope id="861697192441900280" at="102,25,103,48" />
-      <scope id="861697192441900285" at="106,26,107,49" />
-      <scope id="861697192441900292" at="110,27,111,38" />
-      <scope id="861697192441900299" at="114,27,115,38" />
-      <scope id="861697192441900306" at="118,35,119,46" />
-      <scope id="861697192441900313" at="122,37,123,48" />
-      <scope id="861697192441900331" at="131,26,132,56" />
-      <scope id="4403454289951306018" at="140,33,141,22" />
-      <scope id="861697192441900349" at="144,46,145,53" />
-      <scope id="861697192441900355" at="149,62,150,66" />
-      <scope id="861697192441900363" at="154,56,155,44" />
-      <scope id="861697192441900371" at="161,56,162,44" />
-      <scope id="4851628811718721615" at="170,40,171,23" />
-      <scope id="4851628811718765075" at="178,54,179,48" />
-      <scope id="4297552911203209022" at="188,38,189,25" />
-      <scope id="1018313394804584951" at="193,22,194,25" />
-      <scope id="7759591451298844297" at="216,30,217,32" />
-      <scope id="7943214583598924027" at="220,39,221,32" />
-      <scope id="7943214583598924076" at="224,40,225,33" />
-      <scope id="7943214583602920240" at="228,42,229,55" />
-      <scope id="2623983396591613011" at="232,49,233,115" />
-      <scope id="8464519078425930273" at="237,28,238,32" />
-      <scope id="2648070105041083267" at="241,35,242,128" />
-      <scope id="8464519078425930283" at="246,28,247,32" />
-      <scope id="2648070105041171613" at="250,35,251,128" />
-      <scope id="8464519078425930293" at="255,28,256,21" />
-      <scope id="5312212022096009551" at="259,35,260,41" />
-      <scope id="8464519078425930303" at="264,28,265,21" />
-      <scope id="5312212022096022464" at="268,35,269,41" />
-      <scope id="7112191969006370467" at="273,32,274,25" />
-      <scope id="5312212022096092759" at="277,39,278,45" />
-      <scope id="7112191969006404467" at="282,32,283,25" />
-      <scope id="5312212022096106326" at="286,39,287,45" />
-      <scope id="5312212022096527163" at="292,30,293,53" />
-      <scope id="1059142979230206684" at="299,30,300,24" />
-      <scope id="1382135219950266831" at="303,34,304,58" />
-      <scope id="1059142979230211618" at="308,27,309,21" />
-      <scope id="1382135219950436707" at="312,31,313,55" />
-      <scope id="2136888778280436924" at="317,29,318,72" />
-      <scope id="8073436423746939966" at="328,35,329,28" />
-      <scope id="1382135219950825533" at="332,40,333,65" />
-      <scope id="6809252184299958864" at="337,31,338,31" />
-      <scope id="7216279643610627166" at="341,45,342,34" />
-      <scope id="861697192441900326" at="126,62,128,22" />
-      <scope id="861697192441900340" at="135,41,137,38" />
-      <scope id="4615632674300503629" at="157,0,159,0">
+      <node id="3441111043476247517" at="31,0,32,0" concept="14" trace="LINE_BREAK_BEFORE_GROUP" />
+      <node id="3441111043476247524" at="32,0,33,0" concept="14" trace="LINE_BREAK_AFTER_GROUP" />
+      <node id="3441111043507002405" at="33,0,34,0" concept="14" trace="LINE_BREAK_CLOSING_GROUP" />
+      <node id="2657394490055971457" at="34,0,35,0" concept="14" trace="LINE_BREAK_BLOCK_GROUP" />
+      <node id="2648070105041754977" at="35,0,36,0" concept="14" trace="GRID_LAYOUT_COLUMN_SPAN" />
+      <node id="4403454289948229338" at="37,0,38,0" concept="5" trace="myParent" />
+      <node id="861697192441903606" at="38,0,39,0" concept="5" trace="myCell" />
+      <node id="861697192442193472" at="39,0,40,0" concept="5" trace="myBoxModel" />
+      <node id="7943214583598933565" at="40,0,41,0" concept="5" trace="myHasPunctuationLeft" />
+      <node id="7943214583598937500" at="41,0,42,0" concept="5" trace="myHasPunctuationRight" />
+      <node id="5312212022096033787" at="42,0,43,0" concept="5" trace="myIsPushX" />
+      <node id="5312212022096037168" at="43,0,44,0" concept="5" trace="myIsPushY" />
+      <node id="5312212022096099583" at="44,0,45,0" concept="5" trace="myIsOverflowX" />
+      <node id="5312212022096102973" at="45,0,46,0" concept="5" trace="myIsOverflowY" />
+      <node id="5312212022096515013" at="46,0,47,0" concept="5" trace="myHasIndent" />
+      <node id="2623983396591609472" at="47,0,48,0" concept="5" trace="myHasBorderLeft" />
+      <node id="2623983396591825686" at="48,0,49,0" concept="5" trace="myHasBorderRight" />
+      <node id="1382135219950786374" at="49,0,50,0" concept="5" trace="myIsBaselineCell" />
+      <node id="1382135219950361947" at="50,0,51,0" concept="5" trace="myColumnSpan" />
+      <node id="1382135219950401817" at="51,0,52,0" concept="5" trace="myRowSpan" />
+      <node id="2648070105041222899" at="53,35,54,27" concept="11" />
+      <node id="2648070105041243757" at="58,35,59,27" concept="11" />
+      <node id="861697192441904972" at="63,53,64,18" concept="4" />
+      <node id="861697192442197598" at="64,18,65,54" concept="4" />
+      <node id="7943214583598942637" at="65,54,66,68" concept="4" />
+      <node id="7943214583598944648" at="66,68,67,70" concept="4" />
+      <node id="8660829805224764874" at="71,28,72,23" concept="11" />
+      <node id="4297552911203234677" at="76,43,77,30" concept="4" />
+      <node id="4297552911203246812" at="78,38,79,32" concept="4" />
+      <node id="4403454289948236819" at="85,50,86,20" concept="11" />
+      <node id="4650117196878716872" at="89,54,90,54" concept="4" />
+      <node id="4403454289948317245" at="94,37,95,18" concept="11" />
+      <node id="861697192442199018" at="98,21,99,44" concept="11" />
+      <node id="861697192442200789" at="102,21,103,44" concept="11" />
+      <node id="861697192442201268" at="106,25,107,48" concept="11" />
+      <node id="861697192442201739" at="110,26,111,49" concept="11" />
+      <node id="861697192442202291" at="114,27,115,38" concept="4" />
+      <node id="861697192442205359" at="118,27,119,38" concept="4" />
+      <node id="861697192442206416" at="122,35,123,46" concept="4" />
+      <node id="861697192442207931" at="126,37,127,48" concept="4" />
+      <node id="861697192442216449" at="130,62,131,27" concept="4" />
+      <node id="861697192442215441" at="131,27,132,22" concept="4" />
+      <node id="7943214583597751911" at="135,26,136,56" concept="11" />
+      <node id="861697192442214382" at="139,41,140,38" concept="4" />
+      <node id="861697192442214389" at="140,38,141,38" concept="4" />
+      <node id="4403454289951308312" at="144,33,145,22" concept="11" />
+      <node id="861697192442214894" at="148,46,149,53" concept="4" />
+      <node id="4615632674300208795" at="153,62,154,66" concept="11" />
+      <node id="861697192442232860" at="158,56,159,44" concept="11" />
+      <node id="861697192442233303" at="165,56,166,44" concept="11" />
+      <node id="4851628811718721616" at="174,40,175,23" concept="4" />
+      <node id="5312212022096041611" at="176,5,177,0" concept="13" />
+      <node id="4851628811718764153" at="177,0,178,0" concept="13" />
+      <node id="4851628811718765070" at="179,22,180,15" concept="12" />
+      <node id="4851628811718765076" at="182,54,183,48" concept="4" />
+      <node id="4851628811718765092" at="184,9,185,66" concept="4" />
+      <node id="5312212022096058608" at="186,7,187,0" concept="13" />
+      <node id="4851628811718726817" at="187,0,188,28" concept="4" />
+      <node id="4297552911203207592" at="189,12,190,47" concept="10" />
+      <node id="4297552911203230554" at="190,47,191,28" concept="4" />
+      <node id="4297552911203214625" at="192,38,193,25" concept="4" />
+      <node id="1018313394804582888" at="195,5,196,0" concept="13" />
+      <node id="1018313394804596539" at="197,22,198,25" concept="4" />
+      <node id="1018313394804583899" at="199,5,200,0" concept="13" />
+      <node id="2623983396591624544" at="200,0,201,42" concept="4" />
+      <node id="2623983396591829437" at="201,42,202,44" concept="4" />
+      <node id="5312212022096042881" at="202,44,203,30" concept="4" />
+      <node id="5312212022096045709" at="203,30,204,30" concept="4" />
+      <node id="5312212022096123568" at="204,30,205,38" concept="4" />
+      <node id="5312212022096124323" at="205,38,206,38" concept="4" />
+      <node id="1382135219950553771" at="206,38,207,36" concept="4" />
+      <node id="1382135219950584097" at="207,36,208,30" concept="4" />
+      <node id="1382135219950942302" at="208,30,209,42" concept="4" />
+      <node id="2648070105041248631" at="209,42,210,27" concept="4" />
+      <node id="2648070105041260478" at="210,27,211,27" concept="4" />
+      <node id="5312212022096547003" at="211,27,212,0" concept="13" />
+      <node id="5312212022096548965" at="212,0,213,23" concept="4" />
+      <node id="7759591451298844298" at="220,30,221,32" concept="4" />
+      <node id="7943214583598953491" at="224,39,225,32" concept="11" />
+      <node id="7943214583598948111" at="228,40,229,33" concept="11" />
+      <node id="1018313394804224056" at="232,42,233,55" concept="11" />
+      <node id="3091428616629563222" at="236,49,237,115" concept="11" />
+      <node id="2648070105041274628" at="241,28,242,32" concept="11" />
+      <node id="2648070105041146264" at="245,35,246,128" concept="11" />
+      <node id="2648070105041285574" at="250,28,251,32" concept="11" />
+      <node id="2648070105041181893" at="254,35,255,128" concept="11" />
+      <node id="5312212022096041026" at="259,28,260,21" concept="11" />
+      <node id="5312212022096019096" at="263,35,264,41" concept="11" />
+      <node id="5312212022096041585" at="268,28,269,21" concept="11" />
+      <node id="5312212022096022465" at="272,35,273,41" concept="11" />
+      <node id="5312212022096123542" at="277,32,278,25" concept="11" />
+      <node id="5312212022096099433" at="281,39,282,45" concept="11" />
+      <node id="5312212022096123009" at="286,32,287,25" concept="11" />
+      <node id="5312212022096106327" at="290,39,291,45" concept="11" />
+      <node id="5312212022096528950" at="296,30,297,53" concept="4" />
+      <node id="5312212022096536320" at="298,5,299,23" concept="11" />
+      <node id="1382135219950430577" at="303,30,304,24" concept="11" />
+      <node id="1382135219950266832" at="307,34,308,58" concept="11" />
+      <node id="1382135219950542181" at="312,27,313,21" concept="11" />
+      <node id="1382135219950436708" at="316,31,317,55" concept="11" />
+      <node id="2136888778280446804" at="321,29,322,72" concept="11" />
+      <node id="4012650033817287675" at="326,28,327,72" concept="10" />
+      <node id="4012650033816972353" at="327,72,328,61" concept="11" />
+      <node id="3441111043476247540" at="332,43,333,58" concept="11" />
+      <node id="3441111043476247561" at="337,42,338,57" concept="11" />
+      <node id="3441111043507002421" at="342,44,343,59" concept="11" />
+      <node id="2657394490055971473" at="347,42,348,57" concept="11" />
+      <node id="1382135219950937106" at="352,35,353,28" concept="11" />
+      <node id="1382135219950825534" at="356,40,357,65" concept="11" />
+      <node id="6809252184299984486" at="361,31,362,31" concept="11" />
+      <node id="7216279643610652108" at="365,45,366,34" concept="4" />
+      <node id="4615632674300503629" at="161,0,163,0" concept="9" trace="getAscent#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)I" />
+      <node id="1018313394804571782" at="216,0,218,0" concept="9" trace="readSyncChildren#()V" />
+      <node id="2648070105041214289" at="53,0,56,0" concept="9" trace="calculate#()Ljava/lang/Boolean;" />
+      <node id="2648070105041234883" at="58,0,61,0" concept="9" trace="calculate#()Ljava/lang/Boolean;" />
+      <node id="4297552911203244359" at="77,30,80,5" concept="8" />
+      <node id="4650117196878711764" at="89,0,92,0" concept="9" trace="setParent#(Lde/itemis/mps/editor/celllayout/layout/ILayoutableContainer;)V" />
+      <node id="861697192441900374" at="168,0,171,0" concept="9" trace="relayout#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)V" />
+      <node id="4851628811718721614" at="173,29,176,5" concept="8" />
+      <node id="4851628811718765074" at="181,63,184,9" concept="8" />
+      <node id="4297552911203209020" at="191,28,194,7" concept="8" />
+      <node id="1018313394804584949" at="196,0,199,5" concept="8" />
+      <node id="7943214583598926512" at="224,0,227,0" concept="9" trace="hasPunctuationLeft#()Z" />
+      <node id="7943214583598928881" at="228,0,231,0" concept="9" trace="hasPunctuationRight#()Z" />
+      <node id="7943214583602920236" at="232,0,235,0" concept="9" trace="hasBorder#(Z)Z" />
+      <node id="2623983396591613006" at="236,0,239,0" concept="9" trace="calcHasBorder#(Z)Z" />
+      <node id="2648070105041083263" at="245,0,248,0" concept="9" trace="calcIsGrowX#()Z" />
+      <node id="2648070105041171610" at="254,0,257,0" concept="9" trace="calcIsGrowY#()Z" />
+      <node id="5312212022096009548" at="263,0,266,0" concept="9" trace="calcIsPushX#()Z" />
+      <node id="5312212022096022461" at="272,0,275,0" concept="9" trace="calcIsPushY#()Z" />
+      <node id="5312212022096092755" at="281,0,284,0" concept="9" trace="calcIsOverflowX#()Z" />
+      <node id="5312212022096106323" at="290,0,293,0" concept="9" trace="calcIsOverflowY#()Z" />
+      <node id="5312212022096527162" at="295,30,298,5" concept="8" />
+      <node id="1382135219950266828" at="307,0,310,0" concept="9" trace="calcColumnSpan#()I" />
+      <node id="1382135219950436704" at="316,0,319,0" concept="9" trace="calcRowSpan#()I" />
+      <node id="1382135219950825529" at="356,0,359,0" concept="9" trace="calcBaseLineCell#()Z" />
+      <node id="7216279643610627163" at="365,0,368,0" concept="9" trace="cellAndDescendantsWereMoved#()V" />
+      <node id="8660829805224716564" at="70,0,74,0" concept="9" trace="toString#()Ljava/lang/String;" />
+      <node id="4403454289948317241" at="93,0,97,0" concept="9" trace="getEditorCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="861697192441900266" at="97,0,101,0" concept="9" trace="getX#()I" />
+      <node id="861697192441900271" at="101,0,105,0" concept="9" trace="getY#()I" />
+      <node id="861697192441900276" at="105,0,109,0" concept="9" trace="getWidth#()I" />
+      <node id="861697192441900281" at="109,0,113,0" concept="9" trace="getHeight#()I" />
+      <node id="861697192441900286" at="113,0,117,0" concept="9" trace="setX#(I)V" />
+      <node id="861697192441900293" at="117,0,121,0" concept="9" trace="setY#(I)V" />
+      <node id="861697192441900300" at="121,0,125,0" concept="9" trace="setWidth#(I)V" />
+      <node id="861697192441900307" at="125,0,129,0" concept="9" trace="setHeight#(I)V" />
+      <node id="861697192441900327" at="134,0,138,0" concept="9" trace="getAscent#()I" />
+      <node id="4403454289951306014" at="143,0,147,0" concept="9" trace="getBoxModel#()Lde/itemis/mps/editor/celllayout/boxmodel/BoxModel;" />
+      <node id="861697192441900341" at="147,0,151,0" concept="9" trace="setSize#(II)V" />
+      <node id="7759591451298844294" at="219,0,223,0" concept="9" trace="writeSyncAll#()V" />
+      <node id="8464519078425930267" at="240,0,244,0" concept="9" trace="isGrowX#()Z" />
+      <node id="8464519078425930277" at="249,0,253,0" concept="9" trace="isGrowY#()Z" />
+      <node id="8464519078425930287" at="258,0,262,0" concept="9" trace="isPushX#()Z" />
+      <node id="8464519078425930297" at="267,0,271,0" concept="9" trace="isPushY#()Z" />
+      <node id="7112191969006370462" at="276,0,280,0" concept="9" trace="isOverflowX#()Z" />
+      <node id="7112191969006404464" at="285,0,289,0" concept="9" trace="isOverflowY#()Z" />
+      <node id="1059142979230206675" at="302,0,306,0" concept="9" trace="getColumnSpan#()I" />
+      <node id="1059142979230211609" at="311,0,315,0" concept="9" trace="getRowSpan#()I" />
+      <node id="2136888778280436917" at="320,0,324,0" concept="9" trace="isNoWrap#()Z" />
+      <node id="3441111043476247532" at="331,0,335,0" concept="9" trace="getLineBreakBeforeGroup#()Ljava/lang/Object;" />
+      <node id="3441111043476247553" at="336,0,340,0" concept="9" trace="getLineBreakAfterGroup#()Ljava/lang/Object;" />
+      <node id="3441111043507002413" at="341,0,345,0" concept="9" trace="getLineBreakClosingGroup#()Ljava/lang/Object;" />
+      <node id="2657394490055971465" at="346,0,350,0" concept="9" trace="getLineBreakBlockGroup#()Ljava/lang/Object;" />
+      <node id="8073436423746939959" at="351,0,355,0" concept="9" trace="isBaseLineCell#()Z" />
+      <node id="6809252184299958859" at="360,0,364,0" concept="9" trace="toText#()Ljetbrains/mps/openapi/editor/TextBuilder;" />
+      <node id="2648070105041008911" at="52,0,57,0" concept="5" trace="myIsGrowX" />
+      <node id="2648070105041040299" at="57,0,62,0" concept="5" trace="myIsGrowY" />
+      <node id="4403454289948234583" at="83,0,88,0" concept="9" trace="getParent#()Lde/itemis/mps/editor/celllayout/runtime/LayoutableCollectionAdapter;" />
+      <node id="861697192441900314" at="129,0,134,0" concept="9" trace="setBounds#(IIII)V" />
+      <node id="861697192441900332" at="138,0,143,0" concept="9" trace="setPosition#(II)V" />
+      <node id="861697192441900350" at="151,0,156,0" concept="9" trace="getPreferredSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
+      <node id="861697192441900358" at="156,0,161,0" concept="9" trace="getMinSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
+      <node id="861697192441900366" at="163,0,168,0" concept="9" trace="getMaxSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
+      <node id="4012650033816953897" at="325,0,330,0" concept="9" trace="getMaxWidth#()I" />
+      <node id="861697192441904964" at="63,0,69,0" concept="2" trace="AbstractLayoutableAdapter#(Ljetbrains/mps/openapi/editor/cells/EditorCell;)V" />
+      <node id="4851628811718765072" at="180,15,186,7" concept="8" />
+      <node id="4851628811718731452" at="189,10,195,5" concept="0" />
+      <node id="4297552911203234663" at="75,0,82,0" concept="9" trace="setChanged#(Z)V" />
+      <node id="5312212022096521173" at="294,0,301,0" concept="9" trace="hasIndent#()Z" />
+      <node id="4851628811718724275" at="178,0,195,5" concept="8" />
+      <node id="7759591451298805947" at="172,0,215,0" concept="9" trace="readSyncAll#()V" />
+      <scope id="861697192441900381" at="169,54,169,54" />
+      <scope id="1018313394804571786" at="216,37,216,37" />
+      <scope id="2648070105041214293" at="53,35,54,27" />
+      <scope id="2648070105041234887" at="58,35,59,27" />
+      <scope id="8660829805224716570" at="71,28,72,23" />
+      <scope id="4297552911203244361" at="78,38,79,32" />
+      <scope id="4403454289948234588" at="85,50,86,20" />
+      <scope id="4650117196878711771" at="89,54,90,54" />
+      <scope id="4403454289948317244" at="94,37,95,18" />
+      <scope id="861697192441900270" at="98,21,99,44" />
+      <scope id="861697192441900275" at="102,21,103,44" />
+      <scope id="861697192441900280" at="106,25,107,48" />
+      <scope id="861697192441900285" at="110,26,111,49" />
+      <scope id="861697192441900292" at="114,27,115,38" />
+      <scope id="861697192441900299" at="118,27,119,38" />
+      <scope id="861697192441900306" at="122,35,123,46" />
+      <scope id="861697192441900313" at="126,37,127,48" />
+      <scope id="861697192441900331" at="135,26,136,56" />
+      <scope id="4403454289951306018" at="144,33,145,22" />
+      <scope id="861697192441900349" at="148,46,149,53" />
+      <scope id="861697192441900355" at="153,62,154,66" />
+      <scope id="861697192441900363" at="158,56,159,44" />
+      <scope id="861697192441900371" at="165,56,166,44" />
+      <scope id="4851628811718721615" at="174,40,175,23" />
+      <scope id="4851628811718765075" at="182,54,183,48" />
+      <scope id="4297552911203209022" at="192,38,193,25" />
+      <scope id="1018313394804584951" at="197,22,198,25" />
+      <scope id="7759591451298844297" at="220,30,221,32" />
+      <scope id="7943214583598924027" at="224,39,225,32" />
+      <scope id="7943214583598924076" at="228,40,229,33" />
+      <scope id="7943214583602920240" at="232,42,233,55" />
+      <scope id="2623983396591613011" at="236,49,237,115" />
+      <scope id="8464519078425930273" at="241,28,242,32" />
+      <scope id="2648070105041083267" at="245,35,246,128" />
+      <scope id="8464519078425930283" at="250,28,251,32" />
+      <scope id="2648070105041171613" at="254,35,255,128" />
+      <scope id="8464519078425930293" at="259,28,260,21" />
+      <scope id="5312212022096009551" at="263,35,264,41" />
+      <scope id="8464519078425930303" at="268,28,269,21" />
+      <scope id="5312212022096022464" at="272,35,273,41" />
+      <scope id="7112191969006370467" at="277,32,278,25" />
+      <scope id="5312212022096092759" at="281,39,282,45" />
+      <scope id="7112191969006404467" at="286,32,287,25" />
+      <scope id="5312212022096106326" at="290,39,291,45" />
+      <scope id="5312212022096527163" at="296,30,297,53" />
+      <scope id="1059142979230206684" at="303,30,304,24" />
+      <scope id="1382135219950266831" at="307,34,308,58" />
+      <scope id="1059142979230211618" at="312,27,313,21" />
+      <scope id="1382135219950436707" at="316,31,317,55" />
+      <scope id="2136888778280436924" at="321,29,322,72" />
+      <scope id="3441111043476247539" at="332,43,333,58" />
+      <scope id="3441111043476247560" at="337,42,338,57" />
+      <scope id="3441111043507002420" at="342,44,343,59" />
+      <scope id="2657394490055971472" at="347,42,348,57" />
+      <scope id="8073436423746939966" at="352,35,353,28" />
+      <scope id="1382135219950825533" at="356,40,357,65" />
+      <scope id="6809252184299958864" at="361,31,362,31" />
+      <scope id="7216279643610627166" at="365,45,366,34" />
+      <scope id="861697192441900326" at="130,62,132,22" />
+      <scope id="861697192441900340" at="139,41,141,38" />
+      <scope id="4615632674300503629" at="161,0,163,0">
         <var name="size" id="4615632674300503633" />
       </scope>
-      <scope id="1018313394804571782" at="212,0,214,0" />
-      <scope id="4012650033816953902" at="322,28,324,61">
+      <scope id="1018313394804571782" at="216,0,218,0" />
+      <scope id="4012650033816953902" at="326,28,328,61">
         <var name="maxWidth" id="4012650033817287676" />
       </scope>
-      <scope id="2648070105041214289" at="49,0,52,0" />
-      <scope id="2648070105041234883" at="54,0,57,0" />
-      <scope id="4650117196878711764" at="85,0,88,0">
+      <scope id="2648070105041214289" at="53,0,56,0" />
+      <scope id="2648070105041234883" at="58,0,61,0" />
+      <scope id="4650117196878711764" at="89,0,92,0">
         <var name="parent" id="4650117196878711765" />
       </scope>
-      <scope id="861697192441900374" at="164,0,167,0">
+      <scope id="861697192441900374" at="168,0,171,0">
         <var name="sizeConstraint" id="861697192441900375" />
       </scope>
-      <scope id="7943214583598926512" at="220,0,223,0" />
-      <scope id="7943214583598928881" at="224,0,227,0" />
-      <scope id="7943214583602920236" at="228,0,231,0">
+      <scope id="7943214583598926512" at="224,0,227,0" />
+      <scope id="7943214583598928881" at="228,0,231,0" />
+      <scope id="7943214583602920236" at="232,0,235,0">
         <var name="left" id="7943214583603048250" />
       </scope>
-      <scope id="2623983396591613006" at="232,0,235,0">
+      <scope id="2623983396591613006" at="236,0,239,0">
         <var name="left" id="2623983396591613007" />
       </scope>
-      <scope id="2648070105041083263" at="241,0,244,0" />
-      <scope id="2648070105041171610" at="250,0,253,0" />
-      <scope id="5312212022096009548" at="259,0,262,0" />
-      <scope id="5312212022096022461" at="268,0,271,0" />
-      <scope id="5312212022096092755" at="277,0,280,0" />
-      <scope id="5312212022096106323" at="286,0,289,0" />
-      <scope id="1382135219950266828" at="303,0,306,0" />
-      <scope id="1382135219950436704" at="312,0,315,0" />
-      <scope id="1382135219950825529" at="332,0,335,0" />
-      <scope id="7216279643610627163" at="341,0,344,0" />
-      <scope id="861697192441904968" at="59,53,63,70" />
-      <scope id="8660829805224716564" at="66,0,70,0" />
-      <scope id="4297552911203234673" at="72,43,76,5" />
-      <scope id="4403454289948317241" at="89,0,93,0" />
-      <scope id="861697192441900266" at="93,0,97,0" />
-      <scope id="861697192441900271" at="97,0,101,0" />
-      <scope id="861697192441900276" at="101,0,105,0" />
-      <scope id="861697192441900281" at="105,0,109,0" />
-      <scope id="861697192441900286" at="109,0,113,0">
+      <scope id="2648070105041083263" at="245,0,248,0" />
+      <scope id="2648070105041171610" at="254,0,257,0" />
+      <scope id="5312212022096009548" at="263,0,266,0" />
+      <scope id="5312212022096022461" at="272,0,275,0" />
+      <scope id="5312212022096092755" at="281,0,284,0" />
+      <scope id="5312212022096106323" at="290,0,293,0" />
+      <scope id="1382135219950266828" at="307,0,310,0" />
+      <scope id="1382135219950436704" at="316,0,319,0" />
+      <scope id="1382135219950825529" at="356,0,359,0" />
+      <scope id="7216279643610627163" at="365,0,368,0" />
+      <scope id="861697192441904968" at="63,53,67,70" />
+      <scope id="8660829805224716564" at="70,0,74,0" />
+      <scope id="4297552911203234673" at="76,43,80,5" />
+      <scope id="4403454289948317241" at="93,0,97,0" />
+      <scope id="861697192441900266" at="97,0,101,0" />
+      <scope id="861697192441900271" at="101,0,105,0" />
+      <scope id="861697192441900276" at="105,0,109,0" />
+      <scope id="861697192441900281" at="109,0,113,0" />
+      <scope id="861697192441900286" at="113,0,117,0">
         <var name="x" id="861697192441900288" />
       </scope>
-      <scope id="861697192441900293" at="113,0,117,0">
+      <scope id="861697192441900293" at="117,0,121,0">
         <var name="y" id="861697192441900295" />
       </scope>
-      <scope id="861697192441900300" at="117,0,121,0">
+      <scope id="861697192441900300" at="121,0,125,0">
         <var name="width" id="861697192441900302" />
       </scope>
-      <scope id="861697192441900307" at="121,0,125,0">
+      <scope id="861697192441900307" at="125,0,129,0">
         <var name="height" id="861697192441900309" />
       </scope>
-      <scope id="861697192441900327" at="130,0,134,0" />
-      <scope id="4403454289951306014" at="139,0,143,0" />
-      <scope id="861697192441900341" at="143,0,147,0">
+      <scope id="861697192441900327" at="134,0,138,0" />
+      <scope id="4403454289951306014" at="143,0,147,0" />
+      <scope id="861697192441900341" at="147,0,151,0">
         <var name="height" id="861697192441900345" />
         <var name="width" id="861697192441900343" />
       </scope>
-      <scope id="4851628811718765073" at="177,63,181,66" />
-      <scope id="7759591451298844294" at="215,0,219,0" />
-      <scope id="8464519078425930267" at="236,0,240,0" />
-      <scope id="8464519078425930277" at="245,0,249,0" />
-      <scope id="8464519078425930287" at="254,0,258,0" />
-      <scope id="8464519078425930297" at="263,0,267,0" />
-      <scope id="7112191969006370462" at="272,0,276,0" />
-      <scope id="7112191969006404464" at="281,0,285,0" />
-      <scope id="5312212022096521177" at="291,30,295,23" />
-      <scope id="1059142979230206675" at="298,0,302,0" />
-      <scope id="1059142979230211609" at="307,0,311,0" />
-      <scope id="2136888778280436917" at="316,0,320,0" />
-      <scope id="8073436423746939959" at="327,0,331,0" />
-      <scope id="6809252184299958859" at="336,0,340,0" />
-      <scope id="4403454289948234583" at="79,0,84,0" />
-      <scope id="861697192441900314" at="125,0,130,0">
+      <scope id="4851628811718765073" at="181,63,185,66" />
+      <scope id="7759591451298844294" at="219,0,223,0" />
+      <scope id="8464519078425930267" at="240,0,244,0" />
+      <scope id="8464519078425930277" at="249,0,253,0" />
+      <scope id="8464519078425930287" at="258,0,262,0" />
+      <scope id="8464519078425930297" at="267,0,271,0" />
+      <scope id="7112191969006370462" at="276,0,280,0" />
+      <scope id="7112191969006404464" at="285,0,289,0" />
+      <scope id="5312212022096521177" at="295,30,299,23" />
+      <scope id="1059142979230206675" at="302,0,306,0" />
+      <scope id="1059142979230211609" at="311,0,315,0" />
+      <scope id="2136888778280436917" at="320,0,324,0" />
+      <scope id="3441111043476247532" at="331,0,335,0" />
+      <scope id="3441111043476247553" at="336,0,340,0" />
+      <scope id="3441111043507002413" at="341,0,345,0" />
+      <scope id="2657394490055971465" at="346,0,350,0" />
+      <scope id="8073436423746939959" at="351,0,355,0" />
+      <scope id="6809252184299958859" at="360,0,364,0" />
+      <scope id="4403454289948234583" at="83,0,88,0" />
+      <scope id="861697192441900314" at="129,0,134,0">
         <var name="height" id="861697192441900321" />
         <var name="width" id="861697192441900319" />
         <var name="x" id="861697192441900315" />
         <var name="y" id="861697192441900317" />
       </scope>
-      <scope id="861697192441900332" at="134,0,139,0">
+      <scope id="861697192441900332" at="138,0,143,0">
         <var name="x" id="861697192441900333" />
         <var name="y" id="861697192441900335" />
       </scope>
-      <scope id="861697192441900350" at="147,0,152,0">
+      <scope id="861697192441900350" at="151,0,156,0">
         <var name="sizeConstraint" id="1140493069047767673" />
       </scope>
-      <scope id="861697192441900358" at="152,0,157,0">
+      <scope id="861697192441900358" at="156,0,161,0">
         <var name="sizeConstraint" id="4615632674300291097" />
       </scope>
-      <scope id="861697192441900366" at="159,0,164,0">
+      <scope id="861697192441900366" at="163,0,168,0">
         <var name="sizeConstraint" id="4615632674300292222" />
       </scope>
-      <scope id="4851628811718731453" at="185,12,190,7">
+      <scope id="4851628811718731453" at="189,12,194,7">
         <var name="old" id="4297552911203207593" />
       </scope>
-      <scope id="4012650033816953897" at="321,0,326,0" />
-      <scope id="861697192441904964" at="59,0,65,0">
+      <scope id="4012650033816953897" at="325,0,330,0" />
+      <scope id="861697192441904964" at="63,0,69,0">
         <var name="cell" id="861697192441904971" />
       </scope>
-      <scope id="4297552911203234663" at="71,0,78,0">
+      <scope id="4297552911203234663" at="75,0,82,0">
         <var name="changed" id="4297552911203234664" />
       </scope>
-      <scope id="5312212022096521173" at="290,0,297,0" />
-      <scope id="4851628811718724277" at="175,22,184,28" />
-      <scope id="7759591451298805951" at="169,29,209,23" />
-      <scope id="7759591451298805947" at="168,0,211,0" />
-      <unit id="2648070105041214286" at="48,48,52,3" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter$1" />
-      <unit id="2648070105041234880" at="53,48,57,3" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter$2" />
-      <unit id="861697192441899653" at="22,0,345,0" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter" />
+      <scope id="5312212022096521173" at="294,0,301,0" />
+      <scope id="4851628811718724277" at="179,22,188,28" />
+      <scope id="7759591451298805951" at="173,29,213,23" />
+      <scope id="7759591451298805947" at="172,0,215,0" />
+      <unit id="2648070105041214286" at="52,48,56,3" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter$1" />
+      <unit id="2648070105041234880" at="57,48,61,3" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter$2" />
+      <unit id="861697192441899653" at="22,0,369,0" name="de.itemis.mps.editor.celllayout.runtime.AbstractLayoutableAdapter" />
     </file>
   </root>
   <root nodeRef="r:45c19b6d-dd9a-4f15-973f-0267c5e76303(de.itemis.mps.editor.celllayout.runtime)/861697192442242919">

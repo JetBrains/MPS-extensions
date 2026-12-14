@@ -56,4 +56,24 @@ public abstract class AbstractLayoutable implements ILayoutable {
   public boolean isBaseLineCell() {
     return false;
   }
+
+  @Override
+  public Object getLineBreakBeforeGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakAfterGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakClosingGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakBlockGroup() {
+    return null;
+  }
 }

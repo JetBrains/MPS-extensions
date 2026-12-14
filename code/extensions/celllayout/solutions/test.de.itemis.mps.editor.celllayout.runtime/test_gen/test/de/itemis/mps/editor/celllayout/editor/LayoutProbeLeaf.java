@@ -23,6 +23,10 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
   public boolean overflowX;
   public boolean overflowY;
   public boolean noWrap;
+  public Object lineBreakBeforeGroup;
+  public Object lineBreakAfterGroup;
+  public Object lineBreakClosingGroup;
+  public Object lineBreakBlockGroup;
   public BoxModel box = new DefaultBoxModel();
   public Size lastLimit;
   public LayoutProbeLeaf(int w, int h) {
@@ -105,6 +109,18 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
   }
   public boolean isNoWrap() {
     return noWrap;
+  }
+  public Object getLineBreakBeforeGroup() {
+    return lineBreakBeforeGroup;
+  }
+  public Object getLineBreakAfterGroup() {
+    return lineBreakAfterGroup;
+  }
+  public Object getLineBreakClosingGroup() {
+    return lineBreakClosingGroup;
+  }
+  public Object getLineBreakBlockGroup() {
+    return lineBreakBlockGroup;
   }
   public int getMaxWidth() {
     return Integer.MAX_VALUE;

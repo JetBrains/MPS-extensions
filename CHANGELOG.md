@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) .The project does *not* follow Semantic Versioning and the changes are documented in reverse chronological order, grouped by calendar month.
 
+## December 2026
+
+### Added
+
+- *de.itemis.mps.editor.celllayout.styles* Line break groups for the indent layout. The style attributes `_line-break-before-group`, `_line-break-after-group`, `_line-break-closing-group` and `_line-break-block-group` give a cell a group (any object, usually a node). When a line is too long, the outermost group that reaches past the margin breaks before (or after) each of its cells, and the lines after the first are indented by one level. A closing cell, such as a `)`, starts a line at the indent of the line where the group starts. A block cell aligns the lines of its group with its first column instead; if they don't fit there and a line break before the block moves it to the left, the line breaks before the block. A block that starts in the column of the lines of an enclosing broken group is indented by one level instead, so that the lines of the two groups can be told apart. The elements of a broken group in brackets, such as the elements of a list, are put on as few lines as needed if each is short (about ten characters) and has no group of its own; otherwise each starts a line. Cells without a group wrap as before. This allows an editor to define one layout for a single line and one for several lines.
+
 ## November 2026
 
 ### Changed

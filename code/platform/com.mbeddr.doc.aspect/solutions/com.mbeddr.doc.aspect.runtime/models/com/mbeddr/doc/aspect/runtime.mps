@@ -9,6 +9,10 @@
     <use id="a247e09e-2435-45ba-b8d2-07e93feba96a" name="jetbrains.mps.baseLanguage.tuples" version="1" />
     <use id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension" version="2" />
     <use id="760a0a8c-eabb-4521-8bfd-65db761a9ba3" name="jetbrains.mps.baseLanguage.logging" version="0" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
+    <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
+    <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
   </languages>
   <imports>
     <import index="ze1i" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.runtime(MPS.Core/)" />
@@ -23,14 +27,14 @@
     <import index="pgte" ref="r:e361f9f2-2afa-4fbe-b895-bdd4fbfe44fa(com.mbeddr.doc.aspect.plugin)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="1i04" ref="r:3270011d-8b2d-4938-8dff-d256a759e017(jetbrains.mps.lang.behavior.structure)" />
-    <import index="itts" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.github.benmanes.caffeine.cache(MPS.IDEA/)" />
     <import index="mhfm" ref="3f233e7f-b8a6-46d2-a57f-795d56775243/java:org.jetbrains.annotations(Annotations/)" />
-    <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" implicit="true" />
-    <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
-    <import index="4gky" ref="r:e1dfab1d-c7a7-43e7-9f26-028afd483e82(com.mbeddr.doc.behavior)" implicit="true" />
-    <import index="tpcn" ref="r:00000000-0000-4000-0000-011c8959028b(jetbrains.mps.lang.structure.behavior)" implicit="true" />
-    <import index="cj4x" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor(MPS.Editor/)" implicit="true" />
-    <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
+    <import index="itts" ref="b00f36f0-49b7-456c-8405-740447ebb192/java:com.github.benmanes.caffeine.cache(MPS.IDEA.Modules/)" />
+    <import index="4gky" ref="r:e1dfab1d-c7a7-43e7-9f26-028afd483e82(com.mbeddr.doc.behavior)" />
+    <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
+    <import index="tpcn" ref="r:00000000-0000-4000-0000-011c8959028b(jetbrains.mps.lang.structure.behavior)" />
+    <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
+    <import index="cj4x" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor(MPS.Editor/)" />
+    <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
   </imports>
   <registry>
     <language id="a247e09e-2435-45ba-b8d2-07e93feba96a" name="jetbrains.mps.baseLanguage.tuples">
@@ -1841,6 +1845,131 @@
       <node concept="3Tm6S6" id="2DFA9RLl3tL" role="1B3o_S" />
     </node>
     <node concept="2tJIrI" id="1GfgNpVOAuV" role="jymVt" />
+    <node concept="2tJIrI" id="6zM7I9OIvBM" role="jymVt" />
+    <node concept="2YIFZL" id="6zM7I9OIlMu" role="jymVt">
+      <property role="TrG5h" value="getDocumentationForConcept" />
+      <node concept="37vLTG" id="6zM7I9OIlMv" role="3clF46">
+        <property role="TrG5h" value="repository" />
+        <property role="3TUv4t" value="true" />
+        <node concept="2AHcQZ" id="6zM7I9OIlMw" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="6zM7I9OIlMx" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="6zM7I9OIlMy" role="3clF46">
+        <property role="TrG5h" value="concept" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3bZ5Sz" id="6zM7I9OIrdK" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="6zM7I9OIlM$" role="3clF47">
+        <node concept="3cpWs6" id="6zM7I9OIlM_" role="3cqZAp">
+          <node concept="1rXfSq" id="6zM7I9OIlMA" role="3cqZAk">
+            <ref role="37wK5l" node="2DFA9RLm5bh" resolve="getDocForConceptCached" />
+            <node concept="37vLTw" id="6zM7I9OIlMB" role="37wK5m">
+              <ref role="3cqZAo" node="6zM7I9OIlMv" resolve="repository" />
+            </node>
+            <node concept="37vLTw" id="6zM7I9OIlMC" role="37wK5m">
+              <ref role="3cqZAo" node="6zM7I9OIlMy" resolve="concept" />
+            </node>
+            <node concept="10Nm6u" id="6zM7I9OIlMD" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="6zM7I9OIlME" role="1B3o_S" />
+      <node concept="3Tqbb2" id="6zM7I9OIqH4" role="3clF45" />
+      <node concept="P$JXv" id="6zM7I9OIDS_" role="lGtFl">
+        <node concept="1PaTwC" id="6zM7I9OIDSA" role="1Vez_I">
+          <node concept="3oM_SD" id="6zM7I9OIDSB" role="1PaTwD">
+            <property role="3oM_SC" value="public" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIEqZ" role="1PaTwD">
+            <property role="3oM_SC" value="wrapper" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIIYM" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIIZ3" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIIZ4" role="1PaTwD">
+            <property role="3oM_SC" value="existing" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIIZl" role="1PaTwD">
+            <property role="3oM_SC" value="private" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIIZR" role="1PaTwD">
+            <property role="3oM_SC" value="getDocForConceptCached" />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="6zM7I9OIJ0p" role="1Vez_I">
+          <node concept="3oM_SD" id="6zM7I9OIJ0o" role="1PaTwD">
+            <property role="3oM_SC" value="Returns" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIJyG" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OIJyI" role="1PaTwD">
+            <property role="3oM_SC" value="documentation" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxq" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxF" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxG" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxX" role="1PaTwD">
+            <property role="3oM_SC" value="given" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxY" role="1PaTwD">
+            <property role="3oM_SC" value="concept" />
+          </node>
+          <node concept="3oM_SD" id="6zM7I9OINxZ" role="1PaTwD">
+            <property role="3oM_SC" value="itself" />
+          </node>
+        </node>
+        <node concept="x79VA" id="6zM7I9OIOCv" role="3nqlJM">
+          <node concept="1PaTwC" id="6zM7I9OIOCw" role="1Vez_I">
+            <node concept="3oM_SD" id="6zM7I9OIOCx" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQeC" role="1PaTwD">
+              <property role="3oM_SC" value="documentation" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQeU" role="1PaTwD">
+              <property role="3oM_SC" value="node," />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfb" role="1PaTwD">
+              <property role="3oM_SC" value="or" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfc" role="1PaTwD">
+              <property role="3oM_SC" value="null" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfd" role="1PaTwD">
+              <property role="3oM_SC" value="if" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfu" role="1PaTwD">
+              <property role="3oM_SC" value="concept" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfJ" role="1PaTwD">
+              <property role="3oM_SC" value="has" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfK" role="1PaTwD">
+              <property role="3oM_SC" value="no" />
+            </node>
+            <node concept="3oM_SD" id="6zM7I9OIQfL" role="1PaTwD">
+              <property role="3oM_SC" value="documentation" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="6zM7I9OIezQ" role="jymVt" />
+    <node concept="2tJIrI" id="6zM7I9OIiFa" role="jymVt" />
     <node concept="2YIFZL" id="1GfgNpVOJDd" role="jymVt">
       <property role="TrG5h" value="isValidCacheEntry" />
       <node concept="3clFbS" id="1GfgNpVOJDg" role="3clF47">

@@ -2,9 +2,8 @@
 <model ref="r:9f051296-ca8b-43ff-8d91-e0b7ca63b52a(com.mbeddr.doc.lang.exampleLanguage.sandbox)">
   <persistence version="9" />
   <languages>
-    <use id="3c21902d-b582-4557-b697-84a4dcddff3a" name="com.mbeddr.doc.aspect.exampleLanguage" version="0" />
-    <use id="1e00450a-fc72-4f66-9571-30e5e083c1fa" name="com.mbeddr.doc.aspect.exampleLanguage.extended" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="3c21902d-b582-4557-b697-84a4dcddff3a" name="com.mbeddr.doc.aspect.exampleLanguage" version="-1" />
   </languages>
   <imports />
   <registry>
@@ -50,24 +49,24 @@
   <node concept="1WbyPV" id="1MEM7Lwynlm">
     <property role="TrG5h" value="SimpleGraph" />
     <node concept="1WbyNr" id="1MEM7Lwynl_" role="1WbyPQ">
-      <ref role="1WbyNk" node="1MEM7Lwynln" resolve="N1" />
-      <ref role="1WbyNm" node="1MEM7Lwynlp" resolve="N2" />
+      <ref role="1WbyNk" node="1MEM7Lwynln" />
+      <ref role="1WbyNm" node="1MEM7Lwynlp" />
     </node>
     <node concept="1WbyNr" id="1MEM7LwynlB" role="1WbyPQ">
-      <ref role="1WbyNk" node="1MEM7Lwynls" resolve="N3" />
-      <ref role="1WbyNm" node="1MEM7Lwynlw" resolve="N4" />
+      <ref role="1WbyNk" node="1MEM7Lwynls" />
+      <ref role="1WbyNm" node="1MEM7Lwynlw" />
     </node>
     <node concept="1WbyNr" id="1MEM7LwynlE" role="1WbyPQ">
-      <ref role="1WbyNk" node="1MEM7Lwynlw" resolve="N4" />
-      <ref role="1WbyNm" node="1MEM7Lwynln" resolve="N1" />
+      <ref role="1WbyNk" node="1MEM7Lwynlw" />
+      <ref role="1WbyNm" node="1MEM7Lwynln" />
     </node>
     <node concept="1WbyNr" id="1MEM7LwynlI" role="1WbyPQ">
-      <ref role="1WbyNk" node="1MEM7Lwynlp" resolve="N2" />
-      <ref role="1WbyNm" node="1MEM7Lwynls" resolve="N3" />
+      <ref role="1WbyNk" node="1MEM7Lwynlp" />
+      <ref role="1WbyNm" node="1MEM7Lwynls" />
     </node>
     <node concept="2lk0DD" id="7NPCd7DD$6r" role="1WbyPQ">
-      <ref role="1WbyNk" node="1MEM7Lwynlp" resolve="N2" />
-      <ref role="1WbyNm" node="1MEM7Lwynlp" resolve="N2" />
+      <ref role="1WbyNk" node="1MEM7Lwynlp" />
+      <ref role="1WbyNm" node="1MEM7Lwynlp" />
     </node>
     <node concept="aMcqk" id="1MEM7Lwynln" role="1WbyPO">
       <property role="TrG5h" value="N1" />

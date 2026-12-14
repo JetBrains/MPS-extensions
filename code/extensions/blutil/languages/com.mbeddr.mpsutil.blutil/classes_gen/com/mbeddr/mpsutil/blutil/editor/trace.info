@@ -12473,7 +12473,7 @@
   </root>
   <root nodeRef="63e0e566-5131-447e-90e3-12ea330e1a00/r:7b6c196f-8133-489b-a5b2-6ed29b884e93(com.mbeddr.mpsutil.blutil/com.mbeddr.mpsutil.blutil.editor)/8718469662505159218">
     <file name="GrammarActionsDescriptor.java">
-      <node id="8718469662518951581" at="66,9,67,65" concept="4" />
+      <node id="8718469662518951581" at="66,9,67,56" concept="4" />
       <node id="8718469662518951581" at="76,5,77,70" concept="10" />
       <node id="8718469662518951581" at="77,70,78,313" concept="10" />
       <node id="1883223317721106447" at="79,412,80,57" concept="10" />
@@ -12577,8 +12577,8 @@
       <node id="8718469662518951581" at="152,68,185,11" concept="8" />
       <node id="8718469662518951581" at="147,0,187,0" concept="9" trace="withRedirectedContext#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)V" />
       <node id="8718469662518951581" at="145,11,214,65" concept="4" />
-      <node id="8718469662518951581" at="75,142,215,5" concept="0" />
-      <node id="8718469662518951581" at="75,0,217,0" concept="9" trace="sideTransformActions_8718469662518951581#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;Ljava/util/List;)V" />
+      <node id="8718469662518951581" at="75,133,215,5" concept="0" />
+      <node id="8718469662518951581" at="75,0,217,0" concept="9" trace="sideTransformActions_ret20j_k0a#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;Ljava/util/List;)V" />
       <scope id="8718469662518951581" at="148,33,149,19" />
       <scope id="8718469662518951581" at="155,53,156,33" />
       <scope id="8718469662518951581" at="164,62,165,40" />
@@ -12692,7 +12692,7 @@
         <var name="redirectedAfter" id="8718469662518951581" />
         <var name="redirectedBefore" id="8718469662518951581" />
       </scope>
-      <scope id="8718469662518951581" at="75,142,215,5" />
+      <scope id="8718469662518951581" at="75,133,215,5" />
       <scope id="8718469662518951581" at="75,0,217,0">
         <var name="_context" id="8718469662518951581" />
         <var name="result" id="8718469662518951581" />

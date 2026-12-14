@@ -64,7 +64,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("com.mbeddr.mpsutil.blutil.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      sideTransformActions_8718469662518951581(_context, result);
+      sideTransformActions_ret20j_k0a(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
@@ -72,7 +72,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
 
-  private void sideTransformActions_8718469662518951581(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_ret20j_k0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());

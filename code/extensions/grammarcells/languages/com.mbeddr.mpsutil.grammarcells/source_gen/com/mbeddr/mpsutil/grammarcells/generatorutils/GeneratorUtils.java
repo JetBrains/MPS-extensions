@@ -12,6 +12,7 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import com.mbeddr.mpsutil.grammarcells.behavior.IncludeParentSideTransformations__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
@@ -90,22 +91,20 @@ public class GeneratorUtils {
     return ListSequence.fromList(CellModelTraversalUtil.collectLeafsBeforeAfter(flag, false)).all((it) -> SNodeOperations.isInstanceOf(it, CONCEPTS.FlagCell$sR));
   }
 
-  public static SNode singleReturnExpression(SNode cell) {
-    return getSingleReturnExpressionOfStatementList(SLinkOperations.getTarget(SLinkOperations.getTarget(cell, LINKS.factory$lg2v), LINKS.body$e68K));
-  }
 
   public static SNode getSingleReturnExpressionOfStatementList(SNode sl) {
-    if (ListSequence.fromList(SLinkOperations.getChildren(sl, LINKS.statement$53DE)).count() != 1) {
+    List<SNode> statements = ListSequence.fromList(SLinkOperations.getChildren(sl, LINKS.statement$53DE)).where((it) -> !(SConceptOperations.isExactly(SNodeOperations.asSConcept(SNodeOperations.getConcept(it)), CONCEPTS.Statement$P6) || SNodeOperations.isInstanceOf(it, CONCEPTS.SingleLineComment$Kw))).toList();
+    if (ListSequence.fromList(statements).count() != 1) {
       return null;
     }
     {
-      final SNode es = ListSequence.fromList(SLinkOperations.getChildren(sl, LINKS.statement$53DE)).first();
+      final SNode es = ListSequence.fromList(statements).first();
       if (SNodeOperations.isInstanceOf(es, CONCEPTS.ExpressionStatement$O8)) {
         return SLinkOperations.getTarget(es, LINKS.expression$5L7M);
       }
     }
     {
-      final SNode rs = ListSequence.fromList(SLinkOperations.getChildren(sl, LINKS.statement$53DE)).first();
+      final SNode rs = ListSequence.fromList(statements).first();
       if (SNodeOperations.isInstanceOf(rs, CONCEPTS.ReturnStatement$lt)) {
         return SLinkOperations.getTarget(rs, LINKS.expression$eJ92);
       }
@@ -146,6 +145,8 @@ public class GeneratorUtils {
     /*package*/ static final SInterfaceConcept IActionGeneratingCell$DN = MetaAdapterFactory.getInterfaceConcept(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0x6630b015328a6ef4L, "com.mbeddr.mpsutil.grammarcells.structure.IActionGeneratingCell");
     /*package*/ static final SConcept EditorComponentDeclaration$WM = MetaAdapterFactory.getConcept(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xfb35c2bb47L, "jetbrains.mps.lang.editor.structure.EditorComponentDeclaration");
     /*package*/ static final SConcept FlagCell$sR = MetaAdapterFactory.getConcept(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0x6630b0153285f979L, "com.mbeddr.mpsutil.grammarcells.structure.FlagCell");
+    /*package*/ static final SConcept Statement$P6 = MetaAdapterFactory.getConcept(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc56b215L, "jetbrains.mps.baseLanguage.structure.Statement");
+    /*package*/ static final SConcept SingleLineComment$Kw = MetaAdapterFactory.getConcept(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0x57d533a7af15ed3aL, "jetbrains.mps.baseLanguage.structure.SingleLineComment");
     /*package*/ static final SConcept ExpressionStatement$O8 = MetaAdapterFactory.getConcept(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc56b213L, "jetbrains.mps.baseLanguage.structure.ExpressionStatement");
     /*package*/ static final SConcept ReturnStatement$lt = MetaAdapterFactory.getConcept(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc67c7feL, "jetbrains.mps.baseLanguage.structure.ReturnStatement");
     /*package*/ static final SConcept BracketsCell$_l = MetaAdapterFactory.getConcept(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0x17d295d81abcec55L, "com.mbeddr.mpsutil.grammarcells.structure.BracketsCell");
@@ -161,8 +162,6 @@ public class GeneratorUtils {
     /*package*/ static final SContainmentLink cellModel$L8Uc = MetaAdapterFactory.getContainmentLink(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xfba0eb7c50L, 0xfba0ec5415L, "cellModel");
     /*package*/ static final SContainmentLink substituteCondition$vs72 = MetaAdapterFactory.getContainmentLink(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0x6630b0153285f979L, 0x6b9172ad670eba0L, "substituteCondition");
     /*package*/ static final SContainmentLink descriptionText$ugUz = MetaAdapterFactory.getContainmentLink(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0xbc641994688c670L, 0xbc641994688c671L, "descriptionText");
-    /*package*/ static final SContainmentLink factory$lg2v = MetaAdapterFactory.getContainmentLink(0x9d69e71978c84286L, 0x90dbfb19c107d049L, 0x64ed262bf015e703L, 0x64ed262bf015e742L, "factory");
-    /*package*/ static final SContainmentLink body$e68K = MetaAdapterFactory.getContainmentLink(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0x108bbca0f48L, 0x108bbd29b4aL, "body");
     /*package*/ static final SContainmentLink statement$53DE = MetaAdapterFactory.getContainmentLink(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc56b200L, 0xf8cc6bf961L, "statement");
     /*package*/ static final SContainmentLink expression$5L7M = MetaAdapterFactory.getContainmentLink(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc56b213L, 0xf8cc56b214L, "expression");
     /*package*/ static final SContainmentLink expression$eJ92 = MetaAdapterFactory.getContainmentLink(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0xf8cc67c7feL, 0xf8cc6bf96cL, "expression");

@@ -1696,32 +1696,32 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("com.mbeddr.mpsutil.grammarcells.sandboxlang.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      sideTransformActions_1040918250055900205(_context, result);
-      sideTransformActions_1040918250055907054(_context, result);
-      sideTransformActions_1040918250055907408(_context, result);
-      sideTransformActions_1040918250055907848(_context, result);
-      sideTransformActions_1040918250055908281(_context, result);
-      sideTransformActions_1040918250055904664(_context, result);
-      sideTransformActions_1040918250055904713(_context, result);
-      sideTransformActions_1040918250055896409(_context, result);
-      sideTransformActions_1040918250055896415(_context, result);
-      sideTransformActions_1040918250055904271(_context, result);
-      sideTransformActions_1040918250055897337(_context, result);
-      sideTransformActions_1040918250055895807(_context, result);
-      sideTransformActions_1040918250055907301(_context, result);
-      sideTransformActions_1040918250055909320(_context, result);
-      sideTransformActions_1040918250055897772(_context, result);
-      sideTransformActions_1040918250055896513(_context, result);
-      sideTransformActions_1040918250055907337(_context, result);
-      sideTransformActions_1040918250055897288(_context, result);
-      sideTransformActions_1040918250055898964(_context, result);
-      sideTransformActions_1040918250055905045(_context, result);
-      sideTransformActions_1040918250055899793(_context, result);
-      sideTransformActions_1040918250055902518(_context, result);
-      sideTransformActions_1040918250055903188(_context, result);
-      sideTransformActions_1040918250055902800(_context, result);
-      sideTransformActions_1040918250055905070(_context, result);
-      sideTransformActions_1040918250055904155(_context, result);
+      sideTransformActions_6y3vt7_b0(_context, result);
+      sideTransformActions_jck34j_m0a(_context, result);
+      sideTransformActions_jck34j_p0a(_context, result);
+      sideTransformActions_jck34j_c81a0(_context, result);
+      sideTransformActions_jck34j_f81a0(_context, result);
+      sideTransformActions_ma787l_c0(_context, result);
+      sideTransformActions_77b7v4_c0(_context, result);
+      sideTransformActions_y1p9lm_a0a(_context, result);
+      sideTransformActions_lfy4ev_a0a(_context, result);
+      sideTransformActions_i0gfbw_a1a0a(_context, result);
+      sideTransformActions_5rfjfg_a0a0(_context, result);
+      sideTransformActions_byzwos_a0(_context, result);
+      sideTransformActions_uefsp_a0a0a(_context, result);
+      sideTransformActions_uefsp_a2a0a(_context, result);
+      sideTransformActions_n7u4py_a0a0(_context, result);
+      sideTransformActions_ktk2q4_a0a0a(_context, result);
+      sideTransformActions_ktk2q4_a0a0(_context, result);
+      sideTransformActions_dppcrm_a1a0(_context, result);
+      sideTransformActions_llmizi_a0a0(_context, result);
+      sideTransformActions_rlx9j7_a0(_context, result);
+      sideTransformActions_6i7014_a0a(_context, result);
+      sideTransformActions_jxskq_a0a0(_context, result);
+      sideTransformActions_d0ulvq_a0a0(_context, result);
+      sideTransformActions_wjdmg3_a0a0(_context, result);
+      sideTransformActions_ch298o_a0a0(_context, result);
+      sideTransformActions_jtm1md_a0(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
@@ -1729,7 +1729,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
 
-  private void sideTransformActions_1040918250055900205(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_6y3vt7_b0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -1744,7 +1744,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
         final SNode sourceNode = parentContext.getNode();
         final SNode node = sourceNode;
         return new Object() {
-          public boolean renderingCondition(final SNode node) {
+          public boolean query() {
             if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("EditorContext" + editorContext);
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("Node:" + SNodeOperations.present(node));
@@ -1754,13 +1754,13 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
             }
             return node.getProperty(PROPS.intProperty$EBD9) != null;
           }
-        }.renderingCondition(sourceNode);
+        }.query();
       })));
       ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.OptionalProperty$hO) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
         final SNode sourceNode = parentContext.getNode();
         final SNode node = sourceNode;
         return new Object() {
-          public boolean renderingCondition(final SNode node) {
+          public boolean query() {
             if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("EditorContext" + editorContext);
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("Node:" + SNodeOperations.present(node));
@@ -1770,13 +1770,13 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
             }
             return node.getProperty(PROPS.intProperty$EBD9) != null;
           }
-        }.renderingCondition(sourceNode);
+        }.query();
       })));
       ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.OptionalProperty$hO) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
         final SNode sourceNode = parentContext.getNode();
         final SNode node = sourceNode;
         return new Object() {
-          public boolean renderingCondition(final SNode node) {
+          public boolean query() {
             if (!(((_FunctionTypes._return_P0_E0<Boolean>) () -> {
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("EditorContext" + editorContext);
               LogContext.with(GrammarActionsDescriptor.class, null, null, null).debug("Node:" + SNodeOperations.present(node));
@@ -1786,7 +1786,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
             }
             return node.getProperty(PROPS.intProperty$EBD9) != null;
           }
-        }.renderingCondition(sourceNode);
+        }.query();
       })));
       new Object() {
         public void withRedirectedContext(final TransformationMenuContext _context) {
@@ -1863,7 +1863,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055907054(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jck34j_m0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -2263,7 +2263,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055907408(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jck34j_p0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -2664,7 +2664,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055907848(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jck34j_c81a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -3073,7 +3073,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055908281(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jck34j_f81a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -3483,7 +3483,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055904664(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_ma787l_c0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -3589,7 +3589,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055904713(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_77b7v4_c0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       final EditorContext editorContext = _context.getEditorContext();
       List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
@@ -3695,7 +3695,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }.withRedirectedContext(redirectedBefore, redirectedAfter);
     }
   }
-  private void sideTransformActions_1040918250055896409(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_y1p9lm_a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3716,7 +3716,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055896415(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_lfy4ev_a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3737,7 +3737,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055904271(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_i0gfbw_a1a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3758,7 +3758,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055897337(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_5rfjfg_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3852,7 +3852,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055895807(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_byzwos_a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3873,7 +3873,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055907301(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_uefsp_a0a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -3962,7 +3962,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055909320(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_uefsp_a2a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4046,7 +4046,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055897772(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_n7u4py_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4067,7 +4067,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055896513(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_ktk2q4_a0a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4147,7 +4147,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055907337(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_ktk2q4_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4227,7 +4227,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055897288(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_dppcrm_a1a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4311,7 +4311,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055898964(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_llmizi_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4395,7 +4395,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055905045(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_rlx9j7_a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4416,7 +4416,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055899793(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_6i7014_a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4497,7 +4497,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055902518(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jxskq_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4518,7 +4518,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055903188(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_d0ulvq_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4539,7 +4539,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055902800(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_wjdmg3_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4560,7 +4560,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055905070(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_ch298o_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
@@ -4581,7 +4581,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
       }
     }
   }
-  private void sideTransformActions_1040918250055904155(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+  private void sideTransformActions_jtm1md_a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
     {
       boolean sideEnabled = false;
       sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;

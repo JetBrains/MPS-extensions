@@ -12291,33 +12291,13 @@
         <node concept="3zFVjK" id="4OX3Fq58uzj" role="3zH0cK">
           <node concept="3clFbS" id="4OX3Fq58uzk" role="2VODD2">
             <node concept="3cpWs6" id="4OX3Fq58BD1" role="3cqZAp">
-              <node concept="3cpWs3" id="4OX3Fq58BD2" role="3cqZAk">
-                <node concept="Xl_RD" id="4OX3Fq58BD3" role="3uHU7B">
-                  <property role="Xl_RC" value="sideTransformActions_" />
-                </node>
-                <node concept="2OqwBi" id="4OX3Fq58BF9" role="3uHU7w">
-                  <node concept="liA8E" id="4OX3Fq58BFa" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~String.replaceAll(java.lang.String,java.lang.String)" resolve="replaceAll" />
-                    <node concept="Xl_RD" id="4OX3Fq58BFb" role="37wK5m">
-                      <property role="Xl_RC" value="[^A-Za-z0-9]" />
-                    </node>
-                    <node concept="Xl_RD" id="4OX3Fq58BFc" role="37wK5m">
-                      <property role="Xl_RC" value="_" />
-                    </node>
+              <node concept="2OqwBi" id="5S3Yv2vpnCl" role="3cqZAk">
+                <node concept="1iwH7S" id="5S3Yv2vpnCm" role="2Oq$k0" />
+                <node concept="2piZGk" id="5S3Yv2vpnCn" role="2OqNvi">
+                  <node concept="Xl_RD" id="5S3Yv2vpnCo" role="2piZGb">
+                    <property role="Xl_RC" value="sideTransformActions" />
                   </node>
-                  <node concept="2OqwBi" id="4OX3Fq5kAzd" role="2Oq$k0">
-                    <node concept="2OqwBi" id="4OX3Fq5kAyN" role="2Oq$k0">
-                      <node concept="2JrnkZ" id="4OX3FqjnWk3" role="2Oq$k0">
-                        <node concept="30H73N" id="4OX3FqjnWk4" role="2JrQYb" />
-                      </node>
-                      <node concept="liA8E" id="4OX3Fq5kAyO" role="2OqNvi">
-                        <ref role="37wK5l" to="mhbf:~SNode.getNodeId()" resolve="getNodeId" />
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="4OX3Fq5kAze" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
-                    </node>
-                  </node>
+                  <node concept="30H73N" id="5S3Yv2vpnCp" role="2pr8EU" />
                 </node>
               </node>
             </node>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:f170cc83-d023-44ff-9270-a4f90297a91e(main@generator)">
+<model ref="r:f170cc83-d023-44ff-9270-a4f90297a91e(de.itemis.mps.modelmerger.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="c7d5b9dd-a05f-4be2-bc73-f2e16994cc67" name="jetbrains.mps.baseLanguage.lightweightdsl" version="1" />

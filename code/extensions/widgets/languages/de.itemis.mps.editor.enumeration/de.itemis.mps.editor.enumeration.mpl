@@ -85,7 +85,7 @@
           <greater-priority-mapping>
             <generator generatorUID="c4874fb0-6867-4cee-bc7e-cfcb604ef57a(de.itemis.mps.editor.enumeration#2135528801629812575)" />
             <external-mapping>
-              <mapping-node modelUID="r:0d172648-be96-4f10-9f8d-fca36198db26(main@generator)" nodeID="2135528801629812576" />
+              <mapping-node modelUID="r:0d172648-be96-4f10-9f8d-fca36198db26(de.itemis.mps.editor.enumeration.generator.template.main@generator)" nodeID="2135528801629812576" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>

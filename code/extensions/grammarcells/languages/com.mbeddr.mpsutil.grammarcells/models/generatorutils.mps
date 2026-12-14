@@ -1089,41 +1089,6 @@
       <node concept="3Tm1VV" id="Fl4gGu042" role="1B3o_S" />
     </node>
     <node concept="2tJIrI" id="Fl4gGu043" role="jymVt" />
-    <node concept="2YIFZL" id="Fl4gGuSRE1" role="jymVt">
-      <property role="TrG5h" value="singleReturnExpression" />
-      <property role="DiZV1" value="false" />
-      <property role="od$2w" value="false" />
-      <node concept="3clFbS" id="Fl4gGu044" role="3clF47">
-        <node concept="3clFbF" id="4OX3Fqey8yK" role="3cqZAp">
-          <node concept="1rXfSq" id="4OX3Fqey8yI" role="3clFbG">
-            <ref role="37wK5l" node="4OX3Fqep8kL" resolve="getSingleReturnExpressionOfStatementList" />
-            <node concept="2OqwBi" id="4OX3FqeycGI" role="37wK5m">
-              <node concept="2OqwBi" id="4OX3FqeycGJ" role="2Oq$k0">
-                <node concept="37vLTw" id="4OX3FqeycGK" role="2Oq$k0">
-                  <ref role="3cqZAo" node="Fl4gGu003" resolve="cell" />
-                </node>
-                <node concept="3TrEf2" id="4OX3FqeycGL" role="2OqNvi">
-                  <ref role="3Tt5mk" to="teg0:6jH9yJK5ut2" resolve="factory" />
-                </node>
-              </node>
-              <node concept="3TrEf2" id="4OX3FqeycGM" role="2OqNvi">
-                <ref role="3Tt5mk" to="tpee:gyVODHa" resolve="body" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="37vLTG" id="Fl4gGu003" role="3clF46">
-        <property role="TrG5h" value="cell" />
-        <node concept="3Tqbb2" id="Fl4gGu059" role="1tU5fm">
-          <ref role="ehGHo" to="teg0:6jH9yJK5us3" resolve="NodeSubstituteCell" />
-        </node>
-      </node>
-      <node concept="3Tqbb2" id="Fl4gGu060" role="3clF45">
-        <ref role="ehGHo" to="tpee:fz3vP1J" resolve="Expression" />
-      </node>
-      <node concept="3Tm1VV" id="Fl4gGu061" role="1B3o_S" />
-    </node>
     <node concept="2tJIrI" id="4OX3Fqey1en" role="jymVt" />
     <node concept="2YIFZL" id="4OX3Fqep8kL" role="jymVt">
       <property role="TrG5h" value="getSingleReturnExpressionOfStatementList" />

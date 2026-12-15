@@ -19,13 +19,12 @@
       <unit at="20,0,124,0" name="de.itemis.mps.changelog.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="211,0,214,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="215,0,218,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="123,47,127,15" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$3$2" />
-      <unit at="117,57,122,15" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$3$1" />
-      <unit at="130,61,154,17" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$3$3" />
-      <unit at="109,12,185,9" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$3" />
-      <unit at="43,0,219,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor" />
+      <unit at="210,0,213,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="214,0,217,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="125,55,130,13" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$1$1" />
+      <unit at="134,59,158,15" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$1$2" />
+      <unit at="117,10,189,7" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$1" />
+      <unit at="43,0,218,0" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_ChangeSection.java">
       <unit at="44,0,47,0" name="de.itemis.mps.changelog.editor.GrammarCellsSubstituteMenu_ChangeSection$CONCEPTS" />
@@ -1349,62 +1348,62 @@
   </root>
   <root nodeRef="r:59d0704b-fe11-45f5-812e-d1676afe357e(de.itemis.mps.changelog.editor)/961540447467306340">
     <file name="GrammarActionsDescriptor.java">
-      <node id="961540447467306414" at="71,408,72,59" concept="7" />
-      <node id="961540447467306414" at="72,59,73,22" concept="8" />
-      <node id="961540447467306387" at="75,408,76,59" concept="7" />
-      <node id="961540447467306387" at="76,59,77,22" concept="8" />
-      <node id="961540447467306373" at="79,408,80,59" concept="7" />
-      <node id="961540447467306373" at="80,59,81,22" concept="8" />
-      <node id="961540447467306354" at="83,408,84,59" concept="7" />
-      <node id="961540447467306354" at="84,59,85,22" concept="8" />
-      <node id="961540447467306342" at="87,408,88,59" concept="7" />
-      <node id="961540447467306342" at="88,59,89,22" concept="8" />
-      <node id="961540447468104580" at="93,407,94,59" concept="7" />
-      <node id="961540447468104580" at="96,59,97,69" concept="8" />
-      <node id="961540447467306493" at="101,407,102,59" concept="7" />
-      <node id="961540447467306493" at="104,59,105,69" concept="8" />
-      <node id="961540447468104580" at="96,0,99,0" concept="6" trace="renderingCondition#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="961540447467306493" at="104,0,107,0" concept="6" trace="renderingCondition#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="961540447467306414" at="70,315,74,13" concept="2" />
-      <node id="961540447467306387" at="74,13,78,13" concept="2" />
-      <node id="961540447467306373" at="78,13,82,13" concept="2" />
-      <node id="961540447467306354" at="82,13,86,13" concept="2" />
-      <node id="961540447467306342" at="86,13,90,13" concept="2" />
-      <node id="961540447468104580" at="94,59,99,43" concept="8" />
-      <node id="961540447467306493" at="102,59,107,43" concept="8" />
-      <node id="961540447468104580" at="92,314,100,13" concept="2" />
-      <node id="961540447467306493" at="100,13,108,13" concept="2" />
-      <scope id="961540447468104580" at="96,59,97,69" />
-      <scope id="961540447467306493" at="104,59,105,69" />
-      <scope id="961540447467306414" at="71,408,73,22">
+      <node id="961540447467306414" at="80,406,81,57" concept="7" />
+      <node id="961540447467306414" at="81,57,82,38" concept="7" />
+      <node id="961540447467306414" at="82,38,83,20" concept="8" />
+      <node id="961540447467306387" at="85,406,86,57" concept="7" />
+      <node id="961540447467306387" at="86,57,87,38" concept="7" />
+      <node id="961540447467306387" at="87,38,88,20" concept="8" />
+      <node id="961540447467306373" at="90,406,91,57" concept="7" />
+      <node id="961540447467306373" at="91,57,92,38" concept="7" />
+      <node id="961540447467306373" at="92,38,93,20" concept="8" />
+      <node id="961540447467306354" at="95,406,96,57" concept="7" />
+      <node id="961540447467306354" at="96,57,97,38" concept="7" />
+      <node id="961540447467306354" at="97,38,98,20" concept="8" />
+      <node id="961540447467306342" at="100,406,101,57" concept="7" />
+      <node id="961540447467306342" at="101,57,102,38" concept="7" />
+      <node id="961540447467306342" at="102,38,103,20" concept="8" />
+      <node id="961540447468104580" at="107,405,108,57" concept="7" />
+      <node id="961540447468104580" at="108,57,109,38" concept="7" />
+      <node id="961540447468104580" at="109,38,110,63" concept="8" />
+      <node id="961540447467306493" at="112,405,113,57" concept="7" />
+      <node id="961540447467306493" at="113,57,114,38" concept="7" />
+      <node id="961540447467306493" at="114,38,115,63" concept="8" />
+      <node id="961540447467306414" at="79,313,84,11" concept="2" />
+      <node id="961540447467306387" at="84,11,89,11" concept="2" />
+      <node id="961540447467306373" at="89,11,94,11" concept="2" />
+      <node id="961540447467306354" at="94,11,99,11" concept="2" />
+      <node id="961540447467306342" at="99,11,104,11" concept="2" />
+      <node id="961540447468104580" at="106,312,111,11" concept="2" />
+      <node id="961540447467306493" at="111,11,116,11" concept="2" />
+      <scope id="961540447467306414" at="80,406,83,20">
+        <var name="node" id="961540447467306414" />
         <var name="sourceNode" id="961540447467306414" />
       </scope>
-      <scope id="961540447467306387" at="75,408,77,22">
+      <scope id="961540447467306387" at="85,406,88,20">
+        <var name="node" id="961540447467306387" />
         <var name="sourceNode" id="961540447467306387" />
       </scope>
-      <scope id="961540447467306373" at="79,408,81,22">
+      <scope id="961540447467306373" at="90,406,93,20">
+        <var name="node" id="961540447467306373" />
         <var name="sourceNode" id="961540447467306373" />
       </scope>
-      <scope id="961540447467306354" at="83,408,85,22">
+      <scope id="961540447467306354" at="95,406,98,20">
+        <var name="node" id="961540447467306354" />
         <var name="sourceNode" id="961540447467306354" />
       </scope>
-      <scope id="961540447467306342" at="87,408,89,22">
+      <scope id="961540447467306342" at="100,406,103,20">
+        <var name="node" id="961540447467306342" />
         <var name="sourceNode" id="961540447467306342" />
       </scope>
-      <scope id="961540447468104580" at="96,0,99,0">
+      <scope id="961540447468104580" at="107,405,110,63">
         <var name="node" id="961540447468104580" />
-      </scope>
-      <scope id="961540447467306493" at="104,0,107,0">
-        <var name="node" id="961540447467306493" />
-      </scope>
-      <scope id="961540447468104580" at="93,407,99,43">
         <var name="sourceNode" id="961540447468104580" />
       </scope>
-      <scope id="961540447467306493" at="101,407,107,43">
+      <scope id="961540447467306493" at="112,405,115,63">
+        <var name="node" id="961540447467306493" />
         <var name="sourceNode" id="961540447467306493" />
       </scope>
-      <unit id="961540447468104580" at="95,21,99,11" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$1" />
-      <unit id="961540447467306493" at="103,21,107,11" name="de.itemis.mps.changelog.editor.GrammarActionsDescriptor$2" />
     </file>
     <file name="SemanticVersion_Editor.java">
       <node id="961540447467306340" at="11,79,12,81" concept="8" />

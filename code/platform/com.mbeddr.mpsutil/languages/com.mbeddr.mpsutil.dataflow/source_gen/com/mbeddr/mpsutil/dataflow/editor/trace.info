@@ -18,7 +18,7 @@
       <unit at="19,0,104,0" name="com.mbeddr.mpsutil.dataflow.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="26,0,75,0" name="com.mbeddr.mpsutil.dataflow.editor.GrammarActionsDescriptor" />
+      <unit at="26,0,76,0" name="com.mbeddr.mpsutil.dataflow.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_BuilderModeReference.java">
       <unit at="44,0,47,0" name="com.mbeddr.mpsutil.dataflow.editor.GrammarCellsSubstituteMenu_BuilderModeReference$CONCEPTS" />
@@ -674,19 +674,19 @@
       <node id="7155423771307545000" at="343,90,344,107" concept="6" />
       <node id="7155423771307545000" at="344,107,345,45" concept="6" />
       <node id="7155423771307545000" at="345,45,346,59" concept="6" />
-      <node id="7155423771307545000" at="348,47,349,59" concept="7" />
-      <node id="7155423771307545000" at="351,16,352,0" concept="9" />
-      <node id="7155423771307545000" at="356,56,357,51" concept="6" />
-      <node id="7155423771307545000" at="357,51,358,65" concept="6" />
-      <node id="7155423771307545000" at="358,65,359,152" concept="6" />
-      <node id="7155423771307545000" at="362,54,363,48" concept="7" />
-      <node id="7155423771307545000" at="366,74,367,92" concept="8" />
-      <node id="7155423771307545000" at="367,92,368,22" concept="7" />
-      <node id="7155423771307545000" at="371,7,372,20" concept="7" />
-      <node id="7155423771307545000" at="377,0,378,0" concept="10" trace="variable$i5Ws" />
-      <node id="7155423771307545000" at="378,0,379,0" concept="10" trace="value$aJtk" />
-      <node id="7155423771307545000" at="379,0,380,0" concept="10" trace="source$BY7P" />
-      <node id="7155423771307545000" at="383,0,384,0" concept="10" trace="EmitMapStatement$So" />
+      <node id="7155423771307545000" at="346,59,347,121" concept="6" />
+      <node id="7155423771307545000" at="347,121,348,0" concept="9" />
+      <node id="7155423771307545000" at="352,56,353,51" concept="6" />
+      <node id="7155423771307545000" at="353,51,354,65" concept="6" />
+      <node id="7155423771307545000" at="354,65,355,152" concept="6" />
+      <node id="7155423771307545000" at="358,54,359,48" concept="7" />
+      <node id="7155423771307545000" at="362,74,363,92" concept="8" />
+      <node id="7155423771307545000" at="363,92,364,22" concept="7" />
+      <node id="7155423771307545000" at="367,7,368,20" concept="7" />
+      <node id="7155423771307545000" at="373,0,374,0" concept="10" trace="variable$i5Ws" />
+      <node id="7155423771307545000" at="374,0,375,0" concept="10" trace="value$aJtk" />
+      <node id="7155423771307545000" at="375,0,376,0" concept="10" trace="source$BY7P" />
+      <node id="7155423771307545000" at="379,0,380,0" concept="10" trace="EmitMapStatement$So" />
       <node id="7155423771307545000" at="51,0,53,0" concept="3" trace="myNode" />
       <node id="7155423771307545000" at="121,0,123,0" concept="3" trace="myNode" />
       <node id="7155423771307545000" at="182,0,184,0" concept="3" trace="myNode" />
@@ -707,7 +707,6 @@
       <node id="7155423771307545000" at="306,87,309,7" concept="4" />
       <node id="7155423771307545000" at="309,7,312,7" concept="4" />
       <node id="7155423771307545000" at="328,0,331,0" concept="5" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="7155423771307545000" at="348,0,351,0" concept="5" trace="queryStringOrSequence#()Ljava/lang/Object;" />
       <node id="7155423771307545000" at="54,0,58,0" concept="1" trace="EmitMapStatement_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7155423771307545000" at="116,0,120,0" concept="5" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="124,0,128,0" concept="1" trace="variableSingleRoleHandler_8m4gvn_b0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -715,18 +714,17 @@
       <node id="7155423771307545000" at="185,0,189,0" concept="1" trace="valueSingleRoleHandler_8m4gvn_d0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7155423771307545000" at="277,0,281,0" concept="5" trace="createRefNode_2#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="285,0,289,0" concept="1" trace="sourceSingleRoleHandler_8m4gvn_b0a4a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="7155423771307545000" at="361,0,365,0" concept="5" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="7155423771307545000" at="366,0,370,0" concept="5" trace="getShortDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="7155423771307545000" at="357,0,361,0" concept="5" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="7155423771307545000" at="362,0,366,0" concept="5" trace="getShortDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
       <node id="7155423771307545000" at="59,0,64,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7155423771307545000" at="101,54,106,15" concept="6" />
       <node id="7155423771307545000" at="129,0,134,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7155423771307545000" at="190,0,195,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7155423771307545000" at="235,33,240,5" concept="4" />
       <node id="7155423771307545000" at="290,0,295,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="7155423771307545000" at="346,59,351,16" concept="6" />
       <node id="1230468843035" at="171,0,177,0" concept="5" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="249,49,255,16" concept="6" />
-      <node id="7155423771307545000" at="355,0,361,0" concept="5" trace="execute#(Ljava/lang/String;)V" />
+      <node id="7155423771307545000" at="351,0,357,0" concept="5" trace="execute#(Ljava/lang/String;)V" />
       <node id="7155423771307545000" at="135,0,142,0" concept="5" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="196,0,203,0" concept="5" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="261,0,268,0" concept="5" trace="createCollection_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -748,9 +746,9 @@
       <node id="7155423771307545000" at="214,0,228,0" concept="5" trace="createEmptyCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="314,0,328,0" concept="5" trace="createEmptyCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7155423771307545000" at="101,0,116,0" concept="5" trace="createReadOnlyModelAccessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7155423771307545000" at="353,62,370,11" concept="2" />
-      <node id="7155423771307545000" at="352,0,371,7" concept="4" />
-      <node id="7155423771307545000" at="341,0,374,0" concept="5" trace="createItems#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
+      <node id="7155423771307545000" at="349,62,366,11" concept="2" />
+      <node id="7155423771307545000" at="348,0,367,7" concept="4" />
+      <node id="7155423771307545000" at="341,0,370,0" concept="5" trace="createItems#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
       <scope id="7155423771307545000" at="61,26,62,18" />
       <scope id="7155423771307545000" at="65,39,66,55" />
       <scope id="7155423771307545000" at="71,54,72,95" />
@@ -775,8 +773,7 @@
       <scope id="7155423771307545000" at="310,42,311,47" />
       <scope id="7155423771307545000" at="324,17,325,42" />
       <scope id="7155423771307545000" at="328,40,329,27" />
-      <scope id="7155423771307545000" at="348,47,349,59" />
-      <scope id="7155423771307545000" at="362,54,363,48" />
+      <scope id="7155423771307545000" at="358,54,359,48" />
       <scope id="7155423771307545000" at="54,96,56,18" />
       <scope id="7155423771307545000" at="116,40,118,33">
         <var name="provider" id="7155423771307545000" />
@@ -790,7 +787,7 @@
         <var name="provider" id="7155423771307545000" />
       </scope>
       <scope id="7155423771307545000" at="285,124,287,25" />
-      <scope id="7155423771307545000" at="366,74,368,22" />
+      <scope id="7155423771307545000" at="362,74,364,22" />
       <scope id="7155423771307545000" at="65,0,68,0" />
       <scope id="7155423771307545000" at="98,0,101,0" />
       <scope id="7155423771307545000" at="103,0,106,0" />
@@ -799,8 +796,7 @@
       <scope id="7155423771307545000" at="243,0,246,0" />
       <scope id="7155423771307545000" at="258,0,261,0" />
       <scope id="7155423771307545000" at="328,0,331,0" />
-      <scope id="7155423771307545000" at="348,0,351,0" />
-      <scope id="7155423771307545000" at="356,56,359,152">
+      <scope id="7155423771307545000" at="352,56,355,152">
         <var name="editorContext" id="7155423771307545000" />
         <var name="newNode" id="7155423771307545000" />
         <var name="sourceNode" id="7155423771307545000" />
@@ -833,8 +829,8 @@
         <var name="context" id="7155423771307545000" />
         <var name="ownerNode" id="7155423771307545000" />
       </scope>
-      <scope id="7155423771307545000" at="361,0,365,0" />
-      <scope id="7155423771307545000" at="366,0,370,0">
+      <scope id="7155423771307545000" at="357,0,361,0" />
+      <scope id="7155423771307545000" at="362,0,366,0">
         <var name="pattern" id="7155423771307545000" />
       </scope>
       <scope id="7155423771307545000" at="59,0,64,0" />
@@ -870,7 +866,7 @@
       <scope id="1230468843035" at="171,0,177,0" />
       <scope id="7155423771307545000" at="206,87,212,7" />
       <scope id="7155423771307545000" at="306,87,312,7" />
-      <scope id="7155423771307545000" at="355,0,361,0">
+      <scope id="7155423771307545000" at="351,0,357,0">
         <var name="pattern" id="7155423771307545000" />
       </scope>
       <scope id="7155423771307545000" at="69,66,76,22">
@@ -945,26 +941,25 @@
       <scope id="7155423771307545000" at="214,0,228,0" />
       <scope id="7155423771307545000" at="314,0,328,0" />
       <scope id="7155423771307545000" at="101,0,116,0" />
-      <scope id="7155423771307545000" at="353,62,370,11" />
-      <scope id="7155423771307545000" at="343,90,372,20">
+      <scope id="7155423771307545000" at="349,62,366,11" />
+      <scope id="7155423771307545000" at="343,90,368,20">
         <var name="editorContext" id="7155423771307545000" />
         <var name="matchingTexts" id="7155423771307545000" />
         <var name="result" id="7155423771307545000" />
         <var name="sourceNode" id="7155423771307545000" />
       </scope>
-      <scope id="7155423771307545000" at="341,0,374,0">
+      <scope id="7155423771307545000" at="341,0,370,0">
         <var name="ctx" id="7155423771307545000" />
       </scope>
-      <unit id="7155423771307545000" at="382,0,385,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$CONCEPTS" />
+      <unit id="7155423771307545000" at="378,0,381,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$CONCEPTS" />
       <unit id="7155423771307545000" at="102,88,106,5" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$1" />
-      <unit id="7155423771307545000" at="347,49,351,7" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$GenericMenuPart_a0a4a0$1" />
-      <unit id="7155423771307545000" at="376,0,381,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$LINKS" />
-      <unit id="7155423771307545000" at="354,53,370,9" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$GenericMenuPart_a0a4a0$2" />
-      <unit id="7155423771307545000" at="339,0,375,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$GenericMenuPart_a0a4a0" />
+      <unit id="7155423771307545000" at="372,0,377,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$LINKS" />
+      <unit id="7155423771307545000" at="350,53,366,9" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$GenericMenuPart_a0a4a0$1" />
+      <unit id="7155423771307545000" at="339,0,371,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$GenericMenuPart_a0a4a0" />
       <unit id="7155423771307545000" at="120,0,171,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$variableSingleRoleHandler_8m4gvn_b0a" />
       <unit id="7155423771307545000" at="181,0,232,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$valueSingleRoleHandler_8m4gvn_d0a" />
       <unit id="7155423771307545000" at="281,0,332,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a$sourceSingleRoleHandler_8m4gvn_b0a4a0" />
-      <unit id="7155423771307545000" at="50,0,386,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a" />
+      <unit id="7155423771307545000" at="50,0,382,0" name="com.mbeddr.mpsutil.dataflow.editor.EmitMapStatement_EditorBuilder_a" />
     </file>
   </root>
   <root nodeRef="r:26c6b184-18e5-4c5e-af02-c8eb6600447d(com.mbeddr.mpsutil.dataflow.editor)/8261825679169128531">

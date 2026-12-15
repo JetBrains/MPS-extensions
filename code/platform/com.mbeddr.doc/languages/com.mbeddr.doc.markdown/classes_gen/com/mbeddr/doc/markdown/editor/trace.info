@@ -20,10 +20,10 @@
       <unit at="19,0,144,0" name="com.mbeddr.doc.markdown.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="170,0,173,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="174,0,177,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="132,78,143,11" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$2" />
-      <unit at="39,0,178,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor" />
+      <unit at="174,0,177,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="178,0,181,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="141,76,152,9" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor$2" />
+      <unit at="39,0,182,0" name="com.mbeddr.doc.markdown.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_BlockQuote.java">
       <unit at="44,0,47,0" name="com.mbeddr.doc.markdown.editor.GrammarCellsSubstituteMenu_BlockQuote$CONCEPTS" />

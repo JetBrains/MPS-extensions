@@ -12606,12 +12606,12 @@
         </node>
         <node concept="TZ5HA" id="zmSkOOtTHF" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTHG" role="1dT_Ay">
-            <property role="1dT_AB" value="starts in this column is not aligned with, but indented relative to, so that its lines can be told apart from those" />
+            <property role="1dT_AB" value="starts in this column, or left of it because the enclosing group's own block was indented this way, is not aligned" />
           </node>
         </node>
         <node concept="TZ5HA" id="zmSkOOtTHH" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTHI" role="1dT_Ay">
-            <property role="1dT_AB" value="of the enclosing group." />
+            <property role="1dT_AB" value="with, but indented relative to this column, so that its lines can be told apart from those of the enclosing group." />
           </node>
         </node>
       </node>
@@ -12913,22 +12913,27 @@
                       </node>
                     </node>
                     <node concept="3clFbJ" id="2jwXzmg5W3a" role="3cqZAp">
-                      <node concept="3clFbC" id="2jwXzmhFR1$" role="3clFbw">
-                        <node concept="37vLTw" id="2jwXzmhFR1B" role="3uHU7B">
+                      <node concept="2dkUwp" id="zmSkOUHEY8" role="3clFbw">
+                        <node concept="37vLTw" id="zmSkOUHEYb" role="3uHU7B">
                           <ref role="3cqZAo" node="2jwXzmg5W2Q" resolve="alignX" />
                         </node>
-                        <node concept="37vLTw" id="2jwXzmhFR1C" role="3uHU7w">
+                        <node concept="37vLTw" id="zmSkOUHEYc" role="3uHU7w">
                           <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
                         </node>
                       </node>
                       <node concept="3clFbS" id="2jwXzmg5W3w" role="3clFbx">
                         <node concept="3clFbF" id="2jwXzmg5W3x" role="3cqZAp">
-                          <node concept="d57v9" id="2jwXzmhFR1D" role="3clFbG">
-                            <node concept="37vLTw" id="2jwXzmhFR1G" role="37vLTJ">
+                          <node concept="37vLTI" id="zmSkOUHEYd" role="3clFbG">
+                            <node concept="37vLTw" id="zmSkOUHEYg" role="37vLTJ">
                               <ref role="3cqZAo" node="2jwXzmg5W2Q" resolve="alignX" />
                             </node>
-                            <node concept="1rXfSq" id="2jwXzmhFR1H" role="37vLTx">
-                              <ref role="37wK5l" node="2Z1i4czd0pP" resolve="getContinuationIndent" />
+                            <node concept="3cpWs3" id="zmSkOUHEYh" role="37vLTx">
+                              <node concept="37vLTw" id="zmSkOUHEYk" role="3uHU7B">
+                                <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                              </node>
+                              <node concept="1rXfSq" id="zmSkOUHEYl" role="3uHU7w">
+                                <ref role="37wK5l" node="2Z1i4czd0pP" resolve="getContinuationIndent" />
+                              </node>
                             </node>
                           </node>
                         </node>

@@ -18,17 +18,17 @@
   </root>
   <root nodeRef="c0826d77-5349-4d44-b588-5750e22d096b/r:801a3843-ea41-45df-b82a-0a7391e4d717(test.ts.mpsutil.multilingual.concept.sandbox/test.ts.mpsutil.multilingual.concept.sandbox.editor)/4912572611776130391">
     <file name="TestMultilingualNamedImplementer_Editor.java">
-      <node id="4912572611776130391" at="11,79,12,98" concept="6" />
+      <node id="4912572611776130391" at="11,79,12,96" concept="6" />
       <node id="4912572611776130391" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4912572611776130391" at="11,79,12,98" />
+      <scope id="4912572611776130391" at="11,79,12,96" />
       <scope id="4912572611776130391" at="11,0,14,0">
         <var name="editorContext" id="4912572611776130391" />
         <var name="node" id="4912572611776130391" />
       </scope>
       <unit id="4912572611776130391" at="10,0,15,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_Editor" />
     </file>
-    <file name="TestMultilingualNamedImplementer_EditorBuilder_a.java">
-      <node id="4912572611776130391" at="26,112,27,19" concept="9" />
+    <file name="TestMultilingualNamedImplementer_EditorBuilder.java">
+      <node id="4912572611776130391" at="26,110,27,19" concept="9" />
       <node id="4912572611776130391" at="27,19,28,18" concept="1" />
       <node id="4912572611776130391" at="33,26,34,18" concept="6" />
       <node id="4912572611776130391" at="37,39,38,32" concept="6" />
@@ -66,7 +66,7 @@
       <node id="4912572611776130391" at="78,87,81,7" concept="3" />
       <node id="4912572611776130391" at="81,7,84,7" concept="3" />
       <node id="4912572611776130391" at="100,0,103,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="4912572611776130391" at="26,0,30,0" concept="0" trace="TestMultilingualNamedImplementer_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4912572611776130391" at="26,0,30,0" concept="0" trace="TestMultilingualNamedImplementer_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4912572611776130391" at="49,0,53,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4912572611776130391" at="57,0,61,0" concept="0" trace="multiNameSingleRoleHandler_f6weh_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4912572611776130391" at="31,0,36,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -83,7 +83,7 @@
       <scope id="4912572611776130391" at="82,42,83,50" />
       <scope id="4912572611776130391" at="96,17,97,42" />
       <scope id="4912572611776130391" at="100,40,101,30" />
-      <scope id="4912572611776130391" at="26,112,28,18" />
+      <scope id="4912572611776130391" at="26,110,28,18" />
       <scope id="4912572611776130391" at="49,40,51,33">
         <var name="provider" id="4912572611776130391" />
       </scope>
@@ -123,24 +123,24 @@
       </scope>
       <scope id="4912572611776130391" at="87,44,98,7" />
       <scope id="4912572611776130391" at="86,0,100,0" />
-      <unit id="4912572611776130391" at="105,0,108,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder_a$LINKS" />
-      <unit id="4912572611776130391" at="53,0,104,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder_a$multiNameSingleRoleHandler_f6weh_a0" />
-      <unit id="4912572611776130391" at="22,0,109,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder_a" />
+      <unit id="4912572611776130391" at="105,0,108,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder$LINKS" />
+      <unit id="4912572611776130391" at="53,0,104,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder$multiNameSingleRoleHandler_f6weh_a0" />
+      <unit id="4912572611776130391" at="22,0,109,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedImplementer_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="c0826d77-5349-4d44-b588-5750e22d096b/r:801a3843-ea41-45df-b82a-0a7391e4d717(test.ts.mpsutil.multilingual.concept.sandbox/test.ts.mpsutil.multilingual.concept.sandbox.editor)/4912572611776130637">
     <file name="TestMultilingualNamedReferrer_Editor.java">
-      <node id="4912572611776130637" at="11,79,12,95" concept="6" />
+      <node id="4912572611776130637" at="11,79,12,93" concept="6" />
       <node id="4912572611776130637" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4912572611776130637" at="11,79,12,95" />
+      <scope id="4912572611776130637" at="11,79,12,93" />
       <scope id="4912572611776130637" at="11,0,14,0">
         <var name="editorContext" id="4912572611776130637" />
         <var name="node" id="4912572611776130637" />
       </scope>
       <unit id="4912572611776130637" at="10,0,15,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_Editor" />
     </file>
-    <file name="TestMultilingualNamedReferrer_EditorBuilder_a.java">
-      <node id="4912572611776130637" at="40,109,41,19" concept="9" />
+    <file name="TestMultilingualNamedReferrer_EditorBuilder.java">
+      <node id="4912572611776130637" at="40,107,41,19" concept="9" />
       <node id="4912572611776130637" at="41,19,42,18" concept="1" />
       <node id="4912572611776130637" at="47,26,48,18" concept="6" />
       <node id="4912572611776130637" at="51,39,52,32" concept="6" />
@@ -261,7 +261,7 @@
       <node id="4912572611776130637" at="51,0,54,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4912572611776130659" at="119,0,122,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4912572611776130666" at="196,0,199,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4912572611776130637" at="40,0,44,0" concept="0" trace="TestMultilingualNamedReferrer_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4912572611776130637" at="40,0,44,0" concept="0" trace="TestMultilingualNamedReferrer_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4912572611776130637" at="94,0,98,5" concept="3" />
       <node id="4912572611776130637" at="171,0,175,5" concept="3" />
       <node id="4912572611776130637" at="45,0,50,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -296,7 +296,7 @@
       <scope id="4912572611776130666" at="196,41,197,32" />
       <scope id="4912572611776130666" at="202,28,203,20" />
       <scope id="4912572611776130668" at="223,17,224,42" />
-      <scope id="4912572611776130637" at="40,109,42,18" />
+      <scope id="4912572611776130637" at="40,107,42,18" />
       <scope id="4912572611776130637" at="95,40,97,44" />
       <scope id="4912572611776130637" at="102,73,104,145">
         <var name="manager" id="4912572611776130637" />
@@ -398,29 +398,29 @@
       </scope>
       <scope id="4912572611776130637" at="80,0,108,0" />
       <scope id="4912572611776130637" at="157,0,185,0" />
-      <unit id="4912572611776130637" at="248,0,251,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$PROPS" />
-      <unit id="4912572611776130637" at="238,0,242,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$LINKS" />
-      <unit id="4912572611776130637" at="243,0,247,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$CONCEPTS" />
-      <unit id="4912572611776130637" at="82,42,90,5" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$1" />
-      <unit id="4912572611776130637" at="159,42,167,5" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$2" />
-      <unit id="4912572611776130659" at="108,0,151,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$Inline_Builder0" />
-      <unit id="4912572611776130666" at="185,0,228,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a$Inline_Builder1" />
-      <unit id="4912572611776130637" at="36,0,252,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder_a" />
+      <unit id="4912572611776130637" at="248,0,251,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$PROPS" />
+      <unit id="4912572611776130637" at="238,0,242,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$LINKS" />
+      <unit id="4912572611776130637" at="243,0,247,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$CONCEPTS" />
+      <unit id="4912572611776130637" at="82,42,90,5" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$1" />
+      <unit id="4912572611776130637" at="159,42,167,5" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$2" />
+      <unit id="4912572611776130659" at="108,0,151,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$Inline_Builder0" />
+      <unit id="4912572611776130666" at="185,0,228,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder$Inline_Builder1" />
+      <unit id="4912572611776130637" at="36,0,252,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMultilingualNamedReferrer_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="c0826d77-5349-4d44-b588-5750e22d096b/r:801a3843-ea41-45df-b82a-0a7391e4d717(test.ts.mpsutil.multilingual.concept.sandbox/test.ts.mpsutil.multilingual.concept.sandbox.editor)/4912572611776130744">
     <file name="TestMutlilingualNamedContainer_Editor.java">
-      <node id="4912572611776130744" at="11,79,12,96" concept="6" />
+      <node id="4912572611776130744" at="11,79,12,94" concept="6" />
       <node id="4912572611776130744" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4912572611776130744" at="11,79,12,96" />
+      <scope id="4912572611776130744" at="11,79,12,94" />
       <scope id="4912572611776130744" at="11,0,14,0">
         <var name="editorContext" id="4912572611776130744" />
         <var name="node" id="4912572611776130744" />
       </scope>
       <unit id="4912572611776130744" at="10,0,15,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_Editor" />
     </file>
-    <file name="TestMutlilingualNamedContainer_EditorBuilder_a.java">
-      <node id="4912572611776130744" at="35,110,36,19" concept="9" />
+    <file name="TestMutlilingualNamedContainer_EditorBuilder.java">
+      <node id="4912572611776130744" at="35,108,36,19" concept="9" />
       <node id="4912572611776130744" at="36,19,37,18" concept="1" />
       <node id="4912572611776130744" at="42,26,43,18" concept="6" />
       <node id="4912572611776130744" at="46,39,47,32" concept="6" />
@@ -568,7 +568,7 @@
       <node id="4912572611776130744" at="217,0,220,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="4912572611776130744" at="220,0,223,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="4912572611776130744" at="264,96,267,9" concept="3" />
-      <node id="4912572611776130744" at="35,0,39,0" concept="0" trace="TestMutlilingualNamedContainer_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4912572611776130744" at="35,0,39,0" concept="0" trace="TestMutlilingualNamedContainer_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4912572611776130744" at="108,0,112,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4912572611776130744" at="116,0,120,0" concept="0" trace="singleChildSingleRoleHandler_azd9qg_c2a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4912572611776130744" at="208,0,212,0" concept="0" trace="multiChildListHandler_azd9qg_g2a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -613,7 +613,7 @@
       <scope id="4912572611776130744" at="220,48,221,58" />
       <scope id="4912572611776130744" at="238,17,239,42" />
       <scope id="4912572611776130744" at="265,34,266,91" />
-      <scope id="4912572611776130744" at="35,110,37,18" />
+      <scope id="4912572611776130744" at="35,108,37,18" />
       <scope id="4912572611776130744" at="108,40,110,33">
         <var name="provider" id="4912572611776130744" />
       </scope>
@@ -735,11 +735,11 @@
         <var name="elementNode" id="4912572611776130744" />
         <var name="isEmptyCell" id="4912572611776130744" />
       </scope>
-      <unit id="4912572611776130744" at="286,0,289,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder_a$CONCEPTS" />
-      <unit id="4912572611776130744" at="281,0,285,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder_a$LINKS" />
-      <unit id="4912572611776130744" at="112,0,167,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder_a$singleChildSingleRoleHandler_azd9qg_c2a" />
-      <unit id="4912572611776130744" at="204,0,271,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder_a$multiChildListHandler_azd9qg_g2a" />
-      <unit id="4912572611776130744" at="31,0,290,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder_a" />
+      <unit id="4912572611776130744" at="286,0,289,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder$CONCEPTS" />
+      <unit id="4912572611776130744" at="281,0,285,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder$LINKS" />
+      <unit id="4912572611776130744" at="112,0,167,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder$singleChildSingleRoleHandler_azd9qg_c2a" />
+      <unit id="4912572611776130744" at="204,0,271,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder$multiChildListHandler_azd9qg_g2a" />
+      <unit id="4912572611776130744" at="31,0,290,0" name="test.ts.mpsutil.multilingual.concept.sandbox.editor.TestMutlilingualNamedContainer_EditorBuilder" />
     </file>
   </root>
 </debug-info>

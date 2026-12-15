@@ -16,17 +16,17 @@
   </root>
   <root nodeRef="r:b9b93e9f-00ad-495e-a01c-4765753bd132(com.mbeddr.mpsutil.asynccell.sandbox.editor)/1291894231450723328">
     <file name="MyConceptWithCalculatedValue_Editor.java">
-      <node id="1291894231450723328" at="11,79,12,94" concept="6" />
+      <node id="1291894231450723328" at="11,79,12,92" concept="6" />
       <node id="1291894231450723328" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1291894231450723328" at="11,79,12,94" />
+      <scope id="1291894231450723328" at="11,79,12,92" />
       <scope id="1291894231450723328" at="11,0,14,0">
         <var name="editorContext" id="1291894231450723328" />
         <var name="node" id="1291894231450723328" />
       </scope>
       <unit id="1291894231450723328" at="10,0,15,0" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_Editor" />
     </file>
-    <file name="MyConceptWithCalculatedValue_EditorBuilder_a.java">
-      <node id="1291894231450723328" at="36,108,37,19" concept="8" />
+    <file name="MyConceptWithCalculatedValue_EditorBuilder.java">
+      <node id="1291894231450723328" at="36,106,37,19" concept="8" />
       <node id="1291894231450723328" at="37,19,38,18" concept="1" />
       <node id="1291894231450723328" at="43,26,44,18" concept="6" />
       <node id="1291894231450723328" at="47,39,48,32" concept="6" />
@@ -97,8 +97,8 @@
       <node id="2856439119652604413" at="155,7,156,18" concept="6" />
       <node id="1291894231450809180" at="159,130,160,64" concept="5" />
       <node id="2856439119652656799" at="161,51,162,20" concept="6" />
-      <node id="2856439119653505786" at="163,7,164,203" concept="5" />
-      <node id="1291894231450809184" at="164,203,165,46" concept="6" />
+      <node id="2856439119653505786" at="163,7,164,199" concept="5" />
+      <node id="1291894231450809184" at="164,199,165,46" concept="6" />
       <node id="1291894231450779736" at="166,17,167,74" concept="5" />
       <node id="1291894231450779736" at="167,74,168,35" concept="1" />
       <node id="1291894231450779736" at="168,35,169,34" concept="5" />
@@ -112,9 +112,9 @@
       <node id="1291894231450723328" at="33,0,35,0" concept="2" trace="myNode" />
       <node id="1291894231450723328" at="47,0,50,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2856439119652652588" at="160,64,163,7" concept="3" />
-      <node id="2856439119653507241" at="174,154,177,5" concept="3" />
-      <node id="2856439119653512184" at="180,164,183,5" concept="3" />
-      <node id="1291894231450723328" at="36,0,40,0" concept="0" trace="MyConceptWithCalculatedValue_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="2856439119653507241" at="174,152,177,5" concept="3" />
+      <node id="2856439119653512184" at="180,162,183,5" concept="3" />
+      <node id="1291894231450723328" at="36,0,40,0" concept="0" trace="MyConceptWithCalculatedValue_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1291894231450724078" at="84,57,88,7" concept="1" />
       <node id="3437604655006127968" at="102,58,106,7" concept="1" />
       <node id="2856439119652602711" at="131,0,135,0" concept="4" trace="actionPerformed#(Ljava/awt/event/ActionEvent;)V" />
@@ -126,8 +126,8 @@
       <node id="1291894231450723328" at="139,53,144,7" concept="5" />
       <node id="2856439119652602703" at="129,55,135,7" concept="1" />
       <node id="2856439119652604387" at="149,57,155,7" concept="1" />
-      <node id="2856439119653507241" at="174,0,180,0" concept="7" trace="check_twuf9d_a0c0b0a0a0a0a0t#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lcom/mbeddr/mpsutil/asynccell/sandbox/editor/MyConceptWithCalculatedValue_EditorBuilder_a;)Ljetbrains/mps/openapi/editor/style/Style;" />
-      <node id="2856439119653512184" at="180,0,186,0" concept="7" trace="check_twuf9d_a0a2a1a0a0a0a0a91#(Ljetbrains/mps/openapi/editor/EditorContext;Lcom/mbeddr/mpsutil/asynccell/sandbox/editor/MyConceptWithCalculatedValue_EditorBuilder_a;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="2856439119653507241" at="174,0,180,0" concept="7" trace="check_78k1xs_a0c0b0a0a0a0a0t#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lcom/mbeddr/mpsutil/asynccell/sandbox/editor/MyConceptWithCalculatedValue_EditorBuilder;)Ljetbrains/mps/openapi/editor/style/Style;" />
+      <node id="2856439119653512184" at="180,0,186,0" concept="7" trace="check_78k1xs_a0a2a1a0a0a0a0a91#(Ljetbrains/mps/openapi/editor/EditorContext;Lcom/mbeddr/mpsutil/asynccell/sandbox/editor/MyConceptWithCalculatedValue_EditorBuilder;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6327895697655348821" at="83,0,91,0" concept="4" trace="_QueryFunction_JComponent_cgag8t_a0a0#()Ljavax/swing/JComponent;" />
       <node id="6327895697655363789" at="101,0,109,0" concept="4" trace="_QueryFunction_JComponent_cgag8t_a1a0#()Ljavax/swing/JComponent;" />
       <node id="1291894231450779736" at="158,39,166,17" concept="5" />
@@ -146,7 +146,7 @@
       <scope id="2856439119652652590" at="161,51,162,20" />
       <scope id="2856439119653507241" at="175,36,176,42" />
       <scope id="2856439119653512184" at="181,36,182,48" />
-      <scope id="1291894231450723328" at="36,108,38,18" />
+      <scope id="1291894231450723328" at="36,106,38,18" />
       <scope id="3437604655006191955" at="85,49,87,55" />
       <scope id="3437604655006182981" at="103,49,105,55" />
       <scope id="2856439119652602716" at="131,51,133,57" />
@@ -178,8 +178,8 @@
       <scope id="2856439119652604395" at="151,0,155,0">
         <var name="p0" id="2856439119652604398" />
       </scope>
-      <scope id="2856439119653507241" at="174,154,178,16" />
-      <scope id="2856439119653512184" at="180,164,184,16" />
+      <scope id="2856439119653507241" at="174,152,178,16" />
+      <scope id="2856439119653512184" at="180,162,184,16" />
       <scope id="1291894231450723328" at="41,0,46,0" />
       <scope id="6327895697655348823" at="83,62,89,18">
         <var name="button" id="1291894231450755521" />
@@ -249,9 +249,9 @@
         <var name="style" id="1291894231450779736" />
       </scope>
       <scope id="1291894231450779736" at="158,0,174,0" />
-      <unit id="2856439119652602709" at="130,33,135,5" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder_a$1" />
-      <unit id="2856439119652604393" at="150,33,155,5" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder_a$2" />
-      <unit id="1291894231450723328" at="32,0,187,0" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder_a" />
+      <unit id="2856439119652602709" at="130,33,135,5" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder$1" />
+      <unit id="2856439119652604393" at="150,33,155,5" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder$2" />
+      <unit id="1291894231450723328" at="32,0,187,0" name="com.mbeddr.mpsutil.asynccell.sandbox.editor.MyConceptWithCalculatedValue_EditorBuilder" />
     </file>
   </root>
 </debug-info>

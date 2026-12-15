@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ParameterizedMenuManualTest_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ParameterizedMenuManualTest_EditorBuilder_a(editorContext, node).createCell();
+    return new ParameterizedMenuManualTest_EditorBuilder(editorContext, node).createCell();
   }
 }

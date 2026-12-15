@@ -52,7 +52,7 @@ public class MergingEnumerationProperties_Test extends BaseTransformationTest {
     public void test_changeInEnumerationValueBuiltInRight() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("MergeConceptWithEnumRight", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("MergeConceptWithEnumRight", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left"));
         merger.addToRight(getAnnotatedNode("right"));
 
@@ -66,7 +66,7 @@ public class MergingEnumerationProperties_Test extends BaseTransformationTest {
     public void test_changeInEnumerationValueBuiltInLeft() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("MergeConceptWithEnumLeft", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("MergeConceptWithEnumLeft", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left"));
         merger.addToRight(getAnnotatedNode("right"));
 

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class JavaStatementListEvaluation_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new JavaStatementListEvaluation_EditorBuilder_a(editorContext, node).createCell();
+    return new JavaStatementListEvaluation_EditorBuilder(editorContext, node).createCell();
   }
 }

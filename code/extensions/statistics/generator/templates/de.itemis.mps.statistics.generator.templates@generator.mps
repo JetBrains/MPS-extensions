@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:00752f65-4a6f-4110-8c76-c0b2b365ecc3(de.itemis.mps.editor.pagination.demolang.generator.templates@generator)">
+<model ref="r:00752f65-4a6f-4110-8c76-c0b2b365ecc3(de.itemis.mps.statistics.generator.templates@generator)">
   <persistence version="9" />
   <languages>
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />

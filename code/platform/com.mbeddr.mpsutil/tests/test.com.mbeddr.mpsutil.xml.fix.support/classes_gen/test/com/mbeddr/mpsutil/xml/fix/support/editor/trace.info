@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:0f2d43cc-551b-4c8c-af90-b9f8ffd68f38(test.com.mbeddr.mpsutil.xml.fix.support.editor)/8943984687692225349">
     <file name="TestConcept_Editor.java">
-      <node id="8943984687692225349" at="11,79,12,77" concept="6" />
+      <node id="8943984687692225349" at="11,79,12,75" concept="6" />
       <node id="8943984687692225349" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8943984687692225349" at="11,79,12,77" />
+      <scope id="8943984687692225349" at="11,79,12,75" />
       <scope id="8943984687692225349" at="11,0,14,0">
         <var name="editorContext" id="8943984687692225349" />
         <var name="node" id="8943984687692225349" />
       </scope>
       <unit id="8943984687692225349" at="10,0,15,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_Editor" />
     </file>
-    <file name="TestConcept_EditorBuilder_a.java">
-      <node id="8943984687692225349" at="32,91,33,19" concept="8" />
+    <file name="TestConcept_EditorBuilder.java">
+      <node id="8943984687692225349" at="32,89,33,19" concept="8" />
       <node id="8943984687692225349" at="33,19,34,18" concept="1" />
       <node id="8943984687692225349" at="39,26,40,18" concept="6" />
       <node id="8943984687692225349" at="43,39,44,32" concept="6" />
@@ -60,7 +60,7 @@
       <node id="8943984687692225349" at="89,0,90,0" concept="7" trace="PropertyAttribute$Gb" />
       <node id="8943984687692225349" at="29,0,31,0" concept="2" trace="myNode" />
       <node id="8943984687692225349" at="43,0,46,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8943984687692225349" at="32,0,36,0" concept="0" trace="TestConcept_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8943984687692225349" at="32,0,36,0" concept="0" trace="TestConcept_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8943984687692225349" at="37,0,42,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8943984687692225363" at="73,208,78,24" concept="3" />
       <node id="8943984687692225351" at="56,0,62,0" concept="4" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -70,7 +70,7 @@
       <scope id="8943984687692225349" at="39,26,40,18" />
       <scope id="8943984687692225349" at="43,39,44,32" />
       <scope id="8943984687692225363" at="79,15,80,40" />
-      <scope id="8943984687692225349" at="32,91,34,18" />
+      <scope id="8943984687692225349" at="32,89,34,18" />
       <scope id="8943984687692225363" at="74,74,76,145">
         <var name="manager" id="8943984687692225363" />
       </scope>
@@ -96,9 +96,9 @@
       </scope>
       <scope id="8943984687692225363" at="62,41,81,5" />
       <scope id="8943984687692225363" at="62,0,83,0" />
-      <unit id="8943984687692225349" at="84,0,87,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder_a$PROPS" />
-      <unit id="8943984687692225349" at="88,0,91,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder_a$CONCEPTS" />
-      <unit id="8943984687692225349" at="28,0,92,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder_a" />
+      <unit id="8943984687692225349" at="84,0,87,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder$PROPS" />
+      <unit id="8943984687692225349" at="88,0,91,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder$CONCEPTS" />
+      <unit id="8943984687692225349" at="28,0,92,0" name="test.com.mbeddr.mpsutil.xml.fix.support.editor.TestConcept_EditorBuilder" />
     </file>
   </root>
 </debug-info>

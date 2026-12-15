@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TestMultilingualEditorConcept_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestMultilingualEditorConcept_EditorBuilder_a(editorContext, node).createCell();
+    return new TestMultilingualEditorConcept_EditorBuilder(editorContext, node).createCell();
   }
 }

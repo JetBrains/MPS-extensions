@@ -66,7 +66,7 @@ public class MergingVirtualPackages_Test extends BaseTransformationTest {
       runWithinCommand(() -> {
         SPropertyOperations.assign(getAnnotatedNode("left_SomeData"), PROPS.virtualPackage$EkXl, "SomePackage");
         SPropertyOperations.assign(getAnnotatedNode("right_AnotherData"), PROPS.virtualPackage$EkXl, "AnotherPackage");
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithRightPriority", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithRightPriority", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left_SomeData"));
         merger.addToRight(getAnnotatedNode("right_AnotherData"));
 
@@ -82,7 +82,7 @@ public class MergingVirtualPackages_Test extends BaseTransformationTest {
       runWithinCommand(() -> {
         SPropertyOperations.assign(getAnnotatedNode("left_SomeData"), PROPS.virtualPackage$EkXl, "SomePackage");
         SPropertyOperations.assign(getAnnotatedNode("right_SomeData"), PROPS.virtualPackage$EkXl, "AnotherPackage");
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithRightPriority", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithRightPriority", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left_SomeData"));
         merger.addToRight(getAnnotatedNode("right_SomeData"));
 
@@ -98,7 +98,7 @@ public class MergingVirtualPackages_Test extends BaseTransformationTest {
       runWithinCommand(() -> {
         SPropertyOperations.assign(getAnnotatedNode("left_SomeData"), PROPS.virtualPackage$EkXl, "SomePackage");
         SPropertyOperations.assign(getAnnotatedNode("right_AnotherData"), PROPS.virtualPackage$EkXl, "AnotherPackage");
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithLeftPriority", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithLeftPriority", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left_SomeData"));
         merger.addToRight(getAnnotatedNode("right_AnotherData"));
 
@@ -114,7 +114,7 @@ public class MergingVirtualPackages_Test extends BaseTransformationTest {
       runWithinCommand(() -> {
         SPropertyOperations.assign(getAnnotatedNode("left_SomeData"), PROPS.virtualPackage$EkXl, "SomePackage");
         SPropertyOperations.assign(getAnnotatedNode("right_SomeData"), PROPS.virtualPackage$EkXl, "AnotherPackage");
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithLeftPriority", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithLeftPriority", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left_SomeData"));
         merger.addToRight(getAnnotatedNode("right_SomeData"));
 
@@ -130,7 +130,7 @@ public class MergingVirtualPackages_Test extends BaseTransformationTest {
       runWithinCommand(() -> {
         SPropertyOperations.assign(getAnnotatedNode("left_SomeData"), PROPS.virtualPackage$EkXl, "SomePackage");
         SPropertyOperations.assign(getAnnotatedNode("right_SomeData"), PROPS.virtualPackage$EkXl, "AnotherPackage");
-        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithAuto", myProject.getRepository()));
+        TestingMergingRunner merger = new TestingMergingRunner(TestUtil.getPolicy("PropertyMergerWithAuto", myProject.getRepository()), myProject);
         merger.addToLeft(getAnnotatedNode("left_SomeData"));
         merger.addToRight(getAnnotatedNode("right_SomeData"));
 

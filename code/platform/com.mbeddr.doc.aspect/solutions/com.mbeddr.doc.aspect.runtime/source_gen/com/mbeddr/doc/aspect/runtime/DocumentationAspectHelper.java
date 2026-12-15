@@ -133,6 +133,17 @@ public class DocumentationAspectHelper {
     return (result.isEmpty() ? null : result.get());
   }
 
+
+  /**
+   * public wrapper for the existing private getDocForConceptCached
+   * returns documentation node for the given concept
+   * 
+   * @return documentation node, or null if concept do not contain documentation
+   */
+  public static SNode getDocumentationForConcept(@NotNull final SRepository repository, final SAbstractConcept concept) {
+    return getDocForConceptCached(repository, concept, null);
+  }
+
   /**
    * Check if a given cache entry (i.e., a documentation node) is still valid.
    * 

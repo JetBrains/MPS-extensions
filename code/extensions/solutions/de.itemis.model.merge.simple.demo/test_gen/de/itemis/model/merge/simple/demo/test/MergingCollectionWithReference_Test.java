@@ -78,7 +78,7 @@ public class MergingCollectionWithReference_Test extends BaseTransformationTest 
     public void test_updateCollectionWithReference() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy());
+        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy(), myProject);
         merger.addToLeft(getAnnotatedNode("addedReference"), getAnnotatedNode("SomeReferenciedData"));
         merger.addToRight(getAnnotatedNode("updateReference"), getAnnotatedNode("AnotherReferenciedData"));
 
@@ -91,7 +91,7 @@ public class MergingCollectionWithReference_Test extends BaseTransformationTest 
     public void test_updateCollectionWithOutsideModelRef() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy());
+        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy(), myProject);
         merger.addToLeft(getAnnotatedNode("withOutsideRefLeft"));
         merger.addToRight(getAnnotatedNode("withOutsideRefRight"));
 
@@ -118,7 +118,7 @@ public class MergingCollectionWithReference_Test extends BaseTransformationTest 
     public void test_deleteReferenceButRefTargetPresent() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy());
+        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy(), myProject);
         merger.addToLeft(getAnnotatedNode("addedReference"), getAnnotatedNode("SomeReferenciedData"));
         merger.addToRight(getAnnotatedNode("deletedReference"), getAnnotatedNode("SomeReferenciedData"));
 
@@ -134,7 +134,7 @@ public class MergingCollectionWithReference_Test extends BaseTransformationTest 
     public void test_deleteReferenceAndRefTarget() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy());
+        TestingMergingRunner merger = new TestingMergingRunner(TestBody.this.getPolicy(), myProject);
         merger.addToLeft(getAnnotatedNode("addedReference"), getAnnotatedNode("SomeReferenciedData"));
         merger.addToRight(getAnnotatedNode("deletedReference"));
 

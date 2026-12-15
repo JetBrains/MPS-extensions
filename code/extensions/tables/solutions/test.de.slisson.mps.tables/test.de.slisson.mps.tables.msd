@@ -20,6 +20,7 @@
     <dependency reexport="false">34e84b8f-afa8-4364-abcd-a279fddddbe7(jetbrains.mps.editor.runtime)</dependency>
     <dependency reexport="false">1144260c-e9a5-49a2-9add-39a1a1a7077e(de.itemis.mps.editor.diagram.runtime)</dependency>
     <dependency reexport="false">ae148960-ac6e-4075-b5e1-ef26a4acb340(test.de.slisson.mps.tables.lang)</dependency>
+    <dependency reexport="false">980a0de7-66ea-4656-ae70-f553227d6102(test.de.itemis.mps.editor.celllayout)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f47b95d4-5e73-4c04-9204-18076950153b:de.itemis.mps.compare" version="0" />
@@ -64,6 +65,7 @@
     <module reference="2d3c70e9-aab2-4870-8d8d-6036800e4103(jetbrains.mps.kernel)" version="0" />
     <module reference="ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)" version="0" />
     <module reference="9ded098b-ad6a-4657-bfd9-48636cfe8bc3(jetbrains.mps.lang.traceable)" version="0" />
+    <module reference="980a0de7-66ea-4656-ae70-f553227d6102(test.de.itemis.mps.editor.celllayout)" version="0" />
     <module reference="2b62b482-becb-4b5e-9543-c5cf37553cb6(test.de.slisson.mps.tables)" version="0" />
     <module reference="ae148960-ac6e-4075-b5e1-ef26a4acb340(test.de.slisson.mps.tables.lang)" version="0" />
   </dependencyVersions>

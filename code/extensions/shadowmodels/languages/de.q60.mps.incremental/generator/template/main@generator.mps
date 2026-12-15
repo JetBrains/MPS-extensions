@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)">
+<model ref="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="df345b11-b8c7-4213-ac66-48d2a9b75d88" name="jetbrains.mps.baseLanguageInternal" version="0" />

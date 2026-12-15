@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:bd99bb83-8a10-476f-9e96-e4f7c86553f2(main@generator)">
+<model ref="r:bd99bb83-8a10-476f-9e96-e4f7c86553f2(de.q60.mps.polymorphicfunctions.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />

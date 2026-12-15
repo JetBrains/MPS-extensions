@@ -633,12 +633,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }
   }
   private EditorCell createSideTransformationSectionCell_0() {
-    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for IfInstanceOfStatement.ifFalse") {
-      @Override
-      public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a0l0a());
-      }
-    };
+    List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
+    menuParts.add(new GenericMenuPart_a0a0l0a());
+    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for IfInstanceOfStatement.ifFalse", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_ret20j_a0l0a");
     return editorCell;
   }

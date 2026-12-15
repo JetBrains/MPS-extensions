@@ -15,19 +15,19 @@ import java.util.ArrayList;
 import com.mbeddr.mpsutil.grammarcells.runtime.menu.CompositeTransformationMenuLookup;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import org.jetbrains.mps.openapi.model.SNodeReference;
-import org.jetbrains.annotations.NotNull;
-import jetbrains.mps.openapi.editor.EditorContext;
 import jetbrains.mps.lang.editor.menus.MenuPart;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
+import org.jetbrains.annotations.NotNull;
+import jetbrains.mps.openapi.editor.EditorContext;
+import java.util.Collections;
 import java.util.Collection;
 import jetbrains.mps.openapi.editor.descriptor.TransformationMenu;
 import org.jetbrains.mps.openapi.language.SLanguage;
-import java.util.Collections;
 import jetbrains.mps.lang.editor.menus.EditorMenuDescriptorBase;
 import com.mbeddr.mpsutil.grammarcells.runtime.menu.GrammarCellsMenuLocations;
 
-public abstract class SideTransformationHolderCell extends EditorCell_Constant {
+public class SideTransformationHolderCell extends EditorCell_Constant {
 
   /**
    * Is executed on the collection cell that contains instances of this class.
@@ -77,11 +77,17 @@ public abstract class SideTransformationHolderCell extends EditorCell_Constant {
 
   private SNodeReference trace;
   private String description;
+  private List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts;
 
   public SideTransformationHolderCell(@NotNull EditorContext editorContext, SNode node, SNodeReference trace, String description) {
     super(editorContext, node, "SIDE_TRANSFORMATION", false);
     this.trace = trace;
     this.description = (description != null ? description : "side transformation cell");
+  }
+
+  public SideTransformationHolderCell(@NotNull EditorContext editorContext, SNode node, SNodeReference trace, String description, List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts) {
+    this(editorContext, node, trace, description);
+    this.menuParts = menuParts;
   }
 
   public Lookup createLookup(boolean before, String sourceCellId) {
@@ -93,7 +99,12 @@ public abstract class SideTransformationHolderCell extends EditorCell_Constant {
     return description;
   }
 
-  public abstract List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts();
+  public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
+    if (this.menuParts == null) {
+      return Collections.emptyList();
+    }
+    return Collections.unmodifiableList(this.menuParts);
+  }
 
   public class Lookup implements TransformationMenuLookup {
     private boolean before;

@@ -291,4 +291,36 @@ public class IndentLayoutAlignment_Test {
     Assert.assertEquals("a = f ( x , y ) alone: x should be indented relative to the line", 5, x.x);
     Assert.assertEquals("a = f ( x , y ) alone: ) should be back at the indent of the line", 0, close.x);
   }
+  @Test
+  public void test_keepsACellThatFillsTheWidthOnTheLineOfTheAlignedCell() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf name = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf eq = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf value = new LayoutProbeLeaf(100, 30);
+    eq.alignGroup = "=";
+    value.fillMinWidth = 40;
+    line.add(name);
+    line.add(eq);
+    line.add(value);
+    layout.layout(line, Size.limitedWidth(100));
+    Assert.assertEquals("name = value at width 100: value fills the width it is given down to 40, so it should stay on the line of the =", 0, value.y);
+    Assert.assertEquals("name = value at width 100: value should follow the =", 60, value.x);
+    Assert.assertEquals("name = value at width 100: value should get the width that is left on the line", 40, value.width);
+  }
+  @Test
+  public void test_wrapsBeforeACellThatFillsTheWidthIfItDoesNotFitOnTheLine() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf name = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf eq = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf value = new LayoutProbeLeaf(100, 30);
+    eq.alignGroup = "=";
+    value.fillMinWidth = 50;
+    line.add(name);
+    line.add(eq);
+    line.add(value);
+    layout.layout(line, Size.limitedWidth(100));
+    Assert.assertEquals("name = value at width 100: value is at least 50 wide, more than is left after the =, so it should start the second line", 10, value.y);
+  }
 }

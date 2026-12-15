@@ -355,6 +355,40 @@ public class IndentLayoutBreakGroups_Test {
     Assert.assertEquals("[a * b * c] + d at width 100: the product starts in the column of the + line, so * b should be indented, 55 wide", 55, size.getWidth());
   }
   @Test
+  public void test_indentsANestedBlockDeeperThanTheIndentedEnclosingBlock() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf f = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf open = new LayoutProbeLeaf(10, 10);
+    LayoutProbeContainer or = new LayoutProbeContainer(layout);
+    LayoutProbeContainer and = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf and1 = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf or1 = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf c = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf close = new LayoutProbeLeaf(10, 10);
+    open.lineBreakAfterGroup = "args";
+    close.lineBreakClosingGroup = "args";
+    or.lineBreakBlockGroup = "or";
+    and.lineBreakBlockGroup = "and";
+    and1.lineBreakBeforeGroup = "and";
+    or1.lineBreakBeforeGroup = "or";
+    and.add(a);
+    and.add(and1);
+    and.add(b);
+    or.add(and);
+    or.add(or1);
+    or.add(c);
+    line.add(f);
+    line.add(open);
+    line.add(or);
+    line.add(close);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(80));
+    Assert.assertEquals("f ( [[a and b] or c] ) at width 80: f (, a, and b, or c and ) should be on a line each", 50, size.getHeight());
+    Assert.assertEquals("f ( [[a and b] or c] ) at width 80: or c is indented as the or chain starts in the column of the arguments, so and b should be indented further, 65 wide", 65, size.getWidth());
+  }
+  @Test
   public void test_doesNotBreakBeforeABlockThatWouldNotMoveLeft() throws Exception {
     IndentLayout layout = new IndentLayout(20);
     LayoutProbeContainer line = new LayoutProbeContainer(layout);

@@ -486,6 +486,11 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   }
 
   @Override
+  protected boolean calcMayHaveLineBreakOrAlignGroups() {
+    return super.calcMayHaveLineBreakOrAlignGroups() || ListSequence.fromList(getChildren()).any((it) -> it.mayHaveLineBreakOrAlignGroups());
+  }
+
+  @Override
   public ILayoutable getBaselineChild() {
     // See CellLayout_Indent.getAscent
 

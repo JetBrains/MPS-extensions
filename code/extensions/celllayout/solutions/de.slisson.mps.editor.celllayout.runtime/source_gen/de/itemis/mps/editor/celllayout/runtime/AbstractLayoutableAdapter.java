@@ -52,6 +52,12 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private boolean myIsOverflowX;
   private boolean myIsOverflowY;
   private boolean myMayHaveOverflow = true;
+  private Object myLineBreakBeforeGroup;
+  private Object myLineBreakAfterGroup;
+  private Object myLineBreakClosingGroup;
+  private Object myLineBreakBlockGroup;
+  private Object myAlignGroup;
+  private boolean myMayHaveLineBreakOrAlignGroups = true;
   private Boolean myHasIndent;
   private boolean myHasBorderLeft;
   private boolean myHasBorderRight;
@@ -235,6 +241,12 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myIsOverflowX = calcIsOverflowX();
     myIsOverflowY = calcIsOverflowY();
     myMayHaveOverflow = calcMayHaveOverflow();
+    myLineBreakBeforeGroup = myCell.getStyle().get(LINE_BREAK_BEFORE_GROUP);
+    myLineBreakAfterGroup = myCell.getStyle().get(LINE_BREAK_AFTER_GROUP);
+    myLineBreakClosingGroup = myCell.getStyle().get(LINE_BREAK_CLOSING_GROUP);
+    myLineBreakBlockGroup = myCell.getStyle().get(LINE_BREAK_BLOCK_GROUP);
+    myAlignGroup = myCell.getStyle().get(ALIGN_GROUP);
+    myMayHaveLineBreakOrAlignGroups = calcMayHaveLineBreakOrAlignGroups();
     myColumnSpan = calcColumnSpan();
     myRowSpan = calcRowSpan();
     myIsBaselineCell = calcBaseLineCell();
@@ -400,27 +412,36 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public Object getLineBreakBeforeGroup() {
-    return myCell.getStyle().get(LINE_BREAK_BEFORE_GROUP);
+    return myLineBreakBeforeGroup;
   }
 
   @Override
   public Object getLineBreakAfterGroup() {
-    return myCell.getStyle().get(LINE_BREAK_AFTER_GROUP);
+    return myLineBreakAfterGroup;
   }
 
   @Override
   public Object getLineBreakClosingGroup() {
-    return myCell.getStyle().get(LINE_BREAK_CLOSING_GROUP);
+    return myLineBreakClosingGroup;
   }
 
   @Override
   public Object getLineBreakBlockGroup() {
-    return myCell.getStyle().get(LINE_BREAK_BLOCK_GROUP);
+    return myLineBreakBlockGroup;
   }
 
   @Override
   public Object getAlignGroup() {
-    return myCell.getStyle().get(ALIGN_GROUP);
+    return myAlignGroup;
+  }
+
+  @Override
+  public boolean mayHaveLineBreakOrAlignGroups() {
+    return myMayHaveLineBreakOrAlignGroups;
+  }
+
+  protected boolean calcMayHaveLineBreakOrAlignGroups() {
+    return myLineBreakBeforeGroup != null || myLineBreakAfterGroup != null || myLineBreakClosingGroup != null || myLineBreakBlockGroup != null || myAlignGroup != null;
   }
 
   @Override

@@ -7151,6 +7151,49 @@
         <property role="3clFbU" value="true" />
       </node>
     </node>
+    <node concept="312cEg" id="zmSkOQdr8r" role="jymVt">
+      <property role="TrG5h" value="myLineBreakBeforeGroup" />
+      <node concept="3Tm6S6" id="zmSkOQdr8u" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOQdr8v" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="312cEg" id="zmSkOQdr8w" role="jymVt">
+      <property role="TrG5h" value="myLineBreakAfterGroup" />
+      <node concept="3Tm6S6" id="zmSkOQdr8z" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOQdr8$" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="312cEg" id="zmSkOQdr8_" role="jymVt">
+      <property role="TrG5h" value="myLineBreakClosingGroup" />
+      <node concept="3Tm6S6" id="zmSkOQdr8C" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOQdr8D" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="312cEg" id="zmSkOQdr8E" role="jymVt">
+      <property role="TrG5h" value="myLineBreakBlockGroup" />
+      <node concept="3Tm6S6" id="zmSkOQdr8H" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOQdr8I" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="312cEg" id="zmSkOQdr8J" role="jymVt">
+      <property role="TrG5h" value="myAlignGroup" />
+      <node concept="3Tm6S6" id="zmSkOQdr8M" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOQdr8N" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="312cEg" id="zmSkOQdr8O" role="jymVt">
+      <property role="TrG5h" value="myMayHaveLineBreakOrAlignGroups" />
+      <node concept="3Tm6S6" id="zmSkOQdr8R" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQdr8S" role="1tU5fm" />
+      <node concept="3clFbT" id="zmSkOQdr8T" role="33vP2m">
+        <property role="3clFbU" value="true" />
+      </node>
+    </node>
     <node concept="312cEg" id="4ASLb1kBOZ5" role="jymVt">
       <property role="TrG5h" value="myHasIndent" />
       <node concept="3Tm6S6" id="4ASLb1kBOZ6" role="1B3o_S" />
@@ -8621,6 +8664,131 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="zmSkOQdr8U" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdr8W" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdr8Z" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8r" resolve="myLineBreakBeforeGroup" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQdr90" role="37vLTx">
+              <node concept="2OqwBi" id="zmSkOQdr93" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOQdr96" role="2Oq$k0">
+                  <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+                </node>
+                <node concept="liA8E" id="zmSkOQdr97" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOQdr98" role="2OqNvi">
+                <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+                <node concept="37vLTw" id="zmSkOQdr99" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4cz4Pft" resolve="LINE_BREAK_BEFORE_GROUP" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQdr9a" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdr9c" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdr9f" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8w" resolve="myLineBreakAfterGroup" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQdr9g" role="37vLTx">
+              <node concept="2OqwBi" id="zmSkOQdr9j" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOQdr9m" role="2Oq$k0">
+                  <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+                </node>
+                <node concept="liA8E" id="zmSkOQdr9n" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOQdr9o" role="2OqNvi">
+                <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+                <node concept="37vLTw" id="zmSkOQdr9p" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4cz4Pf$" resolve="LINE_BREAK_AFTER_GROUP" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQdr9q" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdr9s" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdr9v" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8_" resolve="myLineBreakClosingGroup" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQdr9w" role="37vLTx">
+              <node concept="2OqwBi" id="zmSkOQdr9z" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOQdr9A" role="2Oq$k0">
+                  <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+                </node>
+                <node concept="liA8E" id="zmSkOQdr9B" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOQdr9C" role="2OqNvi">
+                <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+                <node concept="37vLTw" id="zmSkOQdr9D" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4c$U9K_" resolve="LINE_BREAK_CLOSING_GROUP" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQdr9E" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdr9G" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdr9J" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8E" resolve="myLineBreakBlockGroup" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQdr9K" role="37vLTx">
+              <node concept="2OqwBi" id="zmSkOQdr9N" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOQdr9Q" role="2Oq$k0">
+                  <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+                </node>
+                <node concept="liA8E" id="zmSkOQdr9R" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOQdr9S" role="2OqNvi">
+                <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+                <node concept="37vLTw" id="zmSkOQdr9T" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmfRta1" resolve="LINE_BREAK_BLOCK_GROUP" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQdr9U" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdr9W" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdr9Z" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8J" resolve="myAlignGroup" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQdra0" role="37vLTx">
+              <node concept="2OqwBi" id="zmSkOQdra3" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOQdra6" role="2Oq$k0">
+                  <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+                </node>
+                <node concept="liA8E" id="zmSkOQdra7" role="2OqNvi">
+                  <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOQdra8" role="2OqNvi">
+                <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+                <node concept="37vLTw" id="zmSkOQdra9" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlT_zp" resolve="ALIGN_GROUP" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQdraa" role="3cqZAp">
+          <node concept="37vLTI" id="zmSkOQdrac" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQdraf" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOQdr8O" resolve="myMayHaveLineBreakOrAlignGroups" />
+            </node>
+            <node concept="1rXfSq" id="zmSkOQdrag" role="37vLTx">
+              <ref role="37wK5l" node="zmSkOQdraz" resolve="calcMayHaveLineBreakOrAlignGroups" />
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="1cIlazwHoEF" role="3cqZAp">
           <node concept="37vLTI" id="1cIlazwHrke" role="3clFbG">
             <node concept="1rXfSq" id="1cIlazwHtn4" role="37vLTx">
@@ -9870,21 +10038,8 @@
       </node>
       <node concept="3clFbS" id="2Z1i4cz4PfN" role="3clF47">
         <node concept="3clFbF" id="2Z1i4cz4PfO" role="3cqZAp">
-          <node concept="2OqwBi" id="2Z1i4cz4PfQ" role="3clFbG">
-            <node concept="2OqwBi" id="2Z1i4cz4PfT" role="2Oq$k0">
-              <node concept="37vLTw" id="2Z1i4cz4PfW" role="2Oq$k0">
-                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
-              </node>
-              <node concept="liA8E" id="2Z1i4cz4PfX" role="2OqNvi">
-                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
-              </node>
-            </node>
-            <node concept="liA8E" id="2Z1i4cz4PfY" role="2OqNvi">
-              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
-              <node concept="37vLTw" id="2Z1i4cz4PfZ" role="37wK5m">
-                <ref role="3cqZAo" node="2Z1i4cz4Pft" resolve="LINE_BREAK_BEFORE_GROUP" />
-              </node>
-            </node>
+          <node concept="37vLTw" id="zmSkOQdrah" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8r" resolve="myLineBreakBeforeGroup" />
           </node>
         </node>
       </node>
@@ -9901,21 +10056,8 @@
       </node>
       <node concept="3clFbS" id="2Z1i4cz4Pg8" role="3clF47">
         <node concept="3clFbF" id="2Z1i4cz4Pg9" role="3cqZAp">
-          <node concept="2OqwBi" id="2Z1i4cz4Pgb" role="3clFbG">
-            <node concept="2OqwBi" id="2Z1i4cz4Pge" role="2Oq$k0">
-              <node concept="37vLTw" id="2Z1i4cz4Pgh" role="2Oq$k0">
-                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
-              </node>
-              <node concept="liA8E" id="2Z1i4cz4Pgi" role="2OqNvi">
-                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
-              </node>
-            </node>
-            <node concept="liA8E" id="2Z1i4cz4Pgj" role="2OqNvi">
-              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
-              <node concept="37vLTw" id="2Z1i4cz4Pgk" role="37wK5m">
-                <ref role="3cqZAo" node="2Z1i4cz4Pf$" resolve="LINE_BREAK_AFTER_GROUP" />
-              </node>
-            </node>
+          <node concept="37vLTw" id="zmSkOQdrai" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8w" resolve="myLineBreakAfterGroup" />
           </node>
         </node>
       </node>
@@ -9932,21 +10074,8 @@
       </node>
       <node concept="3clFbS" id="2Z1i4c$U9KO" role="3clF47">
         <node concept="3clFbF" id="2Z1i4c$U9KP" role="3cqZAp">
-          <node concept="2OqwBi" id="2Z1i4c$U9KR" role="3clFbG">
-            <node concept="2OqwBi" id="2Z1i4c$U9KU" role="2Oq$k0">
-              <node concept="37vLTw" id="2Z1i4c$U9KX" role="2Oq$k0">
-                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
-              </node>
-              <node concept="liA8E" id="2Z1i4c$U9KY" role="2OqNvi">
-                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
-              </node>
-            </node>
-            <node concept="liA8E" id="2Z1i4c$U9KZ" role="2OqNvi">
-              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
-              <node concept="37vLTw" id="2Z1i4c$U9L0" role="37wK5m">
-                <ref role="3cqZAo" node="2Z1i4c$U9K_" resolve="LINE_BREAK_CLOSING_GROUP" />
-              </node>
-            </node>
+          <node concept="37vLTw" id="zmSkOQdraj" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8_" resolve="myLineBreakClosingGroup" />
           </node>
         </node>
       </node>
@@ -9963,21 +10092,8 @@
       </node>
       <node concept="3clFbS" id="2jwXzmfRtag" role="3clF47">
         <node concept="3clFbF" id="2jwXzmfRtah" role="3cqZAp">
-          <node concept="2OqwBi" id="2jwXzmfRtaj" role="3clFbG">
-            <node concept="2OqwBi" id="2jwXzmfRtam" role="2Oq$k0">
-              <node concept="37vLTw" id="2jwXzmfRtap" role="2Oq$k0">
-                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
-              </node>
-              <node concept="liA8E" id="2jwXzmfRtaq" role="2OqNvi">
-                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
-              </node>
-            </node>
-            <node concept="liA8E" id="2jwXzmfRtar" role="2OqNvi">
-              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
-              <node concept="37vLTw" id="2jwXzmfRtas" role="37wK5m">
-                <ref role="3cqZAo" node="2jwXzmfRta1" resolve="LINE_BREAK_BLOCK_GROUP" />
-              </node>
-            </node>
+          <node concept="37vLTw" id="zmSkOQdrak" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8E" resolve="myLineBreakBlockGroup" />
           </node>
         </node>
       </node>
@@ -9994,20 +10110,71 @@
       </node>
       <node concept="3clFbS" id="2jwXzmlT_zC" role="3clF47">
         <node concept="3clFbF" id="2jwXzmlT_zD" role="3cqZAp">
-          <node concept="2OqwBi" id="2jwXzmlT_zF" role="3clFbG">
-            <node concept="2OqwBi" id="2jwXzmlT_zI" role="2Oq$k0">
-              <node concept="37vLTw" id="2jwXzmlT_zL" role="2Oq$k0">
-                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+          <node concept="37vLTw" id="zmSkOQdral" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8J" resolve="myAlignGroup" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOQdram" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOQdran" role="jymVt">
+      <property role="TrG5h" value="mayHaveLineBreakOrAlignGroups" />
+      <node concept="2AHcQZ" id="zmSkOQdrar" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="zmSkOQdras" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQdrat" role="3clF45" />
+      <node concept="3clFbS" id="zmSkOQdrau" role="3clF47">
+        <node concept="3clFbF" id="zmSkOQdrav" role="3cqZAp">
+          <node concept="37vLTw" id="zmSkOQdrax" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkOQdr8O" resolve="myMayHaveLineBreakOrAlignGroups" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOQdray" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOQdraz" role="jymVt">
+      <property role="TrG5h" value="calcMayHaveLineBreakOrAlignGroups" />
+      <node concept="3Tmbuc" id="zmSkOQdraB" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQdraC" role="3clF45" />
+      <node concept="3clFbS" id="zmSkOQdraD" role="3clF47">
+        <node concept="3clFbF" id="zmSkOQdraE" role="3cqZAp">
+          <node concept="22lmx$" id="zmSkOQdraG" role="3clFbG">
+            <node concept="22lmx$" id="zmSkOQdraJ" role="3uHU7B">
+              <node concept="22lmx$" id="zmSkOQdraM" role="3uHU7B">
+                <node concept="22lmx$" id="zmSkOQdraP" role="3uHU7B">
+                  <node concept="3y3z36" id="zmSkOQdraS" role="3uHU7B">
+                    <node concept="37vLTw" id="zmSkOQdraV" role="3uHU7B">
+                      <ref role="3cqZAo" node="zmSkOQdr8r" resolve="myLineBreakBeforeGroup" />
+                    </node>
+                    <node concept="10Nm6u" id="zmSkOQdraW" role="3uHU7w" />
+                  </node>
+                  <node concept="3y3z36" id="zmSkOQdraX" role="3uHU7w">
+                    <node concept="37vLTw" id="zmSkOQdrb0" role="3uHU7B">
+                      <ref role="3cqZAo" node="zmSkOQdr8w" resolve="myLineBreakAfterGroup" />
+                    </node>
+                    <node concept="10Nm6u" id="zmSkOQdrb1" role="3uHU7w" />
+                  </node>
+                </node>
+                <node concept="3y3z36" id="zmSkOQdrb2" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOQdrb5" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkOQdr8_" resolve="myLineBreakClosingGroup" />
+                  </node>
+                  <node concept="10Nm6u" id="zmSkOQdrb6" role="3uHU7w" />
+                </node>
               </node>
-              <node concept="liA8E" id="2jwXzmlT_zM" role="2OqNvi">
-                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+              <node concept="3y3z36" id="zmSkOQdrb7" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOQdrba" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOQdr8E" resolve="myLineBreakBlockGroup" />
+                </node>
+                <node concept="10Nm6u" id="zmSkOQdrbb" role="3uHU7w" />
               </node>
             </node>
-            <node concept="liA8E" id="2jwXzmlT_zN" role="2OqNvi">
-              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
-              <node concept="37vLTw" id="2jwXzmlT_zO" role="37wK5m">
-                <ref role="3cqZAo" node="2jwXzmlT_zp" resolve="ALIGN_GROUP" />
+            <node concept="3y3z36" id="zmSkOQdrbc" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOQdrbf" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOQdr8J" resolve="myAlignGroup" />
               </node>
+              <node concept="10Nm6u" id="zmSkOQdrbg" role="3uHU7w" />
             </node>
           </node>
         </node>
@@ -14045,6 +14212,49 @@
       </node>
     </node>
     <node concept="2tJIrI" id="5vGqiR9MM72" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOQeA41" role="jymVt">
+      <property role="TrG5h" value="calcMayHaveLineBreakOrAlignGroups" />
+      <node concept="2AHcQZ" id="zmSkOQeA45" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tmbuc" id="zmSkOQeA46" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQeA47" role="3clF45" />
+      <node concept="3clFbS" id="zmSkOQeA48" role="3clF47">
+        <node concept="3clFbF" id="zmSkOQeA49" role="3cqZAp">
+          <node concept="22lmx$" id="zmSkOQeA4b" role="3clFbG">
+            <node concept="3nyPlj" id="zmSkOQeA4e" role="3uHU7B">
+              <ref role="37wK5l" node="zmSkOQdraz" resolve="calcMayHaveLineBreakOrAlignGroups" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOQeA4f" role="3uHU7w">
+              <node concept="1rXfSq" id="zmSkOQeA4i" role="2Oq$k0">
+                <ref role="37wK5l" node="JPngvNuauB" resolve="getChildren" />
+              </node>
+              <node concept="2HwmR7" id="zmSkOQeA4j" role="2OqNvi">
+                <node concept="1bVj0M" id="zmSkOQeA4o" role="23t8la">
+                  <node concept="gl6BB" id="zmSkOQeA4q" role="1bW2Oz">
+                    <property role="TrG5h" value="it" />
+                    <node concept="2jxLKc" id="zmSkOQeA4r" role="1tU5fm" />
+                  </node>
+                  <node concept="3clFbS" id="zmSkOQeA4s" role="1bW5cS">
+                    <node concept="3clFbF" id="zmSkOQeA4t" role="3cqZAp">
+                      <node concept="2OqwBi" id="zmSkOQeA4v" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkOQeA4y" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOQeA4q" resolve="it" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOQeA4z" role="2OqNvi">
+                          <ref role="37wK5l" to="xggr:zmSkOQ9o2m" resolve="mayHaveLineBreakOrAlignGroups" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOQeA4$" role="jymVt" />
     <node concept="3clFb_" id="5vGqiR9MhWk" role="jymVt">
       <property role="TrG5h" value="getBaselineChild" />
       <node concept="3uibUv" id="5vGqiR9MtLf" role="3clF45">

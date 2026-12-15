@@ -212,6 +212,9 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
    */
   protected Text loadText(int width, ILayoutableContainer container, Iterable<Word> words, int firstLinePadding) {
     List<Word> wordList = Sequence.fromIterable(words).toList();
+    if (!(container.mayHaveLineBreakOrAlignGroups())) {
+      return loadTextWithoutBreakGroups(width, wordList);
+    }
     boolean hasBreakGroups = false;
     boolean hasAlignGroups = false;
     for (int i = 0; i < ListSequence.fromList(wordList).count(); i++) {
@@ -364,6 +367,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
     final Object key = ListSequence.fromList(ListSequence.fromList(lines).first()).getElement(alignIndex).getAlignGroup();
     final int column = getAlignColumn(ListSequence.fromList(lines).first(), alignIndex);
+    final int oneLineWidth = ((ListSequence.fromList(lines).count() == 1 ? getWidthOnOneLine(ListSequence.fromList(lines).first()) : -1));
     return new ColumnAlignment.Row() {
       public Object getAlignKey() {
         return key;
@@ -372,9 +376,24 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
         return column;
       }
       public int getLineCount(int padding) {
+        // Without forced line breaks, the words stay on one line as long as they fit
+        if (oneLineWidth != -1 && oneLineWidth + Math.max(0, padding) <= sizeConstraint.getWidth()) {
+          return 1;
+        }
         return Sequence.fromIterable(loadText(sizeConstraint.getWidth(), container, loadWords(container, (ILayoutable l, Integer indentSize) -> l.getPreferredSize(sizeConstraint.subtract(indentSize, 0))), padding).getLines()).count();
       }
     };
+  }
+
+  /**
+   * The width of the words if they are on one line.
+   */
+  protected int getWidthOnOneLine(List<Word> words) {
+    Line line = new Line(new Text());
+    for (Word word : ListSequence.fromList(words)) {
+      line.addWord(word);
+    }
+    return line.getWidth();
   }
 
   /**
@@ -483,10 +502,10 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
    * broken before the block first. The parts between the opening and closing part of a bracketed group are filled into
    * lines if they are short and simple (see {@link #isFillable}); otherwise each part starts a line, and the cells
    * with an align group of the parts are aligned (see {@link #alignLines}).
-   * Without a break group the line is wrapped where it gets too long.
+   * Without a break group the line is wrapped where it gets too long, but not before a cell that fits into the rest of the line (see {@link #fitLastWordIntoLine}).
    * <code>enclosingColumn</code> is the column the parts of the enclosing broken group are aligned at, or -1. A block that
-   * starts in this column is not aligned with, but indented relative to, so that its lines can be told apart from those
-   * of the enclosing group.
+   * starts in this column, or left of it because the enclosing group's own block was indented this way, is not aligned
+   * with, but indented relative to this column, so that its lines can be told apart from those of the enclosing group.
    */
   protected void fitLine(Text text, List<Word> words, int width, int extraIndent, int enclosingColumn) {
     Line line = new Line(text);
@@ -508,8 +527,8 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
         if (blockStart != -1) {
           int[] wordEnds = getWordEnds(line, words);
           int alignX = wordEnds[blockStart] - ListSequence.fromList(words).getElement(blockStart).getWidth();
-          if (alignX == enclosingColumn) {
-            alignX += getContinuationIndent();
+          if (alignX <= enclosingColumn) {
+            alignX = enclosingColumn + getContinuationIndent();
           }
           if (blockStart > 0 && continuationIndent < alignX && !(fitsAligned(words, wordEnds, group, alignX, groupIndent, width))) {
             fitLine(text, ListSequence.fromList(words).take(blockStart).toList(), width, extraIndent, enclosingColumn);
@@ -547,6 +566,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       text.appendLine(wrappedLine);
       for (Word word : ListSequence.fromList(words)) {
         text.addWord(word);
+        fitLastWordIntoLine(text, width);
         splitLastLineIfToLong(text, width);
         shrinkLastWordIfTooWide(text, width);
       }
@@ -636,8 +656,8 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     int bestDepth = Integer.MAX_VALUE;
     for (int i = 1; i < ListSequence.fromList(words).count(); i++) {
       Word word = ListSequence.fromList(words).getElement(i);
-      for (int j = 0; j < ListSequence.fromList(word.getBreakGroups()).count(); j++) {
-        Object group = ListSequence.fromList(word.getBreakGroups()).getElement(j);
+      for (int j = 0; j < word.getBreakGroupCount(); j++) {
+        Object group = word.getBreakGroup(j);
         if (word.getBreakGroupDepth(j) < bestDepth && getGroupEnd(words, wordEnds, group) > width) {
           bestGroup = group;
           bestDepth = word.getBreakGroupDepth(j);
@@ -806,7 +826,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   protected int getGroupEnd(List<Word> words, int[] wordEnds, Object group) {
     ILayoutable scope = null;
     for (Word word : ListSequence.fromList(words)) {
-      int index = ListSequence.fromList(word.getBreakGroups()).indexOf(group);
+      int index = word.indexOfBreakGroup(group);
       if (index != -1) {
         ILayoutable carrierParent = word.getBreakGroupCarrier(index).getParent();
         scope = ((scope == null ? carrierParent : getCommonAncestor(scope, carrierParent)));
@@ -848,6 +868,39 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       ListSequence.fromList(text.getCurrentLine().getWords()).last().update(width - text.getCurrentLine().getLineIndent());
       text.getCurrentLine().recalucateWidth();
     }
+  }
+  /**
+   * Lays out the last word of the current line with the width that is left on the line, if that is all it needs to fit.
+   * A word that fills the width it is given, such as a grid whose cells wrap their text, is too wide for the rest of a
+   * line when measured with the width of a whole line. It stays on the line if it fits there and a line break before it
+   * would not make it any shorter, because it doesn't get more width on the wrapped line or wraps its content just as
+   * much there.
+   */
+  protected void fitLastWordIntoLine(Text text, int width) {
+    Line line = text.getCurrentLine();
+    if (ListSequence.fromList(line.getWords()).count() < 2 || line.getWidth() <= width) {
+      return;
+    }
+    Word last = ListSequence.fromList(line.getWords()).last();
+    int available = width - (line.getWidth() - last.getWidth());
+    if (available <= 0 || available >= last.getWidth()) {
+      return;
+    }
+    Word trial = new Word(last);
+    trial.update(available);
+    if (trial.getWidth() > available) {
+      return;
+    }
+    int wrappedWidth = width - line.getWrapIndent(last);
+    if (wrappedWidth > available) {
+      Word wrapped = new Word(last);
+      wrapped.update(wrappedWidth);
+      if (trial.getHeight() > wrapped.getHeight()) {
+        return;
+      }
+    }
+    last.update(available);
+    line.recalucateWidth();
   }
 
   protected Text loadTextWithoutBreakGroups(int width, List<Word> words) {
@@ -1249,6 +1302,12 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
         return getIndentSize(getIndentLevel()) + myExtraIndent;
       }
     }
+    /**
+     * The indent of the line that this line is wrapped into when it is wrapped before the given word.
+     */
+    public int getWrapIndent(Word word) {
+      return getIndentAfterWrap(word.getIndentLevel()) + myExtraIndent + myWrapShift;
+    }
 
     public int getIndentLevel() {
       if (ListSequence.fromList(myWords).isEmpty()) {
@@ -1265,11 +1324,11 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     private int myTreeDepth;
     private int myIndentLevel;
     private int myMaxWidth;
-    private List<Object> myBreakGroups = ListSequence.fromList(new ArrayList<Object>());
-    private List<Integer> myBreakGroupDepths = ListSequence.fromList(new ArrayList<Integer>());
-    private List<ILayoutable> myBreakGroupCarriers = ListSequence.fromList(new ArrayList<ILayoutable>());
-    private List<Boolean> myBreakGroupClosing = ListSequence.fromList(new ArrayList<Boolean>());
-    private List<Object> myBlockGroups = ListSequence.fromList(new ArrayList<Object>());
+    private List<Object> myBreakGroups;
+    private List<Integer> myBreakGroupDepths;
+    private List<ILayoutable> myBreakGroupCarriers;
+    private List<Boolean> myBreakGroupClosing;
+    private List<Object> myBlockGroups;
     private Object myAlignGroup;
     private int myAlignPadding = -1;
 
@@ -1292,11 +1351,20 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       myTreeDepth = other.myTreeDepth;
       myIndentLevel = other.myIndentLevel;
       myMaxWidth = other.myMaxWidth;
-      ListSequence.fromList(myBreakGroups).addSequence(ListSequence.fromList(other.myBreakGroups));
-      ListSequence.fromList(myBreakGroupDepths).addSequence(ListSequence.fromList(other.myBreakGroupDepths));
-      ListSequence.fromList(myBreakGroupCarriers).addSequence(ListSequence.fromList(other.myBreakGroupCarriers));
-      ListSequence.fromList(myBreakGroupClosing).addSequence(ListSequence.fromList(other.myBreakGroupClosing));
-      ListSequence.fromList(myBlockGroups).addSequence(ListSequence.fromList(other.myBlockGroups));
+      if (other.myBreakGroups != null) {
+        myBreakGroups = ListSequence.fromList(new ArrayList<Object>());
+        ListSequence.fromList(myBreakGroups).addSequence(ListSequence.fromList(other.myBreakGroups));
+        myBreakGroupDepths = ListSequence.fromList(new ArrayList<Integer>());
+        ListSequence.fromList(myBreakGroupDepths).addSequence(ListSequence.fromList(other.myBreakGroupDepths));
+        myBreakGroupCarriers = ListSequence.fromList(new ArrayList<ILayoutable>());
+        ListSequence.fromList(myBreakGroupCarriers).addSequence(ListSequence.fromList(other.myBreakGroupCarriers));
+        myBreakGroupClosing = ListSequence.fromList(new ArrayList<Boolean>());
+        ListSequence.fromList(myBreakGroupClosing).addSequence(ListSequence.fromList(other.myBreakGroupClosing));
+      }
+      if (other.myBlockGroups != null) {
+        myBlockGroups = ListSequence.fromList(new ArrayList<Object>());
+        ListSequence.fromList(myBlockGroups).addSequence(ListSequence.fromList(other.myBlockGroups));
+      }
       myAlignGroup = other.myAlignGroup;
       myAlignPadding = other.myAlignPadding;
     }
@@ -1378,11 +1446,11 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
 
     public void clearBreakGroups() {
-      ListSequence.fromList(myBreakGroups).clear();
-      ListSequence.fromList(myBreakGroupDepths).clear();
-      ListSequence.fromList(myBreakGroupCarriers).clear();
-      ListSequence.fromList(myBreakGroupClosing).clear();
-      ListSequence.fromList(myBlockGroups).clear();
+      myBreakGroups = null;
+      myBreakGroupDepths = null;
+      myBreakGroupCarriers = null;
+      myBreakGroupClosing = null;
+      myBlockGroups = null;
       myAlignGroup = null;
       myAlignPadding = -1;
     }
@@ -1407,6 +1475,12 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
 
     public void addBreakGroup(Object group, int depth, ILayoutable carrier, boolean closing) {
+      if (myBreakGroups == null) {
+        myBreakGroups = ListSequence.fromList(new ArrayList<Object>());
+        myBreakGroupDepths = ListSequence.fromList(new ArrayList<Integer>());
+        myBreakGroupCarriers = ListSequence.fromList(new ArrayList<ILayoutable>());
+        myBreakGroupClosing = ListSequence.fromList(new ArrayList<Boolean>());
+      }
       int index = ListSequence.fromList(myBreakGroups).indexOf(group);
       if (index == -1) {
         ListSequence.fromList(myBreakGroups).addElement(group);
@@ -1423,17 +1497,20 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
 
     public void addBlockGroup(Object group) {
+      if (myBlockGroups == null) {
+        myBlockGroups = ListSequence.fromList(new ArrayList<Object>());
+      }
       if (!(ListSequence.fromList(myBlockGroups).contains(group))) {
         ListSequence.fromList(myBlockGroups).addElement(group);
       }
     }
 
     public boolean startsBlock(Object group) {
-      return ListSequence.fromList(myBlockGroups).contains(group);
+      return myBlockGroups != null && ListSequence.fromList(myBlockGroups).contains(group);
     }
 
     public boolean isClosingBreak(Object group) {
-      int index = ListSequence.fromList(myBreakGroups).indexOf(group);
+      int index = indexOfBreakGroup(group);
       return index != -1 && ListSequence.fromList(myBreakGroupClosing).getElement(index);
     }
 
@@ -1442,15 +1519,23 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
 
     public boolean hasBreakGroups() {
-      return ListSequence.fromList(myBreakGroups).isNotEmpty();
+      return myBreakGroups != null && ListSequence.fromList(myBreakGroups).isNotEmpty();
     }
 
     public boolean breaksBefore(Object group) {
-      return ListSequence.fromList(myBreakGroups).contains(group);
+      return indexOfBreakGroup(group) != -1;
     }
 
-    public List<Object> getBreakGroups() {
-      return myBreakGroups;
+    public int getBreakGroupCount() {
+      return ((myBreakGroups == null ? 0 : ListSequence.fromList(myBreakGroups).count()));
+    }
+
+    public Object getBreakGroup(int index) {
+      return ListSequence.fromList(myBreakGroups).getElement(index);
+    }
+
+    public int indexOfBreakGroup(Object group) {
+      return ((myBreakGroups == null ? -1 : ListSequence.fromList(myBreakGroups).indexOf(group)));
     }
 
     public int getBreakGroupDepth(int index) {

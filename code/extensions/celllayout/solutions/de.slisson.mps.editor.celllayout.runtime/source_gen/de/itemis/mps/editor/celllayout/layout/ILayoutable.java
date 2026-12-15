@@ -88,6 +88,11 @@ public interface ILayoutable {
   @Nullable
   Object getAlignGroup();
   /**
+   * Whether this cell or a cell below it may have a line break group, a block group or an align group. An indent layout
+   * looks for the groups only in a container that may have them.
+   */
+  boolean mayHaveLineBreakOrAlignGroups();
+  /**
    * The space the parent layout puts before the first cell with an align group on the first line of this container, to
    * align it with the cells of the containers next to it, or -1 if it isn't aligned with them.
    */

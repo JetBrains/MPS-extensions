@@ -63,7 +63,7 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
       ColumnAlignment.Row row = null;
       if (child instanceof ILayoutableContainer && ((ILayoutableContainer) child).getLayouter() instanceof IndentLayout) {
         ILayoutableContainer childContainer = (ILayoutableContainer) child;
-        if (ListSequence.fromList(childContainer.getChildren()).any((it) -> it.getAlignGroup() != null)) {
+        if (childContainer.mayHaveLineBreakOrAlignGroups() && ListSequence.fromList(childContainer.getChildren()).any((it) -> it.getAlignGroup() != null)) {
           row = ((IndentLayout) childContainer.getLayouter()).getFirstLineAlignRow(childContainer, sizeConstraint);
         }
       }

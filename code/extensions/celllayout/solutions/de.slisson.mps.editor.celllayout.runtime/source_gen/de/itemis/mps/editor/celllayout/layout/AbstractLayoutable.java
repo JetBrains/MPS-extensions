@@ -84,6 +84,12 @@ public abstract class AbstractLayoutable implements ILayoutable {
   }
 
   @Override
+  public boolean mayHaveLineBreakOrAlignGroups() {
+    // Unknown without the layoutables below
+    return true;
+  }
+
+  @Override
   public int getAlignPadding() {
     return myAlignPadding;
   }

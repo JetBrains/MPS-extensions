@@ -1393,9 +1393,17 @@
                     <node concept="3clFbT" id="692bXAb5E1j" role="37wK5m">
                       <property role="3clFbU" value="true" />
                     </node>
-                    <node concept="2YIFZM" id="692bXAb5E1k" role="37wK5m">
-                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                    <node concept="2YIFZM" id="65DbEdNL7LM" role="37wK5m">
+                      <ref role="37wK5l" to="tqvn:~TempModuleOptions.nonReloadableModule(org.jetbrains.mps.openapi.module.SRepository)" resolve="nonReloadableModule" />
                       <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                      <node concept="2OqwBi" id="65DbEdNLgZR" role="37wK5m">
+                        <node concept="37vLTw" id="65DbEdNLcgN" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5h2rxDjX6LC" resolve="myMpsProject" />
+                        </node>
+                        <node concept="liA8E" id="65DbEdNLlIc" role="2OqNvi">
+                          <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                        </node>
+                      </node>
                     </node>
                   </node>
                 </node>

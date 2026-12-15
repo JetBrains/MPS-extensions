@@ -13,14 +13,9 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ## November 2026
 
-### Changed
+### Added
 
-- *com.mbeddr.mpsutil.grammarcells* Flag cells without a substitute condition, description text or `doNotGenerateNodeSubstituteAction` now generate a single call to the new runtime helper `GrammarCellsUtil.createFlagSubstituteMenuItems` in `GrammarActionsDescriptor` instead of two nested anonymous classes per flag. For editors with several flags this makes the generated code much smaller (e.g. -44% lines and no anonymous classes for an editor with 3 flags). Flags with custom configuration generate the same code as before.
-- *com.mbeddr.mpsutil.grammarcells* Optional cells now generate their BACKSPACE/DELETE actions as calls to the new `OptionalCellUtil` runtime helpers instead of anonymous action classes, which makes the generated editor code smaller.
-- *com.mbeddr.mpsutil.grammarcells* Optional cells now generate the menu items for inserting an optional child as calls to the new `OptionalCellUtil` runtime helpers instead of inlined code with anonymous action item classes, which makes the generated editor code smaller.
-- *com.mbeddr.mpsutil.grammarcells* Flag cells generate a shared runtime helper call for DELETE and BACKSPACE actions, reducing repeated editor code while preserving flag inversion and caret movement.
-- *com.mbeddr.mpsutil.grammarcells* Flag cells that cannot generate node substitution actions no longer generate empty substitution factories. Rendering and side transformations remain unchanged.
-- *com.mbeddr.mpsutil.grammarcells* Flag cells now share runtime side transformation menu code. Custom conditions generate ordinary methods, and custom descriptions override only the description method, reducing generated editor code.
+- *com.jetbrains.mpsext.stubs.jcef* added due to missing stubs in current MPS version. The stubs are read from the MPS installation's jcef-plugin. See https://youtrack.jetbrains.com/issue/MPS-40100/com.intellij.ui.jcef-stubs-missing for more information.
 
 ### Fixed
 
@@ -33,6 +28,12 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- *com.mbeddr.mpsutil.grammarcells* Flag cells without a substitute condition, description text or `doNotGenerateNodeSubstituteAction` now generate a single call to the new runtime helper `GrammarCellsUtil.createFlagSubstituteMenuItems` in `GrammarActionsDescriptor` instead of two nested anonymous classes per flag. For editors with several flags this makes the generated code much smaller (e.g. -44% lines and no anonymous classes for an editor with 3 flags). Flags with custom configuration generate the same code as before.
+- *com.mbeddr.mpsutil.grammarcells* Optional cells now generate their BACKSPACE/DELETE actions as calls to the new `OptionalCellUtil` runtime helpers instead of anonymous action classes, which makes the generated editor code smaller.
+- *com.mbeddr.mpsutil.grammarcells* Optional cells now generate the menu items for inserting an optional child as calls to the new `OptionalCellUtil` runtime helpers instead of inlined code with anonymous action item classes, which makes the generated editor code smaller.
+- *com.mbeddr.mpsutil.grammarcells* Flag cells generate a shared runtime helper call for DELETE and BACKSPACE actions, reducing repeated editor code while preserving flag inversion and caret movement.
+- *com.mbeddr.mpsutil.grammarcells* Flag cells that cannot generate node substitution actions no longer generate empty substitution factories. Rendering and side transformations remain unchanged.
+- *com.mbeddr.mpsutil.grammarcells* Flag cells now share runtime side transformation menu code. Custom conditions generate ordinary methods, and custom descriptions override only the description method, reducing generated editor code.
 - *com.jetbrains.mpsext.viewmodel* Less memory. A computation that reads more than 100 nodes of one model depends on the roots that contain them instead of on each node, together with a filter of the nodes it read, so that a change of a node it didn't read rarely removes its value. The limit is set with the system property `mpsext.viewmodel.nodeDependencyLimit`. The *View Models* tool window adds the rows below a row when it is first expanded, and drops its rows while it is hidden.
 - *com.jetbrains.mpsext.viewmodel.runtime* View models no longer depend on a project. A write is stored at once, also outside a command, so that reading the value right after the write returns it; editors are updated when the command the write is made in ends, or by a command run afterwards. Writes for nodes in no model of a repository (e.g. of a transient model while generating) are rejected. Removed: the project of viewmodel/X/(project), NamedViewModel.forProject and forRepository, ProjectViewModel, ViewModels.findProject, writePathAsync, drain(Project), drainAll and runDrain. ViewModels.writePath(project, viewModel, path, value, dependencies) is now writePath(viewModel, path, value, dependencies).
 - *de.itemis.mps.editor.celllayout.runtime* Lines in an indent layout now follow `indent-layout-no-wrap` as in the MPS indent layout. A line does not wrap before a cell that sets it, or before the first cell of a collection that sets it. Cells inside the laid-out collection that set it were ignored before. For subclasses: `IndentLayout.findBestWrapPoint` now returns -1 when no-wrap forbids every break point, and both protected `IndentLayout.isNoWrap` methods are removed.
@@ -45,6 +46,10 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 *com.jetbrains.mpsext.richtext.styles* New language that styles individual words of a richtext Text with reusable styles. A Style defines bold, italic and light/dark foreground and background colors, a Stylesheet holds styles and a Span wraps words and references a Style. Intentions apply a style to the selected words and clear styles again. Existing richtext documents keep working without changes.
 - *com.jetbrains.mpsext.viewmodel* New (experimental): view models. A view model keeps data that belongs to nodes of persisted models, such as computed results, in memory instead of in the model. Editors that show it are updated when it changes, and an entry computed from other nodes is removed as soon as one of them changes. Declare a view model with `view model X` and use it with `viewmodel/X/`. `write` finds the project of the node and applies the value at once inside a command, otherwise later. In editor code the project of the editor is used, elsewhere one can be given with `viewmodel/X/(project)`. The Java API is in com.jetbrains.mpsext.viewmodel.runtime (`ViewModels.named(...)`). The *View Models* tool window shows the content of all view models, the nodes each value was computed from, and removes entries on request. Values can also be nodes: a rewrite updates the stored copy in place, so editors that show it only update what changed. See *Utilities* > *View Models* in the documentation.
+- *com.dslfoundry.plaintextgen* TextgenText has two optional line ending overrides, modelLineEnding and settingsLineEnding, that a generator can fill with property macros. The model/query override wins over the settings override, which wins over the existing lineEnding setting. Both default to Inherit, so existing templates generate the same output as before.
+- *de.itemis.mps.comparator* The new class TextOutputAssertions checks the filename, charset and exact bytes of text generation output, without normalizing line endings.
+- *com.dslfoundry.plaintextgen* The new intention Paste Text with Diff Preview updates a TextgenText from text in the clipboard. It shows the change in a diff first and keeps unchanged lines and words together with their generator macros. Before each change it saves the original model locally, outside the project, and the intention Review Latest Diffing-Paste Recovery compares that copy with the current template.
+- *com.dslfoundry.plaintextgen* New intention "Split Vertical Layout after Line" moves the lines that follow the selected line of a vertical layout into a new vertical layout placed right after it.
 
 ### Changed
 
@@ -66,6 +71,10 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 - *de.itemis.mps.editor.celllayout.runtime* When scaling grid rows, the rounding error was always added to the last row, even when its weight was 0, and a weighted row with a height of 0 did not grow.
 - *de.itemis.mps.editor.celllayout.runtime* The selection bounds of cells with a top-down layout overlapped where the gap between two neighbouring cells was closed.
 - *de.itemis.mps.editor.celllayout.runtime* When the layout watchdog had used up its budget, a nested layout started over with a new budget instead of timing out.
+- *com.dslfoundry.langvis.plugin* Include inherited concept and interface structures when visualizing a language (#372), and offer language visualization only for structure models (#511).
+- *com.dslfoundry.langvis.plugin* Initialize the visualization tool and toolbar safely in MPS 2026.2 (#1869, #1872). Use the bundled MIT-licensed PlantUML and SVG preview without an external Java executable or a home-directory PlantUML jar (#1873, #364, #363).
+- *com.dslfoundry.langvis.plugin* Re-render the SVG at the selected zoom for a sharp preview. Refresh regenerates the diagram at the current zoom, and zoom limits preserve the aspect ratio.
+- *com.dslfoundry.plaintextgen* Paste Unstructured Text (Preserves Tab Literals) turned a line that contained only tabs into an empty line, and created an empty word next to adjacent, leading and trailing tabs. Lines with only tabs now keep their tabs, and no empty words are created.
 
 ## September 2026
 

@@ -1858,10 +1858,28 @@
         <property role="TrG5h" value="concept" />
         <property role="3TUv4t" value="true" />
         <node concept="3bZ5Sz" id="1cZKQ_rUrxd" role="1tU5fm" />
+        <node concept="2AHcQZ" id="umznmX67az" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
       </node>
       <node concept="3Tqbb2" id="1cZKQ_rU_DD" role="3clF45" />
       <node concept="3Tm1VV" id="1cZKQ_rUlHi" role="1B3o_S" />
       <node concept="3clFbS" id="1cZKQ_rUlHj" role="3clF47">
+        <node concept="3clFbF" id="umznmX67aD" role="3cqZAp">
+          <node concept="2OqwBi" id="umznmX67aC" role="3clFbG">
+            <node concept="2OqwBi" id="umznmX67aA" role="2Oq$k0">
+              <node concept="37vLTw" id="umznmX67a$" role="2Oq$k0">
+                <ref role="3cqZAo" node="1cZKQ_rUrx9" resolve="repository" />
+              </node>
+              <node concept="liA8E" id="umznmX67a_" role="2OqNvi">
+                <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+              </node>
+            </node>
+            <node concept="liA8E" id="umznmX67aB" role="2OqNvi">
+              <ref role="37wK5l" to="lui2:~ModelAccess.checkReadAccess()" resolve="checkReadAccess" />
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs6" id="1cZKQ_rUshr" role="3cqZAp">
           <node concept="1rXfSq" id="1cZKQ_rUtwK" role="3cqZAk">
             <ref role="37wK5l" node="2DFA9RLm5bh" resolve="getDocForConceptCached" />

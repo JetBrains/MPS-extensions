@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:0d172648-be96-4f10-9f8d-fca36198db26(main@generator)">
+<model ref="r:0d172648-be96-4f10-9f8d-fca36198db26(de.itemis.mps.editor.enumeration.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="b401a680-8325-4110-8fd3-84331ff25bef" name="jetbrains.mps.lang.generator" version="4" />

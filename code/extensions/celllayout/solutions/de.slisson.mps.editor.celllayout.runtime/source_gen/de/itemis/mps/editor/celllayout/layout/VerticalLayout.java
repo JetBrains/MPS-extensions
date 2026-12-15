@@ -4,6 +4,9 @@ package de.itemis.mps.editor.celllayout.layout;
 
 import java.util.List;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
+import org.jetbrains.annotations.NotNull;
+import de.itemis.mps.editor.celllayout.boxmodel.Size;
+import java.util.ArrayList;
 
 public class VerticalLayout extends AbstractGridLayout implements ILayouter {
   @Override
@@ -27,5 +30,49 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
   @Override
   public boolean usesPunctuation() {
     return false;
+  }
+
+  @Override
+  public void layout(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    alignFirstLines(container, sizeConstraint);
+    super.layout(container, sizeConstraint);
+  }
+
+  @NotNull
+  @Override
+  public Size getPreferredInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    alignFirstLines(container, sizeConstraint);
+    return super.getPreferredInnerSize(container, sizeConstraint);
+  }
+
+  @Override
+  public int getAscent(ILayoutableContainer container, Size sizeConstraint) {
+    alignFirstLines(container, sizeConstraint);
+    return super.getAscent(container, sizeConstraint);
+  }
+
+  /**
+   * Aligns the cells with an align group on the first lines of the children laid out by an {@link IndentLayout} (see
+   * {@link ColumnAlignment}). Only cells that are children of these containers are aligned.
+   */
+  protected void alignFirstLines(ILayoutableContainer container, Size sizeConstraint) {
+    List<ILayoutable> children = container.getChildren();
+    List<ColumnAlignment.Row> rows = ListSequence.fromList(new ArrayList<ColumnAlignment.Row>());
+    boolean hasRows = false;
+    for (ILayoutable child : ListSequence.fromList(children)) {
+      ColumnAlignment.Row row = null;
+      if (child instanceof ILayoutableContainer && ((ILayoutableContainer) child).getLayouter() instanceof IndentLayout) {
+        ILayoutableContainer childContainer = (ILayoutableContainer) child;
+        if (ListSequence.fromList(childContainer.getChildren()).any((it) -> it.getAlignGroup() != null)) {
+          row = ((IndentLayout) childContainer.getLayouter()).getFirstLineAlignRow(childContainer, sizeConstraint);
+        }
+      }
+      hasRows = hasRows || row != null;
+      ListSequence.fromList(rows).addElement(row);
+    }
+    int[] paddings = ((hasRows ? ColumnAlignment.align(rows) : null));
+    for (int i = 0; i < ListSequence.fromList(children).count(); i++) {
+      ListSequence.fromList(children).getElement(i).setAlignPadding((paddings == null ? -1 : paddings[i]));
+    }
   }
 }

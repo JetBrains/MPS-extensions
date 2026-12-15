@@ -94,6 +94,14 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   }
 
   @Override
+  public void setAlignPadding(int padding) {
+    if (padding != getAlignPadding()) {
+      super.setAlignPadding(padding);
+      clearCaches();
+    }
+  }
+
+  @Override
   public void setChanged(boolean changed) {
     if (changed) {
       clearCaches();
@@ -447,7 +455,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     }
     if (ListSequence.fromList(getChildren()).count() > 0) {
       ILayoutable child = (left ? ListSequence.fromList(getChildren()).first() : ListSequence.fromList(getChildren()).last());
-      if (check_z1h9za_a1a1a49(as_z1h9za_a0a1a1a59(child, AbstractLayoutableAdapter.class), left)) {
+      if (check_z1h9za_a1a1a69(as_z1h9za_a0a1a1a79(child, AbstractLayoutableAdapter.class), left)) {
         return true;
       }
     }
@@ -508,13 +516,13 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public TextBuilder toText() {
     return myLayouter.toText(this);
   }
-  private static boolean check_z1h9za_a1a1a49(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
+  private static boolean check_z1h9za_a1a1a69(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.hasBorder(left);
     }
     return false;
   }
-  private static <T> T as_z1h9za_a0a1a1a59(Object o, Class<T> type) {
+  private static <T> T as_z1h9za_a0a1a1a79(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

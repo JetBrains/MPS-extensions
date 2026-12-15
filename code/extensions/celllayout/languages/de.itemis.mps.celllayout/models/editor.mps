@@ -456,6 +456,41 @@
         <property role="3cmrfH" value="1" />
       </node>
     </node>
+    <node concept="3t5Usi" id="2Z1i4cz3n6f" role="V601i">
+      <property role="TrG5h" value="_line-break-before-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="3uibUv" id="2Z1i4cz3n6h" role="3t5Oan">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2Z1i4cz3n6i" role="V601i">
+      <property role="TrG5h" value="_line-break-after-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="3uibUv" id="2Z1i4cz3n6k" role="3t5Oan">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2Z1i4c$Pkbu" role="V601i">
+      <property role="TrG5h" value="_line-break-closing-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="3uibUv" id="2Z1i4c$Pkbw" role="3t5Oan">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2jwXzmfQxBu" role="V601i">
+      <property role="TrG5h" value="_line-break-block-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="3uibUv" id="2jwXzmfQxBw" role="3t5Oan">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2jwXzmkrDqU" role="V601i">
+      <property role="TrG5h" value="_align-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="3uibUv" id="2jwXzmkrDqW" role="3t5Oan">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+    </node>
   </node>
   <node concept="PKFIW" id="6SVXTgI9Y1W">
     <property role="TrG5h" value="Dummy" />

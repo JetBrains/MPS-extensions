@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:e3e038df-4986-4eae-92ea-12196379448e(main@generator)">
+<model ref="r:e3e038df-4986-4eae-92ea-12196379448e(test.com.mbeddr.mpsutil.blutil.genutil.lang.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="189537ea-2a28-44c9-91aa-a8e68b3e1e1b" name="com.mbeddr.mpsutil.blutil.genutil" version="-1" />

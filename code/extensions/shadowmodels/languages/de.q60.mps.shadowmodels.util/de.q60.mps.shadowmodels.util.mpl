@@ -81,7 +81,7 @@
           <greater-priority-mapping>
             <generator generatorUID="42497c02-ace0-492d-a777-83706c8c516a(de.q60.mps.shadowmodels.util#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:65a53ed7-8d56-4f41-9871-25871cd061d3(main@generator)" nodeID="2490242408670609649" />
+              <mapping-node modelUID="r:65a53ed7-8d56-4f41-9871-25871cd061d3(de.q60.mps.shadowmodels.util.generator.template.main@generator)" nodeID="2490242408670609649" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>

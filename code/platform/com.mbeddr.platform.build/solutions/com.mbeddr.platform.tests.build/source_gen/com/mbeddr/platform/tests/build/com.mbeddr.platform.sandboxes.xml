@@ -87,7 +87,6 @@
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.jfreechart" id="com.mbeddr.mpsutil.jfreechart" />
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.json" id="com.mbeddr.mpsutil.json" />
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.jung" id="com.mbeddr.mpsutil.jung" />
-      <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.logicalChild" id="com.mbeddr.mpsutil.logicalChild" />
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.margincell_review" id="com.mbeddr.mpsutil.margincell_review" />
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.modellisteners" id="com.mbeddr.mpsutil.modellisteners" />
       <plugin path="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.plantuml" id="com.mbeddr.mpsutil.plantuml" />
@@ -151,7 +150,6 @@
         <module file="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.hyperlink.sandbox/com.mbeddr.mpsutil.hyperlink.sandbox.mpl" />
         <module file="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.incrementalcomputation.example/com.mbeddr.mpsutil.incrementalcomputation.example.mpl" />
         <module file="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.jfreechart.sandboxlang/com.mbeddr.mpsutil.jfreechart.sandboxlang.mpl" />
-        <module file="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.logicalChild.sandbox/com.mbeddr.mpsutil.logicalChild.sandbox.mpl" />
         <module file="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.userstyles.sandboxlang/com.mbeddr.mpsutil.userstyles.sandboxlang.mpl" />
       </chunk>
       <chunk />
@@ -172,7 +170,7 @@
   
   <target name="makeDependents" />
   
-  <target name="compileJava" depends="java.compile.com.mbeddr.mpsutil.editor.displayControl.sandbox, java.compile.com.mbeddr.mpsutil.datepicker.sandbox, java.compile.com.mbeddr.mpsutil.datepicker.sandbox#2733170341479301653, java.compile.com.mbeddr.mpsutil.hyperlink.sandbox, java.compile.com.mbeddr.mpsutil.incrementalcomputation.example, java.compile.com.mbeddr.mpsutil.jfreechart.sandboxlang, java.compile.com.mbeddr.mpsutil.logicalChild.sandbox, java.compile.com.mbeddr.mpsutil.userstyles.sandboxlang, java.compile.com.mbeddr.mpsutil.userstyles.sandboxlang#8170319964140879799, java.compile.com.mbeddr.mpsutil.conceptdiagram.sandbox, java.compile.com.mbeddr.mpsutil.dependenciesdiagram.sandbox, java.compile.com.mbeddr.mpsutil.ecoretransofmation.sandbox, java.compile.java.modules.cycle.1, java.compile.com.mbeddr.mpsutil.graphstream.runtime, java.compile.com.mbeddr.mpsutil.graphstream, java.compile.com.mbeddr.mpsutil.graphstream.example, java.compile.com.mbeddr.mpsutil.actionsfilter.sandbox, java.compile.com.mbeddr.doc.aspect.exampleLanguage, java.compile.com.mbeddr.doc.aspect.exampleLanguage.extended, java.compile.com.mbeddr.doc.aspect.exampleLanguage.extended#264158922270111601" />
+  <target name="compileJava" depends="java.compile.com.mbeddr.mpsutil.editor.displayControl.sandbox, java.compile.com.mbeddr.mpsutil.datepicker.sandbox, java.compile.com.mbeddr.mpsutil.datepicker.sandbox#2733170341479301653, java.compile.com.mbeddr.mpsutil.hyperlink.sandbox, java.compile.com.mbeddr.mpsutil.incrementalcomputation.example, java.compile.com.mbeddr.mpsutil.jfreechart.sandboxlang, java.compile.com.mbeddr.mpsutil.userstyles.sandboxlang, java.compile.com.mbeddr.mpsutil.userstyles.sandboxlang#8170319964140879799, java.compile.com.mbeddr.mpsutil.conceptdiagram.sandbox, java.compile.com.mbeddr.mpsutil.dependenciesdiagram.sandbox, java.compile.com.mbeddr.mpsutil.ecoretransofmation.sandbox, java.compile.java.modules.cycle.1, java.compile.com.mbeddr.mpsutil.graphstream.runtime, java.compile.com.mbeddr.mpsutil.graphstream, java.compile.com.mbeddr.mpsutil.graphstream.example, java.compile.com.mbeddr.mpsutil.actionsfilter.sandbox, java.compile.com.mbeddr.doc.aspect.exampleLanguage, java.compile.com.mbeddr.doc.aspect.exampleLanguage.extended, java.compile.com.mbeddr.doc.aspect.exampleLanguage.extended#264158922270111601" />
   
   <target name="processResources" />
   
@@ -761,111 +759,6 @@
     </javac>
     <copy todir="${build.tmp}/java/out/com.mbeddr.mpsutil.jfreechart.sandboxlang">
       <fileset dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.jfreechart.sandboxlang/source_gen" excludes="**/*.java" />
-    </copy>
-  </target>
-  
-  <target name="java.compile.com.mbeddr.mpsutil.logicalChild.sandbox" depends="fetchDependencies">
-    <mkdir dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.logicalChild.sandbox/source_gen" />
-    <mkdir dir="${build.tmp}/java/out/com.mbeddr.mpsutil.logicalChild.sandbox" />
-    <javac destdir="${build.tmp}/java/out/com.mbeddr.mpsutil.logicalChild.sandbox" fork="true" encoding="utf8" includeantruntime="false" debug="true">
-      <compilerarg value="-Xlint:none" />
-      <src>
-        <path location="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.logicalChild.sandbox/source_gen" />
-      </src>
-      <classpath>
-        <fileset file="${artifacts.mps}/lib/mps-annotations.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-openapi.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-context.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-constraints-runtime.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-problem.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-feedback-api.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-core.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-platform.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-messages-api.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-messages-for-rules.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-behavior-api.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-behavior-runtime.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-closures.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-collections.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-tuples.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-references.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-editor.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-editor-api.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-editor-runtime.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-persistence.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-generator.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-environment.jar" />
-        <fileset file="${artifacts.mps}/lib/mps-project-check.jar" />
-        <fileset file="${artifacts.mps}/lib/annotations.jar" />
-        <fileset file="${artifacts.mps}/lib/app.jar" />
-        <fileset file="${artifacts.mps}/lib/app-client.jar" />
-        <fileset file="${artifacts.mps}/lib/lib.jar" />
-        <fileset file="${artifacts.mps}/lib/lib-client.jar" />
-        <fileset file="${artifacts.mps}/lib/util.jar" />
-        <fileset file="${artifacts.mps}/lib/util_rt.jar" />
-        <fileset file="${artifacts.mps}/lib/util-8.jar" />
-        <fileset file="${artifacts.mps}/lib/forms_rt.jar" />
-        <fileset file="${artifacts.mps}/lib/java-frontback.jar" />
-        <fileset file="${artifacts.mps}/lib/jps-model.jar" />
-        <fileset file="${artifacts.mps}/lib/testFramework.jar" />
-        <fileset file="${artifacts.mps}/lib/stats.jar" />
-        <fileset file="${artifacts.mps}/lib/hamcrest.jar" />
-        <fileset file="${artifacts.mps}/lib/platform-loader.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.asm.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.fastutil.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.gson.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.kotlinx.collections.immutable.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.kotlinx.coroutines.core.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.miglayout.swing.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.netty.buffer.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.netty.codec.http.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.libraries.swingx.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.analysis.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.analysis.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.builtInServer.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.builtInServer.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.core.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.core.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.core.ui.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.debugger.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.diff.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.diff.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.ide.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.ide.core.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.ide.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.lang.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.lang.core.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.lang.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.locking.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.projectFrame.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.projectModel.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.projectModel.impl.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.util.ex.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.util.ui.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.vcs.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.platform.vcs.core.jar" />
-        <fileset file="${artifacts.mps}/lib/intellij.xml.parser.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.logicalChild/languages/com.mbeddr.mpsutil.logicalChild/com.mbeddr.mpsutil.logicalChild.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.margincell_review/languages/group.margincell_review/com.mbeddr.mpsutil.margincell.runtime.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.margincell_review/languages/group.margincell_review/com.mbeddr.mpsutil.review.runtime.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/de.itemis.mps.celllayout/languages/de.itemis.mps.celllayout/de.itemis.mps.editor.celllayout.runtime.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/de.itemis.mps.celllayout/languages/de.itemis.mps.celllayout/de.itemis.mps.editor.celllayout.styles.jar" />
-        <fileset file="${artifacts.com.mbeddr.platform}/mps-multiline/languages/mps-multiline/de.slisson.mps.editor.multiline.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/runtimes/jetbrains.mps.analyzers.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/baseLanguage/jetbrains.mps.baseLanguage.jar" />
-        <fileset file="${artifacts.mps}/languages/baseLanguage/jetbrains.mps.baseLanguage.logging.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/baseLanguage/jetbrains.mps.baseLanguage.scopes.jar" />
-        <fileset file="${artifacts.mps}/languages/runtimes/jetbrains.mps.dataFlow.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.core.jar" />
-        <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.descriptor.aspects.jar" />
-        <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.scopes.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/runtimes/jetbrains.mps.lang.smodel.query.runtime.jar" />
-        <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.traceable.jar" />
-        <fileset dir="${artifacts.com.mbeddr.platform}/mps-multiline/lib" includes="diff_match_patch.jar" />
-      </classpath>
-    </javac>
-    <copy todir="${build.tmp}/java/out/com.mbeddr.mpsutil.logicalChild.sandbox">
-      <fileset dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.logicalChild.sandbox/source_gen" excludes="**/*.java" />
     </copy>
   </target>
   
@@ -2160,7 +2053,6 @@
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.hyperlink.sandbox/source_gen" />
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.incrementalcomputation.example/source_gen" />
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.jfreechart.sandboxlang/source_gen" />
-    <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.logicalChild.sandbox/source_gen" />
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.userstyles.sandboxlang/source_gen" />
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.datepicker.sandbox/generator/source_gen" />
     <delete dir="${mbeddr.mpsutil}/languages/com.mbeddr.mpsutil.userstyles.sandboxlang/generator/source_gen" />

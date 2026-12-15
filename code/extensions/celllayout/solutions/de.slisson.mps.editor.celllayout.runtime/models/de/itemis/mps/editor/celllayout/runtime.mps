@@ -7034,6 +7034,20 @@
         <ref role="1Z6EpT" to="z0fb:2jwXzmfQxBu" resolve="_line-break-block-group" />
       </node>
     </node>
+    <node concept="Wx3nA" id="2jwXzmlT_zp" role="jymVt">
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="ALIGN_GROUP" />
+      <node concept="3Tm6S6" id="2jwXzmlT_zs" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmlT_zt" role="1tU5fm">
+        <ref role="3uigEE" to="hox0:~StyleAttribute" resolve="StyleAttribute" />
+        <node concept="3uibUv" id="2jwXzmlT_zu" role="11_B2D">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="1Z6Ecs" id="2jwXzmlT_zv" role="33vP2m">
+        <ref role="1Z6EpT" to="z0fb:2jwXzmkrDqU" resolve="_align-group" />
+      </node>
+    </node>
     <node concept="Wx3nA" id="2iZPrFZm5Hx" role="jymVt">
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GRID_LAYOUT_COLUMN_SPAN" />
@@ -9968,6 +9982,37 @@
         </node>
       </node>
     </node>
+    <node concept="2tJIrI" id="2jwXzmlT_zw" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlT_zx" role="jymVt">
+      <property role="TrG5h" value="getAlignGroup" />
+      <node concept="2AHcQZ" id="2jwXzmlT_z_" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlT_zA" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmlT_zB" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmlT_zC" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmlT_zD" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmlT_zF" role="3clFbG">
+            <node concept="2OqwBi" id="2jwXzmlT_zI" role="2Oq$k0">
+              <node concept="37vLTw" id="2jwXzmlT_zL" role="2Oq$k0">
+                <ref role="3cqZAo" node="JPngvNsRBQ" resolve="myCell" />
+              </node>
+              <node concept="liA8E" id="2jwXzmlT_zM" role="2OqNvi">
+                <ref role="37wK5l" to="f4zo:~EditorCell.getStyle()" resolve="getStyle" />
+              </node>
+            </node>
+            <node concept="liA8E" id="2jwXzmlT_zN" role="2OqNvi">
+              <ref role="37wK5l" to="hox0:~Style.get(jetbrains.mps.openapi.editor.style.StyleAttribute)" resolve="get" />
+              <node concept="37vLTw" id="2jwXzmlT_zO" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlT_zp" resolve="ALIGN_GROUP" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2tJIrI" id="70aAUsa8DYS" role="jymVt" />
     <node concept="3clFb_" id="70aAUsa8IKR" role="jymVt">
       <property role="1EzhhJ" value="false" />
@@ -10513,6 +10558,46 @@
       </node>
     </node>
     <node concept="2tJIrI" id="3IzYpDNIaSN" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlSDzu" role="jymVt">
+      <property role="TrG5h" value="setAlignPadding" />
+      <node concept="2AHcQZ" id="2jwXzmlSDzy" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlSDzz" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmlSDz$" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlSDz_" role="3clF46">
+        <property role="TrG5h" value="padding" />
+        <node concept="10Oyi0" id="2jwXzmlSDzB" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmlSDzC" role="3clF47">
+        <node concept="3clFbJ" id="2jwXzmlSDzD" role="3cqZAp">
+          <node concept="3y3z36" id="2jwXzmlSDzG" role="3clFbw">
+            <node concept="37vLTw" id="2jwXzmlSDzJ" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmlSDz_" resolve="padding" />
+            </node>
+            <node concept="1rXfSq" id="2jwXzmlSDzK" role="3uHU7w">
+              <ref role="37wK5l" to="xggr:2jwXzmkqqkD" resolve="getAlignPadding" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlSDzL" role="3clFbx">
+            <node concept="3clFbF" id="2jwXzmlSDzM" role="3cqZAp">
+              <node concept="3nyPlj" id="2jwXzmlSDzO" role="3clFbG">
+                <ref role="37wK5l" to="xggr:2jwXzmkqqkP" resolve="setAlignPadding" />
+                <node concept="37vLTw" id="2jwXzmlSDzP" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlSDz_" resolve="padding" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlSDzQ" role="3cqZAp">
+              <node concept="1rXfSq" id="2jwXzmlSDzS" role="3clFbG">
+                <ref role="37wK5l" node="3IzYpDNIcRC" resolve="clearCaches" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlSDzT" role="jymVt" />
     <node concept="3clFb_" id="3IzYpDNIo5U" role="jymVt">
       <property role="TrG5h" value="setChanged" />
       <property role="1EzhhJ" value="false" />
@@ -17755,6 +17840,9 @@
             <node concept="1Z6Ecs" id="2jwXzmfSsM5" role="HW$Y0">
               <ref role="1Z6EpT" to="z0fb:2jwXzmfQxBu" resolve="_line-break-block-group" />
             </node>
+            <node concept="1Z6Ecs" id="2jwXzmlUxMN" role="HW$Y0">
+              <ref role="1Z6EpT" to="z0fb:2jwXzmkrDqU" resolve="_align-group" />
+            </node>
           </node>
         </node>
       </node>
@@ -18460,6 +18548,7 @@
         <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
       </node>
       <node concept="3Tm1VV" id="5QEwkoQHRwH" role="1B3o_S" />
+      <node concept="2tJIrI" id="2jwXzmlUxMO" role="jymVt" />
     </node>
   </node>
   <node concept="312cEu" id="7ndnMNtaNgY">

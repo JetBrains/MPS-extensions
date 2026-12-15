@@ -13687,8 +13687,11 @@
             <property role="2Ry0Am" value="jcef" />
             <node concept="2Ry0Ak" id="7jcf0018" role="2Ry0An">
               <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="75qazh4TUVS" role="2Ry0An">
-                <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef.msd" />
+              <node concept="2Ry0Ak" id="7jcf0019" role="2Ry0An">
+                <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef" />
+                <node concept="2Ry0Ak" id="75qazh4TUVS" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef.msd" />
+                </node>
               </node>
             </node>
           </node>
@@ -13709,6 +13712,9 @@
                 <property role="2Ry0Am" value="jcef" />
                 <node concept="2Ry0Ak" id="7jcf0043" role="2Ry0An">
                   <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="nD$XN0Drzu" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -18392,11 +18398,6 @@
               <ref role="3bR37D" node="55VuGTPw6_u" resolve="com.jetbrains.mpsext.viewmodel.runtime" />
             </node>
           </node>
-          <node concept="1SiIV0" id="55VuGTPzgYg" role="3bR37C">
-            <node concept="3bR9La" id="55VuGTPzgYh" role="1SiIV1">
-              <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
-            </node>
-          </node>
           <node concept="1BupzO" id="55VuGTPzgYv" role="3bR31x">
             <property role="3ZfqAx" value="generator/templates" />
             <property role="1Hdu6h" value="true" />
@@ -19094,6 +19095,9 @@
                       <property role="2Ry0Am" value="jcef" />
                       <node concept="2Ry0Ak" id="75qazh2Ve1w" role="2Ry0An">
                         <property role="2Ry0Am" value="solutions" />
+                        <node concept="2Ry0Ak" id="nD$XN0DYxI" role="2Ry0An">
+                          <property role="2Ry0Am" value="com.jetbrains.mpsext.stubs.jcef" />
+                        </node>
                       </node>
                     </node>
                   </node>

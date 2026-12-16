@@ -69,13 +69,13 @@
           <greater-priority-mapping>
             <generator generatorUID="9340b351-ffb0-4967-ba88-69ab8913fdef(de.q60.mps.incremental#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)" nodeID="1072055285050768593" />
+              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)" nodeID="1072055285050768593" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>
             <generator generatorUID="9340b351-ffb0-4967-ba88-69ab8913fdef(de.q60.mps.incremental#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)" nodeID="5053250164214322596" />
+              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)" nodeID="5053250164214322596" />
             </external-mapping>
           </lesser-priority-mapping>
         </mapping-priority-rule>
@@ -83,7 +83,7 @@
           <greater-priority-mapping>
             <generator generatorUID="9340b351-ffb0-4967-ba88-69ab8913fdef(de.q60.mps.incremental#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)" nodeID="3951239714213557460" />
+              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)" nodeID="3951239714213557460" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>
@@ -97,13 +97,13 @@
           <greater-priority-mapping>
             <generator generatorUID="9340b351-ffb0-4967-ba88-69ab8913fdef(de.q60.mps.incremental#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)" nodeID="5053250164214322596" />
+              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)" nodeID="5053250164214322596" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>
             <generator generatorUID="9340b351-ffb0-4967-ba88-69ab8913fdef(de.q60.mps.incremental#01)" />
             <external-mapping>
-              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(main@generator)" nodeID="3951239714213557460" />
+              <mapping-node modelUID="r:e1a490cb-933c-4a75-be67-51f697adc89f(de.q60.mps.incremental.generator.template.main@generator)" nodeID="3951239714213557460" />
             </external-mapping>
           </lesser-priority-mapping>
         </mapping-priority-rule>

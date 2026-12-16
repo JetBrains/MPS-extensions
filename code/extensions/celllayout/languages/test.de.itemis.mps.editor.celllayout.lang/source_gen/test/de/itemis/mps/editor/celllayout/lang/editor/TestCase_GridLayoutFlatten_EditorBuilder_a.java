@@ -51,6 +51,7 @@ import jetbrains.mps.editor.runtime.style.CellAlign;
     editorCell.addEditorCell(createCollection_3());
     editorCell.addEditorCell(createCollection_6());
     editorCell.addEditorCell(createCollection_11());
+    editorCell.addEditorCell(createCollection_13());
     return editorCell;
   }
   private EditorCell createCollection_2() {
@@ -316,6 +317,64 @@ import jetbrains.mps.editor.runtime.style.CellAlign;
   private EditorCell createConstant_18() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "5.3");
     editorCell.setCellId("Constant_f9gyoa_b1d0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.DRAW_BORDER, true);
+    editorCell.getStyle().putAll(style);
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_13() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
+    editorCell.setCellId("Collection_f9gyoa_e0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-flatten"), true);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createConstant_19());
+    editorCell.addEditorCell(createCollection_14());
+    return editorCell;
+  }
+  private EditorCell createConstant_19() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "6: a comment above the row, spanning the rest of it, that is much wider than the rows of the grid");
+    editorCell.setCellId("Constant_f9gyoa_a4a0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.getInstance().<Integer>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-column-span"), -1);
+    editorCell.getStyle().putAll(style);
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_14() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
+    editorCell.setCellId("Collection_f9gyoa_b4a0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createConstant_20());
+    editorCell.addEditorCell(createConstant_21());
+    editorCell.addEditorCell(createConstant_22());
+    return editorCell;
+  }
+  private EditorCell createConstant_20() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "6.1");
+    editorCell.setCellId("Constant_f9gyoa_a1e0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.DRAW_BORDER, true);
+    editorCell.getStyle().putAll(style);
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_21() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "6.2");
+    editorCell.setCellId("Constant_f9gyoa_b1e0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.DRAW_BORDER, true);
+    editorCell.getStyle().putAll(style);
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_22() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "6.3");
+    editorCell.setCellId("Constant_f9gyoa_c1e0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.DRAW_BORDER, true);
     editorCell.getStyle().putAll(style);

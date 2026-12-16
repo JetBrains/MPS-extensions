@@ -9,6 +9,7 @@ import org.junit.Assert;
 import org.jetbrains.annotations.Nullable;
 import de.itemis.mps.editor.celllayout.layout.ILayoutable;
 import de.itemis.mps.editor.celllayout.layout.HorizontalLayout;
+import de.itemis.mps.editor.celllayout.layout.VerticalLayout;
 
 public class IndentLayoutBreakGroups_Test {
   @Test
@@ -614,5 +615,51 @@ public class IndentLayoutBreakGroups_Test {
     Size size = row.getPreferredSize(Size.limitedWidth(120));
     Assert.assertEquals("the row keeps the width it is scaled to", 120, size.getWidth());
     Assert.assertEquals("a && b | c + d + e at width 120: scaled, both break, a / && b takes 65, which leaves the 45 c + d + e takes on one line, so the row should be as high as a / && b", condition.getPreferredSize(Size.limitedWidth(65)).getHeight(), size.getHeight());
+  }
+  @Test
+  public void test_putsTheRowsOfAFlattenedVerticalCollectionOnLinesOfTheirOwn() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(30, 10);
+    LayoutProbeContainer documented = new LayoutProbeContainer(new VerticalLayout());
+    LayoutProbeLeaf comment = new LayoutProbeLeaf(40, 10);
+    LayoutProbeLeaf attributed = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(20, 10);
+    documented.flatten = true;
+    documented.add(comment);
+    documented.add(attributed);
+    line.add(a);
+    line.add(documented);
+    line.add(b);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(200));
+    Assert.assertEquals("a [comment / node] b at width 200: the comment should end the first line, and the node start the second", 20, size.getHeight());
+    Assert.assertEquals("a [comment / node] b at width 200: the node should start below the comment at 40, and b follow it, ending at 100", 100, size.getWidth());
+  }
+  @Test
+  public void test_breaksTheGroupBeforeAFlattenedVerticalCollection() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf f = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf open = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf comma = new LayoutProbeLeaf(10, 10);
+    LayoutProbeContainer documented = new LayoutProbeContainer(new VerticalLayout());
+    LayoutProbeLeaf comment = new LayoutProbeLeaf(40, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf close = new LayoutProbeLeaf(10, 10);
+    open.lineBreakAfterGroup = "args";
+    comma.lineBreakAfterGroup = "args";
+    close.lineBreakBeforeGroup = "args";
+    documented.flatten = true;
+    documented.add(comment);
+    documented.add(b);
+    line.add(f);
+    line.add(open);
+    line.add(a);
+    line.add(comma);
+    line.add(documented);
+    line.add(close);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(500));
+    Assert.assertEquals("f ( a , [comment / b] ) at width 500: the comment needs a line of its own, so the group before it should be broken like a group that doesn't fit, with every part on a line of its own", 50, size.getHeight());
   }
 }

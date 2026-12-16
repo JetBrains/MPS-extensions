@@ -112,10 +112,21 @@ public class GridLayout extends AbstractGridLayout implements ILayouter {
   }
 
   protected boolean isIntermediate(ILayoutable layoutable) {
-    if (isHorizontal(layoutable) && check_kg35zs_a0a0a51(layoutable.getParent()) instanceof GridLayout) {
+    if (isHorizontal(layoutable) && holdsRows(layoutable.getParent())) {
       return true;
     }
     return (isVertical(layoutable) || isHorizontal(layoutable)) && ((ILayoutableContainer) layoutable).isFlattenInGrid();
+  }
+  /**
+   * Whether a horizontal child of the container is a row of the grid: the container is the grid, or a flattened vertical
+   * collection whose children are rows of the grid, such as the collection that shows a comment above the node it is
+   * attached to.
+   */
+  protected boolean holdsRows(ILayoutableContainer container) {
+    if (container == null) {
+      return false;
+    }
+    return container.getLayouter() instanceof GridLayout || container.getLayouter() instanceof VerticalLayout && container.isFlattenInGrid() && holdsRows(container.getParent());
   }
   public boolean isFlattened(ILayoutable layoutable) {
     // Whether the grid lays out the children of the collection as cells of its own
@@ -123,12 +134,12 @@ public class GridLayout extends AbstractGridLayout implements ILayouter {
   }
 
   protected boolean isVertical(ILayoutable layoutable) {
-    ILayouter layouter = check_kg35zs_a0a0s(as_kg35zs_a0a0a0s(layoutable, ILayoutableContainer.class));
+    ILayouter layouter = check_kg35zs_a0a0t(as_kg35zs_a0a0a0t(layoutable, ILayoutableContainer.class));
     return layouter instanceof VerticalLayout || layouter instanceof GridLayout;
   }
 
   protected boolean isHorizontal(ILayoutable layoutable) {
-    return check_kg35zs_a0a0u(as_kg35zs_a0a0a0u(layoutable, ILayoutableContainer.class)) instanceof HorizontalLayout;
+    return check_kg35zs_a0a0v(as_kg35zs_a0a0a0v(layoutable, ILayoutableContainer.class)) instanceof HorizontalLayout;
   }
 
   public void layoutIntermediateCollections(ILayoutableContainer gridRoot) {
@@ -166,28 +177,22 @@ public class GridLayout extends AbstractGridLayout implements ILayouter {
     super.moveChildren(container, deltaX, deltaY);
     layoutIntermediateCollections(container);
   }
-  private static ILayouter check_kg35zs_a0a0a51(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_kg35zs_a0a0t(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }
     return null;
   }
-  private static ILayouter check_kg35zs_a0a0s(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_kg35zs_a0a0v(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }
     return null;
   }
-  private static ILayouter check_kg35zs_a0a0u(ILayoutableContainer checkedDotOperand) {
-    if (null != checkedDotOperand) {
-      return checkedDotOperand.getLayouter();
-    }
-    return null;
-  }
-  private static <T> T as_kg35zs_a0a0a0s(Object o, Class<T> type) {
+  private static <T> T as_kg35zs_a0a0a0t(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
-  private static <T> T as_kg35zs_a0a0a0u(Object o, Class<T> type) {
+  private static <T> T as_kg35zs_a0a0a0v(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

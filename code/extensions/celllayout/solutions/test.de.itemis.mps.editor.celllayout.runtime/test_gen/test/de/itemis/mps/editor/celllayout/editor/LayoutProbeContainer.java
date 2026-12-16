@@ -13,6 +13,7 @@ import de.itemis.mps.editor.celllayout.boxmodel.Size;
 /*package*/ class LayoutProbeContainer extends LayoutProbeLeaf implements ILayoutableContainer {
   public List<ILayoutable> children = new ArrayList<ILayoutable>(0);
   public ILayouter layouter;
+  public boolean flatten;
   public LayoutProbeContainer(ILayouter value) {
     super(0, 0);
     layouter = value;
@@ -40,7 +41,7 @@ import de.itemis.mps.editor.celllayout.boxmodel.Size;
     return layouter;
   }
   public boolean isFlattenInGrid() {
-    return false;
+    return flatten;
   }
   public void setInnerBounds(int newX, int newY, int newWidth, int newHeight) {
     setBounds(newX, newY, newWidth, newHeight);

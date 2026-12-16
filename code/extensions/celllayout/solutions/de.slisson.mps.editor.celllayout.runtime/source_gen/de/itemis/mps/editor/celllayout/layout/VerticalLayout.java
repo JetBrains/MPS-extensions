@@ -34,6 +34,9 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
 
   @Override
   public void layout(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return;
+    }
     alignFirstLines(container, sizeConstraint);
     super.layout(container, sizeConstraint);
   }
@@ -41,14 +44,47 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
   @NotNull
   @Override
   public Size getPreferredInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.ZERO;
+    }
     alignFirstLines(container, sizeConstraint);
     return super.getPreferredInnerSize(container, sizeConstraint);
   }
 
+  @NotNull
+  @Override
+  public Size getMinInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.ZERO;
+    }
+    return super.getMinInnerSize(container, sizeConstraint);
+  }
+
+  @NotNull
+  @Override
+  public Size getMaxInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.UNLIMITED_SIZE;
+    }
+    return super.getMaxInnerSize(container, sizeConstraint);
+  }
+
   @Override
   public int getAscent(ILayoutableContainer container, Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return 0;
+    }
     alignFirstLines(container, sizeConstraint);
     return super.getAscent(container, sizeConstraint);
+  }
+
+  @Override
+  public Iterable<ILayoutable> getCellsForSelectionPainting(ILayoutableContainer container) {
+    IndentLayout enclosingLayout = IndentLayout.getEnclosingLayout(container);
+    if (enclosingLayout != null) {
+      return enclosingLayout.getCellsForSelectionPainting(container);
+    }
+    return super.getCellsForSelectionPainting(container);
   }
 
   /**

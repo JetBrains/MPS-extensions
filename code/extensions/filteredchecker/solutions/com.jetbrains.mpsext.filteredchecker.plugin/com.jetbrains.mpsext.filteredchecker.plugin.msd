@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="de.itemis.filteredchecker.plugin" uuid="6ab2e101-a97d-4a24-903e-af16461ca780" moduleVersion="0">
+<solution name="com.jetbrains.mpsext.filteredchecker.plugin" uuid="6ab2e101-a97d-4a24-903e-af16461ca780" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot path="${module}/models" />
@@ -19,7 +19,7 @@
     <dependency reexport="false">a381759b-acec-4e2e-8745-7bf905520fca(jetbrains.mps.ide.modelchecker.platform)</dependency>
     <dependency reexport="false">bfbdd672-7ff5-403f-af4f-16da5226f34c(jetbrains.mps.findUsages.runtime)</dependency>
     <dependency reexport="false">019b622b-0aef-4dd3-86d0-4eef01f3f6bb(jetbrains.mps.ide)</dependency>
-    <dependency reexport="false">17bdd0bd-87bd-4e30-9d52-3935cffe285f(de.itemis.filteredchecker.lib)</dependency>
+    <dependency reexport="false">17bdd0bd-87bd-4e30-9d52-3935cffe285f(com.jetbrains.mpsext.filteredchecker.lib)</dependency>
     <dependency reexport="false">6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)</dependency>
   </dependencies>
   <languageVersions>
@@ -40,8 +40,8 @@
     <module reference="498d89d2-c2e9-11e2-ad49-6cf049e62fe5(MPS.IDEA)" version="0" />
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
-    <module reference="17bdd0bd-87bd-4e30-9d52-3935cffe285f(de.itemis.filteredchecker.lib)" version="0" />
-    <module reference="6ab2e101-a97d-4a24-903e-af16461ca780(de.itemis.filteredchecker.plugin)" version="0" />
+    <module reference="17bdd0bd-87bd-4e30-9d52-3935cffe285f(com.jetbrains.mpsext.filteredchecker.lib)" version="0" />
+    <module reference="6ab2e101-a97d-4a24-903e-af16461ca780(com.jetbrains.mpsext.filteredchecker.plugin)" version="0" />
     <module reference="bfbdd672-7ff5-403f-af4f-16da5226f34c(jetbrains.mps.findUsages.runtime)" version="0" />
     <module reference="019b622b-0aef-4dd3-86d0-4eef01f3f6bb(jetbrains.mps.ide)" version="0" />
     <module reference="a381759b-acec-4e2e-8745-7bf905520fca(jetbrains.mps.ide.modelchecker.platform)" version="0" />

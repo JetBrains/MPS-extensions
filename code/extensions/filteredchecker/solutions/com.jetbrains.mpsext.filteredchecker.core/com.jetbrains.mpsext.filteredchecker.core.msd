@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="de.itemis.filteredchecker.core" uuid="3d5940fd-594f-437d-89eb-b40e61ae6094" moduleVersion="0">
+<solution name="com.jetbrains.mpsext.filteredchecker.core" uuid="3d5940fd-594f-437d-89eb-b40e61ae6094" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot path="${module}/models" />
@@ -24,7 +24,7 @@
   </languageVersions>
   <dependencyVersions>
     <module reference="6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)" version="0" />
-    <module reference="3d5940fd-594f-437d-89eb-b40e61ae6094(de.itemis.filteredchecker.core)" version="0" />
+    <module reference="3d5940fd-594f-437d-89eb-b40e61ae6094(com.jetbrains.mpsext.filteredchecker.core)" version="0" />
   </dependencyVersions>
 </solution>
 

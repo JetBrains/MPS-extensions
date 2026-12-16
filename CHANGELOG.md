@@ -6,6 +6,10 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ## December 2026
 
+### Added
+
+- *com.jetbrains.mpsext.filteredchecker.plugin* New (experimental): filtered model checker. *Check with Filter* in the context menu of models, modules and devkits runs the model checker and shows the results in the *Filtered Check* tool window, where they can be filtered by text (with wildcards), by severity and by checking rule. See *Utilities* > *Filtered Model Checker* in the documentation.
+
 ### Changed
 
 - *com.mbeddr.mpsutil.grammarcells* Performance improvements, reducing the size of the generated code.

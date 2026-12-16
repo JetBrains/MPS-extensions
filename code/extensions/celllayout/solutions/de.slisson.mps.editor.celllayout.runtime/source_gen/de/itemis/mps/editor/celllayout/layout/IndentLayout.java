@@ -245,7 +245,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
 
     Text text = new Text();
     for (int i = 0; i < ListSequence.fromList(lines).count(); i++) {
-      fitLine(text, ListSequence.fromList(lines).getElement(i), width, extraIndents[i], -1);
+      fitLine(text, ListSequence.fromList(lines).getElement(i), width, extraIndents[i], getLineStart(ListSequence.fromList(lines).getElement(i), extraIndents[i]));
     }
     text.removeLastLineIfEmpty();
     return text;
@@ -289,11 +289,21 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   protected void alignForcedLines(List<List<Word>> lines, int width) {
     alignLines(lines, new int[ListSequence.fromList(lines).count()], width, -1);
   }
+  /**
+   * The column a line of <code>words</code> with <code>extraIndent</code> starts at, or -1 if it is empty.
+   */
+  protected int getLineStart(List<Word> words, int extraIndent) {
+    if (ListSequence.fromList(words).isEmpty()) {
+      return -1;
+    }
+    return getIndentSize(ListSequence.fromList(words).first().getIndentLevel()) + extraIndent;
+  }
 
   /**
    * Aligns the first cells with an align group of consecutive lines that start at the same indent (see
    * {@link ColumnAlignment}). Each line is fitted with its extra indent from <code>extraIndents</code> and with
-   * <code>enclosingColumn</code>, as {@link #fitLine} takes them.
+   * <code>enclosingColumn</code>, or the column the line starts at if that is further right, as {@link #fitLine} takes
+   * them.
    */
   protected void alignLines(List<List<Word>> lines, int[] extraIndents, final int width, final int enclosingColumn) {
     if (ListSequence.fromList(lines).count() < 2) {
@@ -312,7 +322,8 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       }
       hasRows = true;
       final int extraIndent = extraIndents[i];
-      final Object key = ListSequence.fromListAndArray(new ArrayList<Object>(), ListSequence.fromList(lineWords).getElement(alignIndex).getAlignGroup(), getIndentSize(ListSequence.fromList(lineWords).first().getIndentLevel()) + extraIndent);
+      final int lineStart = getLineStart(lineWords, extraIndent);
+      final Object key = ListSequence.fromListAndArray(new ArrayList<Object>(), ListSequence.fromList(lineWords).getElement(alignIndex).getAlignGroup(), lineStart);
       final int column = getAlignColumn(lineWords, alignIndex) + extraIndent;
       ListSequence.fromList(rows).addElement(new ColumnAlignment.Row() {
         public Object getAlignKey() {
@@ -325,7 +336,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
           List<Word> copies = ListSequence.fromList(lineWords).select((it) -> new Word(it)).toList();
           ListSequence.fromList(copies).getElement(alignIndex).setAlignPadding(padding);
           Text trial = new Text();
-          fitLine(trial, copies, width, extraIndent, enclosingColumn);
+          fitLine(trial, copies, width, extraIndent, Math.max(enclosingColumn, lineStart));
           trial.removeLastLineIfEmpty();
           return Sequence.fromIterable(trial.getLines()).count();
         }
@@ -503,9 +514,11 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
    * lines if they are short and simple (see {@link #isFillable}); otherwise each part starts a line, and the cells
    * with an align group of the parts are aligned (see {@link #alignLines}).
    * Without a break group the line is wrapped where it gets too long, but not before a cell that fits into the rest of the line (see {@link #fitLastWordIntoLine}).
-   * <code>enclosingColumn</code> is the column the parts of the enclosing broken group are aligned at, or -1. A block that
-   * starts in this column, or left of it because the enclosing group's own block was indented this way, is not aligned
-   * with, but indented relative to this column, so that its lines can be told apart from those of the enclosing group.
+   * <code>enclosingColumn</code> is the column a block on the line has to stay right of: the column the parts of the
+   * enclosing broken group are aligned at, or the column a line that the cells force starts at. A block that starts in
+   * this column, or left of it because the enclosing group's own block was indented this way, is not aligned with, but
+   * indented relative to this column, so that its lines can be told apart from those of the enclosing group, and from
+   * the next line that starts in this column.
    */
   protected void fitLine(Text text, List<Word> words, int width, int extraIndent, int enclosingColumn) {
     Line line = new Line(text);

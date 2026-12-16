@@ -216,6 +216,29 @@ public class IndentLayoutBreakGroups_Test {
     Assert.assertEquals("v = [a + b + c] at width 120: the second + should be aligned with a", 50, plus2.x);
   }
   @Test
+  public void test_indentsTheBrokenLinesOfABlockThatStartsTheLine() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf plus1 = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf plus2 = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf c = new LayoutProbeLeaf(30, 10);
+    a.lineBreakBlockGroup = "sum";
+    plus1.lineBreakBeforeGroup = "sum";
+    plus2.lineBreakBeforeGroup = "sum";
+    line.add(a);
+    line.add(plus1);
+    line.add(b);
+    line.add(plus2);
+    line.add(c);
+    layout.layout(line, Size.limitedWidth(100));
+    Assert.assertEquals("[a + b + c] at width 100: the first + should start the second line", 10, plus1.y);
+    Assert.assertEquals("[a + b + c] at width 100: the block starts the line, so the first + should be indented by one level rather than aligned with a", 5, plus1.x);
+    Assert.assertEquals("[a + b + c] at width 100: the second + should start the third line", 20, plus2.y);
+    Assert.assertEquals("[a + b + c] at width 100: the second + should be indented like the first", 5, plus2.x);
+  }
+  @Test
   public void test_breaksBeforeTheBlockWhenTheAlignedLinesDontFit() throws Exception {
     IndentLayout layout = new IndentLayout(5);
     LayoutProbeContainer line = new LayoutProbeContainer(layout);
@@ -352,7 +375,7 @@ public class IndentLayoutBreakGroups_Test {
     line.add(d);
     Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(100));
     Assert.assertEquals("[a * b * c] + d at width 100: both chains should be broken, a, * b, * c and + d on a line each", 40, size.getHeight());
-    Assert.assertEquals("[a * b * c] + d at width 100: the product starts in the column of the + line, so * b should be indented, 55 wide", 55, size.getWidth());
+    Assert.assertEquals("[a * b * c] + d at width 100: the sum starts the line, so + d should be indented by one level, and the product starts left of the + line, so * b should be indented by one more, 60 wide", 60, size.getWidth());
   }
   @Test
   public void test_indentsANestedBlockDeeperThanTheIndentedEnclosingBlock() throws Exception {

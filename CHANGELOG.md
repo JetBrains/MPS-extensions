@@ -15,6 +15,8 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 - *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout or contain a collection with `overflow-x` or `overflow-y` are visited.
 - *de.itemis.mps.editor.celllayout.runtime* A grid that is scaled down to fit, such as a vertical grid, a table or a horizontal or vertical layout, narrows a column whose cells break into lines narrower than the column to the width they take, so that no space is left before the next column. The width this frees goes to the columns that are narrower than they want, so that their cells break into fewer lines, and the rest to the last column, so that the grid keeps its width.
+- *de.itemis.mps.editor.celllayout.runtime* In an indent layout, the children of a vertical collection with grid layout flatten each start a line at the column where the collection starts, and the cells after the collection follow its last child. A line break group that breaks right before the collection is broken as if the line didn't fit. This puts a comment above the node it is attached to.
+- *com.mbeddr.core.base* Element documentation: in an indent layout, a comment starts a line of its own above the node it is attached to, instead of leaving the rest of the line after the comment, and the closing `*/` of a multi-line comment starts the line after the text, under the opening `/*` of the comment.
 
 ## November 2026
 

@@ -14,6 +14,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 ### Changed
 
 - *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout or contain a collection with `overflow-x` or `overflow-y` are visited.
+- *de.itemis.mps.editor.celllayout.runtime* A grid that is scaled down to fit, such as a vertical grid, a table or a horizontal or vertical layout, narrows a column whose cells break into lines narrower than the column to the width they take, so that no space is left before the next column. The width this frees goes to the columns that are narrower than they want, so that their cells break into fewer lines, and the rest to the last column, so that the grid keeps its width.
 
 ## November 2026
 

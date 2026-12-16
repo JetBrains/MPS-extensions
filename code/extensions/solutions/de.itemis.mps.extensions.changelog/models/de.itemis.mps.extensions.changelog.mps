@@ -582,7 +582,19 @@
             <property role="3oM_SC" value="part" />
           </node>
           <node concept="3oM_SD" id="zmSkOOyWAA" role="1PaTwD">
-            <property role="3oM_SC" value="follows" />
+            <property role="3oM_SC" value="stays" />
+          </node>
+          <node concept="3oM_SD" id="zmSkOWJXxd" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="zmSkOWJXxe" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="zmSkOWJXxf" role="1PaTwD">
+            <property role="3oM_SC" value="line" />
+          </node>
+          <node concept="3oM_SD" id="zmSkOWJXxg" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
           </node>
           <node concept="3oM_SD" id="zmSkOOyWAB" role="1PaTwD">
             <property role="3oM_SC" value="the" />

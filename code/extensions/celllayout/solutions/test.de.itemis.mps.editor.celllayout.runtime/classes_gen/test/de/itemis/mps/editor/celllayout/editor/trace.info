@@ -2142,59 +2142,87 @@
       <node id="636944119029284786" at="440,18,441,16" concept="3" />
       <node id="636944119029284794" at="441,16,442,75" concept="9" />
       <node id="636944119029284808" at="442,75,443,181" concept="3" />
-      <node id="636944119029284826" at="446,77,447,46" concept="9" />
-      <node id="636944119029284836" at="447,46,448,65" concept="9" />
-      <node id="636944119029284846" at="448,65,449,65" concept="9" />
-      <node id="636944119029284856" at="449,65,450,52" concept="9" />
-      <node id="636944119029284867" at="450,52,451,55" concept="9" />
-      <node id="636944119029284878" at="451,55,452,52" concept="9" />
-      <node id="636944119029284889" at="452,52,453,56" concept="9" />
-      <node id="636944119029284900" at="453,56,454,54" concept="9" />
-      <node id="636944119029284911" at="454,54,455,52" concept="9" />
-      <node id="636944119029284922" at="455,52,456,38" concept="3" />
-      <node id="636944119029284933" at="456,38,457,41" concept="3" />
-      <node id="636944119029284944" at="457,41,458,39" concept="3" />
-      <node id="636944119029284955" at="458,39,459,16" concept="3" />
-      <node id="636944119029284963" at="459,16,460,19" concept="3" />
-      <node id="636944119029284971" at="460,19,461,16" concept="3" />
-      <node id="636944119029284979" at="461,16,462,20" concept="3" />
-      <node id="636944119029284987" at="462,20,463,19" concept="3" />
-      <node id="636944119029284995" at="463,19,464,18" concept="3" />
-      <node id="636944119029285003" at="464,18,465,16" concept="3" />
-      <node id="636944119029285011" at="465,16,466,75" concept="9" />
-      <node id="636944119029285025" at="466,75,467,136" concept="3" />
-      <node id="636944119029285036" at="467,136,468,134" concept="3" />
-      <node id="636944119029285054" at="471,94,472,46" concept="9" />
-      <node id="636944119029285064" at="472,46,473,65" concept="9" />
-      <node id="636944119029285074" at="473,65,474,65" concept="9" />
-      <node id="636944119029285084" at="474,65,475,52" concept="9" />
-      <node id="636944119029285095" at="475,52,476,55" concept="9" />
-      <node id="636944119029285106" at="476,55,477,52" concept="9" />
-      <node id="636944119029285117" at="477,52,478,56" concept="9" />
-      <node id="636944119029285128" at="478,56,479,52" concept="9" />
-      <node id="636944119029285139" at="479,52,480,56" concept="9" />
-      <node id="636944119029285150" at="480,56,481,55" concept="9" />
-      <node id="636944119029285161" at="481,55,482,52" concept="9" />
-      <node id="636944119029285172" at="482,52,483,55" concept="9" />
-      <node id="636944119029285183" at="483,55,484,52" concept="9" />
-      <node id="636944119029285194" at="484,52,485,38" concept="3" />
-      <node id="636944119029285205" at="485,38,486,39" concept="3" />
-      <node id="636944119029285216" at="486,39,487,41" concept="3" />
-      <node id="636944119029285227" at="487,41,488,40" concept="3" />
-      <node id="636944119029285238" at="488,40,489,40" concept="3" />
-      <node id="636944119029285249" at="489,40,490,16" concept="3" />
-      <node id="636944119029285257" at="490,16,491,19" concept="3" />
-      <node id="636944119029285265" at="491,19,492,16" concept="3" />
-      <node id="636944119029285273" at="492,16,493,20" concept="3" />
-      <node id="636944119029285281" at="493,20,494,16" concept="3" />
-      <node id="636944119029285289" at="494,16,495,20" concept="3" />
-      <node id="636944119029285297" at="495,20,496,19" concept="3" />
-      <node id="636944119029285305" at="496,19,497,19" concept="3" />
-      <node id="636944119029285313" at="497,19,498,16" concept="3" />
-      <node id="636944119029285321" at="498,16,499,19" concept="3" />
-      <node id="636944119029285329" at="499,19,500,16" concept="3" />
-      <node id="636944119029285337" at="500,16,501,75" concept="9" />
-      <node id="636944119029285351" at="501,75,502,148" concept="3" />
+      <node id="636944119164820219" at="446,93,447,46" concept="9" />
+      <node id="636944119164820229" at="447,46,448,65" concept="9" />
+      <node id="636944119164820239" at="448,65,449,67" concept="9" />
+      <node id="636944119164820249" at="449,67,450,52" concept="9" />
+      <node id="636944119164820260" at="450,52,451,55" concept="9" />
+      <node id="636944119164820271" at="451,55,452,52" concept="9" />
+      <node id="636944119164820282" at="452,52,453,56" concept="9" />
+      <node id="636944119164820293" at="453,56,454,52" concept="9" />
+      <node id="636944119164820304" at="454,52,455,56" concept="9" />
+      <node id="636944119164820315" at="455,56,456,52" concept="9" />
+      <node id="636944119164820326" at="456,52,457,53" concept="9" />
+      <node id="636944119164820337" at="457,53,458,52" concept="9" />
+      <node id="636944119164820348" at="458,52,459,38" concept="3" />
+      <node id="636944119164820359" at="459,38,460,39" concept="3" />
+      <node id="636944119164820370" at="460,39,461,41" concept="3" />
+      <node id="636944119164820381" at="461,41,462,37" concept="3" />
+      <node id="636944119164820392" at="462,37,463,18" concept="3" />
+      <node id="636944119164820400" at="463,18,464,21" concept="3" />
+      <node id="636944119164820408" at="464,21,465,18" concept="3" />
+      <node id="636944119164820416" at="465,18,466,22" concept="3" />
+      <node id="636944119164820424" at="466,22,467,18" concept="3" />
+      <node id="636944119164820432" at="467,18,468,22" concept="3" />
+      <node id="636944119164820440" at="468,22,469,18" concept="3" />
+      <node id="636944119164820448" at="469,18,470,21" concept="3" />
+      <node id="636944119164820456" at="470,21,471,17" concept="3" />
+      <node id="636944119164820464" at="471,17,472,16" concept="3" />
+      <node id="636944119165153562" at="472,16,473,75" concept="9" />
+      <node id="636944119164820482" at="473,75,474,187" concept="3" />
+      <node id="636944119029284826" at="477,77,478,46" concept="9" />
+      <node id="636944119029284836" at="478,46,479,65" concept="9" />
+      <node id="636944119029284846" at="479,65,480,65" concept="9" />
+      <node id="636944119029284856" at="480,65,481,52" concept="9" />
+      <node id="636944119029284867" at="481,52,482,55" concept="9" />
+      <node id="636944119029284878" at="482,55,483,52" concept="9" />
+      <node id="636944119029284889" at="483,52,484,56" concept="9" />
+      <node id="636944119029284900" at="484,56,485,54" concept="9" />
+      <node id="636944119029284911" at="485,54,486,52" concept="9" />
+      <node id="636944119029284922" at="486,52,487,38" concept="3" />
+      <node id="636944119029284933" at="487,38,488,41" concept="3" />
+      <node id="636944119029284944" at="488,41,489,39" concept="3" />
+      <node id="636944119029284955" at="489,39,490,16" concept="3" />
+      <node id="636944119029284963" at="490,16,491,19" concept="3" />
+      <node id="636944119029284971" at="491,19,492,16" concept="3" />
+      <node id="636944119029284979" at="492,16,493,20" concept="3" />
+      <node id="636944119029284987" at="493,20,494,19" concept="3" />
+      <node id="636944119029284995" at="494,19,495,18" concept="3" />
+      <node id="636944119029285003" at="495,18,496,16" concept="3" />
+      <node id="636944119029285011" at="496,16,497,75" concept="9" />
+      <node id="636944119029285025" at="497,75,498,136" concept="3" />
+      <node id="636944119029285036" at="498,136,499,134" concept="3" />
+      <node id="636944119029285054" at="502,94,503,46" concept="9" />
+      <node id="636944119029285064" at="503,46,504,65" concept="9" />
+      <node id="636944119029285074" at="504,65,505,65" concept="9" />
+      <node id="636944119029285084" at="505,65,506,52" concept="9" />
+      <node id="636944119029285095" at="506,52,507,55" concept="9" />
+      <node id="636944119029285106" at="507,55,508,52" concept="9" />
+      <node id="636944119029285117" at="508,52,509,56" concept="9" />
+      <node id="636944119029285128" at="509,56,510,52" concept="9" />
+      <node id="636944119029285139" at="510,52,511,56" concept="9" />
+      <node id="636944119029285150" at="511,56,512,55" concept="9" />
+      <node id="636944119029285161" at="512,55,513,52" concept="9" />
+      <node id="636944119029285172" at="513,52,514,55" concept="9" />
+      <node id="636944119029285183" at="514,55,515,52" concept="9" />
+      <node id="636944119029285194" at="515,52,516,38" concept="3" />
+      <node id="636944119029285205" at="516,38,517,39" concept="3" />
+      <node id="636944119029285216" at="517,39,518,41" concept="3" />
+      <node id="636944119029285227" at="518,41,519,40" concept="3" />
+      <node id="636944119029285238" at="519,40,520,40" concept="3" />
+      <node id="636944119029285249" at="520,40,521,16" concept="3" />
+      <node id="636944119029285257" at="521,16,522,19" concept="3" />
+      <node id="636944119029285265" at="522,19,523,16" concept="3" />
+      <node id="636944119029285273" at="523,16,524,20" concept="3" />
+      <node id="636944119029285281" at="524,20,525,16" concept="3" />
+      <node id="636944119029285289" at="525,16,526,20" concept="3" />
+      <node id="636944119029285297" at="526,20,527,19" concept="3" />
+      <node id="636944119029285305" at="527,19,528,19" concept="3" />
+      <node id="636944119029285313" at="528,19,529,16" concept="3" />
+      <node id="636944119029285321" at="529,16,530,19" concept="3" />
+      <node id="636944119029285329" at="530,19,531,16" concept="3" />
+      <node id="636944119029285337" at="531,16,532,75" concept="9" />
+      <node id="636944119029285351" at="532,75,533,148" concept="3" />
       <node id="3441111043508850907" at="173,0,190,0" concept="8" trace="test_doesNotBreakAClosingCellOfAGroupThatFits#()V" />
       <node id="3441111043489651564" at="130,0,149,0" concept="8" trace="test_doesNotBreakAGroupThatEndsBeforeTheMargin#()V" />
       <node id="3441111043478892051" at="35,0,56,0" concept="8" trace="test_doesNotBreakALineThatFits#()V" />
@@ -2203,14 +2231,15 @@
       <node id="3441111043478892488" at="84,0,108,0" concept="8" trace="test_breaksTheOutermostGroupFirst#()V" />
       <node id="3441111043508850690" at="149,0,173,0" concept="8" trace="test_putsAClosingCellAtTheIndentOfTheGroup#()V" />
       <node id="2657394490092477388" at="391,0,416,0" concept="8" trace="test_doesNotBreakBeforeABlockThatWouldNotMoveLeft#()V" />
-      <node id="636944119029284820" at="445,0,470,0" concept="8" trace="test_breaksBeforeTheRestWhenTheBracketsFit#()V" />
+      <node id="636944119029284820" at="476,0,501,0" concept="8" trace="test_breaksBeforeTheRestWhenTheBracketsFit#()V" />
       <node id="3441111043478892238" at="56,0,84,0" concept="8" trace="test_breaksAfterTheCellsOfAnAfterGroup#()V" />
       <node id="2657394490060271364" at="190,0,218,0" concept="8" trace="test_alignsTheBrokenLinesWithTheBlock#()V" />
       <node id="2657394490084923459" at="328,0,357,0" concept="8" trace="test_indentsANestedBlockThatStartsInTheColumnOfTheEnclosingGroup#()V" />
       <node id="636944119029284554" at="416,0,445,0" concept="8" trace="test_keepsTheRestAfterTheClosingCellOfBrokenBrackets#()V" />
       <node id="2657394490060271622" at="218,0,248,0" concept="8" trace="test_breaksBeforeTheBlockWhenTheAlignedLinesDontFit#()V" />
+      <node id="636944119164820213" at="445,0,476,0" concept="8" trace="test_keepsTheRestOnTheLineOfTheClosingCellOfBrokenBrackets#()V" />
       <node id="636944119136303676" at="357,0,391,0" concept="8" trace="test_indentsANestedBlockDeeperThanTheIndentedEnclosingBlock#()V" />
-      <node id="636944119029285048" at="470,0,504,0" concept="8" trace="test_breaksBeforeEveryCellOfALongerChainAfterBrokenBrackets#()V" />
+      <node id="636944119029285048" at="501,0,535,0" concept="8" trace="test_breaksBeforeEveryCellOfALongerChainAfterBrokenBrackets#()V" />
       <node id="2657394490077961664" at="293,0,328,0" concept="8" trace="test_putsPartsWithAGroupOfTheirOwnOnALineEach#()V" />
       <node id="2657394490077961234" at="248,0,293,0" concept="8" trace="test_fillsTheLinesOfABracketedGroupOfShortParts#()V" />
       <scope id="3441111043508850912" at="174,80,188,96">
@@ -2295,7 +2324,7 @@
         <var name="plus1" id="2657394490092477439" />
         <var name="plus2" id="2657394490092477461" />
       </scope>
-      <scope id="636944119029284825" at="446,77,468,134">
+      <scope id="636944119029284825" at="477,77,499,134">
         <var name="call" id="636944119029284849" />
         <var name="close" id="636944119029284892" />
         <var name="dot" id="636944119029284903" />
@@ -2332,7 +2361,7 @@
         <var name="v" id="2657394490060271393" />
       </scope>
       <scope id="2657394490092477388" at="391,0,416,0" />
-      <scope id="636944119029284820" at="445,0,470,0" />
+      <scope id="636944119029284820" at="476,0,501,0" />
       <scope id="2657394490084923464" at="329,99,355,161">
         <var name="a" id="2657394490084923498" />
         <var name="b" id="2657394490084923520" />
@@ -2373,6 +2402,21 @@
       </scope>
       <scope id="3441111043478892238" at="56,0,84,0" />
       <scope id="2657394490060271364" at="190,0,218,0" />
+      <scope id="636944119164820218" at="446,93,474,187">
+        <var name="close" id="636944119164820307" />
+        <var name="comma" id="636944119164820285" />
+        <var name="eq" id="636944119164820329" />
+        <var name="f" id="636944119164820252" />
+        <var name="header" id="636944119164820242" />
+        <var name="layout" id="636944119164820222" />
+        <var name="line" id="636944119164820232" />
+        <var name="open" id="636944119164820263" />
+        <var name="size" id="636944119165153565" />
+        <var name="v" id="636944119164820340" />
+        <var name="x" id="636944119164820274" />
+        <var name="y" id="636944119164820296" />
+        <var name="z" id="636944119164820318" />
+      </scope>
       <scope id="2657394490084923459" at="328,0,357,0" />
       <scope id="636944119029284554" at="416,0,445,0" />
       <scope id="2657394490060271622" at="218,0,248,0" />
@@ -2391,7 +2435,8 @@
         <var name="or1" id="636944119136303780" />
         <var name="size" id="636944119136303959" />
       </scope>
-      <scope id="636944119029285053" at="471,94,502,148">
+      <scope id="636944119164820213" at="445,0,476,0" />
+      <scope id="636944119029285053" at="502,94,533,148">
         <var name="call" id="636944119029285077" />
         <var name="close" id="636944119029285142" />
         <var name="comma" id="636944119029285120" />
@@ -2422,7 +2467,7 @@
         <var name="plus" id="2657394490077961748" />
       </scope>
       <scope id="636944119136303676" at="357,0,391,0" />
-      <scope id="636944119029285048" at="470,0,504,0" />
+      <scope id="636944119029285048" at="501,0,535,0" />
       <scope id="2657394490077961664" at="293,0,328,0" />
       <scope id="2657394490077961239" at="249,82,291,123">
         <var name="c1" id="2657394490077961296" />
@@ -2441,7 +2486,7 @@
         <var name="open" id="2657394490077961274" />
       </scope>
       <scope id="2657394490077961234" at="248,0,293,0" />
-      <unit id="3441111043478891827" at="10,0,505,0" name="test.de.itemis.mps.editor.celllayout.editor.IndentLayoutBreakGroups_Test" />
+      <unit id="3441111043478891827" at="10,0,536,0" name="test.de.itemis.mps.editor.celllayout.editor.IndentLayoutBreakGroups_Test" />
     </file>
   </root>
   <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3697331699229294945">

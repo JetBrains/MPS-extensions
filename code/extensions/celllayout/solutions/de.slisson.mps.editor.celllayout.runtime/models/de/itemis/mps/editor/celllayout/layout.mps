@@ -14626,22 +14626,22 @@
       <node concept="P$JXv" id="zmSkOOtTIf" role="lGtFl">
         <node concept="TZ5HA" id="zmSkOOtTIg" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTIh" role="1dT_Ay">
-            <property role="1dT_AB" value="The group of the brackets that end the first part, if &lt;code&gt;group&lt;/code&gt; breaks the line into just two parts and the" />
+            <property role="1dT_AB" value="The group of the brackets that the first part is broken at, if &lt;code&gt;group&lt;/code&gt; breaks the line into just two parts" />
           </node>
         </node>
         <node concept="TZ5HA" id="zmSkOOtTIi" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTIj" role="1dT_Ay">
-            <property role="1dT_AB" value="first part doesn't fit, so that it is broken at its brackets anyway, with the closing bracket on a line of its own;" />
+            <property role="1dT_AB" value="and the first part doesn't fit, so that it is broken at its brackets anyway; otherwise null. Breaking the line at the" />
           </node>
         </node>
         <node concept="TZ5HA" id="zmSkOOtTIk" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTIl" role="1dT_Ay">
-            <property role="1dT_AB" value="otherwise null. Breaking the line at the brackets instead keeps the second part after the closing bracket, such as" />
+            <property role="1dT_AB" value="brackets instead keeps the second part on the line that starts with the closing bracket, such as &lt;code&gt;).sum&lt;/code&gt;," />
           </node>
         </node>
         <node concept="TZ5HA" id="zmSkOOtTIm" role="TZ5H$">
           <node concept="1dT_AC" id="zmSkOOtTIn" role="1dT_Ay">
-            <property role="1dT_AB" value="&lt;code&gt;).sum&lt;/code&gt;, rather than on a line of its own." />
+            <property role="1dT_AB" value="rather than on a line of its own." />
           </node>
         </node>
       </node>
@@ -14837,6 +14837,7 @@
         <node concept="3cpWs8" id="zmSkOOtTKt" role="3cqZAp">
           <node concept="3cpWsn" id="zmSkOOtTKw" role="3cpWs9">
             <property role="TrG5h" value="brackets" />
+            <property role="3TUv4t" value="true" />
             <node concept="3uibUv" id="zmSkOOtTKy" role="1tU5fm">
               <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
             </node>
@@ -14869,12 +14870,33 @@
                     <node concept="37vLTw" id="zmSkOOtTKX" role="2Oq$k0">
                       <ref role="3cqZAo" node="zmSkOOtTJn" resolve="firstPart" />
                     </node>
-                    <node concept="1yVyf7" id="zmSkOOtTKY" role="2OqNvi" />
+                    <node concept="7r0gD" id="zmSkOWodwv" role="2OqNvi">
+                      <node concept="3cmrfG" id="zmSkOWodwx" role="7T0AP">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="liA8E" id="zmSkOOtTKZ" role="2OqNvi">
-                    <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
-                    <node concept="37vLTw" id="zmSkOOtTL0" role="37wK5m">
-                      <ref role="3cqZAo" node="zmSkOOtTKw" resolve="brackets" />
+                  <node concept="2HwmR7" id="zmSkOWodwy" role="2OqNvi">
+                    <node concept="1bVj0M" id="zmSkOWodwB" role="23t8la">
+                      <node concept="gl6BB" id="zmSkOWodwD" role="1bW2Oz">
+                        <property role="TrG5h" value="it" />
+                        <node concept="2jxLKc" id="zmSkOWodwE" role="1tU5fm" />
+                      </node>
+                      <node concept="3clFbS" id="zmSkOWodwF" role="1bW5cS">
+                        <node concept="3clFbF" id="zmSkOWodwG" role="3cqZAp">
+                          <node concept="2OqwBi" id="zmSkOWodwI" role="3clFbG">
+                            <node concept="37vLTw" id="zmSkOWodwL" role="2Oq$k0">
+                              <ref role="3cqZAo" node="zmSkOWodwD" resolve="it" />
+                            </node>
+                            <node concept="liA8E" id="zmSkOWodwM" role="2OqNvi">
+                              <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                              <node concept="37vLTw" id="zmSkOWodwN" role="37wK5m">
+                                <ref role="3cqZAo" node="zmSkOOtTKw" resolve="brackets" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
                     </node>
                   </node>
                 </node>

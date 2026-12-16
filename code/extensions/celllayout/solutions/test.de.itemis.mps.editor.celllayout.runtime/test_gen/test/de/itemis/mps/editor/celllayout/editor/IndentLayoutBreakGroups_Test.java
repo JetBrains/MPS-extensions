@@ -443,6 +443,37 @@ public class IndentLayoutBreakGroups_Test {
     Assert.assertEquals("[f ( x , y )] . s at width 100: f ( x , y ) has to be broken, so . s should follow ) on the fourth line instead of starting a fifth", 40, size.getHeight());
   }
   @Test
+  public void test_keepsTheRestOnTheLineOfTheClosingCellOfBrokenBrackets() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeContainer header = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf f = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf open = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf x = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf comma = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf y = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf close = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf z = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf eq = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf v = new LayoutProbeLeaf(10, 10);
+    open.lineBreakAfterGroup = "args";
+    comma.lineBreakAfterGroup = "args";
+    close.lineBreakClosingGroup = "args";
+    eq.lineBreakBeforeGroup = "body";
+    header.add(f);
+    header.add(open);
+    header.add(x);
+    header.add(comma);
+    header.add(y);
+    header.add(close);
+    header.add(z);
+    line.add(header);
+    line.add(eq);
+    line.add(v);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(100));
+    Assert.assertEquals("[f ( x , y ) z] = v at width 100: f ( x , y ) z has to be broken, so = v should follow ) z on the fourth line instead of starting a fifth", 40, size.getHeight());
+  }
+  @Test
   public void test_breaksBeforeTheRestWhenTheBracketsFit() throws Exception {
     IndentLayout layout = new IndentLayout(5);
     LayoutProbeContainer line = new LayoutProbeContainer(layout);

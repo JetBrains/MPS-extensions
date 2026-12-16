@@ -668,10 +668,10 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   }
 
   /**
-   * The group of the brackets that end the first part, if <code>group</code> breaks the line into just two parts and the
-   * first part doesn't fit, so that it is broken at its brackets anyway, with the closing bracket on a line of its own;
-   * otherwise null. Breaking the line at the brackets instead keeps the second part after the closing bracket, such as
-   * <code>).sum</code>, rather than on a line of its own.
+   * The group of the brackets that the first part is broken at, if <code>group</code> breaks the line into just two parts
+   * and the first part doesn't fit, so that it is broken at its brackets anyway; otherwise null. Breaking the line at the
+   * brackets instead keeps the second part on the line that starts with the closing bracket, such as <code>).sum</code>,
+   * rather than on a line of its own.
    */
   protected Object findBracketsBeforeLastPart(List<Word> words, Object group, int width, int extraIndent) {
     List<Integer> partStarts = getPartStarts(words, group);
@@ -687,8 +687,8 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     if (firstLine.getWidth() <= width) {
       return null;
     }
-    Object brackets = findOutermostBreakGroup(firstLine, firstPart, width);
-    return ((brackets != null && ListSequence.fromList(firstPart).last().isClosingBreak(brackets) ? brackets : null));
+    final Object brackets = findOutermostBreakGroup(firstLine, firstPart, width);
+    return ((brackets != null && ListSequence.fromList(firstPart).skip(1).any((it) -> it.isClosingBreak(brackets)) ? brackets : null));
   }
 
   /**

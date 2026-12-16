@@ -6,6 +6,9 @@ import org.junit.jupiter.api.Test;
 import de.itemis.mps.editor.celllayout.layout.IndentLayout;
 import de.itemis.mps.editor.celllayout.boxmodel.Size;
 import org.junit.Assert;
+import org.jetbrains.annotations.Nullable;
+import de.itemis.mps.editor.celllayout.layout.ILayoutable;
+import de.itemis.mps.editor.celllayout.layout.HorizontalLayout;
 
 public class IndentLayoutBreakGroups_Test {
   @Test
@@ -554,5 +557,62 @@ public class IndentLayoutBreakGroups_Test {
     line.add(t);
     Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(100));
     Assert.assertEquals("[f ( x , y )] . s . t at width 100: the chain has more than one . and should be broken before each", 60, size.getHeight());
+  }
+  @Test
+  public void test_breaksAGroupThatOnlyTheCellsAttachedToItsEndPushPastTheMargin() throws Exception {
+    final LayoutProbeLeaf close = new LayoutProbeLeaf(10, 10);
+    IndentLayout layout = new IndentLayout(5) {
+      @Override
+      protected boolean hasGapBetweenCells(@Nullable ILayoutable left, @Nullable ILayoutable right) {
+        return right != close && super.hasGapBetweenCells(left, right);
+      }
+    };
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeContainer sum = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(40, 10);
+    LayoutProbeLeaf plus = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(40, 10);
+    plus.lineBreakBeforeGroup = "sum";
+    sum.add(a);
+    sum.add(plus);
+    sum.add(b);
+    line.add(sum);
+    line.add(close);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(115));
+    Assert.assertEquals("[a + b]) at width 115: b ends before the margin, but the ) attached to it doesn't, so the group should break before the + and the second line + b) should be 75 wide with its indent", 75, size.getWidth());
+    Assert.assertEquals("[a + b]) at width 115: a and + b) should take two lines", 20, size.getHeight());
+  }
+  @Test
+  public void test_fitsTheColumnsOfAGridToTheBrokenLinesOfTheirCells() throws Exception {
+    IndentLayout indent = new IndentLayout(5);
+    LayoutProbeContainer row = new LayoutProbeContainer(new HorizontalLayout());
+    LayoutProbeContainer condition = new LayoutProbeContainer(indent);
+    LayoutProbeLeaf a = new LayoutProbeLeaf(40, 10);
+    LayoutProbeLeaf and = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf b = new LayoutProbeLeaf(40, 10);
+    LayoutProbeContainer value = new LayoutProbeContainer(indent);
+    LayoutProbeLeaf c = new LayoutProbeLeaf(1, 10);
+    LayoutProbeLeaf plus = new LayoutProbeLeaf(1, 10);
+    LayoutProbeLeaf d = new LayoutProbeLeaf(1, 10);
+    LayoutProbeLeaf plus2 = new LayoutProbeLeaf(1, 10);
+    LayoutProbeLeaf e = new LayoutProbeLeaf(1, 10);
+    a.lineBreakBlockGroup = "and";
+    and.lineBreakBeforeGroup = "and";
+    c.lineBreakBlockGroup = "sum";
+    plus.lineBreakBeforeGroup = "sum";
+    plus2.lineBreakBeforeGroup = "sum";
+    condition.add(a);
+    condition.add(and);
+    condition.add(b);
+    value.add(c);
+    value.add(plus);
+    value.add(d);
+    value.add(plus2);
+    value.add(e);
+    row.add(condition);
+    row.add(value);
+    Size size = row.getPreferredSize(Size.limitedWidth(120));
+    Assert.assertEquals("the row keeps the width it is scaled to", 120, size.getWidth());
+    Assert.assertEquals("a && b | c + d + e at width 120: scaled, both break, a / && b takes 65, which leaves the 45 c + d + e takes on one line, so the row should be as high as a / && b", condition.getPreferredSize(Size.limitedWidth(65)).getHeight(), size.getHeight());
   }
 }

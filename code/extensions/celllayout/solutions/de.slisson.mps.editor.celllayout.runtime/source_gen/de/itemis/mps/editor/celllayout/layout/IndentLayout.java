@@ -833,8 +833,9 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   }
 
   /**
-   * Where the last word of the group ends. The group spans the cells below the closest common ancestor of the cells that
-   * carry it.
+   * Where the last word of the group ends, together with the words that follow it without a gap, such as closing
+   * brackets: they move to the next line with the last part of the group. The group spans the cells below the closest
+   * common ancestor of the cells that carry it.
    */
   protected int getGroupEnd(List<Word> words, int[] wordEnds, Object group) {
     ILayoutable scope = null;
@@ -845,13 +846,19 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
         scope = ((scope == null ? carrierParent : getCommonAncestor(scope, carrierParent)));
       }
     }
-    int end = -1;
+    int last = -1;
     for (int i = 0; i < ListSequence.fromList(words).count(); i++) {
       if (scope == null || isAncestorOrSelf(scope, ListSequence.fromList(words).getElement(i).getLayoutable())) {
-        end = wordEnds[i];
+        last = i;
       }
     }
-    return end;
+    if (last == -1) {
+      return -1;
+    }
+    while (last + 1 < ListSequence.fromList(words).count() && getGapBetweenCells(ListSequence.fromList(words).getElement(last).getLayoutable(), ListSequence.fromList(words).getElement(last + 1).getLayoutable()) == 0) {
+      last++;
+    }
+    return wordEnds[last];
   }
 
   protected ILayoutable getCommonAncestor(ILayoutable a, ILayoutable b) {

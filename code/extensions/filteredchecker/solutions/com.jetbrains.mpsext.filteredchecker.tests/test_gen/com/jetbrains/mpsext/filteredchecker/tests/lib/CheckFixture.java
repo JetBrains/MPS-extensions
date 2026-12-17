@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import com.intellij.openapi.application.ApplicationManager;
 import jetbrains.mps.smodel.tempmodel.TemporaryModels;
 import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import com.jetbrains.mpsext.filteredchecker.core.IssueRecord;
 import com.jetbrains.mpsext.filteredchecker.lib.mps.CheckScope;
 import com.jetbrains.mpsext.filteredchecker.lib.mps.CheckTask;
@@ -41,7 +42,7 @@ public class CheckFixture {
     // The test runs on a pooled thread without model access (so that CheckTask can run as in the IDE), but a command must run on the EDT: switch there and wait.
     ApplicationManager.getApplication().invokeAndWait(() -> repository.getModelAccess().executeCommand(() -> {
       SModel model = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forNewModule(repository));
-      model.addRootNode(createExamples(rootName));
+      SModelOperations.addRootNode(model, createExamples(rootName));
       TemporaryModels.getInstance().addMissingImports(model);
       ListSequence.fromList(created).addElement(model);
     }));

@@ -42,7 +42,7 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase imple
       case "-custom-border-painting":
         return new InheritableStyleAttribute<Boolean>("-custom-border-painting", false);
       case "_align-group":
-        return new SimpleStyleAttribute<Object>("_align-group");
+        return new SimpleStyleAttribute<String>("_align-group");
       case "_border-bottom-color":
         return new SimpleStyleAttribute<Color>("_border-bottom-color", JBColor.LIGHT_GRAY);
       case "_border-bottom-size":
@@ -81,14 +81,16 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase imple
         return new InheritableStyleAttribute<Color>("_horizontal-line-color", JBColor.BLACK);
       case "_horizontal-line-width":
         return new InheritableStyleAttribute<Integer>("_horizontal-line-width", 1);
-      case "_line-break-after-group":
-        return new SimpleStyleAttribute<Object>("_line-break-after-group");
-      case "_line-break-before-group":
-        return new SimpleStyleAttribute<Object>("_line-break-before-group");
-      case "_line-break-block-group":
-        return new SimpleStyleAttribute<Object>("_line-break-block-group");
-      case "_line-break-closing-group":
-        return new SimpleStyleAttribute<Object>("_line-break-closing-group");
+      case "_line-break-after":
+        return new SimpleStyleAttribute<Boolean>("_line-break-after", false);
+      case "_line-break-before":
+        return new SimpleStyleAttribute<Boolean>("_line-break-before", false);
+      case "_line-break-block":
+        return new SimpleStyleAttribute<Boolean>("_line-break-block", false);
+      case "_line-break-closing":
+        return new SimpleStyleAttribute<Boolean>("_line-break-closing", false);
+      case "_line-break-group":
+        return new SimpleStyleAttribute<String>("_line-break-group");
       case "_margin":
         return new SimpleStyleAttribute<Integer>("_margin", 0);
       case "_margin-bottom":

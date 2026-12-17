@@ -31,11 +31,11 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private static final StyleAttribute<Boolean> PUSH_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-x");
   private static final StyleAttribute<Boolean> OVERFLOW_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_overflow-x");
   private static final StyleAttribute<Boolean> PUSH_Y = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-y");
-  private static final StyleAttribute<Object> LINE_BREAK_BEFORE_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before-group");
-  private static final StyleAttribute<Object> LINE_BREAK_AFTER_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after-group");
-  private static final StyleAttribute<Object> LINE_BREAK_CLOSING_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing-group");
-  private static final StyleAttribute<Object> LINE_BREAK_BLOCK_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-block-group");
-  private static final StyleAttribute<Object> ALIGN_GROUP = StyleAttributes.getInstance().<Object>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group");
+  private static final StyleAttribute<Boolean> LINE_BREAK_BEFORE = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before");
+  private static final StyleAttribute<Boolean> LINE_BREAK_AFTER = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after");
+  private static final StyleAttribute<Boolean> LINE_BREAK_CLOSING = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing");
+  private static final StyleAttribute<Boolean> LINE_BREAK_BLOCK = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-block");
+  private static final StyleAttribute<String> ALIGN_GROUP = StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group");
   private static final StyleAttribute<Integer> GRID_LAYOUT_COLUMN_SPAN = StyleAttributes.getInstance().<Integer>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-column-span");
 
   private static List<AbstractLayoutableAdapter> ourModificationRecorder;
@@ -52,11 +52,11 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private boolean myIsOverflowX;
   private boolean myIsOverflowY;
   private boolean myMayHaveOverflow = true;
-  private Object myLineBreakBeforeGroup;
-  private Object myLineBreakAfterGroup;
-  private Object myLineBreakClosingGroup;
-  private Object myLineBreakBlockGroup;
-  private Object myAlignGroup;
+  private boolean myLineBreakBefore;
+  private boolean myLineBreakAfter;
+  private boolean myLineBreakClosing;
+  private boolean myLineBreakBlock;
+  private String myAlignGroupKey;
   private boolean myMayHaveLineBreakOrAlignGroups = true;
   private Boolean myHasIndent;
   private boolean myHasBorderLeft;
@@ -241,11 +241,11 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myIsOverflowX = calcIsOverflowX();
     myIsOverflowY = calcIsOverflowY();
     myMayHaveOverflow = calcMayHaveOverflow();
-    myLineBreakBeforeGroup = myCell.getStyle().get(LINE_BREAK_BEFORE_GROUP);
-    myLineBreakAfterGroup = myCell.getStyle().get(LINE_BREAK_AFTER_GROUP);
-    myLineBreakClosingGroup = myCell.getStyle().get(LINE_BREAK_CLOSING_GROUP);
-    myLineBreakBlockGroup = myCell.getStyle().get(LINE_BREAK_BLOCK_GROUP);
-    myAlignGroup = myCell.getStyle().get(ALIGN_GROUP);
+    myLineBreakBefore = myCell.getStyle().get(LINE_BREAK_BEFORE);
+    myLineBreakAfter = myCell.getStyle().get(LINE_BREAK_AFTER);
+    myLineBreakClosing = myCell.getStyle().get(LINE_BREAK_CLOSING);
+    myLineBreakBlock = myCell.getStyle().get(LINE_BREAK_BLOCK);
+    myAlignGroupKey = myCell.getStyle().get(ALIGN_GROUP);
     myMayHaveLineBreakOrAlignGroups = calcMayHaveLineBreakOrAlignGroups();
     myColumnSpan = calcColumnSpan();
     myRowSpan = calcRowSpan();
@@ -412,27 +412,31 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public Object getLineBreakBeforeGroup() {
-    return myLineBreakBeforeGroup;
+    return ((myLineBreakBefore ? LineBreakGroups.getEnclosingGroup(myCell) : null));
   }
 
   @Override
   public Object getLineBreakAfterGroup() {
-    return myLineBreakAfterGroup;
+    return ((myLineBreakAfter ? LineBreakGroups.getEnclosingGroup(myCell) : null));
   }
 
   @Override
   public Object getLineBreakClosingGroup() {
-    return myLineBreakClosingGroup;
+    return ((myLineBreakClosing ? LineBreakGroups.getEnclosingGroup(myCell) : null));
   }
 
   @Override
   public Object getLineBreakBlockGroup() {
-    return myLineBreakBlockGroup;
+    if (!(myLineBreakBlock)) {
+      return null;
+    }
+    Object group = LineBreakGroups.getGroup(myCell);
+    return ((group != null ? group : LineBreakGroups.getEnclosingGroup(myCell)));
   }
 
   @Override
   public Object getAlignGroup() {
-    return myAlignGroup;
+    return ((myAlignGroupKey != null ? LineBreakGroups.getAlignGroup(myCell, myAlignGroupKey) : null));
   }
 
   @Override
@@ -441,7 +445,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   }
 
   protected boolean calcMayHaveLineBreakOrAlignGroups() {
-    return myLineBreakBeforeGroup != null || myLineBreakAfterGroup != null || myLineBreakClosingGroup != null || myLineBreakBlockGroup != null || myAlignGroup != null;
+    return myLineBreakBefore || myLineBreakAfter || myLineBreakClosing || myLineBreakBlock || myAlignGroupKey != null;
   }
 
   @Override

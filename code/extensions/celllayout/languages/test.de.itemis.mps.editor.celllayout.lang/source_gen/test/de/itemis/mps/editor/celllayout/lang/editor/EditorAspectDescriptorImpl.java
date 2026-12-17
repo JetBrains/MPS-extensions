@@ -26,8 +26,10 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase {
       case 3:
         return Collections.<ConceptEditor>singletonList(new TestCase_GridLayoutFlatten_Editor());
       case 4:
-        return Collections.<ConceptEditor>singletonList(new TestCase_MixedVerticalAndIndent_Editor());
+        return Collections.<ConceptEditor>singletonList(new TestCase_LineBreakGroups_Editor());
       case 5:
+        return Collections.<ConceptEditor>singletonList(new TestCase_MixedVerticalAndIndent_Editor());
+      case 6:
         return Collections.<ConceptEditor>singletonList(new TestCase_ShrinkHorizontalLine_Editor());
       default:
     }
@@ -36,5 +38,5 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase {
 
 
 
-  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d800f146aL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d7fda2dd6L), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d7fc4b8fcL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x2146e77099bbd12fL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x3d8b4ccd85ec9012L), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x16571367802342bbL)).seal();
+  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d800f146aL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d7fda2dd6L), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x6d5800d7fc4b8fcL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x2146e77099bbd12fL), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x70f915704d22c9e5L), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x3d8b4ccd85ec9012L), MetaIdFactory.conceptId(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x16571367802342bbL)).seal();
 }

@@ -292,7 +292,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
 
     List<List<Word>> lines = splitIntoForcedLines(wordList);
     if (ListSequence.fromList(lines).isNotEmpty()) {
-      int alignIndex = findAlignWord(ListSequence.fromList(lines).first());
+      int alignIndex = findAlignWord(ListSequence.fromList(lines).first(), 0);
       if (alignIndex != -1) {
         ListSequence.fromList(ListSequence.fromList(lines).first()).getElement(alignIndex).setAlignPadding(firstLinePadding);
       }
@@ -344,7 +344,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
    * {@link ColumnAlignment}).
    */
   protected void alignForcedLines(List<List<Word>> lines, int width) {
-    alignLines(lines, new int[ListSequence.fromList(lines).count()], width, -1);
+    alignLines(lines, new int[ListSequence.fromList(lines).count()], width, -1, 0, -1);
   }
   /**
    * The column a line of <code>words</code> with <code>extraIndent</code> starts at, or -1 if it is empty.
@@ -358,11 +358,12 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
 
   /**
    * Aligns the first cells with an align group of consecutive lines that start at the same indent (see
-   * {@link ColumnAlignment}). Each line is fitted with its extra indent from <code>extraIndents</code> and with
+   * {@link ColumnAlignment}). The first line is aligned from the word at <code>firstLineFrom</code> on, as if it
+   * started there, at <code>firstLineColumn</code>. Each line is fitted with its extra indent from <code>extraIndents</code> and with
    * <code>enclosingColumn</code>, or the column the line starts at if that is further right, as {@link #fitLine} takes
    * them.
    */
-  protected void alignLines(List<List<Word>> lines, int[] extraIndents, final int width, final int enclosingColumn) {
+  protected void alignLines(List<List<Word>> lines, int[] extraIndents, final int width, final int enclosingColumn, final int firstLineFrom, final int firstLineColumn) {
     if (ListSequence.fromList(lines).count() < 2) {
       return;
     }
@@ -371,7 +372,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     boolean hasRows = false;
     for (int i = 0; i < ListSequence.fromList(lines).count(); i++) {
       final List<Word> lineWords = ListSequence.fromList(lines).getElement(i);
-      final int alignIndex = findAlignWord(lineWords);
+      final int alignIndex = findAlignWord(lineWords, ((i == 0 ? firstLineFrom : 0)));
       alignIndices[i] = alignIndex;
       if (alignIndex == -1) {
         ListSequence.fromList(rows).addElement(null);
@@ -379,9 +380,9 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       }
       hasRows = true;
       final int extraIndent = extraIndents[i];
-      final int lineStart = getLineStart(lineWords, extraIndent);
+      final int lineStart = ((i == 0 && firstLineFrom > 0 ? firstLineColumn : getLineStart(lineWords, extraIndent)));
       final Object key = ListSequence.fromListAndArray(new ArrayList<Object>(), ListSequence.fromList(lineWords).getElement(alignIndex).getAlignGroup(), lineStart);
-      final int column = getAlignColumn(lineWords, alignIndex) + extraIndent;
+      final int column = ((i == 0 && firstLineFrom > 0 ? firstLineColumn + getAlignColumn(lineWords, alignIndex) - getAlignColumn(lineWords, firstLineFrom) : getAlignColumn(lineWords, alignIndex) + extraIndent));
       ListSequence.fromList(rows).addElement(new ColumnAlignment.Row() {
         public Object getAlignKey() {
           return key;
@@ -429,7 +430,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     if (ListSequence.fromList(lines).isEmpty()) {
       return null;
     }
-    int alignIndex = findAlignWord(ListSequence.fromList(lines).first());
+    int alignIndex = findAlignWord(ListSequence.fromList(lines).first(), 0);
     if (alignIndex == -1) {
       return null;
     }
@@ -465,10 +466,10 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   }
 
   /**
-   * The index of the first word after the first one that has an align group, or -1.
+   * The index of the first word after the word at <code>from</code> that has an align group, or -1.
    */
-  protected int findAlignWord(List<Word> lineWords) {
-    for (int i = 1; i < ListSequence.fromList(lineWords).count(); i++) {
+  protected int findAlignWord(List<Word> lineWords, int from) {
+    for (int i = from + 1; i < ListSequence.fromList(lineWords).count(); i++) {
       if (ListSequence.fromList(lineWords).getElement(i).getAlignGroup() != null) {
         return i;
       }
@@ -560,12 +561,15 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
    * Lays out one line that only the width and the rows of flattened vertical collections can break. If it is too long,
    * the outermost break group on it is broken and each part is fitted on its own. If that group would only split off a
    * last part after brackets that the first part is broken at anyway, the brackets are broken instead, so that the last
-   * part follows the closing bracket (see {@link #findBracketsBeforeLastPart}). The parts after the first are indented
+   * part follows the closing bracket (see {@link #findBracketsBeforeLastPart}). If the group would only split off a last
+   * part that starts with an opening bracket, the brackets are broken instead, so that the opening bracket stays on the
+   * line (see {@link #findBracketsOfLastPart}). The parts after the first are indented
    * relative to the line the group starts on, unless they start at a closing break. If the group has a block on the
    * line, they are aligned with the block instead, or, if they don't fit there and a line break before the block would
    * move it to the left, the line is broken before the block first. The parts between the opening and closing part of
    * a bracketed group are filled into lines if they are short and simple (see {@link #isFillable}); otherwise each part
-   * starts a line, and the cells with an align group of the parts are aligned (see {@link #alignLines}).
+   * starts a line, and the cells with an align group of the parts are aligned (see {@link #alignLines}), those of the
+   * first part from the block on, if the group has a block that keeps its column.
    * A line with the rows of a flattened vertical collection is broken even if it is not too long: at the outermost group
    * that breaks before the collection, if there is one (see {@link #getGroupBeforeRows}), otherwise between the rows (see
    * {@link #fitRows}).
@@ -588,6 +592,9 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       Object group = ((ListSequence.fromList(words).count() > 1 && line.getWidth() > width ? findOutermostBreakGroup(line, words, width) : null));
       if (group != null) {
         Object brackets = findBracketsBeforeLastPart(words, group, width, extraIndent);
+        if (brackets == null) {
+          brackets = findBracketsOfLastPart(line, words, group, width);
+        }
         if (brackets != null) {
           group = brackets;
         }
@@ -602,9 +609,11 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
         int groupIndent = Math.max(line.getLineIndent(), valueColumn);
         int continuationIndent = groupIndent + getContinuationIndent();
         int blockStart = findBlockStart(words, group);
+        int firstLineFrom = 0;
         if (blockStart != -1) {
           int[] wordEnds = getWordEnds(line, words);
-          int alignX = wordEnds[blockStart] - ListSequence.fromList(words).getElement(blockStart).getWidth();
+          int blockX = wordEnds[blockStart] - ListSequence.fromList(words).getElement(blockStart).getWidth();
+          int alignX = blockX;
           if (alignX <= enclosingColumn) {
             alignX = enclosingColumn + getContinuationIndent();
           }
@@ -614,6 +623,9 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
             return;
           }
           continuationIndent = alignX;
+          if (alignX == blockX) {
+            firstLineFrom = blockStart;
+          }
         }
         List<Integer> partStarts = getPartStarts(words, group);
         if (isFillable(words, partStarts, group)) {
@@ -631,7 +643,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
           partExtraIndents[p] = ((start == 0 ? extraIndent : partIndent - getIndentSize(ListSequence.fromList(words).getElement(start).getIndentLevel())));
           ListSequence.fromList(parts).addElement(ListSequence.fromList(words).skip(start).take(ListSequence.fromList(partStarts).getElement(p + 1) - start).toList());
         }
-        alignLines(parts, partExtraIndents, width, continuationIndent);
+        alignLines(parts, partExtraIndents, width, continuationIndent, ((firstLineFrom < ListSequence.fromList(partStarts).getElement(1) ? firstLineFrom : 0)), continuationIndent);
         for (int p = 0; p < ListSequence.fromList(parts).count(); p++) {
           fitLine(text, ListSequence.fromList(parts).getElement(p), width, partExtraIndents[p], continuationIndent);
         }
@@ -845,6 +857,31 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
     final Object brackets = findOutermostBreakGroup(firstLine, firstPart, width);
     return ((brackets != null && ListSequence.fromList(firstPart).skip(1).any((it) -> it.isClosingBreak(brackets)) ? brackets : null));
+  }
+  /**
+   * The group of the brackets that the last part starts with, if <code>group</code> breaks the line into just two parts,
+   * the second part starts with the opening bracket of a group that closes in it, and this group reaches past the margin
+   * too; otherwise null. Breaking the line at these brackets instead keeps the opening bracket on the line of the cell
+   * before it, such as the <code>{</code> of a block after the <code>=></code> of a lambda.
+   */
+  protected Object findBracketsOfLastPart(Line line, List<Word> words, Object group, int width) {
+    List<Integer> partStarts = getPartStarts(words, group);
+    if (ListSequence.fromList(partStarts).count() != 3) {
+      return null;
+    }
+    int lastPart = ListSequence.fromList(partStarts).getElement(1);
+    if (ListSequence.fromList(words).getElement(lastPart).isClosingBreak(group) || lastPart + 1 >= ListSequence.fromList(words).count()) {
+      return null;
+    }
+    int[] wordEnds = getWordEnds(line, words);
+    Word afterOpening = ListSequence.fromList(words).getElement(lastPart + 1);
+    for (int j = 0; j < afterOpening.getBreakGroupCount(); j++) {
+      final Object brackets = afterOpening.getBreakGroup(j);
+      if (brackets != group && ListSequence.fromList(words).skip(lastPart + 2).any((it) -> it.isClosingBreak(brackets)) && getGroupEnd(words, wordEnds, brackets) > width) {
+        return brackets;
+      }
+    }
+    return null;
   }
 
   /**

@@ -10,1154 +10,1376 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="ConceptPresentationAspectImpl.java">
-      <unit at="11,0,266,0" name="de.itemis.mps.editor.celllayout.structure.ConceptPresentationAspectImpl" />
+      <unit at="11,0,314,0" name="de.itemis.mps.editor.celllayout.structure.ConceptPresentationAspectImpl" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <unit at="10,0,88,0" name="de.itemis.mps.editor.celllayout.structure.LanguageConceptSwitch" />
+      <unit at="10,0,100,0" name="de.itemis.mps.editor.celllayout.structure.LanguageConceptSwitch" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <unit at="17,0,483,0" name="de.itemis.mps.editor.celllayout.structure.StructureAspectDescriptor" />
+      <unit at="17,0,567,0" name="de.itemis.mps.editor.celllayout.structure.StructureAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/1059142979230420839">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="1059142979230420839" at="18,0,19,0" concept="1" trace="props_GridLayoutColumnSpanStyle" />
-      <node id="1059142979230420839" at="91,54,92,76" concept="3" />
-      <node id="1059142979230420839" at="92,76,93,57" concept="0" />
-      <node id="1059142979230420839" at="93,57,94,57" concept="0" />
-      <node id="1059142979230420839" at="95,9,96,47" concept="4" />
-      <node id="1059142979230420839" at="90,59,95,9" concept="2" />
-      <scope id="1059142979230420839" at="91,54,94,57">
+      <node id="1059142979230420839" at="19,0,20,0" concept="1" trace="props_GridLayoutColumnSpanStyle" />
+      <node id="1059142979230420839" at="104,54,105,76" concept="3" />
+      <node id="1059142979230420839" at="105,76,106,57" concept="0" />
+      <node id="1059142979230420839" at="106,57,107,57" concept="0" />
+      <node id="1059142979230420839" at="108,9,109,47" concept="4" />
+      <node id="1059142979230420839" at="103,59,108,9" concept="2" />
+      <scope id="1059142979230420839" at="104,54,107,57">
         <var name="cpb" id="1059142979230420839" />
       </scope>
-      <scope id="1059142979230420839" at="90,59,96,47" />
+      <scope id="1059142979230420839" at="103,59,109,47" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="1059142979230420839" at="18,0,19,0" concept="6" trace="GridLayoutColumnSpanStyle" />
-      <node id="1059142979230420839" at="51,57,52,63" concept="0" />
+      <node id="1059142979230420839" at="19,0,20,0" concept="6" trace="GridLayoutColumnSpanStyle" />
+      <node id="1059142979230420839" at="58,57,59,63" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="1059142979230420839" at="24,0,25,0" concept="1" trace="myConceptGridLayoutColumnSpanStyle" />
-      <node id="1059142979230420839" at="83,59,84,50" concept="4" />
-      <node id="1059142979230420839" at="209,83,210,190" concept="3" />
-      <node id="1059142979230420839" at="210,190,211,34" concept="0" />
-      <node id="1059142979230420839" at="211,34,212,70" concept="5" />
-      <node id="1059142979230420839" at="212,70,213,76" concept="0" />
-      <node id="1059142979230420839" at="213,76,214,118" concept="0" />
-      <node id="1059142979230420839" at="214,118,215,17" concept="0" />
-      <node id="1059142979230420839" at="215,17,216,59" concept="0" />
-      <node id="1059142979230420839" at="216,59,217,39" concept="0" />
-      <node id="1059142979230420839" at="217,39,218,22" concept="4" />
-      <node id="1059142979230420839" at="209,0,220,0" concept="7" trace="createDescriptorForGridLayoutColumnSpanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="1059142979230420839" at="83,59,84,50" />
-      <scope id="1059142979230420839" at="209,83,218,22">
+      <node id="1059142979230420839" at="25,0,26,0" concept="1" trace="myConceptGridLayoutColumnSpanStyle" />
+      <node id="1059142979230420839" at="91,59,92,50" concept="4" />
+      <node id="1059142979230420839" at="238,83,239,190" concept="3" />
+      <node id="1059142979230420839" at="239,190,240,34" concept="0" />
+      <node id="1059142979230420839" at="240,34,241,70" concept="5" />
+      <node id="1059142979230420839" at="241,70,242,76" concept="0" />
+      <node id="1059142979230420839" at="242,76,243,118" concept="0" />
+      <node id="1059142979230420839" at="243,118,244,17" concept="0" />
+      <node id="1059142979230420839" at="244,17,245,59" concept="0" />
+      <node id="1059142979230420839" at="245,59,246,39" concept="0" />
+      <node id="1059142979230420839" at="246,39,247,22" concept="4" />
+      <node id="1059142979230420839" at="238,0,249,0" concept="7" trace="createDescriptorForGridLayoutColumnSpanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="1059142979230420839" at="91,59,92,50" />
+      <scope id="1059142979230420839" at="238,83,247,22">
         <var name="b" id="1059142979230420839" />
       </scope>
-      <scope id="1059142979230420839" at="209,0,220,0" />
+      <scope id="1059142979230420839" at="238,0,249,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/1059142979230421498">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="1059142979230421498" at="20,0,21,0" concept="1" trace="props_GridLayoutRowSpanStyle" />
-      <node id="1059142979230421498" at="105,51,106,76" concept="3" />
-      <node id="1059142979230421498" at="106,76,107,54" concept="0" />
-      <node id="1059142979230421498" at="107,54,108,54" concept="0" />
-      <node id="1059142979230421498" at="109,9,110,44" concept="4" />
-      <node id="1059142979230421498" at="104,56,109,9" concept="2" />
-      <scope id="1059142979230421498" at="105,51,108,54">
+      <node id="1059142979230421498" at="21,0,22,0" concept="1" trace="props_GridLayoutRowSpanStyle" />
+      <node id="1059142979230421498" at="118,51,119,76" concept="3" />
+      <node id="1059142979230421498" at="119,76,120,54" concept="0" />
+      <node id="1059142979230421498" at="120,54,121,54" concept="0" />
+      <node id="1059142979230421498" at="122,9,123,44" concept="4" />
+      <node id="1059142979230421498" at="117,56,122,9" concept="2" />
+      <scope id="1059142979230421498" at="118,51,121,54">
         <var name="cpb" id="1059142979230421498" />
       </scope>
-      <scope id="1059142979230421498" at="104,56,110,44" />
+      <scope id="1059142979230421498" at="117,56,123,44" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="1059142979230421498" at="20,0,21,0" concept="6" trace="GridLayoutRowSpanStyle" />
-      <node id="1059142979230421498" at="53,61,54,60" concept="0" />
+      <node id="1059142979230421498" at="21,0,22,0" concept="6" trace="GridLayoutRowSpanStyle" />
+      <node id="1059142979230421498" at="60,61,61,60" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="1059142979230421498" at="26,0,27,0" concept="1" trace="myConceptGridLayoutRowSpanStyle" />
-      <node id="1059142979230421498" at="87,56,88,47" concept="4" />
-      <node id="1059142979230421498" at="231,80,232,187" concept="3" />
-      <node id="1059142979230421498" at="232,187,233,34" concept="0" />
-      <node id="1059142979230421498" at="233,34,234,70" concept="5" />
-      <node id="1059142979230421498" at="234,70,235,76" concept="0" />
-      <node id="1059142979230421498" at="235,76,236,118" concept="0" />
-      <node id="1059142979230421498" at="236,118,237,17" concept="0" />
-      <node id="1059142979230421498" at="237,17,238,59" concept="0" />
-      <node id="1059142979230421498" at="238,59,239,36" concept="0" />
-      <node id="1059142979230421498" at="239,36,240,22" concept="4" />
-      <node id="1059142979230421498" at="231,0,242,0" concept="7" trace="createDescriptorForGridLayoutRowSpanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="1059142979230421498" at="87,56,88,47" />
-      <scope id="1059142979230421498" at="231,80,240,22">
+      <node id="1059142979230421498" at="27,0,28,0" concept="1" trace="myConceptGridLayoutRowSpanStyle" />
+      <node id="1059142979230421498" at="95,56,96,47" concept="4" />
+      <node id="1059142979230421498" at="260,80,261,187" concept="3" />
+      <node id="1059142979230421498" at="261,187,262,34" concept="0" />
+      <node id="1059142979230421498" at="262,34,263,70" concept="5" />
+      <node id="1059142979230421498" at="263,70,264,76" concept="0" />
+      <node id="1059142979230421498" at="264,76,265,118" concept="0" />
+      <node id="1059142979230421498" at="265,118,266,17" concept="0" />
+      <node id="1059142979230421498" at="266,17,267,59" concept="0" />
+      <node id="1059142979230421498" at="267,59,268,36" concept="0" />
+      <node id="1059142979230421498" at="268,36,269,22" concept="4" />
+      <node id="1059142979230421498" at="260,0,271,0" concept="7" trace="createDescriptorForGridLayoutRowSpanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="1059142979230421498" at="95,56,96,47" />
+      <scope id="1059142979230421498" at="260,80,269,22">
         <var name="b" id="1059142979230421498" />
       </scope>
-      <scope id="1059142979230421498" at="231,0,242,0" />
+      <scope id="1059142979230421498" at="260,0,271,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294192922">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294192922" at="28,0,29,0" concept="1" trace="props_IntegerStyle" />
-      <node id="2728748097294192922" at="160,41,161,76" concept="3" />
-      <node id="2728748097294192922" at="161,76,162,44" concept="0" />
-      <node id="2728748097294192922" at="163,9,164,34" concept="4" />
-      <node id="2728748097294192922" at="159,46,163,9" concept="2" />
-      <scope id="2728748097294192922" at="160,41,162,44">
+      <node id="2728748097294192922" at="29,0,30,0" concept="1" trace="props_IntegerStyle" />
+      <node id="2728748097294192922" at="173,41,174,76" concept="3" />
+      <node id="2728748097294192922" at="174,76,175,44" concept="0" />
+      <node id="2728748097294192922" at="176,9,177,34" concept="4" />
+      <node id="2728748097294192922" at="172,46,176,9" concept="2" />
+      <scope id="2728748097294192922" at="173,41,175,44">
         <var name="cpb" id="2728748097294192922" />
       </scope>
-      <scope id="2728748097294192922" at="159,46,164,34" />
+      <scope id="2728748097294192922" at="172,46,177,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294192922" at="28,0,29,0" concept="6" trace="IntegerStyle" />
-      <node id="2728748097294192922" at="61,56,62,51" concept="0" />
+      <node id="2728748097294192922" at="29,0,30,0" concept="6" trace="IntegerStyle" />
+      <node id="2728748097294192922" at="68,56,69,51" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294192922" at="34,0,35,0" concept="1" trace="myConceptIntegerStyle" />
-      <node id="2728748097294192922" at="103,46,104,37" concept="4" />
-      <node id="2728748097294192922" at="313,70,314,178" concept="3" />
-      <node id="2728748097294192922" at="314,178,315,33" concept="0" />
-      <node id="2728748097294192922" at="315,33,316,66" concept="5" />
-      <node id="2728748097294192922" at="316,66,317,71" concept="0" />
-      <node id="2728748097294192922" at="318,76,319,118" concept="0" />
-      <node id="2728748097294192922" at="319,118,320,17" concept="0" />
-      <node id="1221209241505" at="320,17,321,101" concept="0" />
-      <node id="1221064706952" at="321,101,322,182" concept="0" />
-      <node id="2728748097294192922" at="322,182,323,59" concept="0" />
-      <node id="2728748097294192922" at="323,59,324,22" concept="4" />
-      <node id="2728748097294192922" at="313,0,326,0" concept="7" trace="createDescriptorForIntegerStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294192922" at="103,46,104,37" />
-      <scope id="2728748097294192922" at="313,70,324,22">
+      <node id="2728748097294192922" at="35,0,36,0" concept="1" trace="myConceptIntegerStyle" />
+      <node id="2728748097294192922" at="111,46,112,37" concept="4" />
+      <node id="2728748097294192922" at="342,70,343,178" concept="3" />
+      <node id="2728748097294192922" at="343,178,344,33" concept="0" />
+      <node id="2728748097294192922" at="344,33,345,66" concept="5" />
+      <node id="2728748097294192922" at="345,66,346,71" concept="0" />
+      <node id="2728748097294192922" at="347,76,348,118" concept="0" />
+      <node id="2728748097294192922" at="348,118,349,17" concept="0" />
+      <node id="1221209241505" at="349,17,350,101" concept="0" />
+      <node id="1221064706952" at="350,101,351,182" concept="0" />
+      <node id="2728748097294192922" at="351,182,352,59" concept="0" />
+      <node id="2728748097294192922" at="352,59,353,22" concept="4" />
+      <node id="2728748097294192922" at="342,0,355,0" concept="7" trace="createDescriptorForIntegerStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294192922" at="111,46,112,37" />
+      <scope id="2728748097294192922" at="342,70,353,22">
         <var name="b" id="2728748097294192922" />
       </scope>
-      <scope id="2728748097294192922" at="313,0,326,0" />
+      <scope id="2728748097294192922" at="342,0,355,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294254141">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294254141" at="33,0,34,0" concept="1" trace="props_MarginTopStyle" />
-      <node id="2728748097294254141" at="194,43,195,76" concept="3" />
-      <node id="2728748097294254141" at="195,76,196,44" concept="0" />
-      <node id="2728748097294254141" at="196,44,197,46" concept="0" />
-      <node id="2728748097294254141" at="198,9,199,36" concept="4" />
-      <node id="2728748097294254141" at="193,48,198,9" concept="2" />
-      <scope id="2728748097294254141" at="194,43,197,46">
+      <node id="2728748097294254141" at="39,0,40,0" concept="1" trace="props_MarginTopStyle" />
+      <node id="2728748097294254141" at="242,43,243,76" concept="3" />
+      <node id="2728748097294254141" at="243,76,244,44" concept="0" />
+      <node id="2728748097294254141" at="244,44,245,46" concept="0" />
+      <node id="2728748097294254141" at="246,9,247,36" concept="4" />
+      <node id="2728748097294254141" at="241,48,246,9" concept="2" />
+      <scope id="2728748097294254141" at="242,43,245,46">
         <var name="cpb" id="2728748097294254141" />
       </scope>
-      <scope id="2728748097294254141" at="193,48,199,36" />
+      <scope id="2728748097294254141" at="241,48,247,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294254141" at="33,0,34,0" concept="6" trace="MarginTopStyle" />
-      <node id="2728748097294254141" at="66,50,67,53" concept="0" />
+      <node id="2728748097294254141" at="39,0,40,0" concept="6" trace="MarginTopStyle" />
+      <node id="2728748097294254141" at="78,50,79,53" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294254141" at="39,0,40,0" concept="1" trace="myConceptMarginTopStyle" />
-      <node id="2728748097294254141" at="113,48,114,39" concept="4" />
-      <node id="2728748097294254141" at="370,72,371,180" concept="3" />
-      <node id="2728748097294254141" at="371,180,372,34" concept="0" />
-      <node id="2728748097294254141" at="372,34,373,70" concept="5" />
-      <node id="2728748097294254141" at="373,70,374,76" concept="0" />
-      <node id="2728748097294254141" at="374,76,375,118" concept="0" />
-      <node id="2728748097294254141" at="375,118,376,17" concept="0" />
-      <node id="2728748097294254141" at="376,17,377,59" concept="0" />
-      <node id="2728748097294254141" at="377,59,378,26" concept="0" />
-      <node id="2728748097294254141" at="378,26,379,22" concept="4" />
-      <node id="2728748097294254141" at="370,0,381,0" concept="7" trace="createDescriptorForMarginTopStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294254141" at="113,48,114,39" />
-      <scope id="2728748097294254141" at="370,72,379,22">
+      <node id="2728748097294254141" at="45,0,46,0" concept="1" trace="myConceptMarginTopStyle" />
+      <node id="2728748097294254141" at="131,48,132,39" concept="4" />
+      <node id="2728748097294254141" at="454,72,455,180" concept="3" />
+      <node id="2728748097294254141" at="455,180,456,34" concept="0" />
+      <node id="2728748097294254141" at="456,34,457,70" concept="5" />
+      <node id="2728748097294254141" at="457,70,458,76" concept="0" />
+      <node id="2728748097294254141" at="458,76,459,118" concept="0" />
+      <node id="2728748097294254141" at="459,118,460,17" concept="0" />
+      <node id="2728748097294254141" at="460,17,461,59" concept="0" />
+      <node id="2728748097294254141" at="461,59,462,26" concept="0" />
+      <node id="2728748097294254141" at="462,26,463,22" concept="4" />
+      <node id="2728748097294254141" at="454,0,465,0" concept="7" trace="createDescriptorForMarginTopStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294254141" at="131,48,132,39" />
+      <scope id="2728748097294254141" at="454,72,463,22">
         <var name="b" id="2728748097294254141" />
       </scope>
-      <scope id="2728748097294254141" at="370,0,381,0" />
+      <scope id="2728748097294254141" at="454,0,465,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299101">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294299101" at="30,0,31,0" concept="1" trace="props_MarginLeftStyle" />
-      <node id="2728748097294299101" at="173,44,174,76" concept="3" />
-      <node id="2728748097294299101" at="174,76,175,45" concept="0" />
-      <node id="2728748097294299101" at="175,45,176,47" concept="0" />
-      <node id="2728748097294299101" at="177,9,178,37" concept="4" />
-      <node id="2728748097294299101" at="172,49,177,9" concept="2" />
-      <scope id="2728748097294299101" at="173,44,176,47">
+      <node id="2728748097294299101" at="36,0,37,0" concept="1" trace="props_MarginLeftStyle" />
+      <node id="2728748097294299101" at="221,44,222,76" concept="3" />
+      <node id="2728748097294299101" at="222,76,223,45" concept="0" />
+      <node id="2728748097294299101" at="223,45,224,47" concept="0" />
+      <node id="2728748097294299101" at="225,9,226,37" concept="4" />
+      <node id="2728748097294299101" at="220,49,225,9" concept="2" />
+      <scope id="2728748097294299101" at="221,44,224,47">
         <var name="cpb" id="2728748097294299101" />
       </scope>
-      <scope id="2728748097294299101" at="172,49,178,37" />
+      <scope id="2728748097294299101" at="220,49,226,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294299101" at="30,0,31,0" concept="6" trace="MarginLeftStyle" />
-      <node id="2728748097294299101" at="63,56,64,54" concept="0" />
+      <node id="2728748097294299101" at="36,0,37,0" concept="6" trace="MarginLeftStyle" />
+      <node id="2728748097294299101" at="75,56,76,54" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294299101" at="36,0,37,0" concept="1" trace="myConceptMarginLeftStyle" />
-      <node id="2728748097294299101" at="107,49,108,40" concept="4" />
-      <node id="2728748097294299101" at="337,73,338,181" concept="3" />
-      <node id="2728748097294299101" at="338,181,339,34" concept="0" />
-      <node id="2728748097294299101" at="339,34,340,70" concept="5" />
-      <node id="2728748097294299101" at="340,70,341,76" concept="0" />
-      <node id="2728748097294299101" at="341,76,342,118" concept="0" />
-      <node id="2728748097294299101" at="342,118,343,17" concept="0" />
-      <node id="2728748097294299101" at="343,17,344,59" concept="0" />
-      <node id="2728748097294299101" at="344,59,345,27" concept="0" />
-      <node id="2728748097294299101" at="345,27,346,22" concept="4" />
-      <node id="2728748097294299101" at="337,0,348,0" concept="7" trace="createDescriptorForMarginLeftStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294299101" at="107,49,108,40" />
-      <scope id="2728748097294299101" at="337,73,346,22">
+      <node id="2728748097294299101" at="42,0,43,0" concept="1" trace="myConceptMarginLeftStyle" />
+      <node id="2728748097294299101" at="125,49,126,40" concept="4" />
+      <node id="2728748097294299101" at="421,73,422,181" concept="3" />
+      <node id="2728748097294299101" at="422,181,423,34" concept="0" />
+      <node id="2728748097294299101" at="423,34,424,70" concept="5" />
+      <node id="2728748097294299101" at="424,70,425,76" concept="0" />
+      <node id="2728748097294299101" at="425,76,426,118" concept="0" />
+      <node id="2728748097294299101" at="426,118,427,17" concept="0" />
+      <node id="2728748097294299101" at="427,17,428,59" concept="0" />
+      <node id="2728748097294299101" at="428,59,429,27" concept="0" />
+      <node id="2728748097294299101" at="429,27,430,22" concept="4" />
+      <node id="2728748097294299101" at="421,0,432,0" concept="7" trace="createDescriptorForMarginLeftStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294299101" at="125,49,126,40" />
+      <scope id="2728748097294299101" at="421,73,430,22">
         <var name="b" id="2728748097294299101" />
       </scope>
-      <scope id="2728748097294299101" at="337,0,348,0" />
+      <scope id="2728748097294299101" at="421,0,432,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299887">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294299887" at="29,0,30,0" concept="1" trace="props_MarginBottomStyle" />
-      <node id="2728748097294299887" at="166,46,167,76" concept="3" />
-      <node id="2728748097294299887" at="167,76,168,47" concept="0" />
-      <node id="2728748097294299887" at="168,47,169,49" concept="0" />
-      <node id="2728748097294299887" at="170,9,171,39" concept="4" />
-      <node id="2728748097294299887" at="165,51,170,9" concept="2" />
-      <scope id="2728748097294299887" at="166,46,169,49">
+      <node id="2728748097294299887" at="35,0,36,0" concept="1" trace="props_MarginBottomStyle" />
+      <node id="2728748097294299887" at="214,46,215,76" concept="3" />
+      <node id="2728748097294299887" at="215,76,216,47" concept="0" />
+      <node id="2728748097294299887" at="216,47,217,49" concept="0" />
+      <node id="2728748097294299887" at="218,9,219,39" concept="4" />
+      <node id="2728748097294299887" at="213,51,218,9" concept="2" />
+      <scope id="2728748097294299887" at="214,46,217,49">
         <var name="cpb" id="2728748097294299887" />
       </scope>
-      <scope id="2728748097294299887" at="165,51,171,39" />
+      <scope id="2728748097294299887" at="213,51,219,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294299887" at="29,0,30,0" concept="6" trace="MarginBottomStyle" />
-      <node id="2728748097294299887" at="62,51,63,56" concept="0" />
+      <node id="2728748097294299887" at="35,0,36,0" concept="6" trace="MarginBottomStyle" />
+      <node id="2728748097294299887" at="74,58,75,56" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294299887" at="35,0,36,0" concept="1" trace="myConceptMarginBottomStyle" />
-      <node id="2728748097294299887" at="105,51,106,42" concept="4" />
-      <node id="2728748097294299887" at="326,75,327,183" concept="3" />
-      <node id="2728748097294299887" at="327,183,328,34" concept="0" />
-      <node id="2728748097294299887" at="328,34,329,70" concept="5" />
-      <node id="2728748097294299887" at="329,70,330,76" concept="0" />
-      <node id="2728748097294299887" at="330,76,331,118" concept="0" />
-      <node id="2728748097294299887" at="331,118,332,17" concept="0" />
-      <node id="2728748097294299887" at="332,17,333,59" concept="0" />
-      <node id="2728748097294299887" at="333,59,334,29" concept="0" />
-      <node id="2728748097294299887" at="334,29,335,22" concept="4" />
-      <node id="2728748097294299887" at="326,0,337,0" concept="7" trace="createDescriptorForMarginBottomStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294299887" at="105,51,106,42" />
-      <scope id="2728748097294299887" at="326,75,335,22">
+      <node id="2728748097294299887" at="41,0,42,0" concept="1" trace="myConceptMarginBottomStyle" />
+      <node id="2728748097294299887" at="123,51,124,42" concept="4" />
+      <node id="2728748097294299887" at="410,75,411,183" concept="3" />
+      <node id="2728748097294299887" at="411,183,412,34" concept="0" />
+      <node id="2728748097294299887" at="412,34,413,70" concept="5" />
+      <node id="2728748097294299887" at="413,70,414,76" concept="0" />
+      <node id="2728748097294299887" at="414,76,415,118" concept="0" />
+      <node id="2728748097294299887" at="415,118,416,17" concept="0" />
+      <node id="2728748097294299887" at="416,17,417,59" concept="0" />
+      <node id="2728748097294299887" at="417,59,418,29" concept="0" />
+      <node id="2728748097294299887" at="418,29,419,22" concept="4" />
+      <node id="2728748097294299887" at="410,0,421,0" concept="7" trace="createDescriptorForMarginBottomStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294299887" at="123,51,124,42" />
+      <scope id="2728748097294299887" at="410,75,419,22">
         <var name="b" id="2728748097294299887" />
       </scope>
-      <scope id="2728748097294299887" at="326,0,337,0" />
+      <scope id="2728748097294299887" at="410,0,421,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294300619">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294300619" at="31,0,32,0" concept="1" trace="props_MarginRightStyle" />
-      <node id="2728748097294300619" at="180,45,181,76" concept="3" />
-      <node id="2728748097294300619" at="181,76,182,46" concept="0" />
-      <node id="2728748097294300619" at="182,46,183,48" concept="0" />
-      <node id="2728748097294300619" at="184,9,185,38" concept="4" />
-      <node id="2728748097294300619" at="179,50,184,9" concept="2" />
-      <scope id="2728748097294300619" at="180,45,183,48">
+      <node id="2728748097294300619" at="37,0,38,0" concept="1" trace="props_MarginRightStyle" />
+      <node id="2728748097294300619" at="228,45,229,76" concept="3" />
+      <node id="2728748097294300619" at="229,76,230,46" concept="0" />
+      <node id="2728748097294300619" at="230,46,231,48" concept="0" />
+      <node id="2728748097294300619" at="232,9,233,38" concept="4" />
+      <node id="2728748097294300619" at="227,50,232,9" concept="2" />
+      <scope id="2728748097294300619" at="228,45,231,48">
         <var name="cpb" id="2728748097294300619" />
       </scope>
-      <scope id="2728748097294300619" at="179,50,185,38" />
+      <scope id="2728748097294300619" at="227,50,233,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294300619" at="31,0,32,0" concept="6" trace="MarginRightStyle" />
-      <node id="2728748097294300619" at="64,54,65,55" concept="0" />
+      <node id="2728748097294300619" at="37,0,38,0" concept="6" trace="MarginRightStyle" />
+      <node id="2728748097294300619" at="76,54,77,55" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294300619" at="37,0,38,0" concept="1" trace="myConceptMarginRightStyle" />
-      <node id="2728748097294300619" at="109,50,110,41" concept="4" />
-      <node id="2728748097294300619" at="348,74,349,182" concept="3" />
-      <node id="2728748097294300619" at="349,182,350,34" concept="0" />
-      <node id="2728748097294300619" at="350,34,351,70" concept="5" />
-      <node id="2728748097294300619" at="351,70,352,76" concept="0" />
-      <node id="2728748097294300619" at="352,76,353,118" concept="0" />
-      <node id="2728748097294300619" at="353,118,354,17" concept="0" />
-      <node id="2728748097294300619" at="354,17,355,59" concept="0" />
-      <node id="2728748097294300619" at="355,59,356,28" concept="0" />
-      <node id="2728748097294300619" at="356,28,357,22" concept="4" />
-      <node id="2728748097294300619" at="348,0,359,0" concept="7" trace="createDescriptorForMarginRightStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294300619" at="109,50,110,41" />
-      <scope id="2728748097294300619" at="348,74,357,22">
+      <node id="2728748097294300619" at="43,0,44,0" concept="1" trace="myConceptMarginRightStyle" />
+      <node id="2728748097294300619" at="127,50,128,41" concept="4" />
+      <node id="2728748097294300619" at="432,74,433,182" concept="3" />
+      <node id="2728748097294300619" at="433,182,434,34" concept="0" />
+      <node id="2728748097294300619" at="434,34,435,70" concept="5" />
+      <node id="2728748097294300619" at="435,70,436,76" concept="0" />
+      <node id="2728748097294300619" at="436,76,437,118" concept="0" />
+      <node id="2728748097294300619" at="437,118,438,17" concept="0" />
+      <node id="2728748097294300619" at="438,17,439,59" concept="0" />
+      <node id="2728748097294300619" at="439,59,440,28" concept="0" />
+      <node id="2728748097294300619" at="440,28,441,22" concept="4" />
+      <node id="2728748097294300619" at="432,0,443,0" concept="7" trace="createDescriptorForMarginRightStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294300619" at="127,50,128,41" />
+      <scope id="2728748097294300619" at="432,74,441,22">
         <var name="b" id="2728748097294300619" />
       </scope>
-      <scope id="2728748097294300619" at="348,0,359,0" />
+      <scope id="2728748097294300619" at="432,0,443,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294397878">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294397878" at="12,0,13,0" concept="1" trace="props_BooleanStyle" />
-      <node id="2728748097294397878" at="50,41,51,76" concept="3" />
-      <node id="2728748097294397878" at="51,76,52,44" concept="0" />
-      <node id="2728748097294397878" at="53,9,54,34" concept="4" />
-      <node id="2728748097294397878" at="49,46,53,9" concept="2" />
-      <scope id="2728748097294397878" at="50,41,52,44">
+      <node id="2728748097294397878" at="13,0,14,0" concept="1" trace="props_BooleanStyle" />
+      <node id="2728748097294397878" at="63,41,64,76" concept="3" />
+      <node id="2728748097294397878" at="64,76,65,44" concept="0" />
+      <node id="2728748097294397878" at="66,9,67,34" concept="4" />
+      <node id="2728748097294397878" at="62,46,66,9" concept="2" />
+      <scope id="2728748097294397878" at="63,41,65,44">
         <var name="cpb" id="2728748097294397878" />
       </scope>
-      <scope id="2728748097294397878" at="49,46,54,34" />
+      <scope id="2728748097294397878" at="62,46,67,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294397878" at="12,0,13,0" concept="6" trace="BooleanStyle" />
-      <node id="2728748097294397878" at="45,116,46,51" concept="0" />
+      <node id="2728748097294397878" at="13,0,14,0" concept="6" trace="BooleanStyle" />
+      <node id="2728748097294397878" at="52,54,53,51" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294397878" at="18,0,19,0" concept="1" trace="myConceptBooleanStyle" />
-      <node id="2728748097294397878" at="71,46,72,37" concept="4" />
-      <node id="2728748097294397878" at="143,70,144,178" concept="3" />
-      <node id="2728748097294397878" at="144,178,145,33" concept="0" />
-      <node id="2728748097294397878" at="145,33,146,73" concept="5" />
-      <node id="2728748097294397878" at="146,73,147,71" concept="0" />
-      <node id="2728748097294397878" at="148,76,149,118" concept="0" />
-      <node id="2728748097294397878" at="149,118,150,17" concept="0" />
-      <node id="2728748097294397878" at="150,17,151,59" concept="0" />
-      <node id="2728748097294397878" at="151,59,152,22" concept="4" />
-      <node id="2728748097294397878" at="143,0,154,0" concept="7" trace="createDescriptorForBooleanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294397878" at="71,46,72,37" />
-      <scope id="2728748097294397878" at="143,70,152,22">
+      <node id="2728748097294397878" at="19,0,20,0" concept="1" trace="myConceptBooleanStyle" />
+      <node id="2728748097294397878" at="79,46,80,37" concept="4" />
+      <node id="2728748097294397878" at="172,70,173,178" concept="3" />
+      <node id="2728748097294397878" at="173,178,174,33" concept="0" />
+      <node id="2728748097294397878" at="174,33,175,73" concept="5" />
+      <node id="2728748097294397878" at="175,73,176,71" concept="0" />
+      <node id="2728748097294397878" at="177,76,178,118" concept="0" />
+      <node id="2728748097294397878" at="178,118,179,17" concept="0" />
+      <node id="2728748097294397878" at="179,17,180,59" concept="0" />
+      <node id="2728748097294397878" at="180,59,181,22" concept="4" />
+      <node id="2728748097294397878" at="172,0,183,0" concept="7" trace="createDescriptorForBooleanStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294397878" at="79,46,80,37" />
+      <scope id="2728748097294397878" at="172,70,181,22">
         <var name="b" id="2728748097294397878" />
       </scope>
-      <scope id="2728748097294397878" at="143,0,154,0" />
+      <scope id="2728748097294397878" at="172,0,183,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294410385">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294410385" at="22,0,23,0" concept="1" trace="props_GrowXStyle" />
-      <node id="2728748097294410385" at="119,39,120,76" concept="3" />
-      <node id="2728748097294410385" at="120,76,121,40" concept="0" />
-      <node id="2728748097294410385" at="121,40,122,42" concept="0" />
-      <node id="2728748097294410385" at="123,9,124,32" concept="4" />
-      <node id="2728748097294410385" at="118,44,123,9" concept="2" />
-      <scope id="2728748097294410385" at="119,39,122,42">
+      <node id="2728748097294410385" at="23,0,24,0" concept="1" trace="props_GrowXStyle" />
+      <node id="2728748097294410385" at="132,39,133,76" concept="3" />
+      <node id="2728748097294410385" at="133,76,134,40" concept="0" />
+      <node id="2728748097294410385" at="134,40,135,42" concept="0" />
+      <node id="2728748097294410385" at="136,9,137,32" concept="4" />
+      <node id="2728748097294410385" at="131,44,136,9" concept="2" />
+      <scope id="2728748097294410385" at="132,39,135,42">
         <var name="cpb" id="2728748097294410385" />
       </scope>
-      <scope id="2728748097294410385" at="118,44,124,32" />
+      <scope id="2728748097294410385" at="131,44,137,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294410385" at="22,0,23,0" concept="6" trace="GrowXStyle" />
-      <node id="2728748097294410385" at="55,67,56,49" concept="0" />
+      <node id="2728748097294410385" at="23,0,24,0" concept="6" trace="GrowXStyle" />
+      <node id="2728748097294410385" at="62,67,63,49" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294410385" at="28,0,29,0" concept="1" trace="myConceptGrowXStyle" />
-      <node id="2728748097294410385" at="91,44,92,35" concept="4" />
-      <node id="2728748097294410385" at="252,68,253,176" concept="3" />
-      <node id="2728748097294410385" at="253,176,254,34" concept="0" />
-      <node id="2728748097294410385" at="254,34,255,70" concept="5" />
-      <node id="2728748097294410385" at="255,70,256,76" concept="0" />
-      <node id="2728748097294410385" at="256,76,257,118" concept="0" />
-      <node id="2728748097294410385" at="257,118,258,17" concept="0" />
-      <node id="2728748097294410385" at="258,17,259,59" concept="0" />
-      <node id="2728748097294410385" at="259,59,260,22" concept="0" />
-      <node id="2728748097294410385" at="260,22,261,22" concept="4" />
-      <node id="2728748097294410385" at="252,0,263,0" concept="7" trace="createDescriptorForGrowXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294410385" at="91,44,92,35" />
-      <scope id="2728748097294410385" at="252,68,261,22">
+      <node id="2728748097294410385" at="29,0,30,0" concept="1" trace="myConceptGrowXStyle" />
+      <node id="2728748097294410385" at="99,44,100,35" concept="4" />
+      <node id="2728748097294410385" at="281,68,282,176" concept="3" />
+      <node id="2728748097294410385" at="282,176,283,34" concept="0" />
+      <node id="2728748097294410385" at="283,34,284,70" concept="5" />
+      <node id="2728748097294410385" at="284,70,285,76" concept="0" />
+      <node id="2728748097294410385" at="285,76,286,118" concept="0" />
+      <node id="2728748097294410385" at="286,118,287,17" concept="0" />
+      <node id="2728748097294410385" at="287,17,288,59" concept="0" />
+      <node id="2728748097294410385" at="288,59,289,22" concept="0" />
+      <node id="2728748097294410385" at="289,22,290,22" concept="4" />
+      <node id="2728748097294410385" at="281,0,292,0" concept="7" trace="createDescriptorForGrowXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294410385" at="99,44,100,35" />
+      <scope id="2728748097294410385" at="281,68,290,22">
         <var name="b" id="2728748097294410385" />
       </scope>
-      <scope id="2728748097294410385" at="252,0,263,0" />
+      <scope id="2728748097294410385" at="281,0,292,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294411280">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294411280" at="23,0,24,0" concept="1" trace="props_GrowYStyle" />
-      <node id="2728748097294411280" at="126,39,127,76" concept="3" />
-      <node id="2728748097294411280" at="127,76,128,40" concept="0" />
-      <node id="2728748097294411280" at="128,40,129,42" concept="0" />
-      <node id="2728748097294411280" at="130,9,131,32" concept="4" />
-      <node id="2728748097294411280" at="125,44,130,9" concept="2" />
-      <scope id="2728748097294411280" at="126,39,129,42">
+      <node id="2728748097294411280" at="24,0,25,0" concept="1" trace="props_GrowYStyle" />
+      <node id="2728748097294411280" at="139,39,140,76" concept="3" />
+      <node id="2728748097294411280" at="140,76,141,40" concept="0" />
+      <node id="2728748097294411280" at="141,40,142,42" concept="0" />
+      <node id="2728748097294411280" at="143,9,144,32" concept="4" />
+      <node id="2728748097294411280" at="138,44,143,9" concept="2" />
+      <scope id="2728748097294411280" at="139,39,142,42">
         <var name="cpb" id="2728748097294411280" />
       </scope>
-      <scope id="2728748097294411280" at="125,44,131,32" />
+      <scope id="2728748097294411280" at="138,44,144,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294411280" at="23,0,24,0" concept="6" trace="GrowYStyle" />
-      <node id="2728748097294411280" at="56,49,57,49" concept="0" />
+      <node id="2728748097294411280" at="24,0,25,0" concept="6" trace="GrowYStyle" />
+      <node id="2728748097294411280" at="63,49,64,49" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294411280" at="29,0,30,0" concept="1" trace="myConceptGrowYStyle" />
-      <node id="2728748097294411280" at="93,44,94,35" concept="4" />
-      <node id="2728748097294411280" at="263,68,264,176" concept="3" />
-      <node id="2728748097294411280" at="264,176,265,34" concept="0" />
-      <node id="2728748097294411280" at="265,34,266,70" concept="5" />
-      <node id="2728748097294411280" at="266,70,267,76" concept="0" />
-      <node id="2728748097294411280" at="267,76,268,118" concept="0" />
-      <node id="2728748097294411280" at="268,118,269,17" concept="0" />
-      <node id="2728748097294411280" at="269,17,270,59" concept="0" />
-      <node id="2728748097294411280" at="270,59,271,22" concept="0" />
-      <node id="2728748097294411280" at="271,22,272,22" concept="4" />
-      <node id="2728748097294411280" at="263,0,274,0" concept="7" trace="createDescriptorForGrowYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294411280" at="93,44,94,35" />
-      <scope id="2728748097294411280" at="263,68,272,22">
+      <node id="2728748097294411280" at="30,0,31,0" concept="1" trace="myConceptGrowYStyle" />
+      <node id="2728748097294411280" at="101,44,102,35" concept="4" />
+      <node id="2728748097294411280" at="292,68,293,176" concept="3" />
+      <node id="2728748097294411280" at="293,176,294,34" concept="0" />
+      <node id="2728748097294411280" at="294,34,295,70" concept="5" />
+      <node id="2728748097294411280" at="295,70,296,76" concept="0" />
+      <node id="2728748097294411280" at="296,76,297,118" concept="0" />
+      <node id="2728748097294411280" at="297,118,298,17" concept="0" />
+      <node id="2728748097294411280" at="298,17,299,59" concept="0" />
+      <node id="2728748097294411280" at="299,59,300,22" concept="0" />
+      <node id="2728748097294411280" at="300,22,301,22" concept="4" />
+      <node id="2728748097294411280" at="292,0,303,0" concept="7" trace="createDescriptorForGrowYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294411280" at="101,44,102,35" />
+      <scope id="2728748097294411280" at="292,68,301,22">
         <var name="b" id="2728748097294411280" />
       </scope>
-      <scope id="2728748097294411280" at="263,0,274,0" />
+      <scope id="2728748097294411280" at="292,0,303,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412051">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294412051" at="36,0,37,0" concept="1" trace="props_PushXStyle" />
-      <node id="2728748097294412051" at="215,39,216,76" concept="3" />
-      <node id="2728748097294412051" at="216,76,217,40" concept="0" />
-      <node id="2728748097294412051" at="217,40,218,42" concept="0" />
-      <node id="2728748097294412051" at="219,9,220,32" concept="4" />
-      <node id="2728748097294412051" at="214,44,219,9" concept="2" />
-      <scope id="2728748097294412051" at="215,39,218,42">
+      <node id="2728748097294412051" at="42,0,43,0" concept="1" trace="props_PushXStyle" />
+      <node id="2728748097294412051" at="263,39,264,76" concept="3" />
+      <node id="2728748097294412051" at="264,76,265,40" concept="0" />
+      <node id="2728748097294412051" at="265,40,266,42" concept="0" />
+      <node id="2728748097294412051" at="267,9,268,32" concept="4" />
+      <node id="2728748097294412051" at="262,44,267,9" concept="2" />
+      <scope id="2728748097294412051" at="263,39,266,42">
         <var name="cpb" id="2728748097294412051" />
       </scope>
-      <scope id="2728748097294412051" at="214,44,220,32" />
+      <scope id="2728748097294412051" at="262,44,268,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294412051" at="36,0,37,0" concept="6" trace="PushXStyle" />
-      <node id="2728748097294412051" at="69,53,70,49" concept="0" />
+      <node id="2728748097294412051" at="42,0,43,0" concept="6" trace="PushXStyle" />
+      <node id="2728748097294412051" at="81,53,82,49" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294412051" at="42,0,43,0" concept="1" trace="myConceptPushXStyle" />
-      <node id="2728748097294412051" at="119,44,120,35" concept="4" />
-      <node id="2728748097294412051" at="403,68,404,176" concept="3" />
-      <node id="2728748097294412051" at="404,176,405,34" concept="0" />
-      <node id="2728748097294412051" at="405,34,406,70" concept="5" />
-      <node id="2728748097294412051" at="406,70,407,76" concept="0" />
-      <node id="2728748097294412051" at="407,76,408,118" concept="0" />
-      <node id="2728748097294412051" at="408,118,409,17" concept="0" />
-      <node id="2728748097294412051" at="409,17,410,59" concept="0" />
-      <node id="2728748097294412051" at="410,59,411,22" concept="0" />
-      <node id="2728748097294412051" at="411,22,412,22" concept="4" />
-      <node id="2728748097294412051" at="403,0,414,0" concept="7" trace="createDescriptorForPushXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294412051" at="119,44,120,35" />
-      <scope id="2728748097294412051" at="403,68,412,22">
+      <node id="2728748097294412051" at="48,0,49,0" concept="1" trace="myConceptPushXStyle" />
+      <node id="2728748097294412051" at="137,44,138,35" concept="4" />
+      <node id="2728748097294412051" at="487,68,488,176" concept="3" />
+      <node id="2728748097294412051" at="488,176,489,34" concept="0" />
+      <node id="2728748097294412051" at="489,34,490,70" concept="5" />
+      <node id="2728748097294412051" at="490,70,491,76" concept="0" />
+      <node id="2728748097294412051" at="491,76,492,118" concept="0" />
+      <node id="2728748097294412051" at="492,118,493,17" concept="0" />
+      <node id="2728748097294412051" at="493,17,494,59" concept="0" />
+      <node id="2728748097294412051" at="494,59,495,22" concept="0" />
+      <node id="2728748097294412051" at="495,22,496,22" concept="4" />
+      <node id="2728748097294412051" at="487,0,498,0" concept="7" trace="createDescriptorForPushXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294412051" at="137,44,138,35" />
+      <scope id="2728748097294412051" at="487,68,496,22">
         <var name="b" id="2728748097294412051" />
       </scope>
-      <scope id="2728748097294412051" at="403,0,414,0" />
+      <scope id="2728748097294412051" at="487,0,498,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412708">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294412708" at="37,0,38,0" concept="1" trace="props_PushYStyle" />
-      <node id="2728748097294412708" at="222,39,223,76" concept="3" />
-      <node id="2728748097294412708" at="223,76,224,40" concept="0" />
-      <node id="2728748097294412708" at="224,40,225,42" concept="0" />
-      <node id="2728748097294412708" at="226,9,227,32" concept="4" />
-      <node id="2728748097294412708" at="221,44,226,9" concept="2" />
-      <scope id="2728748097294412708" at="222,39,225,42">
+      <node id="2728748097294412708" at="43,0,44,0" concept="1" trace="props_PushYStyle" />
+      <node id="2728748097294412708" at="270,39,271,76" concept="3" />
+      <node id="2728748097294412708" at="271,76,272,40" concept="0" />
+      <node id="2728748097294412708" at="272,40,273,42" concept="0" />
+      <node id="2728748097294412708" at="274,9,275,32" concept="4" />
+      <node id="2728748097294412708" at="269,44,274,9" concept="2" />
+      <scope id="2728748097294412708" at="270,39,273,42">
         <var name="cpb" id="2728748097294412708" />
       </scope>
-      <scope id="2728748097294412708" at="221,44,227,32" />
+      <scope id="2728748097294412708" at="269,44,275,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294412708" at="37,0,38,0" concept="6" trace="PushYStyle" />
-      <node id="2728748097294412708" at="70,49,71,49" concept="0" />
+      <node id="2728748097294412708" at="43,0,44,0" concept="6" trace="PushYStyle" />
+      <node id="2728748097294412708" at="82,49,83,49" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294412708" at="43,0,44,0" concept="1" trace="myConceptPushYStyle" />
-      <node id="2728748097294412708" at="121,44,122,35" concept="4" />
-      <node id="2728748097294412708" at="414,68,415,176" concept="3" />
-      <node id="2728748097294412708" at="415,176,416,34" concept="0" />
-      <node id="2728748097294412708" at="416,34,417,70" concept="5" />
-      <node id="2728748097294412708" at="417,70,418,76" concept="0" />
-      <node id="2728748097294412708" at="418,76,419,118" concept="0" />
-      <node id="2728748097294412708" at="419,118,420,17" concept="0" />
-      <node id="2728748097294412708" at="420,17,421,59" concept="0" />
-      <node id="2728748097294412708" at="421,59,422,22" concept="0" />
-      <node id="2728748097294412708" at="422,22,423,22" concept="4" />
-      <node id="2728748097294412708" at="414,0,425,0" concept="7" trace="createDescriptorForPushYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294412708" at="121,44,122,35" />
-      <scope id="2728748097294412708" at="414,68,423,22">
+      <node id="2728748097294412708" at="49,0,50,0" concept="1" trace="myConceptPushYStyle" />
+      <node id="2728748097294412708" at="139,44,140,35" concept="4" />
+      <node id="2728748097294412708" at="498,68,499,176" concept="3" />
+      <node id="2728748097294412708" at="499,176,500,34" concept="0" />
+      <node id="2728748097294412708" at="500,34,501,70" concept="5" />
+      <node id="2728748097294412708" at="501,70,502,76" concept="0" />
+      <node id="2728748097294412708" at="502,76,503,118" concept="0" />
+      <node id="2728748097294412708" at="503,118,504,17" concept="0" />
+      <node id="2728748097294412708" at="504,17,505,59" concept="0" />
+      <node id="2728748097294412708" at="505,59,506,22" concept="0" />
+      <node id="2728748097294412708" at="506,22,507,22" concept="4" />
+      <node id="2728748097294412708" at="498,0,509,0" concept="7" trace="createDescriptorForPushYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294412708" at="139,44,140,35" />
+      <scope id="2728748097294412708" at="498,68,507,22">
         <var name="b" id="2728748097294412708" />
       </scope>
-      <scope id="2728748097294412708" at="414,0,425,0" />
+      <scope id="2728748097294412708" at="498,0,509,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294684357">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294684357" at="34,0,35,0" concept="1" trace="props_OverflowXStyle" />
-      <node id="2728748097294684357" at="201,43,202,76" concept="3" />
-      <node id="2728748097294684357" at="202,76,203,44" concept="0" />
-      <node id="2728748097294684357" at="203,44,204,46" concept="0" />
-      <node id="2728748097294684357" at="205,9,206,36" concept="4" />
-      <node id="2728748097294684357" at="200,48,205,9" concept="2" />
-      <scope id="2728748097294684357" at="201,43,204,46">
+      <node id="2728748097294684357" at="40,0,41,0" concept="1" trace="props_OverflowXStyle" />
+      <node id="2728748097294684357" at="249,43,250,76" concept="3" />
+      <node id="2728748097294684357" at="250,76,251,44" concept="0" />
+      <node id="2728748097294684357" at="251,44,252,46" concept="0" />
+      <node id="2728748097294684357" at="253,9,254,36" concept="4" />
+      <node id="2728748097294684357" at="248,48,253,9" concept="2" />
+      <scope id="2728748097294684357" at="249,43,252,46">
         <var name="cpb" id="2728748097294684357" />
       </scope>
-      <scope id="2728748097294684357" at="200,48,206,36" />
+      <scope id="2728748097294684357" at="248,48,254,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294684357" at="34,0,35,0" concept="6" trace="OverflowXStyle" />
-      <node id="2728748097294684357" at="67,53,68,53" concept="0" />
+      <node id="2728748097294684357" at="40,0,41,0" concept="6" trace="OverflowXStyle" />
+      <node id="2728748097294684357" at="79,53,80,53" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294684357" at="40,0,41,0" concept="1" trace="myConceptOverflowXStyle" />
-      <node id="2728748097294684357" at="115,48,116,39" concept="4" />
-      <node id="2728748097294684357" at="381,72,382,180" concept="3" />
-      <node id="2728748097294684357" at="382,180,383,34" concept="0" />
-      <node id="2728748097294684357" at="383,34,384,70" concept="5" />
-      <node id="2728748097294684357" at="384,70,385,76" concept="0" />
-      <node id="2728748097294684357" at="385,76,386,118" concept="0" />
-      <node id="2728748097294684357" at="386,118,387,17" concept="0" />
-      <node id="2728748097294684357" at="387,17,388,59" concept="0" />
-      <node id="2728748097294684357" at="388,59,389,26" concept="0" />
-      <node id="2728748097294684357" at="389,26,390,22" concept="4" />
-      <node id="2728748097294684357" at="381,0,392,0" concept="7" trace="createDescriptorForOverflowXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294684357" at="115,48,116,39" />
-      <scope id="2728748097294684357" at="381,72,390,22">
+      <node id="2728748097294684357" at="46,0,47,0" concept="1" trace="myConceptOverflowXStyle" />
+      <node id="2728748097294684357" at="133,48,134,39" concept="4" />
+      <node id="2728748097294684357" at="465,72,466,180" concept="3" />
+      <node id="2728748097294684357" at="466,180,467,34" concept="0" />
+      <node id="2728748097294684357" at="467,34,468,70" concept="5" />
+      <node id="2728748097294684357" at="468,70,469,76" concept="0" />
+      <node id="2728748097294684357" at="469,76,470,118" concept="0" />
+      <node id="2728748097294684357" at="470,118,471,17" concept="0" />
+      <node id="2728748097294684357" at="471,17,472,59" concept="0" />
+      <node id="2728748097294684357" at="472,59,473,26" concept="0" />
+      <node id="2728748097294684357" at="473,26,474,22" concept="4" />
+      <node id="2728748097294684357" at="465,0,476,0" concept="7" trace="createDescriptorForOverflowXStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294684357" at="133,48,134,39" />
+      <scope id="2728748097294684357" at="465,72,474,22">
         <var name="b" id="2728748097294684357" />
       </scope>
-      <scope id="2728748097294684357" at="381,0,392,0" />
+      <scope id="2728748097294684357" at="465,0,476,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685078">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294685078" at="35,0,36,0" concept="1" trace="props_OverflowYStyle" />
-      <node id="2728748097294685078" at="208,43,209,76" concept="3" />
-      <node id="2728748097294685078" at="209,76,210,44" concept="0" />
-      <node id="2728748097294685078" at="210,44,211,46" concept="0" />
-      <node id="2728748097294685078" at="212,9,213,36" concept="4" />
-      <node id="2728748097294685078" at="207,48,212,9" concept="2" />
-      <scope id="2728748097294685078" at="208,43,211,46">
+      <node id="2728748097294685078" at="41,0,42,0" concept="1" trace="props_OverflowYStyle" />
+      <node id="2728748097294685078" at="256,43,257,76" concept="3" />
+      <node id="2728748097294685078" at="257,76,258,44" concept="0" />
+      <node id="2728748097294685078" at="258,44,259,46" concept="0" />
+      <node id="2728748097294685078" at="260,9,261,36" concept="4" />
+      <node id="2728748097294685078" at="255,48,260,9" concept="2" />
+      <scope id="2728748097294685078" at="256,43,259,46">
         <var name="cpb" id="2728748097294685078" />
       </scope>
-      <scope id="2728748097294685078" at="207,48,213,36" />
+      <scope id="2728748097294685078" at="255,48,261,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294685078" at="35,0,36,0" concept="6" trace="OverflowYStyle" />
-      <node id="2728748097294685078" at="68,53,69,53" concept="0" />
+      <node id="2728748097294685078" at="41,0,42,0" concept="6" trace="OverflowYStyle" />
+      <node id="2728748097294685078" at="80,53,81,53" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294685078" at="41,0,42,0" concept="1" trace="myConceptOverflowYStyle" />
-      <node id="2728748097294685078" at="117,48,118,39" concept="4" />
-      <node id="2728748097294685078" at="392,72,393,180" concept="3" />
-      <node id="2728748097294685078" at="393,180,394,34" concept="0" />
-      <node id="2728748097294685078" at="394,34,395,70" concept="5" />
-      <node id="2728748097294685078" at="395,70,396,76" concept="0" />
-      <node id="2728748097294685078" at="396,76,397,118" concept="0" />
-      <node id="2728748097294685078" at="397,118,398,17" concept="0" />
-      <node id="2728748097294685078" at="398,17,399,59" concept="0" />
-      <node id="2728748097294685078" at="399,59,400,26" concept="0" />
-      <node id="2728748097294685078" at="400,26,401,22" concept="4" />
-      <node id="2728748097294685078" at="392,0,403,0" concept="7" trace="createDescriptorForOverflowYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294685078" at="117,48,118,39" />
-      <scope id="2728748097294685078" at="392,72,401,22">
+      <node id="2728748097294685078" at="47,0,48,0" concept="1" trace="myConceptOverflowYStyle" />
+      <node id="2728748097294685078" at="135,48,136,39" concept="4" />
+      <node id="2728748097294685078" at="476,72,477,180" concept="3" />
+      <node id="2728748097294685078" at="477,180,478,34" concept="0" />
+      <node id="2728748097294685078" at="478,34,479,70" concept="5" />
+      <node id="2728748097294685078" at="479,70,480,76" concept="0" />
+      <node id="2728748097294685078" at="480,76,481,118" concept="0" />
+      <node id="2728748097294685078" at="481,118,482,17" concept="0" />
+      <node id="2728748097294685078" at="482,17,483,59" concept="0" />
+      <node id="2728748097294685078" at="483,59,484,26" concept="0" />
+      <node id="2728748097294685078" at="484,26,485,22" concept="4" />
+      <node id="2728748097294685078" at="476,0,487,0" concept="7" trace="createDescriptorForOverflowYStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294685078" at="135,48,136,39" />
+      <scope id="2728748097294685078" at="476,72,485,22">
         <var name="b" id="2728748097294685078" />
       </scope>
-      <scope id="2728748097294685078" at="392,0,403,0" />
+      <scope id="2728748097294685078" at="476,0,487,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685743">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294685743" at="32,0,33,0" concept="1" trace="props_MarginStyle" />
-      <node id="2728748097294685743" at="187,40,188,76" concept="3" />
-      <node id="2728748097294685743" at="188,76,189,40" concept="0" />
-      <node id="2728748097294685743" at="189,40,190,43" concept="0" />
-      <node id="2728748097294685743" at="191,9,192,33" concept="4" />
-      <node id="2728748097294685743" at="186,45,191,9" concept="2" />
-      <scope id="2728748097294685743" at="187,40,190,43">
+      <node id="2728748097294685743" at="38,0,39,0" concept="1" trace="props_MarginStyle" />
+      <node id="2728748097294685743" at="235,40,236,76" concept="3" />
+      <node id="2728748097294685743" at="236,76,237,40" concept="0" />
+      <node id="2728748097294685743" at="237,40,238,43" concept="0" />
+      <node id="2728748097294685743" at="239,9,240,33" concept="4" />
+      <node id="2728748097294685743" at="234,45,239,9" concept="2" />
+      <scope id="2728748097294685743" at="235,40,238,43">
         <var name="cpb" id="2728748097294685743" />
       </scope>
-      <scope id="2728748097294685743" at="186,45,192,33" />
+      <scope id="2728748097294685743" at="234,45,240,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294685743" at="32,0,33,0" concept="6" trace="MarginStyle" />
-      <node id="2728748097294685743" at="65,55,66,50" concept="0" />
+      <node id="2728748097294685743" at="38,0,39,0" concept="6" trace="MarginStyle" />
+      <node id="2728748097294685743" at="77,55,78,50" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294685743" at="38,0,39,0" concept="1" trace="myConceptMarginStyle" />
-      <node id="2728748097294685743" at="111,45,112,36" concept="4" />
-      <node id="2728748097294685743" at="359,69,360,177" concept="3" />
-      <node id="2728748097294685743" at="360,177,361,34" concept="0" />
-      <node id="2728748097294685743" at="361,34,362,70" concept="5" />
-      <node id="2728748097294685743" at="362,70,363,76" concept="0" />
-      <node id="2728748097294685743" at="363,76,364,118" concept="0" />
-      <node id="2728748097294685743" at="364,118,365,17" concept="0" />
-      <node id="2728748097294685743" at="365,17,366,59" concept="0" />
-      <node id="2728748097294685743" at="366,59,367,22" concept="0" />
-      <node id="2728748097294685743" at="367,22,368,22" concept="4" />
-      <node id="2728748097294685743" at="359,0,370,0" concept="7" trace="createDescriptorForMarginStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294685743" at="111,45,112,36" />
-      <scope id="2728748097294685743" at="359,69,368,22">
+      <node id="2728748097294685743" at="44,0,45,0" concept="1" trace="myConceptMarginStyle" />
+      <node id="2728748097294685743" at="129,45,130,36" concept="4" />
+      <node id="2728748097294685743" at="443,69,444,177" concept="3" />
+      <node id="2728748097294685743" at="444,177,445,34" concept="0" />
+      <node id="2728748097294685743" at="445,34,446,70" concept="5" />
+      <node id="2728748097294685743" at="446,70,447,76" concept="0" />
+      <node id="2728748097294685743" at="447,76,448,118" concept="0" />
+      <node id="2728748097294685743" at="448,118,449,17" concept="0" />
+      <node id="2728748097294685743" at="449,17,450,59" concept="0" />
+      <node id="2728748097294685743" at="450,59,451,22" concept="0" />
+      <node id="2728748097294685743" at="451,22,452,22" concept="4" />
+      <node id="2728748097294685743" at="443,0,454,0" concept="7" trace="createDescriptorForMarginStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294685743" at="129,45,130,36" />
+      <scope id="2728748097294685743" at="443,69,452,22">
         <var name="b" id="2728748097294685743" />
       </scope>
-      <scope id="2728748097294685743" at="359,0,370,0" />
+      <scope id="2728748097294685743" at="443,0,454,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294695721">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294695721" at="14,0,15,0" concept="1" trace="props_BorderSizeStyle" />
-      <node id="2728748097294695721" at="63,44,64,76" concept="3" />
-      <node id="2728748097294695721" at="64,76,65,45" concept="0" />
-      <node id="2728748097294695721" at="65,45,66,47" concept="0" />
-      <node id="2728748097294695721" at="67,9,68,37" concept="4" />
-      <node id="2728748097294695721" at="62,49,67,9" concept="2" />
-      <scope id="2728748097294695721" at="63,44,66,47">
+      <node id="2728748097294695721" at="15,0,16,0" concept="1" trace="props_BorderSizeStyle" />
+      <node id="2728748097294695721" at="76,44,77,76" concept="3" />
+      <node id="2728748097294695721" at="77,76,78,45" concept="0" />
+      <node id="2728748097294695721" at="78,45,79,47" concept="0" />
+      <node id="2728748097294695721" at="80,9,81,37" concept="4" />
+      <node id="2728748097294695721" at="75,49,80,9" concept="2" />
+      <scope id="2728748097294695721" at="76,44,79,47">
         <var name="cpb" id="2728748097294695721" />
       </scope>
-      <scope id="2728748097294695721" at="62,49,68,37" />
+      <scope id="2728748097294695721" at="75,49,81,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294695721" at="14,0,15,0" concept="6" trace="BorderSizeStyle" />
-      <node id="2728748097294695721" at="47,55,48,54" concept="0" />
+      <node id="2728748097294695721" at="15,0,16,0" concept="6" trace="BorderSizeStyle" />
+      <node id="2728748097294695721" at="54,55,55,54" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294695721" at="20,0,21,0" concept="1" trace="myConceptBorderSizeStyle" />
-      <node id="2728748097294695721" at="75,49,76,40" concept="4" />
-      <node id="2728748097294695721" at="165,73,166,181" concept="3" />
-      <node id="2728748097294695721" at="166,181,167,34" concept="0" />
-      <node id="2728748097294695721" at="167,34,168,70" concept="5" />
-      <node id="2728748097294695721" at="168,70,169,76" concept="0" />
-      <node id="2728748097294695721" at="169,76,170,118" concept="0" />
-      <node id="2728748097294695721" at="170,118,171,17" concept="0" />
-      <node id="2728748097294695721" at="171,17,172,59" concept="0" />
-      <node id="2728748097294695721" at="172,59,173,27" concept="0" />
-      <node id="2728748097294695721" at="173,27,174,22" concept="4" />
-      <node id="2728748097294695721" at="165,0,176,0" concept="7" trace="createDescriptorForBorderSizeStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294695721" at="75,49,76,40" />
-      <scope id="2728748097294695721" at="165,73,174,22">
+      <node id="2728748097294695721" at="21,0,22,0" concept="1" trace="myConceptBorderSizeStyle" />
+      <node id="2728748097294695721" at="83,49,84,40" concept="4" />
+      <node id="2728748097294695721" at="194,73,195,181" concept="3" />
+      <node id="2728748097294695721" at="195,181,196,34" concept="0" />
+      <node id="2728748097294695721" at="196,34,197,70" concept="5" />
+      <node id="2728748097294695721" at="197,70,198,76" concept="0" />
+      <node id="2728748097294695721" at="198,76,199,118" concept="0" />
+      <node id="2728748097294695721" at="199,118,200,17" concept="0" />
+      <node id="2728748097294695721" at="200,17,201,59" concept="0" />
+      <node id="2728748097294695721" at="201,59,202,27" concept="0" />
+      <node id="2728748097294695721" at="202,27,203,22" concept="4" />
+      <node id="2728748097294695721" at="194,0,205,0" concept="7" trace="createDescriptorForBorderSizeStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294695721" at="83,49,84,40" />
+      <scope id="2728748097294695721" at="194,73,203,22">
         <var name="b" id="2728748097294695721" />
       </scope>
-      <scope id="2728748097294695721" at="165,0,176,0" />
+      <scope id="2728748097294695721" at="194,0,205,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294696385">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294696385" at="15,0,16,0" concept="1" trace="props_ColorStyle" />
-      <node id="2728748097294696385" at="70,39,71,76" concept="3" />
-      <node id="2728748097294696385" at="71,76,72,42" concept="0" />
-      <node id="2728748097294696385" at="73,9,74,32" concept="4" />
-      <node id="2728748097294696385" at="69,44,73,9" concept="2" />
-      <scope id="2728748097294696385" at="70,39,72,42">
+      <node id="2728748097294696385" at="16,0,17,0" concept="1" trace="props_ColorStyle" />
+      <node id="2728748097294696385" at="83,39,84,76" concept="3" />
+      <node id="2728748097294696385" at="84,76,85,42" concept="0" />
+      <node id="2728748097294696385" at="86,9,87,32" concept="4" />
+      <node id="2728748097294696385" at="82,44,86,9" concept="2" />
+      <scope id="2728748097294696385" at="83,39,85,42">
         <var name="cpb" id="2728748097294696385" />
       </scope>
-      <scope id="2728748097294696385" at="69,44,74,32" />
+      <scope id="2728748097294696385" at="82,44,87,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294696385" at="15,0,16,0" concept="6" trace="ColorStyle" />
-      <node id="2728748097294696385" at="48,54,49,49" concept="0" />
+      <node id="2728748097294696385" at="16,0,17,0" concept="6" trace="ColorStyle" />
+      <node id="2728748097294696385" at="55,54,56,49" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294696385" at="21,0,22,0" concept="1" trace="myConceptColorStyle" />
-      <node id="2728748097294696385" at="77,44,78,35" concept="4" />
-      <node id="2728748097294696385" at="176,68,177,176" concept="3" />
-      <node id="2728748097294696385" at="177,176,178,33" concept="0" />
-      <node id="2728748097294696385" at="178,33,179,71" concept="5" />
-      <node id="2728748097294696385" at="179,71,180,71" concept="0" />
-      <node id="2728748097294696385" at="181,76,182,118" concept="0" />
-      <node id="2728748097294696385" at="182,118,183,17" concept="0" />
-      <node id="2728748097294696385" at="183,17,184,59" concept="0" />
-      <node id="2728748097294696385" at="184,59,185,22" concept="4" />
-      <node id="2728748097294696385" at="176,0,187,0" concept="7" trace="createDescriptorForColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294696385" at="77,44,78,35" />
-      <scope id="2728748097294696385" at="176,68,185,22">
+      <node id="2728748097294696385" at="22,0,23,0" concept="1" trace="myConceptColorStyle" />
+      <node id="2728748097294696385" at="85,44,86,35" concept="4" />
+      <node id="2728748097294696385" at="205,68,206,176" concept="3" />
+      <node id="2728748097294696385" at="206,176,207,33" concept="0" />
+      <node id="2728748097294696385" at="207,33,208,71" concept="5" />
+      <node id="2728748097294696385" at="208,71,209,71" concept="0" />
+      <node id="2728748097294696385" at="210,76,211,118" concept="0" />
+      <node id="2728748097294696385" at="211,118,212,17" concept="0" />
+      <node id="2728748097294696385" at="212,17,213,59" concept="0" />
+      <node id="2728748097294696385" at="213,59,214,22" concept="4" />
+      <node id="2728748097294696385" at="205,0,216,0" concept="7" trace="createDescriptorForColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294696385" at="85,44,86,35" />
+      <scope id="2728748097294696385" at="205,68,214,22">
         <var name="b" id="2728748097294696385" />
       </scope>
-      <scope id="2728748097294696385" at="176,0,187,0" />
+      <scope id="2728748097294696385" at="205,0,216,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294736650">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294736650" at="13,0,14,0" concept="1" trace="props_BorderColorStyle" />
-      <node id="2728748097294736650" at="56,45,57,76" concept="3" />
-      <node id="2728748097294736650" at="57,76,58,46" concept="0" />
-      <node id="2728748097294736650" at="58,46,59,48" concept="0" />
-      <node id="2728748097294736650" at="60,9,61,38" concept="4" />
-      <node id="2728748097294736650" at="55,50,60,9" concept="2" />
-      <scope id="2728748097294736650" at="56,45,59,48">
+      <node id="2728748097294736650" at="14,0,15,0" concept="1" trace="props_BorderColorStyle" />
+      <node id="2728748097294736650" at="69,45,70,76" concept="3" />
+      <node id="2728748097294736650" at="70,76,71,46" concept="0" />
+      <node id="2728748097294736650" at="71,46,72,48" concept="0" />
+      <node id="2728748097294736650" at="73,9,74,38" concept="4" />
+      <node id="2728748097294736650" at="68,50,73,9" concept="2" />
+      <scope id="2728748097294736650" at="69,45,72,48">
         <var name="cpb" id="2728748097294736650" />
       </scope>
-      <scope id="2728748097294736650" at="55,50,61,38" />
+      <scope id="2728748097294736650" at="68,50,74,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294736650" at="13,0,14,0" concept="6" trace="BorderColorStyle" />
-      <node id="2728748097294736650" at="46,51,47,55" concept="0" />
+      <node id="2728748097294736650" at="14,0,15,0" concept="6" trace="BorderColorStyle" />
+      <node id="2728748097294736650" at="53,51,54,55" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294736650" at="19,0,20,0" concept="1" trace="myConceptBorderColorStyle" />
-      <node id="2728748097294736650" at="73,50,74,41" concept="4" />
-      <node id="2728748097294736650" at="154,74,155,182" concept="3" />
-      <node id="2728748097294736650" at="155,182,156,34" concept="0" />
-      <node id="2728748097294736650" at="156,34,157,68" concept="5" />
-      <node id="2728748097294736650" at="157,68,158,76" concept="0" />
-      <node id="2728748097294736650" at="158,76,159,118" concept="0" />
-      <node id="2728748097294736650" at="159,118,160,17" concept="0" />
-      <node id="2728748097294736650" at="160,17,161,59" concept="0" />
-      <node id="2728748097294736650" at="161,59,162,28" concept="0" />
-      <node id="2728748097294736650" at="162,28,163,22" concept="4" />
-      <node id="2728748097294736650" at="154,0,165,0" concept="7" trace="createDescriptorForBorderColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294736650" at="73,50,74,41" />
-      <scope id="2728748097294736650" at="154,74,163,22">
+      <node id="2728748097294736650" at="20,0,21,0" concept="1" trace="myConceptBorderColorStyle" />
+      <node id="2728748097294736650" at="81,50,82,41" concept="4" />
+      <node id="2728748097294736650" at="183,74,184,182" concept="3" />
+      <node id="2728748097294736650" at="184,182,185,34" concept="0" />
+      <node id="2728748097294736650" at="185,34,186,68" concept="5" />
+      <node id="2728748097294736650" at="186,68,187,76" concept="0" />
+      <node id="2728748097294736650" at="187,76,188,118" concept="0" />
+      <node id="2728748097294736650" at="188,118,189,17" concept="0" />
+      <node id="2728748097294736650" at="189,17,190,59" concept="0" />
+      <node id="2728748097294736650" at="190,59,191,28" concept="0" />
+      <node id="2728748097294736650" at="191,28,192,22" concept="4" />
+      <node id="2728748097294736650" at="183,0,194,0" concept="7" trace="createDescriptorForBorderColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294736650" at="81,50,82,41" />
+      <scope id="2728748097294736650" at="183,74,192,22">
         <var name="b" id="2728748097294736650" />
       </scope>
-      <scope id="2728748097294736650" at="154,0,165,0" />
+      <scope id="2728748097294736650" at="183,0,194,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294981379">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="2728748097294981379" at="27,0,28,0" concept="1" trace="props_IUserDefinedStyle" />
-      <node id="2728748097294981379" at="154,46,155,76" concept="3" />
-      <node id="2728748097294981379" at="155,76,156,49" concept="0" />
-      <node id="2728748097294981379" at="157,9,158,39" concept="4" />
-      <node id="2728748097294981379" at="153,51,157,9" concept="2" />
-      <scope id="2728748097294981379" at="154,46,156,49">
+      <node id="2728748097294981379" at="28,0,29,0" concept="1" trace="props_IUserDefinedStyle" />
+      <node id="2728748097294981379" at="167,46,168,76" concept="3" />
+      <node id="2728748097294981379" at="168,76,169,49" concept="0" />
+      <node id="2728748097294981379" at="170,9,171,39" concept="4" />
+      <node id="2728748097294981379" at="166,51,170,9" concept="2" />
+      <scope id="2728748097294981379" at="167,46,169,49">
         <var name="cpb" id="2728748097294981379" />
       </scope>
-      <scope id="2728748097294981379" at="153,51,158,39" />
+      <scope id="2728748097294981379" at="166,51,171,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2728748097294981379" at="27,0,28,0" concept="6" trace="IUserDefinedStyle" />
-      <node id="2728748097294981379" at="60,62,61,56" concept="0" />
+      <node id="2728748097294981379" at="28,0,29,0" concept="6" trace="IUserDefinedStyle" />
+      <node id="2728748097294981379" at="67,62,68,56" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="2728748097294981379" at="33,0,34,0" concept="1" trace="myConceptIUserDefinedStyle" />
-      <node id="2728748097294981379" at="101,51,102,42" concept="4" />
-      <node id="2728748097294981379" at="147,71,148,76" concept="0" />
-      <node id="2728748097294981379" at="180,71,181,76" concept="0" />
-      <node id="2728748097294981379" at="306,75,307,183" concept="3" />
-      <node id="2728748097294981379" at="307,183,308,19" concept="0" />
-      <node id="2728748097294981379" at="308,19,309,118" concept="0" />
-      <node id="2728748097294981379" at="309,118,310,17" concept="0" />
-      <node id="2728748097294981379" at="310,17,311,22" concept="4" />
-      <node id="2728748097294981379" at="317,71,318,76" concept="0" />
-      <node id="2728748097294981379" at="429,71,430,76" concept="0" />
-      <node id="2728748097294981379" at="306,0,313,0" concept="7" trace="createDescriptorForIUserDefinedStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="2728748097294981379" at="101,51,102,42" />
-      <scope id="2728748097294981379" at="306,75,311,22">
+      <node id="2728748097294981379" at="34,0,35,0" concept="1" trace="myConceptIUserDefinedStyle" />
+      <node id="2728748097294981379" at="109,51,110,42" concept="4" />
+      <node id="2728748097294981379" at="176,71,177,76" concept="0" />
+      <node id="2728748097294981379" at="209,71,210,76" concept="0" />
+      <node id="2728748097294981379" at="335,75,336,183" concept="3" />
+      <node id="2728748097294981379" at="336,183,337,19" concept="0" />
+      <node id="2728748097294981379" at="337,19,338,118" concept="0" />
+      <node id="2728748097294981379" at="338,118,339,17" concept="0" />
+      <node id="2728748097294981379" at="339,17,340,22" concept="4" />
+      <node id="2728748097294981379" at="346,71,347,76" concept="0" />
+      <node id="2728748097294981379" at="513,71,514,76" concept="0" />
+      <node id="2728748097294981379" at="335,0,342,0" concept="7" trace="createDescriptorForIUserDefinedStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="2728748097294981379" at="109,51,110,42" />
+      <scope id="2728748097294981379" at="335,75,340,22">
         <var name="b" id="2728748097294981379" />
       </scope>
-      <scope id="2728748097294981379" at="306,0,313,0" />
+      <scope id="2728748097294981379" at="335,0,342,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4159435463404697501">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4159435463404697501" at="21,0,22,0" concept="1" trace="props_GridLayoutWithFlattenSupport" />
-      <node id="4159435463404697501" at="112,57,113,76" concept="3" />
-      <node id="4159435463404697501" at="113,76,114,70" concept="0" />
-      <node id="4159435463404697501" at="114,70,115,60" concept="0" />
-      <node id="4159435463404697501" at="116,9,117,50" concept="4" />
-      <node id="4159435463404697501" at="111,62,116,9" concept="2" />
-      <scope id="4159435463404697501" at="112,57,115,60">
+      <node id="4159435463404697501" at="22,0,23,0" concept="1" trace="props_GridLayoutWithFlattenSupport" />
+      <node id="4159435463404697501" at="125,57,126,76" concept="3" />
+      <node id="4159435463404697501" at="126,76,127,70" concept="0" />
+      <node id="4159435463404697501" at="127,70,128,60" concept="0" />
+      <node id="4159435463404697501" at="129,9,130,50" concept="4" />
+      <node id="4159435463404697501" at="124,62,129,9" concept="2" />
+      <scope id="4159435463404697501" at="125,57,128,60">
         <var name="cpb" id="4159435463404697501" />
       </scope>
-      <scope id="4159435463404697501" at="111,62,117,50" />
+      <scope id="4159435463404697501" at="124,62,130,50" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4159435463404697501" at="21,0,22,0" concept="6" trace="GridLayoutWithFlattenSupport" />
-      <node id="4159435463404697501" at="54,60,55,67" concept="0" />
+      <node id="4159435463404697501" at="22,0,23,0" concept="6" trace="GridLayoutWithFlattenSupport" />
+      <node id="4159435463404697501" at="61,60,62,67" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4159435463404697501" at="27,0,28,0" concept="1" trace="myConceptGridLayoutWithFlattenSupport" />
-      <node id="4159435463404697501" at="89,62,90,53" concept="4" />
-      <node id="4159435463404697501" at="242,86,243,194" concept="3" />
-      <node id="4159435463404697501" at="243,194,244,34" concept="0" />
-      <node id="4159435463404697501" at="244,34,245,62" concept="5" />
-      <node id="4159435463404697501" at="245,62,246,71" concept="0" />
-      <node id="4159435463404697501" at="246,71,247,118" concept="0" />
-      <node id="4159435463404697501" at="247,118,248,17" concept="0" />
-      <node id="4159435463404697501" at="248,17,249,52" concept="0" />
-      <node id="4159435463404697501" at="249,52,250,22" concept="4" />
-      <node id="4159435463404697501" at="242,0,252,0" concept="7" trace="createDescriptorForGridLayoutWithFlattenSupport#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4159435463404697501" at="89,62,90,53" />
-      <scope id="4159435463404697501" at="242,86,250,22">
+      <node id="4159435463404697501" at="28,0,29,0" concept="1" trace="myConceptGridLayoutWithFlattenSupport" />
+      <node id="4159435463404697501" at="97,62,98,53" concept="4" />
+      <node id="4159435463404697501" at="271,86,272,194" concept="3" />
+      <node id="4159435463404697501" at="272,194,273,34" concept="0" />
+      <node id="4159435463404697501" at="273,34,274,62" concept="5" />
+      <node id="4159435463404697501" at="274,62,275,71" concept="0" />
+      <node id="4159435463404697501" at="275,71,276,118" concept="0" />
+      <node id="4159435463404697501" at="276,118,277,17" concept="0" />
+      <node id="4159435463404697501" at="277,17,278,52" concept="0" />
+      <node id="4159435463404697501" at="278,52,279,22" concept="4" />
+      <node id="4159435463404697501" at="271,0,281,0" concept="7" trace="createDescriptorForGridLayoutWithFlattenSupport#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4159435463404697501" at="97,62,98,53" />
+      <scope id="4159435463404697501" at="271,86,279,22">
         <var name="b" id="4159435463404697501" />
       </scope>
-      <scope id="4159435463404697501" at="242,0,252,0" />
+      <scope id="4159435463404697501" at="271,0,281,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4159435463405238565">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4159435463405238565" at="39,0,40,0" concept="1" trace="props_TopDownLayoutCell" />
-      <node id="4159435463405238565" at="235,46,236,76" concept="3" />
-      <node id="4159435463405238565" at="236,76,237,47" concept="0" />
-      <node id="4159435463405238565" at="237,47,238,49" concept="0" />
-      <node id="4159435463405238565" at="239,9,240,39" concept="4" />
-      <node id="4159435463405238565" at="234,51,239,9" concept="2" />
-      <scope id="4159435463405238565" at="235,46,238,49">
+      <node id="4159435463405238565" at="45,0,46,0" concept="1" trace="props_TopDownLayoutCell" />
+      <node id="4159435463405238565" at="283,46,284,76" concept="3" />
+      <node id="4159435463405238565" at="284,76,285,47" concept="0" />
+      <node id="4159435463405238565" at="285,47,286,49" concept="0" />
+      <node id="4159435463405238565" at="287,9,288,39" concept="4" />
+      <node id="4159435463405238565" at="282,51,287,9" concept="2" />
+      <scope id="4159435463405238565" at="283,46,286,49">
         <var name="cpb" id="4159435463405238565" />
       </scope>
-      <scope id="4159435463405238565" at="234,51,240,39" />
+      <scope id="4159435463405238565" at="282,51,288,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4159435463405238565" at="39,0,40,0" concept="6" trace="TopDownLayoutCell" />
-      <node id="4159435463405238565" at="72,50,73,56" concept="0" />
+      <node id="4159435463405238565" at="45,0,46,0" concept="6" trace="TopDownLayoutCell" />
+      <node id="4159435463405238565" at="84,50,85,56" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4159435463405238565" at="45,0,46,0" concept="1" trace="myConceptTopDownLayoutCell" />
-      <node id="4159435463405238565" at="125,51,126,42" concept="4" />
-      <node id="4159435463405238565" at="439,75,440,183" concept="3" />
-      <node id="4159435463405238565" at="440,183,441,34" concept="0" />
-      <node id="4159435463405238565" at="441,34,442,67" concept="5" />
-      <node id="4159435463405238565" at="442,67,443,70" concept="0" />
-      <node id="4159435463405238565" at="443,70,444,118" concept="0" />
-      <node id="4159435463405238565" at="444,118,445,17" concept="0" />
-      <node id="4159435463405238566" at="445,17,446,197" concept="0" />
-      <node id="4159435463405238565" at="446,197,447,29" concept="0" />
-      <node id="4159435463405238565" at="447,29,448,22" concept="4" />
-      <node id="4159435463405238565" at="439,0,450,0" concept="7" trace="createDescriptorForTopDownLayoutCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4159435463405238565" at="125,51,126,42" />
-      <scope id="4159435463405238565" at="439,75,448,22">
+      <node id="4159435463405238565" at="51,0,52,0" concept="1" trace="myConceptTopDownLayoutCell" />
+      <node id="4159435463405238565" at="143,51,144,42" concept="4" />
+      <node id="4159435463405238565" at="523,75,524,183" concept="3" />
+      <node id="4159435463405238565" at="524,183,525,34" concept="0" />
+      <node id="4159435463405238565" at="525,34,526,67" concept="5" />
+      <node id="4159435463405238565" at="526,67,527,70" concept="0" />
+      <node id="4159435463405238565" at="527,70,528,118" concept="0" />
+      <node id="4159435463405238565" at="528,118,529,17" concept="0" />
+      <node id="4159435463405238566" at="529,17,530,197" concept="0" />
+      <node id="4159435463405238565" at="530,197,531,29" concept="0" />
+      <node id="4159435463405238565" at="531,29,532,22" concept="4" />
+      <node id="4159435463405238565" at="523,0,534,0" concept="7" trace="createDescriptorForTopDownLayoutCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4159435463405238565" at="143,51,144,42" />
+      <scope id="4159435463405238565" at="523,75,532,22">
         <var name="b" id="4159435463405238565" />
       </scope>
-      <scope id="4159435463405238565" at="439,0,450,0" />
+      <scope id="4159435463405238565" at="523,0,534,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828725523">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4682418030828725523" at="24,0,25,0" concept="1" trace="props_HorizontalLineCell" />
-      <node id="4682418030828725523" at="133,47,134,76" concept="3" />
-      <node id="4682418030828725523" at="134,76,135,49" concept="0" />
-      <node id="4682418030828725523" at="135,49,136,50" concept="0" />
-      <node id="4682418030828725523" at="137,9,138,40" concept="4" />
-      <node id="4682418030828725523" at="132,52,137,9" concept="2" />
-      <scope id="4682418030828725523" at="133,47,136,50">
+      <node id="4682418030828725523" at="25,0,26,0" concept="1" trace="props_HorizontalLineCell" />
+      <node id="4682418030828725523" at="146,47,147,76" concept="3" />
+      <node id="4682418030828725523" at="147,76,148,49" concept="0" />
+      <node id="4682418030828725523" at="148,49,149,50" concept="0" />
+      <node id="4682418030828725523" at="150,9,151,40" concept="4" />
+      <node id="4682418030828725523" at="145,52,150,9" concept="2" />
+      <scope id="4682418030828725523" at="146,47,149,50">
         <var name="cpb" id="4682418030828725523" />
       </scope>
-      <scope id="4682418030828725523" at="132,52,138,40" />
+      <scope id="4682418030828725523" at="145,52,151,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4682418030828725523" at="24,0,25,0" concept="6" trace="HorizontalLineCell" />
-      <node id="4682418030828725523" at="57,49,58,57" concept="0" />
+      <node id="4682418030828725523" at="25,0,26,0" concept="6" trace="HorizontalLineCell" />
+      <node id="4682418030828725523" at="64,49,65,57" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4682418030828725523" at="30,0,31,0" concept="1" trace="myConceptHorizontalLineCell" />
-      <node id="4682418030828725523" at="95,52,96,43" concept="4" />
-      <node id="4682418030828725523" at="274,76,275,184" concept="3" />
-      <node id="4682418030828725523" at="275,184,276,34" concept="0" />
-      <node id="4682418030828725523" at="276,34,277,67" concept="5" />
-      <node id="4682418030828725523" at="277,67,278,70" concept="0" />
-      <node id="4682418030828725523" at="278,70,279,118" concept="0" />
-      <node id="4682418030828725523" at="279,118,280,17" concept="0" />
-      <node id="4682418030828725523" at="280,17,281,31" concept="0" />
-      <node id="4682418030828725523" at="281,31,282,22" concept="4" />
-      <node id="4682418030828725523" at="274,0,284,0" concept="7" trace="createDescriptorForHorizontalLineCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4682418030828725523" at="95,52,96,43" />
-      <scope id="4682418030828725523" at="274,76,282,22">
+      <node id="4682418030828725523" at="31,0,32,0" concept="1" trace="myConceptHorizontalLineCell" />
+      <node id="4682418030828725523" at="103,52,104,43" concept="4" />
+      <node id="4682418030828725523" at="303,76,304,184" concept="3" />
+      <node id="4682418030828725523" at="304,184,305,34" concept="0" />
+      <node id="4682418030828725523" at="305,34,306,67" concept="5" />
+      <node id="4682418030828725523" at="306,67,307,70" concept="0" />
+      <node id="4682418030828725523" at="307,70,308,118" concept="0" />
+      <node id="4682418030828725523" at="308,118,309,17" concept="0" />
+      <node id="4682418030828725523" at="309,17,310,31" concept="0" />
+      <node id="4682418030828725523" at="310,31,311,22" concept="4" />
+      <node id="4682418030828725523" at="303,0,313,0" concept="7" trace="createDescriptorForHorizontalLineCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4682418030828725523" at="103,52,104,43" />
+      <scope id="4682418030828725523" at="303,76,311,22">
         <var name="b" id="4682418030828725523" />
       </scope>
-      <scope id="4682418030828725523" at="274,0,284,0" />
+      <scope id="4682418030828725523" at="303,0,313,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844314">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4682418030828844314" at="26,0,27,0" concept="1" trace="props_HorzontalLineWidthStyle" />
-      <node id="4682418030828844314" at="147,52,148,76" concept="3" />
-      <node id="4682418030828844314" at="148,76,149,55" concept="0" />
-      <node id="4682418030828844314" at="149,55,150,55" concept="0" />
-      <node id="4682418030828844314" at="151,9,152,45" concept="4" />
-      <node id="4682418030828844314" at="146,57,151,9" concept="2" />
-      <scope id="4682418030828844314" at="147,52,150,55">
+      <node id="4682418030828844314" at="27,0,28,0" concept="1" trace="props_HorzontalLineWidthStyle" />
+      <node id="4682418030828844314" at="160,52,161,76" concept="3" />
+      <node id="4682418030828844314" at="161,76,162,55" concept="0" />
+      <node id="4682418030828844314" at="162,55,163,55" concept="0" />
+      <node id="4682418030828844314" at="164,9,165,45" concept="4" />
+      <node id="4682418030828844314" at="159,57,164,9" concept="2" />
+      <scope id="4682418030828844314" at="160,52,163,55">
         <var name="cpb" id="4682418030828844314" />
       </scope>
-      <scope id="4682418030828844314" at="146,57,152,45" />
+      <scope id="4682418030828844314" at="159,57,165,45" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4682418030828844314" at="26,0,27,0" concept="6" trace="HorzontalLineWidthStyle" />
-      <node id="4682418030828844314" at="59,63,60,62" concept="0" />
+      <node id="4682418030828844314" at="27,0,28,0" concept="6" trace="HorzontalLineWidthStyle" />
+      <node id="4682418030828844314" at="66,63,67,62" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4682418030828844314" at="32,0,33,0" concept="1" trace="myConceptHorzontalLineWidthStyle" />
-      <node id="4682418030828844314" at="99,57,100,48" concept="4" />
-      <node id="4682418030828844314" at="295,81,296,189" concept="3" />
-      <node id="4682418030828844314" at="296,189,297,34" concept="0" />
-      <node id="4682418030828844314" at="297,34,298,70" concept="5" />
-      <node id="4682418030828844314" at="298,70,299,76" concept="0" />
-      <node id="4682418030828844314" at="299,76,300,118" concept="0" />
-      <node id="4682418030828844314" at="300,118,301,17" concept="0" />
-      <node id="4682418030828844314" at="301,17,302,59" concept="0" />
-      <node id="4682418030828844314" at="302,59,303,37" concept="0" />
-      <node id="4682418030828844314" at="303,37,304,22" concept="4" />
-      <node id="4682418030828844314" at="295,0,306,0" concept="7" trace="createDescriptorForHorzontalLineWidthStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4682418030828844314" at="99,57,100,48" />
-      <scope id="4682418030828844314" at="295,81,304,22">
+      <node id="4682418030828844314" at="33,0,34,0" concept="1" trace="myConceptHorzontalLineWidthStyle" />
+      <node id="4682418030828844314" at="107,57,108,48" concept="4" />
+      <node id="4682418030828844314" at="324,81,325,189" concept="3" />
+      <node id="4682418030828844314" at="325,189,326,34" concept="0" />
+      <node id="4682418030828844314" at="326,34,327,70" concept="5" />
+      <node id="4682418030828844314" at="327,70,328,76" concept="0" />
+      <node id="4682418030828844314" at="328,76,329,118" concept="0" />
+      <node id="4682418030828844314" at="329,118,330,17" concept="0" />
+      <node id="4682418030828844314" at="330,17,331,59" concept="0" />
+      <node id="4682418030828844314" at="331,59,332,37" concept="0" />
+      <node id="4682418030828844314" at="332,37,333,22" concept="4" />
+      <node id="4682418030828844314" at="324,0,335,0" concept="7" trace="createDescriptorForHorzontalLineWidthStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4682418030828844314" at="107,57,108,48" />
+      <scope id="4682418030828844314" at="324,81,333,22">
         <var name="b" id="4682418030828844314" />
       </scope>
-      <scope id="4682418030828844314" at="295,0,306,0" />
+      <scope id="4682418030828844314" at="324,0,335,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844315">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4682418030828844315" at="25,0,26,0" concept="1" trace="props_HorizontalLineColorStyle" />
-      <node id="4682418030828844315" at="140,53,141,76" concept="3" />
-      <node id="4682418030828844315" at="141,76,142,55" concept="0" />
-      <node id="4682418030828844315" at="142,55,143,56" concept="0" />
-      <node id="4682418030828844315" at="144,9,145,46" concept="4" />
-      <node id="4682418030828844315" at="139,58,144,9" concept="2" />
-      <scope id="4682418030828844315" at="140,53,143,56">
+      <node id="4682418030828844315" at="26,0,27,0" concept="1" trace="props_HorizontalLineColorStyle" />
+      <node id="4682418030828844315" at="153,53,154,76" concept="3" />
+      <node id="4682418030828844315" at="154,76,155,55" concept="0" />
+      <node id="4682418030828844315" at="155,55,156,56" concept="0" />
+      <node id="4682418030828844315" at="157,9,158,46" concept="4" />
+      <node id="4682418030828844315" at="152,58,157,9" concept="2" />
+      <scope id="4682418030828844315" at="153,53,156,56">
         <var name="cpb" id="4682418030828844315" />
       </scope>
-      <scope id="4682418030828844315" at="139,58,145,46" />
+      <scope id="4682418030828844315" at="152,58,158,46" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4682418030828844315" at="25,0,26,0" concept="6" trace="HorizontalLineColorStyle" />
-      <node id="4682418030828844315" at="58,57,59,63" concept="0" />
+      <node id="4682418030828844315" at="26,0,27,0" concept="6" trace="HorizontalLineColorStyle" />
+      <node id="4682418030828844315" at="65,57,66,63" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4682418030828844315" at="31,0,32,0" concept="1" trace="myConceptHorizontalLineColorStyle" />
-      <node id="4682418030828844315" at="97,58,98,49" concept="4" />
-      <node id="4682418030828844315" at="284,82,285,190" concept="3" />
-      <node id="4682418030828844315" at="285,190,286,34" concept="0" />
-      <node id="4682418030828844315" at="286,34,287,68" concept="5" />
-      <node id="4682418030828844315" at="287,68,288,76" concept="0" />
-      <node id="4682418030828844315" at="288,76,289,118" concept="0" />
-      <node id="4682418030828844315" at="289,118,290,17" concept="0" />
-      <node id="4682418030828844315" at="290,17,291,59" concept="0" />
-      <node id="4682418030828844315" at="291,59,292,37" concept="0" />
-      <node id="4682418030828844315" at="292,37,293,22" concept="4" />
-      <node id="4682418030828844315" at="284,0,295,0" concept="7" trace="createDescriptorForHorizontalLineColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4682418030828844315" at="97,58,98,49" />
-      <scope id="4682418030828844315" at="284,82,293,22">
+      <node id="4682418030828844315" at="32,0,33,0" concept="1" trace="myConceptHorizontalLineColorStyle" />
+      <node id="4682418030828844315" at="105,58,106,49" concept="4" />
+      <node id="4682418030828844315" at="313,82,314,190" concept="3" />
+      <node id="4682418030828844315" at="314,190,315,34" concept="0" />
+      <node id="4682418030828844315" at="315,34,316,68" concept="5" />
+      <node id="4682418030828844315" at="316,68,317,76" concept="0" />
+      <node id="4682418030828844315" at="317,76,318,118" concept="0" />
+      <node id="4682418030828844315" at="318,118,319,17" concept="0" />
+      <node id="4682418030828844315" at="319,17,320,59" concept="0" />
+      <node id="4682418030828844315" at="320,59,321,37" concept="0" />
+      <node id="4682418030828844315" at="321,37,322,22" concept="4" />
+      <node id="4682418030828844315" at="313,0,324,0" concept="7" trace="createDescriptorForHorizontalLineColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4682418030828844315" at="105,58,106,49" />
+      <scope id="4682418030828844315" at="313,82,322,22">
         <var name="b" id="4682418030828844315" />
       </scope>
-      <scope id="4682418030828844315" at="284,0,295,0" />
+      <scope id="4682418030828844315" at="313,0,324,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030829244851">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4682418030829244851" at="38,0,39,0" concept="1" trace="props_StringStyle" />
-      <node id="4682418030829244851" at="229,40,230,76" concept="3" />
-      <node id="4682418030829244851" at="230,76,231,43" concept="0" />
-      <node id="4682418030829244851" at="232,9,233,33" concept="4" />
-      <node id="4682418030829244851" at="228,45,232,9" concept="2" />
-      <scope id="4682418030829244851" at="229,40,231,43">
+      <node id="4682418030829244851" at="44,0,45,0" concept="1" trace="props_StringStyle" />
+      <node id="4682418030829244851" at="277,40,278,76" concept="3" />
+      <node id="4682418030829244851" at="278,76,279,43" concept="0" />
+      <node id="4682418030829244851" at="280,9,281,33" concept="4" />
+      <node id="4682418030829244851" at="276,45,280,9" concept="2" />
+      <scope id="4682418030829244851" at="277,40,279,43">
         <var name="cpb" id="4682418030829244851" />
       </scope>
-      <scope id="4682418030829244851" at="228,45,233,33" />
+      <scope id="4682418030829244851" at="276,45,281,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4682418030829244851" at="38,0,39,0" concept="6" trace="StringStyle" />
-      <node id="4682418030829244851" at="71,49,72,50" concept="0" />
+      <node id="4682418030829244851" at="44,0,45,0" concept="6" trace="StringStyle" />
+      <node id="4682418030829244851" at="83,49,84,50" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4682418030829244851" at="44,0,45,0" concept="1" trace="myConceptStringStyle" />
-      <node id="4682418030829244851" at="123,45,124,36" concept="4" />
-      <node id="4682418030829244851" at="425,69,426,177" concept="3" />
-      <node id="4682418030829244851" at="426,177,427,33" concept="0" />
-      <node id="4682418030829244851" at="427,33,428,66" concept="5" />
-      <node id="4682418030829244851" at="428,66,429,71" concept="0" />
-      <node id="4682418030829244851" at="430,76,431,118" concept="0" />
-      <node id="4682418030829244851" at="431,118,432,17" concept="0" />
-      <node id="1238091709220" at="432,17,433,100" concept="0" />
-      <node id="5915179142332960580" at="433,100,434,117" concept="0" />
-      <node id="1236443321503" at="434,117,435,182" concept="0" />
-      <node id="4682418030829244851" at="435,182,436,59" concept="0" />
-      <node id="4682418030829244851" at="436,59,437,22" concept="4" />
-      <node id="4682418030829244851" at="425,0,439,0" concept="7" trace="createDescriptorForStringStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4682418030829244851" at="123,45,124,36" />
-      <scope id="4682418030829244851" at="425,69,437,22">
+      <node id="4682418030829244851" at="50,0,51,0" concept="1" trace="myConceptStringStyle" />
+      <node id="4682418030829244851" at="141,45,142,36" concept="4" />
+      <node id="4682418030829244851" at="509,69,510,177" concept="3" />
+      <node id="4682418030829244851" at="510,177,511,33" concept="0" />
+      <node id="4682418030829244851" at="511,33,512,66" concept="5" />
+      <node id="4682418030829244851" at="512,66,513,71" concept="0" />
+      <node id="4682418030829244851" at="514,76,515,118" concept="0" />
+      <node id="4682418030829244851" at="515,118,516,17" concept="0" />
+      <node id="1238091709220" at="516,17,517,100" concept="0" />
+      <node id="5915179142332960580" at="517,100,518,117" concept="0" />
+      <node id="1236443321503" at="518,117,519,182" concept="0" />
+      <node id="4682418030829244851" at="519,182,520,59" concept="0" />
+      <node id="4682418030829244851" at="520,59,521,22" concept="4" />
+      <node id="4682418030829244851" at="509,0,523,0" concept="7" trace="createDescriptorForStringStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4682418030829244851" at="141,45,142,36" />
+      <scope id="4682418030829244851" at="509,69,521,22">
         <var name="b" id="4682418030829244851" />
       </scope>
-      <scope id="4682418030829244851" at="425,0,439,0" />
+      <scope id="4682418030829244851" at="509,0,523,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030829299311">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="4682418030829299311" at="16,0,17,0" concept="1" trace="props_FontFamilyStyle" />
-      <node id="4682418030829299311" at="76,44,77,76" concept="3" />
-      <node id="4682418030829299311" at="77,76,78,31" concept="0" />
-      <node id="4682418030829299311" at="78,31,79,45" concept="0" />
-      <node id="4682418030829299311" at="79,45,80,47" concept="0" />
-      <node id="4682418030829299311" at="81,9,82,37" concept="4" />
-      <node id="4682418030829299311" at="75,49,81,9" concept="2" />
-      <scope id="4682418030829299311" at="76,44,80,47">
+      <node id="4682418030829299311" at="17,0,18,0" concept="1" trace="props_FontFamilyStyle" />
+      <node id="4682418030829299311" at="89,44,90,76" concept="3" />
+      <node id="4682418030829299311" at="90,76,91,31" concept="0" />
+      <node id="4682418030829299311" at="91,31,92,45" concept="0" />
+      <node id="4682418030829299311" at="92,45,93,47" concept="0" />
+      <node id="4682418030829299311" at="94,9,95,37" concept="4" />
+      <node id="4682418030829299311" at="88,49,94,9" concept="2" />
+      <scope id="4682418030829299311" at="89,44,93,47">
         <var name="cpb" id="4682418030829299311" />
       </scope>
-      <scope id="4682418030829299311" at="75,49,82,37" />
+      <scope id="4682418030829299311" at="88,49,95,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4682418030829299311" at="16,0,17,0" concept="6" trace="FontFamilyStyle" />
-      <node id="4682418030829299311" at="49,49,50,54" concept="0" />
+      <node id="4682418030829299311" at="17,0,18,0" concept="6" trace="FontFamilyStyle" />
+      <node id="4682418030829299311" at="56,49,57,54" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="4682418030829299311" at="22,0,23,0" concept="1" trace="myConceptFontFamilyStyle" />
-      <node id="4682418030829299311" at="79,49,80,40" concept="4" />
-      <node id="4682418030829299311" at="187,73,188,181" concept="3" />
-      <node id="4682418030829299311" at="188,181,189,34" concept="0" />
-      <node id="4682418030829299311" at="189,34,190,69" concept="5" />
-      <node id="4682418030829299311" at="190,69,191,76" concept="0" />
-      <node id="4682418030829299311" at="191,76,192,118" concept="0" />
-      <node id="4682418030829299311" at="192,118,193,17" concept="0" />
-      <node id="4682418030829299311" at="193,17,194,59" concept="0" />
-      <node id="4682418030829299311" at="194,59,195,27" concept="0" />
-      <node id="4682418030829299311" at="195,27,196,22" concept="4" />
-      <node id="4682418030829299311" at="187,0,198,0" concept="7" trace="createDescriptorForFontFamilyStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="4682418030829299311" at="79,49,80,40" />
-      <scope id="4682418030829299311" at="187,73,196,22">
+      <node id="4682418030829299311" at="23,0,24,0" concept="1" trace="myConceptFontFamilyStyle" />
+      <node id="4682418030829299311" at="87,49,88,40" concept="4" />
+      <node id="4682418030829299311" at="216,73,217,181" concept="3" />
+      <node id="4682418030829299311" at="217,181,218,34" concept="0" />
+      <node id="4682418030829299311" at="218,34,219,69" concept="5" />
+      <node id="4682418030829299311" at="219,69,220,76" concept="0" />
+      <node id="4682418030829299311" at="220,76,221,118" concept="0" />
+      <node id="4682418030829299311" at="221,118,222,17" concept="0" />
+      <node id="4682418030829299311" at="222,17,223,59" concept="0" />
+      <node id="4682418030829299311" at="223,59,224,27" concept="0" />
+      <node id="4682418030829299311" at="224,27,225,22" concept="4" />
+      <node id="4682418030829299311" at="216,0,227,0" concept="7" trace="createDescriptorForFontFamilyStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="4682418030829299311" at="87,49,88,40" />
+      <scope id="4682418030829299311" at="216,73,225,22">
         <var name="b" id="4682418030829299311" />
       </scope>
-      <scope id="4682418030829299311" at="187,0,198,0" />
+      <scope id="4682418030829299311" at="216,0,227,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696331">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887696331" at="34,0,35,0" concept="1" trace="props_LineBreakGroupStyle" />
+      <node id="6153654780887696331" at="207,48,208,76" concept="3" />
+      <node id="6153654780887696331" at="208,76,209,50" concept="0" />
+      <node id="6153654780887696331" at="209,50,210,51" concept="0" />
+      <node id="6153654780887696331" at="211,9,212,41" concept="4" />
+      <node id="6153654780887696331" at="206,53,211,9" concept="2" />
+      <scope id="6153654780887696331" at="207,48,210,51">
+        <var name="cpb" id="6153654780887696331" />
+      </scope>
+      <scope id="6153654780887696331" at="206,53,212,41" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887696331" at="34,0,35,0" concept="6" trace="LineBreakGroupStyle" />
+      <node id="6153654780887696331" at="73,60,74,58" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887696331" at="40,0,41,0" concept="1" trace="myConceptLineBreakGroupStyle" />
+      <node id="6153654780887696331" at="121,53,122,44" concept="4" />
+      <node id="6153654780887696331" at="399,77,400,185" concept="3" />
+      <node id="6153654780887696331" at="400,185,401,34" concept="0" />
+      <node id="6153654780887696331" at="401,34,402,69" concept="5" />
+      <node id="6153654780887696331" at="402,69,403,76" concept="0" />
+      <node id="6153654780887696331" at="403,76,404,118" concept="0" />
+      <node id="6153654780887696331" at="404,118,405,17" concept="0" />
+      <node id="6153654780887696331" at="405,17,406,59" concept="0" />
+      <node id="6153654780887696331" at="406,59,407,32" concept="0" />
+      <node id="6153654780887696331" at="407,32,408,22" concept="4" />
+      <node id="6153654780887696331" at="399,0,410,0" concept="7" trace="createDescriptorForLineBreakGroupStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887696331" at="121,53,122,44" />
+      <scope id="6153654780887696331" at="399,77,408,22">
+        <var name="b" id="6153654780887696331" />
+      </scope>
+      <scope id="6153654780887696331" at="399,0,410,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696563">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887696563" at="12,0,13,0" concept="1" trace="props_AlignGroupStyle" />
+      <node id="6153654780887696563" at="56,44,57,76" concept="3" />
+      <node id="6153654780887696563" at="57,76,58,45" concept="0" />
+      <node id="6153654780887696563" at="58,45,59,47" concept="0" />
+      <node id="6153654780887696563" at="60,9,61,37" concept="4" />
+      <node id="6153654780887696563" at="55,49,60,9" concept="2" />
+      <scope id="6153654780887696563" at="56,44,59,47">
+        <var name="cpb" id="6153654780887696563" />
+      </scope>
+      <scope id="6153654780887696563" at="55,49,61,37" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887696563" at="12,0,13,0" concept="6" trace="AlignGroupStyle" />
+      <node id="6153654780887696563" at="51,116,52,54" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887696563" at="18,0,19,0" concept="1" trace="myConceptAlignGroupStyle" />
+      <node id="6153654780887696563" at="77,49,78,40" concept="4" />
+      <node id="6153654780887696563" at="161,73,162,181" concept="3" />
+      <node id="6153654780887696563" at="162,181,163,34" concept="0" />
+      <node id="6153654780887696563" at="163,34,164,69" concept="5" />
+      <node id="6153654780887696563" at="164,69,165,76" concept="0" />
+      <node id="6153654780887696563" at="165,76,166,118" concept="0" />
+      <node id="6153654780887696563" at="166,118,167,17" concept="0" />
+      <node id="6153654780887696563" at="167,17,168,59" concept="0" />
+      <node id="6153654780887696563" at="168,59,169,27" concept="0" />
+      <node id="6153654780887696563" at="169,27,170,22" concept="4" />
+      <node id="6153654780887696563" at="161,0,172,0" concept="7" trace="createDescriptorForAlignGroupStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887696563" at="77,49,78,40" />
+      <scope id="6153654780887696563" at="161,73,170,22">
+        <var name="b" id="6153654780887696563" />
+      </scope>
+      <scope id="6153654780887696563" at="161,0,172,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712441">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887712441" at="31,0,32,0" concept="1" trace="props_LineBreakBeforeStyle" />
+      <node id="6153654780887712441" at="186,49,187,76" concept="3" />
+      <node id="6153654780887712441" at="187,76,188,51" concept="0" />
+      <node id="6153654780887712441" at="188,51,189,52" concept="0" />
+      <node id="6153654780887712441" at="190,9,191,42" concept="4" />
+      <node id="6153654780887712441" at="185,54,190,9" concept="2" />
+      <scope id="6153654780887712441" at="186,49,189,52">
+        <var name="cpb" id="6153654780887712441" />
+      </scope>
+      <scope id="6153654780887712441" at="185,54,191,42" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887712441" at="31,0,32,0" concept="6" trace="LineBreakBeforeStyle" />
+      <node id="6153654780887712441" at="70,58,71,59" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887712441" at="37,0,38,0" concept="1" trace="myConceptLineBreakBeforeStyle" />
+      <node id="6153654780887712441" at="115,54,116,45" concept="4" />
+      <node id="6153654780887712441" at="366,78,367,186" concept="3" />
+      <node id="6153654780887712441" at="367,186,368,34" concept="0" />
+      <node id="6153654780887712441" at="368,34,369,70" concept="5" />
+      <node id="6153654780887712441" at="369,70,370,76" concept="0" />
+      <node id="6153654780887712441" at="370,76,371,118" concept="0" />
+      <node id="6153654780887712441" at="371,118,372,17" concept="0" />
+      <node id="6153654780887712441" at="372,17,373,59" concept="0" />
+      <node id="6153654780887712441" at="373,59,374,33" concept="0" />
+      <node id="6153654780887712441" at="374,33,375,22" concept="4" />
+      <node id="6153654780887712441" at="366,0,377,0" concept="7" trace="createDescriptorForLineBreakBeforeStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887712441" at="115,54,116,45" />
+      <scope id="6153654780887712441" at="366,78,375,22">
+        <var name="b" id="6153654780887712441" />
+      </scope>
+      <scope id="6153654780887712441" at="366,0,377,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712491">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887712491" at="30,0,31,0" concept="1" trace="props_LineBreakAfterStyle" />
+      <node id="6153654780887712491" at="179,48,180,76" concept="3" />
+      <node id="6153654780887712491" at="180,76,181,50" concept="0" />
+      <node id="6153654780887712491" at="181,50,182,51" concept="0" />
+      <node id="6153654780887712491" at="183,9,184,41" concept="4" />
+      <node id="6153654780887712491" at="178,53,183,9" concept="2" />
+      <scope id="6153654780887712491" at="179,48,182,51">
+        <var name="cpb" id="6153654780887712491" />
+      </scope>
+      <scope id="6153654780887712491" at="178,53,184,41" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887712491" at="30,0,31,0" concept="6" trace="LineBreakAfterStyle" />
+      <node id="6153654780887712491" at="69,51,70,58" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887712491" at="36,0,37,0" concept="1" trace="myConceptLineBreakAfterStyle" />
+      <node id="6153654780887712491" at="113,53,114,44" concept="4" />
+      <node id="6153654780887712491" at="355,77,356,185" concept="3" />
+      <node id="6153654780887712491" at="356,185,357,34" concept="0" />
+      <node id="6153654780887712491" at="357,34,358,70" concept="5" />
+      <node id="6153654780887712491" at="358,70,359,76" concept="0" />
+      <node id="6153654780887712491" at="359,76,360,118" concept="0" />
+      <node id="6153654780887712491" at="360,118,361,17" concept="0" />
+      <node id="6153654780887712491" at="361,17,362,59" concept="0" />
+      <node id="6153654780887712491" at="362,59,363,32" concept="0" />
+      <node id="6153654780887712491" at="363,32,364,22" concept="4" />
+      <node id="6153654780887712491" at="355,0,366,0" concept="7" trace="createDescriptorForLineBreakAfterStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887712491" at="113,53,114,44" />
+      <scope id="6153654780887712491" at="355,77,364,22">
+        <var name="b" id="6153654780887712491" />
+      </scope>
+      <scope id="6153654780887712491" at="355,0,366,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712542">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887712542" at="33,0,34,0" concept="1" trace="props_LineBreakClosingStyle" />
+      <node id="6153654780887712542" at="200,50,201,76" concept="3" />
+      <node id="6153654780887712542" at="201,76,202,52" concept="0" />
+      <node id="6153654780887712542" at="202,52,203,53" concept="0" />
+      <node id="6153654780887712542" at="204,9,205,43" concept="4" />
+      <node id="6153654780887712542" at="199,55,204,9" concept="2" />
+      <scope id="6153654780887712542" at="200,50,203,53">
+        <var name="cpb" id="6153654780887712542" />
+      </scope>
+      <scope id="6153654780887712542" at="199,55,205,43" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887712542" at="33,0,34,0" concept="6" trace="LineBreakClosingStyle" />
+      <node id="6153654780887712542" at="72,58,73,60" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887712542" at="39,0,40,0" concept="1" trace="myConceptLineBreakClosingStyle" />
+      <node id="6153654780887712542" at="119,55,120,46" concept="4" />
+      <node id="6153654780887712542" at="388,79,389,187" concept="3" />
+      <node id="6153654780887712542" at="389,187,390,34" concept="0" />
+      <node id="6153654780887712542" at="390,34,391,70" concept="5" />
+      <node id="6153654780887712542" at="391,70,392,76" concept="0" />
+      <node id="6153654780887712542" at="392,76,393,118" concept="0" />
+      <node id="6153654780887712542" at="393,118,394,17" concept="0" />
+      <node id="6153654780887712542" at="394,17,395,59" concept="0" />
+      <node id="6153654780887712542" at="395,59,396,34" concept="0" />
+      <node id="6153654780887712542" at="396,34,397,22" concept="4" />
+      <node id="6153654780887712542" at="388,0,399,0" concept="7" trace="createDescriptorForLineBreakClosingStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887712542" at="119,55,120,46" />
+      <scope id="6153654780887712542" at="388,79,397,22">
+        <var name="b" id="6153654780887712542" />
+      </scope>
+      <scope id="6153654780887712542" at="388,0,399,0" />
+    </file>
+  </root>
+  <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712594">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="6153654780887712594" at="32,0,33,0" concept="1" trace="props_LineBreakBlockStyle" />
+      <node id="6153654780887712594" at="193,48,194,76" concept="3" />
+      <node id="6153654780887712594" at="194,76,195,50" concept="0" />
+      <node id="6153654780887712594" at="195,50,196,51" concept="0" />
+      <node id="6153654780887712594" at="197,9,198,41" concept="4" />
+      <node id="6153654780887712594" at="192,53,197,9" concept="2" />
+      <scope id="6153654780887712594" at="193,48,196,51">
+        <var name="cpb" id="6153654780887712594" />
+      </scope>
+      <scope id="6153654780887712594" at="192,53,198,41" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="6153654780887712594" at="32,0,33,0" concept="6" trace="LineBreakBlockStyle" />
+      <node id="6153654780887712594" at="71,59,72,58" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="6153654780887712594" at="38,0,39,0" concept="1" trace="myConceptLineBreakBlockStyle" />
+      <node id="6153654780887712594" at="117,53,118,44" concept="4" />
+      <node id="6153654780887712594" at="377,77,378,185" concept="3" />
+      <node id="6153654780887712594" at="378,185,379,34" concept="0" />
+      <node id="6153654780887712594" at="379,34,380,70" concept="5" />
+      <node id="6153654780887712594" at="380,70,381,76" concept="0" />
+      <node id="6153654780887712594" at="381,76,382,118" concept="0" />
+      <node id="6153654780887712594" at="382,118,383,17" concept="0" />
+      <node id="6153654780887712594" at="383,17,384,59" concept="0" />
+      <node id="6153654780887712594" at="384,59,385,32" concept="0" />
+      <node id="6153654780887712594" at="385,32,386,22" concept="4" />
+      <node id="6153654780887712594" at="377,0,388,0" concept="7" trace="createDescriptorForLineBreakBlockStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="6153654780887712594" at="117,53,118,44" />
+      <scope id="6153654780887712594" at="377,77,386,22">
+        <var name="b" id="6153654780887712594" />
+      </scope>
+      <scope id="6153654780887712594" at="377,0,388,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8000069645376918054">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="8000069645376918054" at="17,0,18,0" concept="1" trace="props_FullWidthRootStyle" />
-      <node id="8000069645376918054" at="84,47,85,76" concept="3" />
-      <node id="8000069645376918054" at="85,76,86,49" concept="0" />
-      <node id="8000069645376918054" at="86,49,87,50" concept="0" />
-      <node id="8000069645376918054" at="88,9,89,40" concept="4" />
-      <node id="8000069645376918054" at="83,52,88,9" concept="2" />
-      <scope id="8000069645376918054" at="84,47,87,50">
+      <node id="8000069645376918054" at="18,0,19,0" concept="1" trace="props_FullWidthRootStyle" />
+      <node id="8000069645376918054" at="97,47,98,76" concept="3" />
+      <node id="8000069645376918054" at="98,76,99,49" concept="0" />
+      <node id="8000069645376918054" at="99,49,100,50" concept="0" />
+      <node id="8000069645376918054" at="101,9,102,40" concept="4" />
+      <node id="8000069645376918054" at="96,52,101,9" concept="2" />
+      <scope id="8000069645376918054" at="97,47,100,50">
         <var name="cpb" id="8000069645376918054" />
       </scope>
-      <scope id="8000069645376918054" at="83,52,89,40" />
+      <scope id="8000069645376918054" at="96,52,102,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8000069645376918054" at="17,0,18,0" concept="6" trace="FullWidthRootStyle" />
-      <node id="8000069645376918054" at="50,54,51,57" concept="0" />
+      <node id="8000069645376918054" at="18,0,19,0" concept="6" trace="FullWidthRootStyle" />
+      <node id="8000069645376918054" at="57,54,58,57" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="8000069645376918054" at="23,0,24,0" concept="1" trace="myConceptFullWidthRootStyle" />
-      <node id="8000069645376918054" at="81,52,82,43" concept="4" />
-      <node id="8000069645376918054" at="198,76,199,184" concept="3" />
-      <node id="8000069645376918054" at="199,184,200,34" concept="0" />
-      <node id="8000069645376918054" at="200,34,201,70" concept="5" />
-      <node id="8000069645376918054" at="201,70,202,76" concept="0" />
-      <node id="8000069645376918054" at="202,76,203,118" concept="0" />
-      <node id="8000069645376918054" at="203,118,204,17" concept="0" />
-      <node id="8000069645376918054" at="204,17,205,59" concept="0" />
-      <node id="8000069645376918054" at="205,59,206,31" concept="0" />
-      <node id="8000069645376918054" at="206,31,207,22" concept="4" />
-      <node id="8000069645376918054" at="198,0,209,0" concept="7" trace="createDescriptorForFullWidthRootStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="8000069645376918054" at="81,52,82,43" />
-      <scope id="8000069645376918054" at="198,76,207,22">
+      <node id="8000069645376918054" at="24,0,25,0" concept="1" trace="myConceptFullWidthRootStyle" />
+      <node id="8000069645376918054" at="89,52,90,43" concept="4" />
+      <node id="8000069645376918054" at="227,76,228,184" concept="3" />
+      <node id="8000069645376918054" at="228,184,229,34" concept="0" />
+      <node id="8000069645376918054" at="229,34,230,70" concept="5" />
+      <node id="8000069645376918054" at="230,70,231,76" concept="0" />
+      <node id="8000069645376918054" at="231,76,232,118" concept="0" />
+      <node id="8000069645376918054" at="232,118,233,17" concept="0" />
+      <node id="8000069645376918054" at="233,17,234,59" concept="0" />
+      <node id="8000069645376918054" at="234,59,235,31" concept="0" />
+      <node id="8000069645376918054" at="235,31,236,22" concept="4" />
+      <node id="8000069645376918054" at="227,0,238,0" concept="7" trace="createDescriptorForFullWidthRootStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="8000069645376918054" at="89,52,90,43" />
+      <scope id="8000069645376918054" at="227,76,236,22">
         <var name="b" id="8000069645376918054" />
       </scope>
-      <scope id="8000069645376918054" at="198,0,209,0" />
+      <scope id="8000069645376918054" at="227,0,238,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786031156">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="8304752469786031156" at="40,0,41,0" concept="1" trace="props_VerticalLineCell" />
-      <node id="8304752469786031156" at="242,45,243,76" concept="3" />
-      <node id="8304752469786031156" at="243,76,244,47" concept="0" />
-      <node id="8304752469786031156" at="244,47,245,48" concept="0" />
-      <node id="8304752469786031156" at="246,9,247,38" concept="4" />
-      <node id="8304752469786031156" at="241,50,246,9" concept="2" />
-      <scope id="8304752469786031156" at="242,45,245,48">
+      <node id="8304752469786031156" at="46,0,47,0" concept="1" trace="props_VerticalLineCell" />
+      <node id="8304752469786031156" at="290,45,291,76" concept="3" />
+      <node id="8304752469786031156" at="291,76,292,47" concept="0" />
+      <node id="8304752469786031156" at="292,47,293,48" concept="0" />
+      <node id="8304752469786031156" at="294,9,295,38" concept="4" />
+      <node id="8304752469786031156" at="289,50,294,9" concept="2" />
+      <scope id="8304752469786031156" at="290,45,293,48">
         <var name="cpb" id="8304752469786031156" />
       </scope>
-      <scope id="8304752469786031156" at="241,50,247,38" />
+      <scope id="8304752469786031156" at="289,50,295,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8304752469786031156" at="40,0,41,0" concept="6" trace="VerticalLineCell" />
-      <node id="8304752469786031156" at="73,56,74,55" concept="0" />
+      <node id="8304752469786031156" at="46,0,47,0" concept="6" trace="VerticalLineCell" />
+      <node id="8304752469786031156" at="85,56,86,55" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="8304752469786031156" at="46,0,47,0" concept="1" trace="myConceptVerticalLineCell" />
-      <node id="8304752469786031156" at="127,50,128,41" concept="4" />
-      <node id="8304752469786031156" at="450,74,451,182" concept="3" />
-      <node id="8304752469786031156" at="451,182,452,34" concept="0" />
-      <node id="8304752469786031156" at="452,34,453,67" concept="5" />
-      <node id="8304752469786031156" at="453,67,454,70" concept="0" />
-      <node id="8304752469786031156" at="454,70,455,118" concept="0" />
-      <node id="8304752469786031156" at="455,118,456,17" concept="0" />
-      <node id="8304752469786031156" at="456,17,457,29" concept="0" />
-      <node id="8304752469786031156" at="457,29,458,22" concept="4" />
-      <node id="8304752469786031156" at="450,0,460,0" concept="7" trace="createDescriptorForVerticalLineCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="8304752469786031156" at="127,50,128,41" />
-      <scope id="8304752469786031156" at="450,74,458,22">
+      <node id="8304752469786031156" at="52,0,53,0" concept="1" trace="myConceptVerticalLineCell" />
+      <node id="8304752469786031156" at="145,50,146,41" concept="4" />
+      <node id="8304752469786031156" at="534,74,535,182" concept="3" />
+      <node id="8304752469786031156" at="535,182,536,34" concept="0" />
+      <node id="8304752469786031156" at="536,34,537,67" concept="5" />
+      <node id="8304752469786031156" at="537,67,538,70" concept="0" />
+      <node id="8304752469786031156" at="538,70,539,118" concept="0" />
+      <node id="8304752469786031156" at="539,118,540,17" concept="0" />
+      <node id="8304752469786031156" at="540,17,541,29" concept="0" />
+      <node id="8304752469786031156" at="541,29,542,22" concept="4" />
+      <node id="8304752469786031156" at="534,0,544,0" concept="7" trace="createDescriptorForVerticalLineCell#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="8304752469786031156" at="145,50,146,41" />
+      <scope id="8304752469786031156" at="534,74,542,22">
         <var name="b" id="8304752469786031156" />
       </scope>
-      <scope id="8304752469786031156" at="450,0,460,0" />
+      <scope id="8304752469786031156" at="534,0,544,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786516942">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="8304752469786516942" at="42,0,43,0" concept="1" trace="props_VerticalLineWidthStyle" />
-      <node id="8304752469786516942" at="256,51,257,76" concept="3" />
-      <node id="8304752469786516942" at="257,76,258,53" concept="0" />
-      <node id="8304752469786516942" at="258,53,259,54" concept="0" />
-      <node id="8304752469786516942" at="260,9,261,44" concept="4" />
-      <node id="8304752469786516942" at="255,56,260,9" concept="2" />
-      <scope id="8304752469786516942" at="256,51,259,54">
+      <node id="8304752469786516942" at="48,0,49,0" concept="1" trace="props_VerticalLineWidthStyle" />
+      <node id="8304752469786516942" at="304,51,305,76" concept="3" />
+      <node id="8304752469786516942" at="305,76,306,53" concept="0" />
+      <node id="8304752469786516942" at="306,53,307,54" concept="0" />
+      <node id="8304752469786516942" at="308,9,309,44" concept="4" />
+      <node id="8304752469786516942" at="303,56,308,9" concept="2" />
+      <scope id="8304752469786516942" at="304,51,307,54">
         <var name="cpb" id="8304752469786516942" />
       </scope>
-      <scope id="8304752469786516942" at="255,56,261,44" />
+      <scope id="8304752469786516942" at="303,56,309,44" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8304752469786516942" at="42,0,43,0" concept="6" trace="VerticalLineWidthStyle" />
-      <node id="8304752469786516942" at="75,61,76,61" concept="0" />
+      <node id="8304752469786516942" at="48,0,49,0" concept="6" trace="VerticalLineWidthStyle" />
+      <node id="8304752469786516942" at="87,61,88,61" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="8304752469786516942" at="48,0,49,0" concept="1" trace="myConceptVerticalLineWidthStyle" />
-      <node id="8304752469786516942" at="131,56,132,47" concept="4" />
-      <node id="8304752469786516942" at="471,80,472,188" concept="3" />
-      <node id="8304752469786516942" at="472,188,473,34" concept="0" />
-      <node id="8304752469786516942" at="473,34,474,70" concept="5" />
-      <node id="8304752469786516942" at="474,70,475,76" concept="0" />
-      <node id="8304752469786516942" at="475,76,476,118" concept="0" />
-      <node id="8304752469786516942" at="476,118,477,17" concept="0" />
-      <node id="8304752469786516942" at="477,17,478,59" concept="0" />
-      <node id="8304752469786516942" at="478,59,479,35" concept="0" />
-      <node id="8304752469786516942" at="479,35,480,22" concept="4" />
-      <node id="8304752469786516942" at="471,0,482,0" concept="7" trace="createDescriptorForVerticalLineWidthStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="8304752469786516942" at="131,56,132,47" />
-      <scope id="8304752469786516942" at="471,80,480,22">
+      <node id="8304752469786516942" at="54,0,55,0" concept="1" trace="myConceptVerticalLineWidthStyle" />
+      <node id="8304752469786516942" at="149,56,150,47" concept="4" />
+      <node id="8304752469786516942" at="555,80,556,188" concept="3" />
+      <node id="8304752469786516942" at="556,188,557,34" concept="0" />
+      <node id="8304752469786516942" at="557,34,558,70" concept="5" />
+      <node id="8304752469786516942" at="558,70,559,76" concept="0" />
+      <node id="8304752469786516942" at="559,76,560,118" concept="0" />
+      <node id="8304752469786516942" at="560,118,561,17" concept="0" />
+      <node id="8304752469786516942" at="561,17,562,59" concept="0" />
+      <node id="8304752469786516942" at="562,59,563,35" concept="0" />
+      <node id="8304752469786516942" at="563,35,564,22" concept="4" />
+      <node id="8304752469786516942" at="555,0,566,0" concept="7" trace="createDescriptorForVerticalLineWidthStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="8304752469786516942" at="149,56,150,47" />
+      <scope id="8304752469786516942" at="555,80,564,22">
         <var name="b" id="8304752469786516942" />
       </scope>
-      <scope id="8304752469786516942" at="471,0,482,0" />
+      <scope id="8304752469786516942" at="555,0,566,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786524965">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="8304752469786524965" at="41,0,42,0" concept="1" trace="props_VerticalLineColorStyle" />
-      <node id="8304752469786524965" at="249,51,250,76" concept="3" />
-      <node id="8304752469786524965" at="250,76,251,53" concept="0" />
-      <node id="8304752469786524965" at="251,53,252,54" concept="0" />
-      <node id="8304752469786524965" at="253,9,254,44" concept="4" />
-      <node id="8304752469786524965" at="248,56,253,9" concept="2" />
-      <scope id="8304752469786524965" at="249,51,252,54">
+      <node id="8304752469786524965" at="47,0,48,0" concept="1" trace="props_VerticalLineColorStyle" />
+      <node id="8304752469786524965" at="297,51,298,76" concept="3" />
+      <node id="8304752469786524965" at="298,76,299,53" concept="0" />
+      <node id="8304752469786524965" at="299,53,300,54" concept="0" />
+      <node id="8304752469786524965" at="301,9,302,44" concept="4" />
+      <node id="8304752469786524965" at="296,56,301,9" concept="2" />
+      <scope id="8304752469786524965" at="297,51,300,54">
         <var name="cpb" id="8304752469786524965" />
       </scope>
-      <scope id="8304752469786524965" at="248,56,254,44" />
+      <scope id="8304752469786524965" at="296,56,302,44" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8304752469786524965" at="41,0,42,0" concept="6" trace="VerticalLineColorStyle" />
-      <node id="8304752469786524965" at="74,55,75,61" concept="0" />
+      <node id="8304752469786524965" at="47,0,48,0" concept="6" trace="VerticalLineColorStyle" />
+      <node id="8304752469786524965" at="86,55,87,61" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="8304752469786524965" at="47,0,48,0" concept="1" trace="myConceptVerticalLineColorStyle" />
-      <node id="8304752469786524965" at="129,56,130,47" concept="4" />
-      <node id="8304752469786524965" at="460,80,461,188" concept="3" />
-      <node id="8304752469786524965" at="461,188,462,34" concept="0" />
-      <node id="8304752469786524965" at="462,34,463,68" concept="5" />
-      <node id="8304752469786524965" at="463,68,464,76" concept="0" />
-      <node id="8304752469786524965" at="464,76,465,118" concept="0" />
-      <node id="8304752469786524965" at="465,118,466,17" concept="0" />
-      <node id="8304752469786524965" at="466,17,467,59" concept="0" />
-      <node id="8304752469786524965" at="467,59,468,35" concept="0" />
-      <node id="8304752469786524965" at="468,35,469,22" concept="4" />
-      <node id="8304752469786524965" at="460,0,471,0" concept="7" trace="createDescriptorForVerticalLineColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="8304752469786524965" at="129,56,130,47" />
-      <scope id="8304752469786524965" at="460,80,469,22">
+      <node id="8304752469786524965" at="53,0,54,0" concept="1" trace="myConceptVerticalLineColorStyle" />
+      <node id="8304752469786524965" at="147,56,148,47" concept="4" />
+      <node id="8304752469786524965" at="544,80,545,188" concept="3" />
+      <node id="8304752469786524965" at="545,188,546,34" concept="0" />
+      <node id="8304752469786524965" at="546,34,547,68" concept="5" />
+      <node id="8304752469786524965" at="547,68,548,76" concept="0" />
+      <node id="8304752469786524965" at="548,76,549,118" concept="0" />
+      <node id="8304752469786524965" at="549,118,550,17" concept="0" />
+      <node id="8304752469786524965" at="550,17,551,59" concept="0" />
+      <node id="8304752469786524965" at="551,59,552,35" concept="0" />
+      <node id="8304752469786524965" at="552,35,553,22" concept="4" />
+      <node id="8304752469786524965" at="544,0,555,0" concept="7" trace="createDescriptorForVerticalLineColorStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="8304752469786524965" at="147,56,148,47" />
+      <scope id="8304752469786524965" at="544,80,553,22">
         <var name="b" id="8304752469786524965" />
       </scope>
-      <scope id="8304752469786524965" at="460,0,471,0" />
+      <scope id="8304752469786524965" at="544,0,555,0" />
     </file>
   </root>
   <root nodeRef="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/9000758320091481718">
     <file name="ConceptPresentationAspectImpl.java">
-      <node id="9000758320091481718" at="19,0,20,0" concept="1" trace="props_GridLayoutFlattenStyle" />
-      <node id="9000758320091481718" at="98,51,99,76" concept="3" />
-      <node id="9000758320091481718" at="99,76,100,53" concept="0" />
-      <node id="9000758320091481718" at="100,53,101,54" concept="0" />
-      <node id="9000758320091481718" at="102,9,103,44" concept="4" />
-      <node id="9000758320091481718" at="97,56,102,9" concept="2" />
-      <scope id="9000758320091481718" at="98,51,101,54">
+      <node id="9000758320091481718" at="20,0,21,0" concept="1" trace="props_GridLayoutFlattenStyle" />
+      <node id="9000758320091481718" at="111,51,112,76" concept="3" />
+      <node id="9000758320091481718" at="112,76,113,53" concept="0" />
+      <node id="9000758320091481718" at="113,53,114,54" concept="0" />
+      <node id="9000758320091481718" at="115,9,116,44" concept="4" />
+      <node id="9000758320091481718" at="110,56,115,9" concept="2" />
+      <scope id="9000758320091481718" at="111,51,114,54">
         <var name="cpb" id="9000758320091481718" />
       </scope>
-      <scope id="9000758320091481718" at="97,56,103,44" />
+      <scope id="9000758320091481718" at="110,56,116,44" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="9000758320091481718" at="19,0,20,0" concept="6" trace="GridLayoutFlattenStyle" />
-      <node id="9000758320091481718" at="52,63,53,61" concept="0" />
+      <node id="9000758320091481718" at="20,0,21,0" concept="6" trace="GridLayoutFlattenStyle" />
+      <node id="9000758320091481718" at="59,63,60,61" concept="0" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <node id="9000758320091481718" at="25,0,26,0" concept="1" trace="myConceptGridLayoutFlattenStyle" />
-      <node id="9000758320091481718" at="85,56,86,47" concept="4" />
-      <node id="9000758320091481718" at="220,80,221,188" concept="3" />
-      <node id="9000758320091481718" at="221,188,222,34" concept="0" />
-      <node id="9000758320091481718" at="222,34,223,70" concept="5" />
-      <node id="9000758320091481718" at="223,70,224,76" concept="0" />
-      <node id="9000758320091481718" at="224,76,225,118" concept="0" />
-      <node id="9000758320091481718" at="225,118,226,17" concept="0" />
-      <node id="9000758320091481718" at="226,17,227,59" concept="0" />
-      <node id="9000758320091481718" at="227,59,228,35" concept="0" />
-      <node id="9000758320091481718" at="228,35,229,22" concept="4" />
-      <node id="9000758320091481718" at="220,0,231,0" concept="7" trace="createDescriptorForGridLayoutFlattenStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
-      <scope id="9000758320091481718" at="85,56,86,47" />
-      <scope id="9000758320091481718" at="220,80,229,22">
+      <node id="9000758320091481718" at="26,0,27,0" concept="1" trace="myConceptGridLayoutFlattenStyle" />
+      <node id="9000758320091481718" at="93,56,94,47" concept="4" />
+      <node id="9000758320091481718" at="249,80,250,188" concept="3" />
+      <node id="9000758320091481718" at="250,188,251,34" concept="0" />
+      <node id="9000758320091481718" at="251,34,252,70" concept="5" />
+      <node id="9000758320091481718" at="252,70,253,76" concept="0" />
+      <node id="9000758320091481718" at="253,76,254,118" concept="0" />
+      <node id="9000758320091481718" at="254,118,255,17" concept="0" />
+      <node id="9000758320091481718" at="255,17,256,59" concept="0" />
+      <node id="9000758320091481718" at="256,59,257,35" concept="0" />
+      <node id="9000758320091481718" at="257,35,258,22" concept="4" />
+      <node id="9000758320091481718" at="249,0,260,0" concept="7" trace="createDescriptorForGridLayoutFlattenStyle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="9000758320091481718" at="93,56,94,47" />
+      <scope id="9000758320091481718" at="249,80,258,22">
         <var name="b" id="9000758320091481718" />
       </scope>
-      <scope id="9000758320091481718" at="220,0,231,0" />
+      <scope id="9000758320091481718" at="249,0,260,0" />
     </file>
   </root>
 </debug-info>

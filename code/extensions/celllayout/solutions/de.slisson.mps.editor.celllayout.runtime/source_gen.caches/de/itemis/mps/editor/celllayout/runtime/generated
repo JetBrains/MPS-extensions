@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="6s7u6ughcwvd046yoiidg6tu3tm5oz1">
-  <files names="AbstractLayoutableAdapter.java:BorderPainter.java:CachingValue.java:CellLayoutExtensions.java:CellLayoutUtil.java:ICellLayoutWrapper.java:IEditorCellBasedLayoutable.java:ISupportsTopDownLayout.java:LayoutEngine.java:LayoutInterceptor.java:LayoutWatchdog.java:LayoutableAdapter.java:LayoutableAdapters.java:LayoutableCollectionAdapter.java:LayoutableExtensions.java:MethodPolymorphismInfo.java:PunctuableLayout.java:SizeCache.java:TopDownCellLayoutAdapter.java" />
+<product version="3" modelHash="96gd34pia10xlthetu8lpluc119epmp">
+  <files names="AbstractLayoutableAdapter.java:BorderPainter.java:CachingValue.java:CellLayoutExtensions.java:CellLayoutUtil.java:ICellLayoutWrapper.java:IEditorCellBasedLayoutable.java:ISupportsTopDownLayout.java:LayoutEngine.java:LayoutInterceptor.java:LayoutWatchdog.java:LayoutableAdapter.java:LayoutableAdapters.java:LayoutableCollectionAdapter.java:LayoutableExtensions.java:LineBreakGroups.java:MethodPolymorphismInfo.java:PunctuableLayout.java:SizeCache.java:TopDownCellLayoutAdapter.java" />
 </product>
 

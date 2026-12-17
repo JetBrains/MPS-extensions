@@ -323,4 +323,35 @@ public class IndentLayoutAlignment_Test {
     layout.layout(line, Size.limitedWidth(100));
     Assert.assertEquals("name = value at width 100: value is at least 50 wide, more than is left after the =, so it should start the second line", 10, value.y);
   }
+  @Test
+  public void test_alignsTheFirstLineOfABrokenGroupFromItsBlockOn() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf prefix = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf ifKeyword = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf condition = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf thenKeyword = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf thenValue = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf elseKeyword = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf elseValue = new LayoutProbeLeaf(10, 10);
+    ifKeyword.lineBreakBlockGroup = "if";
+    thenKeyword.lineBreakBeforeGroup = "if";
+    elseKeyword.lineBreakBeforeGroup = "if";
+    condition.alignGroup = "value";
+    thenValue.alignGroup = "value";
+    elseValue.alignGroup = "value";
+    line.add(prefix);
+    line.add(ifKeyword);
+    line.add(condition);
+    line.add(thenKeyword);
+    line.add(thenValue);
+    line.add(elseKeyword);
+    line.add(elseValue);
+    layout.layout(line, Size.limitedWidth(150));
+    Assert.assertEquals("prefix if c then t else e at width 150: then should start the second line", 10, thenKeyword.y);
+    Assert.assertEquals("prefix if c then t else e at width 150: then should be aligned with the if", 40, thenKeyword.x);
+    Assert.assertEquals("prefix if c then t else e at width 150: t should follow then", 80, thenValue.x);
+    Assert.assertEquals("prefix if c then t else e at width 150: c should be moved to the column of t, as the line is aligned from the if on", 80, condition.x);
+    Assert.assertEquals("prefix if c then t else e at width 150: e should be in the column of t", 80, elseValue.x);
+  }
 }

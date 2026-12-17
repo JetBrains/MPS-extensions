@@ -526,6 +526,33 @@ public class IndentLayoutBreakGroups_Test {
     Assert.assertEquals("[f ( x )] . s at width 100: . s should start the second line, 75 wide with its indent", 75, size.getWidth());
   }
   @Test
+  public void test_keepsTheOpeningBracketOfTheOnlyPartAfterTheBreak() throws Exception {
+    IndentLayout layout = new IndentLayout(5);
+    LayoutProbeContainer line = new LayoutProbeContainer(layout);
+    LayoutProbeContainer lambda = new LayoutProbeContainer(layout);
+    LayoutProbeContainer block = new LayoutProbeContainer(layout);
+    LayoutProbeLeaf p = new LayoutProbeLeaf(50, 10);
+    LayoutProbeLeaf x = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf arrow = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf open = new LayoutProbeLeaf(10, 10);
+    LayoutProbeLeaf s = new LayoutProbeLeaf(30, 10);
+    LayoutProbeLeaf close = new LayoutProbeLeaf(10, 10);
+    arrow.lineBreakAfterGroup = "lambda";
+    open.lineBreakAfterGroup = "block";
+    close.lineBreakClosingGroup = "block";
+    block.add(open);
+    block.add(s);
+    block.add(close);
+    lambda.add(x);
+    lambda.add(arrow);
+    lambda.add(block);
+    line.add(p);
+    line.add(lambda);
+    Size size = layout.getPreferredInnerSize(line, Size.limitedWidth(150));
+    Assert.assertEquals("p [x => [{ s }]] at width 150: the block should be broken, with { on the line of the =>, s on the second and } on the third line", 30, size.getHeight());
+    Assert.assertEquals("p [x => [{ s }]] at width 150: p x => { should be the widest line", 110, size.getWidth());
+  }
+  @Test
   public void test_breaksBeforeEveryCellOfALongerChainAfterBrokenBrackets() throws Exception {
     IndentLayout layout = new IndentLayout(5);
     LayoutProbeContainer line = new LayoutProbeContainer(layout);

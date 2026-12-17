@@ -9,6 +9,7 @@ import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.smodel.runtime.ConceptPresentationBuilder;
 
 public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase {
+  private ConceptPresentation props_AlignGroupStyle;
   private ConceptPresentation props_BooleanStyle;
   private ConceptPresentation props_BorderColorStyle;
   private ConceptPresentation props_BorderSizeStyle;
@@ -26,6 +27,11 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_HorzontalLineWidthStyle;
   private ConceptPresentation props_IUserDefinedStyle;
   private ConceptPresentation props_IntegerStyle;
+  private ConceptPresentation props_LineBreakAfterStyle;
+  private ConceptPresentation props_LineBreakBeforeStyle;
+  private ConceptPresentation props_LineBreakBlockStyle;
+  private ConceptPresentation props_LineBreakClosingStyle;
+  private ConceptPresentation props_LineBreakGroupStyle;
   private ConceptPresentation props_MarginBottomStyle;
   private ConceptPresentation props_MarginLeftStyle;
   private ConceptPresentation props_MarginRightStyle;
@@ -46,6 +52,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   public ConceptPresentation getDescriptor(SAbstractConcept c) {
     StructureAspectDescriptor structureDescriptor = (StructureAspectDescriptor) myLanguageRuntime.getAspect(jetbrains.mps.smodel.runtime.StructureAspectDescriptor.class);
     switch (structureDescriptor.internalIndex(c)) {
+      case LanguageConceptSwitch.AlignGroupStyle:
+        if (props_AlignGroupStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("align-group");
+          props_AlignGroupStyle = cpb.create();
+        }
+        return props_AlignGroupStyle;
       case LanguageConceptSwitch.BooleanStyle:
         if (props_BooleanStyle == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -162,6 +175,41 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IntegerStyle = cpb.create();
         }
         return props_IntegerStyle;
+      case LanguageConceptSwitch.LineBreakAfterStyle:
+        if (props_LineBreakAfterStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("line-break-after");
+          props_LineBreakAfterStyle = cpb.create();
+        }
+        return props_LineBreakAfterStyle;
+      case LanguageConceptSwitch.LineBreakBeforeStyle:
+        if (props_LineBreakBeforeStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("line-break-before");
+          props_LineBreakBeforeStyle = cpb.create();
+        }
+        return props_LineBreakBeforeStyle;
+      case LanguageConceptSwitch.LineBreakBlockStyle:
+        if (props_LineBreakBlockStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("line-break-block");
+          props_LineBreakBlockStyle = cpb.create();
+        }
+        return props_LineBreakBlockStyle;
+      case LanguageConceptSwitch.LineBreakClosingStyle:
+        if (props_LineBreakClosingStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("line-break-closing");
+          props_LineBreakClosingStyle = cpb.create();
+        }
+        return props_LineBreakClosingStyle;
+      case LanguageConceptSwitch.LineBreakGroupStyle:
+        if (props_LineBreakGroupStyle == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("line-break-group");
+          props_LineBreakGroupStyle = cpb.create();
+        }
+        return props_LineBreakGroupStyle;
       case LanguageConceptSwitch.MarginBottomStyle:
         if (props_MarginBottomStyle == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

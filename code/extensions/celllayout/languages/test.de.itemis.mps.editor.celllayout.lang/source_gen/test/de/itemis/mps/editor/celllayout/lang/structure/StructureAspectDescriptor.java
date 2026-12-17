@@ -17,6 +17,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptTestCase_BordersInGrid = createDescriptorForTestCase_BordersInGrid();
   /*package*/ final ConceptDescriptor myConceptTestCase_DoNotGrow_orizontalInGrid = createDescriptorForTestCase_DoNotGrow_orizontalInGrid();
   /*package*/ final ConceptDescriptor myConceptTestCase_GridLayoutFlatten = createDescriptorForTestCase_GridLayoutFlatten();
+  /*package*/ final ConceptDescriptor myConceptTestCase_LineBreakGroups = createDescriptorForTestCase_LineBreakGroups();
   /*package*/ final ConceptDescriptor myConceptTestCase_MixedVerticalAndIndent = createDescriptorForTestCase_MixedVerticalAndIndent();
   /*package*/ final ConceptDescriptor myConceptTestCase_ShrinkHorizontalLine = createDescriptorForTestCase_ShrinkHorizontalLine();
   private final LanguageConceptSwitch myIndexSwitch;
@@ -34,7 +35,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptHorizontalWrapper, myConceptTestCase_BordersInGrid, myConceptTestCase_DoNotGrow_orizontalInGrid, myConceptTestCase_GridLayoutFlatten, myConceptTestCase_MixedVerticalAndIndent, myConceptTestCase_ShrinkHorizontalLine);
+    return Arrays.asList(myConceptHorizontalWrapper, myConceptTestCase_BordersInGrid, myConceptTestCase_DoNotGrow_orizontalInGrid, myConceptTestCase_GridLayoutFlatten, myConceptTestCase_LineBreakGroups, myConceptTestCase_MixedVerticalAndIndent, myConceptTestCase_ShrinkHorizontalLine);
   }
 
   @Override
@@ -49,6 +50,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptTestCase_DoNotGrow_orizontalInGrid;
       case LanguageConceptSwitch.TestCase_GridLayoutFlatten:
         return myConceptTestCase_GridLayoutFlatten;
+      case LanguageConceptSwitch.TestCase_LineBreakGroups:
+        return myConceptTestCase_LineBreakGroups;
       case LanguageConceptSwitch.TestCase_MixedVerticalAndIndent:
         return myConceptTestCase_MixedVerticalAndIndent;
       case LanguageConceptSwitch.TestCase_ShrinkHorizontalLine:
@@ -89,6 +92,13 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("test.de.itemis.mps.editor.celllayout.lang", "TestCase_GridLayoutFlatten", 0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x2146e77099bbd12fL);
     b.class_(false, false, false);
     b.origin("r:d920fa26-26f3-4ab9-a52b-e3cb56a079d3(test.de.itemis.mps.editor.celllayout.lang.structure)/2397858322422944047");
+    b.version(3);
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForTestCase_LineBreakGroups() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("test.de.itemis.mps.editor.celllayout.lang", "TestCase_LineBreakGroups", 0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L, 0x70f915704d22c9e5L);
+    b.class_(false, false, false);
+    b.origin("r:d920fa26-26f3-4ab9-a52b-e3cb56a079d3(test.de.itemis.mps.editor.celllayout.lang.structure)/6153654780895918466");
     b.version(3);
     return b.create();
   }

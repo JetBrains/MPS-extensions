@@ -18499,34 +18499,9 @@
             <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
           </node>
         </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvA" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvB" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:uqqfP8JWSl" resolve="MPS.IDEA.Modules" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvC" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvD" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6L8K" resolve="jetbrains.mps.lang.plugin" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="1mqBL$MRwvE" role="3bR37C">
           <node concept="3bR9La" id="1mqBL$MRwvF" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvG" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvH" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6L9O" resolve="jetbrains.mps.lang.smodel" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvI" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvJ" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:2eDSGe9d1qi" resolve="jetbrains.mps.ide" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvK" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvL" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1TaHNgiIbJt" resolve="jetbrains.mps.ide.platform" />
           </node>
         </node>
         <node concept="1SiIV0" id="1mqBL$MRwvM" role="3bR37C">
@@ -18542,21 +18517,6 @@
         <node concept="1SiIV0" id="1mqBL$MRwvQ" role="3bR37C">
           <node concept="3bR9La" id="1mqBL$MRwvR" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvS" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvT" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvU" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvV" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1_7hqbu4mXQ" resolve="jetbrains.mps.ide.modelchecker" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MRwvW" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MRwvX" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:2eDSGe9d1pJ" resolve="jetbrains.mps.lang.plugin.standalone" />
           </node>
         </node>
         <node concept="1SiIV0" id="1mqBL$MRwvY" role="3bR37C">
@@ -18633,44 +18593,9 @@
             </node>
           </node>
         </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCC" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCD" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCE" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCF" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCG" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCH" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCI" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCJ" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:4IP11oWmB07" resolve="jetbrains.mps.ide.modelchecker.platform" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCK" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCL" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCM" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCN" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6Lfd" resolve="jetbrains.mps.findUsages.runtime" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="1mqBL$MSuCO" role="3bR37C">
           <node concept="3bR9La" id="1mqBL$MSuCP" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1mqBL$MSuCQ" role="3bR37C">
-          <node concept="3bR9La" id="1mqBL$MSuCR" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
           </node>
         </node>
         <node concept="1SiIV0" id="1mqBL$MSuCS" role="3bR37C">
@@ -28030,16 +27955,6 @@
             </node>
           </node>
         </node>
-        <node concept="1SiIV0" id="7y8azpe8cuE" role="3bR37C">
-          <node concept="3bR9La" id="7y8azpe8cuF" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:ymnOULAU1u" resolve="jetbrains.mps.lang.test.runtime" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="7y8azpe8cuG" role="3bR37C">
-          <node concept="3bR9La" id="7y8azpe8cuH" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="1mqBL$MR_OD" role="3bR37C">
           <node concept="3bR9La" id="1mqBL$MR_OE" role="1SiIV1">
             <ref role="3bR37D" node="4LDde86V8xI" resolve="com.jetbrains.mpsext.filteredchecker.core" />
@@ -28062,6 +27977,11 @@
                 </node>
               </node>
             </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4lEdwLODqJ4" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLODqJ5" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
           </node>
         </node>
       </node>

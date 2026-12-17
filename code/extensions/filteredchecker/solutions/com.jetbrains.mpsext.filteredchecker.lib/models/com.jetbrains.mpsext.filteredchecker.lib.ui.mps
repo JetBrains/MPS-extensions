@@ -22,13 +22,10 @@
     <import index="dxuu" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:javax.swing(JDK/)" />
     <import index="rgfa" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:javax.swing.tree(JDK/)" />
     <import index="g1qu" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.util.ui(MPS.IDEA/)" />
-    <import index="mhfm" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:org.jetbrains.annotations(MPS.IDEA/)" />
-    <import index="z1c4" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project(MPS.Core/)" />
-    <import index="mhfn" ref="3f233e7f-b8a6-46d2-a57f-795d56775243/java:org.jetbrains.annotations(Annotations/)" />
+    <import index="mhfm" ref="3f233e7f-b8a6-46d2-a57f-795d56775243/java:org.jetbrains.annotations(Annotations/)" />
     <import index="z60i" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)" />
     <import index="gsia" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:javax.swing.event(JDK/)" />
     <import index="qqrq" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui.components(MPS.IDEA/)" />
-    <import index="jan3" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt.image(JDK/)" />
     <import index="82uw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.function(JDK/)" />
     <import index="4nm9" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.project(MPS.IDEA/)" />
     <import index="v23q" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi(MPS.IDEA/)" />
@@ -1626,7 +1623,7 @@
                       <node concept="37vLTG" id="4zwXph4Smcv" role="3clF46">
                         <property role="TrG5h" value="e" />
                         <node concept="2AHcQZ" id="4zwXph4Smcw" role="2AJF6D">
-                          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                         </node>
                         <node concept="3uibUv" id="4zwXph4Smcx" role="1tU5fm">
                           <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -1678,7 +1675,7 @@
                       <node concept="37vLTG" id="4zwXph4RGMJ" role="3clF46">
                         <property role="TrG5h" value="e" />
                         <node concept="2AHcQZ" id="4zwXph4RGMK" role="2AJF6D">
-                          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                         </node>
                         <node concept="3uibUv" id="4zwXph4RGML" role="1tU5fm">
                           <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -1808,7 +1805,7 @@
                       <node concept="37vLTG" id="4zwXph4RsuN" role="3clF46">
                         <property role="TrG5h" value="e" />
                         <node concept="2AHcQZ" id="4zwXph4RsuO" role="2AJF6D">
-                          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                         </node>
                         <node concept="3uibUv" id="4zwXph4RsuP" role="1tU5fm">
                           <ref role="3uigEE" to="gsia:~DocumentEvent" resolve="DocumentEvent" />
@@ -5223,7 +5220,7 @@
                       <node concept="37vLTG" id="1PFhSu9AZpZ" role="3clF46">
                         <property role="TrG5h" value="e" />
                         <node concept="2AHcQZ" id="1PFhSu9AZq0" role="2AJF6D">
-                          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                         </node>
                         <node concept="3uibUv" id="1PFhSu9AZq1" role="1tU5fm">
                           <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -5251,7 +5248,7 @@
                       <node concept="37vLTG" id="1PFhSu9AZqa" role="3clF46">
                         <property role="TrG5h" value="e" />
                         <node concept="2AHcQZ" id="1PFhSu9AZqb" role="2AJF6D">
-                          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                         </node>
                         <node concept="3uibUv" id="1PFhSu9AZqc" role="1tU5fm">
                           <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -5293,7 +5290,7 @@
                         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
                       </node>
                       <node concept="2AHcQZ" id="1PFhSu9AZqn" role="2AJF6D">
-                        <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+                        <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
                       </node>
                       <node concept="3clFbS" id="1PFhSu9AZqo" role="3clF47">
                         <node concept="3cpWs6" id="1PFhSu9AZqp" role="3cqZAp">
@@ -5622,7 +5619,7 @@
         <node concept="37vLTG" id="1PFhSu9AYXl" role="3clF46">
           <property role="TrG5h" value="e" />
           <node concept="2AHcQZ" id="1PFhSu9AYXm" role="2AJF6D">
-            <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+            <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
           </node>
           <node concept="3uibUv" id="1PFhSu9AYXn" role="1tU5fm">
             <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -5894,7 +5891,7 @@
         <node concept="37vLTG" id="1PFhSu9AYY8" role="3clF46">
           <property role="TrG5h" value="e" />
           <node concept="2AHcQZ" id="1PFhSu9AYY9" role="2AJF6D">
-            <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+            <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
           </node>
           <node concept="3uibUv" id="1PFhSu9AYYa" role="1tU5fm">
             <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -5973,7 +5970,7 @@
           <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
         </node>
         <node concept="2AHcQZ" id="1PFhSu9AYYz" role="2AJF6D">
-          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
         </node>
         <node concept="3clFbS" id="1PFhSu9AYY$" role="3clF47">
           <node concept="3cpWs6" id="1PFhSu9AYY_" role="3cqZAp">
@@ -6023,7 +6020,7 @@
         <node concept="37vLTG" id="4zwXph4P0zo" role="3clF46">
           <property role="TrG5h" value="e" />
           <node concept="2AHcQZ" id="4zwXph4P0zp" role="2AJF6D">
-            <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+            <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
           </node>
           <node concept="3uibUv" id="4zwXph4P0zq" role="1tU5fm">
             <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -6247,7 +6244,7 @@
         <node concept="37vLTG" id="4zwXph4P0$5" role="3clF46">
           <property role="TrG5h" value="e" />
           <node concept="2AHcQZ" id="4zwXph4P0$6" role="2AJF6D">
-            <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+            <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
           </node>
           <node concept="3uibUv" id="4zwXph4P0$7" role="1tU5fm">
             <ref role="3uigEE" to="qkt:~AnActionEvent" resolve="AnActionEvent" />
@@ -6284,7 +6281,7 @@
           <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
         </node>
         <node concept="2AHcQZ" id="4zwXph4P0$i" role="2AJF6D">
-          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
         </node>
         <node concept="3clFbS" id="4zwXph4P0$j" role="3clF47">
           <node concept="3cpWs6" id="4zwXph4P0$k" role="3cqZAp">
@@ -6580,7 +6577,7 @@
       <node concept="37vLTG" id="4zwXph4Zljn" role="3clF46">
         <property role="TrG5h" value="tree" />
         <node concept="2AHcQZ" id="4zwXph4Zljo" role="2AJF6D">
-          <ref role="2AI5Lk" to="mhfn:~NotNull" resolve="NotNull" />
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
         </node>
         <node concept="3uibUv" id="4zwXph4Zljp" role="1tU5fm">
           <ref role="3uigEE" to="dxuu:~JTree" resolve="JTree" />

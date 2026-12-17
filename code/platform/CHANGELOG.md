@@ -15,6 +15,7 @@ Semantic Versioning and the changes are simply documented in reverse chronologic
 
 - `com.mbeddr.mpsutil.contextactions`: The "Context Actions 2" tool window no longer fails to register, with a `NullPointerException` in `ContextActionsTool_Tool`, when the selection changes before tool windows are initialized.
 - `com.mbeddr.doc.aspect`: Various improvements to the documentation tool window. It is now called "Language Documentation" to avoid a conflict with the "Documentation" tool window of MPS, follows the selection and the open editors more reliably, no longer reacts to other projects, keeps the selected tab, and opens links on Ctrl/Cmd+click.
+- `com.mbeddr.mpsutil.hyperlink`: The hyperlink language no longer underlines references and cells with a URL on Ctrl/Cmd+hover itself, which MPS already does. Its underlining could stay active after the editor lost the focus while Ctrl/Cmd was held, for example after Ctrl/Cmd+click opened another editor. The underlining of MPS has the same problem, so references stay underlined on hover in that case until it is fixed in MPS.
 
 # November 2026
 

@@ -1879,17 +1879,12 @@
               </node>
               <node concept="liA8E" id="4zwXph4$BiC" role="2OqNvi">
                 <ref role="37wK5l" to="phxh:3etVqSRKzwd" resolve="execute" />
-                <node concept="10QFUN" id="4zwXph4_nUO" role="37wK5m">
-                  <node concept="2ShNRf" id="4zwXph4_pew" role="10QFUP">
-                    <node concept="1pGfFk" id="4zwXph4_peF" role="2ShVmc">
-                      <ref role="37wK5l" to="mk8z:~ProgressMonitorAdapter.&lt;init&gt;(com.intellij.openapi.progress.ProgressIndicator)" resolve="ProgressMonitorAdapter" />
-                      <node concept="37vLTw" id="4zwXph4_peG" role="37wK5m">
-                        <ref role="3cqZAo" node="4zwXph4$r5C" resolve="indicator" />
-                      </node>
+                <node concept="2ShNRf" id="4zwXph4_pew" role="37wK5m">
+                  <node concept="1pGfFk" id="4zwXph4_peF" role="2ShVmc">
+                    <ref role="37wK5l" to="mk8z:~ProgressMonitorAdapter.&lt;init&gt;(com.intellij.openapi.progress.ProgressIndicator)" resolve="ProgressMonitorAdapter" />
+                    <node concept="37vLTw" id="4zwXph4_peG" role="37wK5m">
+                      <ref role="3cqZAo" node="4zwXph4$r5C" resolve="indicator" />
                     </node>
-                  </node>
-                  <node concept="3uibUv" id="4zwXph4_nUP" role="10QFUM">
-                    <ref role="3uigEE" to="mk8z:~ProgressMonitorAdapter" resolve="ProgressMonitorAdapter" />
                   </node>
                 </node>
               </node>
@@ -3526,16 +3521,8 @@
               <node concept="1pGfFk" id="1PFhSu9_MXp" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;(java.util.Collection)" resolve="ArrayList" />
-                <node concept="10QFUN" id="1PFhSu9_MXq" role="37wK5m">
-                  <node concept="37vLTw" id="1PFhSu9_MXr" role="10QFUP">
-                    <ref role="3cqZAo" node="1PFhSu9_$cT" resolve="rules" />
-                  </node>
-                  <node concept="3uibUv" id="1PFhSu9_MXs" role="10QFUM">
-                    <ref role="3uigEE" to="33ny:~Collection" resolve="Collection" />
-                    <node concept="3uibUv" id="1PFhSu9_MXt" role="11_B2D">
-                      <ref role="3uigEE" to="mv3g:1PFhSu9yZcQ" resolve="IssueRecord.Rule" />
-                    </node>
-                  </node>
+                <node concept="37vLTw" id="1PFhSu9_MXr" role="37wK5m">
+                  <ref role="3cqZAo" node="1PFhSu9_$cT" resolve="rules" />
                 </node>
                 <node concept="3uibUv" id="1PFhSu9_MXu" role="1pMfVU">
                   <ref role="3uigEE" to="mv3g:1PFhSu9yZcQ" resolve="IssueRecord.Rule" />

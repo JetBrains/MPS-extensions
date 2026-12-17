@@ -27979,6 +27979,26 @@
             </node>
           </node>
         </node>
+        <node concept="1SiIV0" id="4lEdwLP7tas" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLP7tat" role="1SiIV1">
+            <ref role="3bR37D" node="1mqBL$MRuhc" resolve="com.jetbrains.mpsext.filteredchecker.lib" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4lEdwLP7tau" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLP7tav" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4lEdwLP7taw" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLP7tax" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4lEdwLP7tay" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLP7taz" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="4lEdwLP31lp" role="2G$12L">
         <property role="TrG5h" value="com.jetbrains.mpsext.filteredchecker.sandbox" />

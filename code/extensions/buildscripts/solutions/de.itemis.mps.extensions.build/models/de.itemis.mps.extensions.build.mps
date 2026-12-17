@@ -27979,9 +27979,73 @@
             </node>
           </node>
         </node>
-        <node concept="1SiIV0" id="4lEdwLODqJ4" role="3bR37C">
-          <node concept="3bR9La" id="4lEdwLODqJ5" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
+      </node>
+      <node concept="1E1JtA" id="4lEdwLP31lp" role="2G$12L">
+        <property role="TrG5h" value="com.jetbrains.mpsext.filteredchecker.sandbox" />
+        <property role="3LESm3" value="becc73f7-32cb-4d01-b866-8b21f198f7fd" />
+        <property role="BnDLt" value="true" />
+        <node concept="398BVA" id="4lEdwLP31lq" role="3LF7KH">
+          <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+          <node concept="2Ry0Ak" id="4lEdwLP31lr" role="iGT6I">
+            <property role="2Ry0Am" value="filteredchecker" />
+            <node concept="2Ry0Ak" id="4lEdwLP31ls" role="2Ry0An">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="4lEdwLP31lt" role="2Ry0An">
+                <property role="2Ry0Am" value="com.jetbrains.mpsext.filteredchecker.sandbox" />
+                <node concept="2Ry0Ak" id="4lEdwLP31lu" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.jetbrains.mpsext.filteredchecker.sandbox.msd" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4lEdwLP31ve" role="3bR37C">
+          <node concept="3bR9La" id="4lEdwLP31vf" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="4lEdwLP31CP" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="4lEdwLP31CQ" role="1HemKq">
+            <node concept="398BVA" id="4lEdwLP31CR" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="4lEdwLP31CS" role="iGT6I">
+                <property role="2Ry0Am" value="filteredchecker" />
+                <node concept="2Ry0Ak" id="4lEdwLP31CT" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="4lEdwLP31CU" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.jetbrains.mpsext.filteredchecker.sandbox" />
+                    <node concept="2Ry0Ak" id="4lEdwLP31CV" role="2Ry0An">
+                      <property role="2Ry0Am" value="models" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="4lEdwLP31CW" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="4lEdwLP31CX" role="3bR31x">
+          <node concept="3LXTmp" id="4lEdwLP31CY" role="3rtmxm">
+            <node concept="3qWCbU" id="4lEdwLP31CZ" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="4lEdwLP31D0" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="4lEdwLP31D1" role="iGT6I">
+                <property role="2Ry0Am" value="filteredchecker" />
+                <node concept="2Ry0Ak" id="4lEdwLP31D2" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="4lEdwLP31D3" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.jetbrains.mpsext.filteredchecker.sandbox" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>

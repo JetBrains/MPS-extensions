@@ -5960,7 +5960,7 @@
                   </node>
                 </node>
                 <node concept="liA8E" id="3xptwv9bDnS" role="2OqNvi">
-                  <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                  <ref role="37wK5l" to="33ny:~List.equals(java.lang.Object)" resolve="equals" />
                   <node concept="2YIFZM" id="3xptwv9bDnT" role="37wK5m">
                     <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
                     <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
@@ -6146,7 +6146,7 @@
                   </node>
                 </node>
                 <node concept="liA8E" id="3xptwv9bPSO" role="2OqNvi">
-                  <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                  <ref role="37wK5l" to="33ny:~List.equals(java.lang.Object)" resolve="equals" />
                   <node concept="2YIFZM" id="3xptwv9bPSP" role="37wK5m">
                     <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
                     <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
@@ -8267,7 +8267,7 @@
             <node concept="2OqwBi" id="6JSGKYRTQIo" role="3tpDZA">
               <node concept="2OqwBi" id="6JSGKYRTQH$" role="2Oq$k0">
                 <node concept="37vLTw" id="6JSGKYRTQF7" role="2Oq$k0">
-                  <ref role="3cqZAo" to=":^" resolve="records" />
+                  <ref role="3cqZAo" node="6JSGKYRTPPp" resolve="records" />
                 </node>
                 <node concept="liA8E" id="6JSGKYRTQH_" role="2OqNvi">
                   <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
@@ -8656,7 +8656,7 @@
             </node>
             <node concept="2OqwBi" id="6JSGKYRTVr7" role="3tpDZA">
               <node concept="37vLTw" id="6JSGKYRTVoM" role="2Oq$k0">
-                <ref role="3cqZAo" to=":^" resolve="messages" />
+                <ref role="3cqZAo" node="6JSGKYRTRrD" resolve="messages" />
               </node>
               <node concept="liA8E" id="6JSGKYRTVr8" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />

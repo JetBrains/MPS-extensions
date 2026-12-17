@@ -6613,6 +6613,12 @@
         <node concept="10P_77" id="4zwXph4Zlj_" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="4zwXph4ZljA" role="3clF47">
+        <node concept="3clFbF" id="3lrCoiF7eru" role="3cqZAp">
+          <node concept="1rXfSq" id="3lrCoiF7erv" role="3clFbG">
+            <ref role="37wK5l" to="lzb2:~ColoredTextContainer.setToolTipText(java.lang.String)" resolve="setToolTipText" />
+            <node concept="10Nm6u" id="3lrCoiF7erw" role="37wK5m" />
+          </node>
+        </node>
         <node concept="3cpWs8" id="4zwXph4ZljC" role="3cqZAp">
           <node concept="3cpWsn" id="4zwXph4ZljB" role="3cpWs9">
             <property role="TrG5h" value="userObject" />

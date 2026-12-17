@@ -10,6 +10,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 - *com.mbeddr.mpsutil.grammarcells* Performance improvements, reducing the size of the generated code.
 - *de.slisson.mps.richtext.customcell* A custom factory cell whose wrapped child has a rendering condition now generates that condition as a private method `showWrapped_N()` of the editor builder instead of an anonymous class per cell. The condition and its behavior are unchanged. Grammar cells wraps every optional cell this way, so editors with optional cells get one class file less per optional cell.
+- *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout or contain a collection with `overflow-x` or `overflow-y` are visited.
 
 ## November 2026
 

@@ -154,7 +154,13 @@ public abstract class AbstractGridLayout extends AbstractLayout implements ILayo
       }
       return SizeExtensions.zeroIfOverflow(sizeGetter.invoke(layoutable, cellSizeContraint), layoutable);
     });
-    grid.extendCells((ILayoutable layoutable) -> SizeExtensions.zeroIfOverflow(sizeGetter.invoke(layoutable, cellSizeContraint), layoutable));
+    // the cells without span already have their size, extending them again changes nothing
+    for (GridElement element : Sequence.fromIterable(grid.getValidElements())) {
+      ILayoutable layoutable = element.getLayoutable();
+      if (hasAnySpan(layoutable)) {
+        element.extendSize(SizeExtensions.zeroIfOverflow(sizeGetter.invoke(layoutable, cellSizeContraint), layoutable));
+      }
+    }
     return grid;
   }
 

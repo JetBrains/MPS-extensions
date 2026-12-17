@@ -1760,7 +1760,7 @@
             <node concept="liA8E" id="4zwXph4SYSi" role="2OqNvi">
               <ref role="37wK5l" to="g1qu:~StatusText.setText(java.lang.String)" resolve="setText" />
               <node concept="Xl_RD" id="4zwXph4SYSj" role="37wK5m">
-                <property role="Xl_RC" value="Filter messages: all words must match; wildcards * ? [abc]" />
+                <property role="Xl_RC" value="Filter messages: all words must match, -word excludes; wildcards * ? [abc]" />
               </node>
             </node>
           </node>
@@ -1778,7 +1778,7 @@
             <node concept="liA8E" id="3xptwv9a40r" role="2OqNvi">
               <ref role="37wK5l" to="dxuu:~JComponent.setToolTipText(java.lang.String)" resolve="setToolTipText" />
               <node concept="Xl_RD" id="3xptwv9a40s" role="37wK5m">
-                <property role="Xl_RC" value="&lt;html&gt;Space-separated words; an issue is shown if its message contains all of them (case-insensitive).&lt;br&gt;Wildcards: &lt;b&gt;*&lt;/b&gt; any characters, &lt;b&gt;?&lt;/b&gt; one character, &lt;b&gt;[abc]&lt;/b&gt; / &lt;b&gt;[a-z]&lt;/b&gt; one of, &lt;b&gt;[!x]&lt;/b&gt; / &lt;b&gt;[^x]&lt;/b&gt; none of.&lt;br&gt;Prefix a wildcard with &lt;b&gt;\\&lt;/b&gt; to search for it literally, e.g. &lt;b&gt;\\*&lt;/b&gt;&lt;/html&gt;" />
+                <property role="Xl_RC" value="&lt;html&gt;Space-separated words; an issue is shown if its message contains all of them (case-insensitive).&lt;br&gt;Prefix a word with &lt;b&gt;-&lt;/b&gt; to hide the issues whose message contains it, e.g. &lt;b&gt;-unresolved&lt;/b&gt;.&lt;br&gt;Wildcards: &lt;b&gt;*&lt;/b&gt; any characters, &lt;b&gt;?&lt;/b&gt; one character, &lt;b&gt;[abc]&lt;/b&gt; / &lt;b&gt;[a-z]&lt;/b&gt; one of, &lt;b&gt;[!x]&lt;/b&gt; / &lt;b&gt;[^x]&lt;/b&gt; none of.&lt;br&gt;Prefix a wildcard or a leading &lt;b&gt;-&lt;/b&gt; with &lt;b&gt;\\&lt;/b&gt; to search for it literally, e.g. &lt;b&gt;\\*&lt;/b&gt;&lt;/html&gt;" />
               </node>
             </node>
           </node>

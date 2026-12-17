@@ -26,7 +26,10 @@ All filters apply at the same time. The status line shows how many results are v
 - **Text.** Type into the filter field. The text is split at spaces into words, and a result is shown if its message
   contains every word, ignoring case. The words are highlighted in the results. A word can contain wildcards:
   `*` for any text, `?` for exactly one character, `[abc]` or `[a-z]` for one of these characters, and `[!x]` for any
-  character but `x`. A backslash makes the next character literal, for example `\*`.
+  character but `x`. A backslash makes the next character literal, for example `\*`. A word that starts with `-`
+  hides the results whose message contains the rest of the word, for example `-unresolved`. The rest of the word can
+  contain the same wildcards, for example `-unres*ref`. These words are not highlighted. A `-` on its own is an
+  ordinary word, and `\-` searches for a leading `-`. A word of only `*`, with or without `-`, is ignored.
 - **Severity.** The check-boxes show or hide errors, warnings and infos. The count next to each box is the number of
   results of that severity that match the other filters.
 - **Checking rule.** The context menu of a result has *Exclude Checking Rule*, *Include Checking Rule* and *Select Only

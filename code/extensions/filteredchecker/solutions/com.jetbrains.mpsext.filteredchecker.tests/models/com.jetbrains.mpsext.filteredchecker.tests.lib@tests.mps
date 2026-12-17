@@ -187,8 +187,15 @@
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
+      <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
+        <child id="1145404616321" name="leftExpression" index="2JrQYb" />
+      </concept>
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
+      </concept>
+      <concept id="1206482823744" name="jetbrains.mps.lang.smodel.structure.Model_AddRootOperation" flags="nn" index="3BYIHo">
+        <child id="1206482823746" name="nodeArgument" index="3BYIHq" />
       </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
@@ -282,9 +289,7 @@
     <node concept="2YIFZL" id="4lEdwLP5hzI" role="jymVt">
       <property role="TrG5h" value="createModel" />
       <node concept="3Tm1VV" id="4lEdwLP5QMX" role="1B3o_S" />
-      <node concept="3uibUv" id="4lEdwLP5QMY" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-      </node>
+      <node concept="H_c77" id="3S4_V44xzFo" role="3clF45" />
       <node concept="37vLTG" id="4lEdwLP5QMZ" role="3clF46">
         <property role="TrG5h" value="project" />
         <node concept="3uibUv" id="4lEdwLP5QN0" role="1tU5fm">
@@ -318,15 +323,11 @@
             <property role="TrG5h" value="created" />
             <property role="3TUv4t" value="true" />
             <node concept="_YKpA" id="4lEdwLP5QNb" role="1tU5fm">
-              <node concept="3uibUv" id="4lEdwLP5QNc" role="_ZDj9">
-                <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-              </node>
+              <node concept="H_c77" id="3S4_V44xzFp" role="_ZDj9" />
             </node>
             <node concept="2ShNRf" id="4lEdwLP5QNf" role="33vP2m">
               <node concept="Tc6Ow" id="4lEdwLP5QNd" role="2ShVmc">
-                <node concept="3uibUv" id="4lEdwLP5QNe" role="HW$YZ">
-                  <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-                </node>
+                <node concept="H_c77" id="3S4_V44xzFq" role="HW$YZ" />
               </node>
             </node>
           </node>
@@ -447,9 +448,7 @@
                         <node concept="3cpWs8" id="4lEdwLP5QO1" role="3cqZAp">
                           <node concept="3cpWsn" id="4lEdwLP5QNT" role="3cpWs9">
                             <property role="TrG5h" value="model" />
-                            <node concept="3uibUv" id="4lEdwLP5QNU" role="1tU5fm">
-                              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-                            </node>
+                            <node concept="H_c77" id="3S4_V44xzFr" role="1tU5fm" />
                             <node concept="2OqwBi" id="4lEdwLP5QNZ" role="33vP2m">
                               <node concept="2YIFZM" id="4lEdwLP5QNV" role="2Oq$k0">
                                 <ref role="37wK5l" to="tqvn:~TemporaryModels.getInstance()" resolve="getInstance" />
@@ -476,9 +475,8 @@
                             <node concept="37vLTw" id="4lEdwLP5QO2" role="2Oq$k0">
                               <ref role="3cqZAo" node="4lEdwLP5QNT" resolve="model" />
                             </node>
-                            <node concept="liA8E" id="4lEdwLP5QO6" role="2OqNvi">
-                              <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
-                              <node concept="1rXfSq" id="4lEdwLP5QO4" role="37wK5m">
+                            <node concept="3BYIHo" id="3S4_V44xzF$" role="2OqNvi">
+                              <node concept="1rXfSq" id="4lEdwLP5QO4" role="3BYIHq">
                                 <ref role="37wK5l" node="4lEdwLP5h$c" resolve="createExamples" />
                                 <node concept="37vLTw" id="4lEdwLP5QO3" role="37wK5m">
                                   <ref role="3cqZAo" node="4lEdwLP5QN1" resolve="rootName" />
@@ -619,9 +617,7 @@
       <node concept="37vLTG" id="4lEdwLP5QOR" role="3clF46">
         <property role="TrG5h" value="model" />
         <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="4lEdwLP5QOS" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-        </node>
+        <node concept="H_c77" id="3S4_V44xzFs" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="4lEdwLP5QOT" role="3clF47">
         <node concept="3cpWs8" id="4lEdwLP5QOZ" role="3cqZAp">
@@ -1819,9 +1815,7 @@
       <node concept="37vLTG" id="4lEdwLP5rvl" role="3clF46">
         <property role="TrG5h" value="model" />
         <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="4lEdwLP5rvm" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-        </node>
+        <node concept="H_c77" id="3S4_V44xzFt" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="4lEdwLP5rvo" role="3clF47">
         <node concept="3cpWs8" id="4lEdwLP5rvv" role="3cqZAp">
@@ -1922,9 +1916,7 @@
       <node concept="37vLTG" id="4lEdwLP5urG" role="3clF46">
         <property role="TrG5h" value="model" />
         <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="4lEdwLP5urH" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-        </node>
+        <node concept="H_c77" id="3S4_V44xzFu" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="4lEdwLP5urJ" role="3clF47">
         <node concept="3cpWs8" id="4lEdwLP5urQ" role="3cqZAp">
@@ -1969,11 +1961,13 @@
                         <ref role="37wK5l" to="33ny:~Collections.singletonList(java.lang.Object)" resolve="singletonList" />
                         <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
                         <node concept="2OqwBi" id="4lEdwLP5urZ" role="37wK5m">
-                          <node concept="37vLTw" id="4lEdwLP5urY" role="2Oq$k0">
-                            <ref role="3cqZAo" node="4lEdwLP5urG" resolve="model" />
-                          </node>
                           <node concept="liA8E" id="4lEdwLP5us0" role="2OqNvi">
                             <ref role="37wK5l" to="mhbf:~SModel.getModule()" resolve="getModule" />
+                          </node>
+                          <node concept="2JrnkZ" id="3S4_V44xzF_" role="2Oq$k0">
+                            <node concept="37vLTw" id="4lEdwLP5urY" role="2JrQYb">
+                              <ref role="3cqZAo" node="4lEdwLP5urG" resolve="model" />
+                            </node>
                           </node>
                         </node>
                       </node>
@@ -2039,9 +2033,7 @@
         <node concept="3cpWs8" id="4lEdwLP5xAt" role="3cqZAp">
           <node concept="3cpWsn" id="4lEdwLP5xAo" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="4lEdwLP5xAp" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="3S4_V44xzFv" role="1tU5fm" />
             <node concept="2YIFZM" id="4lEdwLP5xAs" role="33vP2m">
               <ref role="37wK5l" node="4lEdwLP5hzI" resolve="createModel" />
               <ref role="1Pybhc" node="4lEdwLP5hzz" resolve="CheckFixture" />
@@ -2201,11 +2193,13 @@
             <node concept="3vlDli" id="4lEdwLP5xBr" role="3cqZAp">
               <node concept="2OqwBi" id="4lEdwLP5xBv" role="3tpDZB">
                 <node concept="2OqwBi" id="4lEdwLP5xBt" role="2Oq$k0">
-                  <node concept="37vLTw" id="4lEdwLP5xBs" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4lEdwLP5xAo" resolve="model" />
-                  </node>
                   <node concept="liA8E" id="4lEdwLP5xBu" role="2OqNvi">
                     <ref role="37wK5l" to="mhbf:~SModel.getName()" resolve="getName" />
+                  </node>
+                  <node concept="2JrnkZ" id="3S4_V44xzFA" role="2Oq$k0">
+                    <node concept="37vLTw" id="4lEdwLP5xBs" role="2JrQYb">
+                      <ref role="3cqZAo" node="4lEdwLP5xAo" resolve="model" />
+                    </node>
                   </node>
                 </node>
                 <node concept="liA8E" id="4lEdwLP5xBw" role="2OqNvi">
@@ -2240,11 +2234,13 @@
             <node concept="3vlDli" id="4lEdwLP5xBE" role="3cqZAp">
               <node concept="2OqwBi" id="4lEdwLP5xBI" role="3tpDZB">
                 <node concept="2OqwBi" id="4lEdwLP5xBG" role="2Oq$k0">
-                  <node concept="37vLTw" id="4lEdwLP5xBF" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4lEdwLP5xAo" resolve="model" />
-                  </node>
                   <node concept="liA8E" id="4lEdwLP5xBH" role="2OqNvi">
                     <ref role="37wK5l" to="mhbf:~SModel.getModule()" resolve="getModule" />
+                  </node>
+                  <node concept="2JrnkZ" id="3S4_V44xzFB" role="2Oq$k0">
+                    <node concept="37vLTw" id="4lEdwLP5xBF" role="2JrQYb">
+                      <ref role="3cqZAo" node="4lEdwLP5xAo" resolve="model" />
+                    </node>
                   </node>
                 </node>
                 <node concept="liA8E" id="4lEdwLP5xBJ" role="2OqNvi">
@@ -2457,9 +2453,7 @@
         <node concept="3cpWs8" id="4lEdwLP67Za" role="3cqZAp">
           <node concept="3cpWsn" id="4lEdwLP67Z5" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="4lEdwLP67Z6" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="3S4_V44xzFw" role="1tU5fm" />
             <node concept="2YIFZM" id="4lEdwLP67Z9" role="33vP2m">
               <ref role="37wK5l" node="4lEdwLP5hzI" resolve="createModel" />
               <ref role="1Pybhc" node="4lEdwLP5hzz" resolve="CheckFixture" />
@@ -2495,11 +2489,13 @@
             <node concept="3vlDli" id="4lEdwLP67Zj" role="3cqZAp">
               <node concept="2OqwBi" id="4lEdwLP67Zn" role="3tpDZB">
                 <node concept="2OqwBi" id="4lEdwLP67Zl" role="2Oq$k0">
-                  <node concept="37vLTw" id="4lEdwLP67Zk" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
-                  </node>
                   <node concept="liA8E" id="4lEdwLP67Zm" role="2OqNvi">
                     <ref role="37wK5l" to="mhbf:~SModel.getName()" resolve="getName" />
+                  </node>
+                  <node concept="2JrnkZ" id="3S4_V44xzFC" role="2Oq$k0">
+                    <node concept="37vLTw" id="4lEdwLP67Zk" role="2JrQYb">
+                      <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
+                    </node>
                   </node>
                 </node>
                 <node concept="liA8E" id="4lEdwLP67Zo" role="2OqNvi">
@@ -2521,11 +2517,13 @@
                   </node>
                   <node concept="2OqwBi" id="4lEdwLP67Zy" role="3uHU7w">
                     <node concept="2OqwBi" id="4lEdwLP67Zw" role="2Oq$k0">
-                      <node concept="37vLTw" id="4lEdwLP67Zv" role="2Oq$k0">
-                        <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
-                      </node>
                       <node concept="liA8E" id="4lEdwLP67Zx" role="2OqNvi">
                         <ref role="37wK5l" to="mhbf:~SModel.getName()" resolve="getName" />
+                      </node>
+                      <node concept="2JrnkZ" id="3S4_V44xzFD" role="2Oq$k0">
+                        <node concept="37vLTw" id="4lEdwLP67Zv" role="2JrQYb">
+                          <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
+                        </node>
                       </node>
                     </node>
                     <node concept="liA8E" id="4lEdwLP67Zz" role="2OqNvi">
@@ -2552,11 +2550,13 @@
                     </node>
                     <node concept="2OqwBi" id="4lEdwLP67ZJ" role="3uHU7w">
                       <node concept="2OqwBi" id="4lEdwLP67ZH" role="2Oq$k0">
-                        <node concept="37vLTw" id="4lEdwLP67ZG" role="2Oq$k0">
-                          <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
-                        </node>
                         <node concept="liA8E" id="4lEdwLP67ZI" role="2OqNvi">
                           <ref role="37wK5l" to="mhbf:~SModel.getName()" resolve="getName" />
+                        </node>
+                        <node concept="2JrnkZ" id="3S4_V44xzFE" role="2Oq$k0">
+                          <node concept="37vLTw" id="4lEdwLP67ZG" role="2JrQYb">
+                            <ref role="3cqZAo" node="4lEdwLP67Z5" resolve="model" />
+                          </node>
                         </node>
                       </node>
                       <node concept="liA8E" id="4lEdwLP67ZK" role="2OqNvi">
@@ -2611,9 +2611,7 @@
         <node concept="3cpWs8" id="4lEdwLP6806" role="3cqZAp">
           <node concept="3cpWsn" id="4lEdwLP6801" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="4lEdwLP6802" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="3S4_V44xzFx" role="1tU5fm" />
             <node concept="2YIFZM" id="4lEdwLP6805" role="33vP2m">
               <ref role="37wK5l" node="4lEdwLP5hzI" resolve="createModel" />
               <ref role="1Pybhc" node="4lEdwLP5hzz" resolve="CheckFixture" />
@@ -2634,11 +2632,13 @@
                 <node concept="17QB3L" id="4lEdwLP680a" role="1tU5fm" />
                 <node concept="2OqwBi" id="4lEdwLP680e" role="33vP2m">
                   <node concept="2OqwBi" id="4lEdwLP680c" role="2Oq$k0">
-                    <node concept="37vLTw" id="4lEdwLP680b" role="2Oq$k0">
-                      <ref role="3cqZAo" node="4lEdwLP6801" resolve="model" />
-                    </node>
                     <node concept="liA8E" id="4lEdwLP680d" role="2OqNvi">
                       <ref role="37wK5l" to="mhbf:~SModel.getModule()" resolve="getModule" />
+                    </node>
+                    <node concept="2JrnkZ" id="3S4_V44xzFF" role="2Oq$k0">
+                      <node concept="37vLTw" id="4lEdwLP680b" role="2JrQYb">
+                        <ref role="3cqZAo" node="4lEdwLP6801" resolve="model" />
+                      </node>
                     </node>
                   </node>
                   <node concept="liA8E" id="4lEdwLP680f" role="2OqNvi">
@@ -2909,9 +2909,7 @@
         <node concept="3cpWs8" id="4lEdwLP6dFS" role="3cqZAp">
           <node concept="3cpWsn" id="4lEdwLP6dFN" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="4lEdwLP6dFO" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="3S4_V44xzFy" role="1tU5fm" />
             <node concept="2YIFZM" id="4lEdwLP6dFR" role="33vP2m">
               <ref role="37wK5l" node="4lEdwLP5hzI" resolve="createModel" />
               <ref role="1Pybhc" node="4lEdwLP5hzz" resolve="CheckFixture" />
@@ -3028,9 +3026,7 @@
         <node concept="3cpWs8" id="4lEdwLP6xIf" role="3cqZAp">
           <node concept="3cpWsn" id="4lEdwLP6xIa" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="4lEdwLP6xIb" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="3S4_V44xzFz" role="1tU5fm" />
             <node concept="2YIFZM" id="4lEdwLP6xIe" role="33vP2m">
               <ref role="37wK5l" node="4lEdwLP5hzI" resolve="createModel" />
               <ref role="1Pybhc" node="4lEdwLP5hzz" resolve="CheckFixture" />

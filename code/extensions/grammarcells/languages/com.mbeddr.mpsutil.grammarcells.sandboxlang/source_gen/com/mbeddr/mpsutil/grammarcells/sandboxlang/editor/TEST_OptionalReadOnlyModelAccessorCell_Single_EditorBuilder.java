@@ -203,12 +203,12 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createSideTransformationSectionCell_0() {
     List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
-    menuParts.add(new GenericMenuPart_a0a1a0_0());
+    menuParts.add(new GenericMenuPart_a0a1a0());
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for TEST_OptionalReadOnlyModelAccessorCell_Single.child", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_wdta04_a1a0");
     return editorCell;
   }
-  private class GenericMenuPart_a0a1a0_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0a1a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override
@@ -216,15 +216,11 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.fromIterable(Sequence.<String>singleton(new Object() {
-            public String query(EditorContext editorContext, SNode node) {
-              return "accessor_" + editorContext.getSelectedNode().getConcept().getConceptAlias() + "_" + SConceptOperations.conceptAlias(SNodeOperations.getConcept(node));
-            }
-          }.query(editorContext, sourceNode))).where((it) -> (it != null && it.length() > 0));
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.fromIterable(Sequence.<String>singleton(new Object() {
+        public String query(EditorContext editorContext, SNode node) {
+          return "accessor_" + editorContext.getSelectedNode().getConcept().getConceptAlias() + "_" + SConceptOperations.conceptAlias(SNodeOperations.getConcept(node));
         }
-      }.query();
+      }.query(editorContext, sourceNode))).where((it) -> (it != null && it.length() > 0)));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

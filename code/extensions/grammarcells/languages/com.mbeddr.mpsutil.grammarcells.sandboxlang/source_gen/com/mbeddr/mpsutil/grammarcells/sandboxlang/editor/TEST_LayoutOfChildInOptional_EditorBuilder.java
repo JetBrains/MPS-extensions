@@ -173,12 +173,12 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createSideTransformationSectionCell_0() {
     List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
-    menuParts.add(new GenericMenuPart_a0a1a0());
+    menuParts.add(new GenericMenuPart_a0a1a0_0());
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for TEST_LayoutOfChildInOptional.child", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_aigi30_a1a0");
     return editorCell;
   }
-  private class GenericMenuPart_a0a1a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0a1a0_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override
@@ -186,20 +186,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  return "abc";
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              return "abc";
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

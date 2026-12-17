@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082485599095:jetbrains.mps.baseLanguage.structure.BlockStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144231330558:jetbrains.mps.baseLanguage.structure.ForStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144226303539:jetbrains.mps.baseLanguage.structure.ForeachStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/6329021646629104954:jetbrains.mps.baseLanguage.structure.SingleLineComment" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1163670490218:jetbrains.mps.baseLanguage.structure.SwitchStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1076505808687:jetbrains.mps.baseLanguage.structure.WhileStatement" />
+  <root nodeRef="r:511df757-0672-491d-b127-6fa6d5da1278(com.jetbrains.mpsext.filteredchecker.lib.ui)/5251467182672361230">
+    <file name="FilteredCheckToolWindow.java">
+      <node id="5251467182672361265" at="21,0,22,0" concept="11" trace="ID" />
+      <node id="5251467182672361283" at="29,26,30,13" concept="9" />
+      <node id="7780165236373730917" at="31,5,32,230" concept="10" />
+      <node id="5251467182672361284" at="32,230,33,99" concept="2" />
+      <node id="5251467182675981980" at="35,103,36,46" concept="8" />
+      <node id="5251467182672361321" at="37,31,38,13" concept="9" />
+      <node id="5251467182672361323" at="39,5,40,51" concept="8" />
+      <node id="5251467182672361328" at="40,51,41,67" concept="8" />
+      <node id="5251467182672361332" at="41,67,42,68" concept="8" />
+      <node id="5251467182672361339" at="42,68,43,97" concept="8" />
+      <node id="5251467182672361346" at="43,97,44,31" concept="2" />
+      <node id="5251467182672361349" at="44,31,45,31" concept="2" />
+      <node id="5251467182672361352" at="45,31,46,79" concept="2" />
+      <node id="5251467182672361355" at="46,79,47,39" concept="2" />
+      <node id="5251467182672361358" at="47,39,48,47" concept="2" />
+      <node id="5251467182672361361" at="48,47,49,40" concept="2" />
+      <node id="5251467182672361365" at="49,40,50,49" concept="2" />
+      <node id="5251467182672361375" at="52,60,53,71" concept="8" />
+      <node id="5251467182672361380" at="53,71,54,54" concept="8" />
+      <node id="5251467182672492326" at="56,64,57,47" concept="2" />
+      <node id="5251467182672492332" at="57,47,58,39" concept="2" />
+      <node id="5251467182672492338" at="58,39,59,49" concept="2" />
+      <node id="5251467182672492344" at="59,49,60,33" concept="2" />
+      <node id="5251467182672492350" at="60,33,61,29" concept="9" />
+      <node id="5251467182672361419" at="63,5,64,22" concept="9" />
+      <node id="5251467182672361269" at="22,0,24,0" concept="1" trace="FilteredCheckToolWindow#()V" />
+      <node id="5251467182672361279" at="28,83,31,5" concept="6" />
+      <node id="5251467182672361317" at="36,46,39,5" concept="6" />
+      <node id="5251467182672361273" at="28,0,35,0" concept="12" trace="runAndShow#(Ljetbrains/mps/project/MPSProject;Lcom/jetbrains/mpsext/filteredchecker/lib/mps/CheckScope;)V" />
+      <node id="5251467182672361390" at="55,29,62,9" concept="2" />
+      <node id="5251467182672361384" at="54,54,63,5" concept="6" />
+      <node id="5251467182672361370" at="52,0,66,0" concept="12" trace="getOrRegister#(Lcom/intellij/openapi/project/Project;)Lcom/intellij/openapi/wm/ToolWindow;" />
+      <node id="5251467182672361304" at="35,0,52,0" concept="12" trace="showResults#(Ljetbrains/mps/project/MPSProject;Lcom/jetbrains/mpsext/filteredchecker/lib/mps/CheckScope;Ljava/util/List;)V" />
+      <scope id="5251467182672361271" at="22,37,22,37" />
+      <scope id="5251467182672361282" at="29,26,30,13" />
+      <scope id="5251467182672361320" at="37,31,38,13" />
+      <scope id="5251467182672361269" at="22,0,24,0" />
+      <scope id="5251467182672361278" at="28,83,33,99" />
+      <scope id="5251467182672492323" at="56,64,61,29" />
+      <scope id="5251467182672361273" at="28,0,35,0">
+        <var name="project" id="5251467182672361274" />
+        <var name="scope" id="5251467182672361276" />
+      </scope>
+      <scope id="5251467182672361389" at="55,29,62,9" />
+      <scope id="5251467182672361373" at="52,60,64,22">
+        <var name="manager" id="5251467182672361374" />
+        <var name="toolWindow" id="5251467182672361379" />
+      </scope>
+      <scope id="5251467182672361370" at="52,0,66,0">
+        <var name="project" id="5251467182672361371" />
+      </scope>
+      <scope id="5251467182672361312" at="35,103,50,49">
+        <var name="content" id="5251467182672361338" />
+        <var name="contentManager" id="5251467182672361327" />
+        <var name="panel" id="5251467182672361331" />
+        <var name="project" id="5251467182675981981" />
+        <var name="toolWindow" id="5251467182672361322" />
+      </scope>
+      <scope id="5251467182672361304" at="35,0,52,0">
+        <var name="mpsProject" id="5251467182672361305" />
+        <var name="records" id="5251467182672361309" />
+        <var name="scope" id="5251467182672361307" />
+      </scope>
+      <unit id="5251467182672361230" at="20,0,68,0" name="com.jetbrains.mpsext.filteredchecker.lib.ui.FilteredCheckToolWindow" />
+    </file>
+  </root>
+  <root nodeRef="r:511df757-0672-491d-b127-6fa6d5da1278(com.jetbrains.mpsext.filteredchecker.lib.ui)/5251467182672708891">
+    <file name="ResultPanel.java">
+      <node id="5251467182672708935" at="68,0,69,0" concept="11" trace="EXPAND_ALL_LIMIT" />
+      <node id="5251467182672708942" at="69,0,70,0" concept="11" trace="DEBOUNCE_MS" />
+      <node id="5251467182672708946" at="70,0,71,0" concept="3" trace="myProject" />
+      <node id="5251467182672708950" at="71,0,72,0" concept="3" trace="myScope" />
+      <node id="5251467182672708954" at="72,0,73,0" concept="3" trace="myAll" />
+      <node id="5251467182672708959" at="73,0,74,0" concept="3" trace="myQuery" />
+      <node id="5251467182672708964" at="74,0,75,0" concept="3" trace="mySeverities" />
+      <node id="2119866697062579358" at="79,0,80,0" concept="3" trace="myRuleFilter" />
+      <node id="2119866697062579366" at="80,0,81,0" concept="3" trace="myRuleFilterLabel" />
+      <node id="2119866697062579371" at="85,0,86,0" concept="3" trace="myRuleFilterRow" />
+      <node id="5251467182672708972" at="86,0,87,0" concept="3" trace="myFilterField" />
+      <node id="5251467182672708978" at="87,0,88,0" concept="3" trace="mySeverityBoxes" />
+      <node id="5251467182672708990" at="88,0,89,0" concept="3" trace="myStatusLabel" />
+      <node id="5251467182672708995" at="89,0,90,0" concept="3" trace="myShowRuleBox" />
+      <node id="5251467182672709001" at="90,0,91,0" concept="3" trace="myShowRule" />
+      <node id="5251467182672709005" at="91,0,92,0" concept="3" trace="myTreeModel" />
+      <node id="5251467182672709011" at="92,0,93,0" concept="3" trace="myTree" />
+      <node id="5251467182672709017" at="97,0,98,0" concept="3" trace="myDebounce" />
+      <node id="5251467182672709029" at="98,0,99,0" concept="3" trace="myRunning" />
+      <node id="5251467182672709033" at="99,0,100,0" concept="3" trace="myDisposed" />
+      <node id="5251467182672763144" at="100,92,101,30" concept="13" />
+      <node id="5251467182672709047" at="101,30,102,24" concept="2" />
+      <node id="5251467182672709051" at="102,24,103,20" concept="2" />
+      <node id="5251467182672709055" at="103,20,104,20" concept="2" />
+      <node id="5251467182672709059" at="104,20,105,33" concept="2" />
+      <node id="5251467182672709062" at="105,33,106,16" concept="2" />
+      <node id="5251467182672709064" at="106,16,107,44" concept="2" />
+      <node id="5251467182672709068" at="107,44,108,73" concept="2" />
+      <node id="5251467182672709073" at="108,73,109,18" concept="2" />
+      <node id="5251467182672709080" at="111,37,112,58" concept="8" />
+      <node id="5251467182672709083" at="112,58,113,35" concept="2" />
+      <node id="5251467182673584931" at="116,61,117,20" concept="2" />
+      <node id="5251467182673415347" at="122,61,123,28" concept="2" />
+      <node id="5251467182672709123" at="125,7,126,115" concept="8" />
+      <node id="5251467182672709130" at="126,115,127,37" concept="2" />
+      <node id="5251467182672709133" at="127,37,128,135" concept="2" />
+      <node id="4060406314862907653" at="128,135,129,500" concept="2" />
+      <node id="5251467182673348535" at="132,60,133,29" concept="2" />
+      <node id="5251467182672709961" at="135,7,136,83" concept="10" />
+      <node id="5251467182673704991" at="137,60,138,24" concept="2" />
+      <node id="5251467182673704994" at="138,24,139,20" concept="2" />
+      <node id="5251467182673704996" at="139,20,140,36" concept="2" />
+      <node id="5251467182672709169" at="141,7,142,83" concept="8" />
+      <node id="5251467182672709181" at="143,48,144,44" concept="8" />
+      <node id="5251467182672709184" at="144,44,145,28" concept="2" />
+      <node id="5251467182672709187" at="145,28,146,41" concept="2" />
+      <node id="5251467182672709193" at="146,41,147,23" concept="2" />
+      <node id="5251467182672709196" at="147,23,148,74" concept="2" />
+      <node id="5251467182672709210" at="149,5,150,108" concept="2" />
+      <node id="5251467182674113873" at="151,44,152,46" concept="2" />
+      <node id="5251467182674113879" at="152,46,153,20" concept="2" />
+      <node id="5251467182672709227" at="154,7,155,31" concept="2" />
+      <node id="5251467182672709230" at="155,31,156,31" concept="2" />
+      <node id="5251467182672709234" at="156,31,157,70" concept="8" />
+      <node id="5251467182672709241" at="157,70,158,61" concept="2" />
+      <node id="5251467182672709245" at="158,61,159,54" concept="2" />
+      <node id="5251467182672709250" at="159,54,160,33" concept="8" />
+      <node id="5251467182672709253" at="160,33,161,62" concept="2" />
+      <node id="5251467182672709258" at="161,62,162,102" concept="2" />
+      <node id="5251467182672709268" at="162,102,163,44" concept="2" />
+      <node id="5251467182672709271" at="163,44,164,42" concept="2" />
+      <node id="5251467182672709274" at="164,42,165,26" concept="2" />
+      <node id="5251467182672709277" at="165,26,166,24" concept="2" />
+      <node id="2119866697063123901" at="166,24,167,65" concept="8" />
+      <node id="2119866697063123905" at="167,65,168,79" concept="2" />
+      <node id="2119866697063123914" at="168,79,169,43" concept="2" />
+      <node id="2119866697063123917" at="169,43,170,41" concept="2" />
+      <node id="2119866697063123920" at="170,41,171,60" concept="2" />
+      <node id="2119866697063123923" at="171,60,172,38" concept="2" />
+      <node id="2119866697063123926" at="172,38,173,32" concept="2" />
+      <node id="5251467182672709280" at="173,32,174,18" concept="9" />
+      <node id="5251467182672709286" at="176,28,177,33" concept="2" />
+      <node id="5251467182672709289" at="177,33,178,37" concept="2" />
+      <node id="5251467182672709293" at="178,37,179,96" concept="8" />
+      <node id="5251467182672709304" at="179,96,180,37" concept="2" />
+      <node id="5251467182672709977" at="180,37,181,103" concept="10" />
+      <node id="5251467182672709996" at="181,103,182,101" concept="10" />
+      <node id="5251467182672709308" at="182,101,183,262" concept="8" />
+      <node id="5251467182672709331" at="183,262,184,61" concept="2" />
+      <node id="5251467182672709337" at="184,61,185,31" concept="2" />
+      <node id="5251467182672709340" at="185,31,186,62" concept="2" />
+      <node id="5251467182676768151" at="190,76,191,72" concept="8" />
+      <node id="5251467182676768168" at="192,49,193,24" concept="2" />
+      <node id="5251467182676768171" at="194,11,195,80" concept="10" />
+      <node id="5251467182672709382" at="198,7,199,123" concept="2" />
+      <node id="5251467182676876213" at="202,50,203,50" concept="8" />
+      <node id="5251467182676876241" at="205,40,206,38" concept="2" />
+      <node id="5251467182676876235" at="207,18,208,36" concept="2" />
+      <node id="2119866697063258842" at="212,7,213,86" concept="10" />
+      <node id="2119866697063259257" at="216,61,217,56" concept="8" />
+      <node id="2119866697063259268" at="218,27,219,17" concept="9" />
+      <node id="2119866697063259274" at="221,45,222,40" concept="2" />
+      <node id="2119866697063259282" at="224,39,225,17" concept="9" />
+      <node id="2119866697063259283" at="226,9,227,136" concept="8" />
+      <node id="2119866697063259290" at="227,136,228,40" concept="2" />
+      <node id="2119866697063259293" at="228,40,229,45" concept="2" />
+      <node id="5251467182672709443" at="238,16,239,33" concept="2" />
+      <node id="5251467182672709448" at="240,12,241,36" concept="2" />
+      <node id="5251467182672709451" at="242,5,243,22" concept="2" />
+      <node id="5251467182672709453" at="243,22,244,18" concept="2" />
+      <node id="5251467182672709466" at="251,21,252,13" concept="9" />
+      <node id="5251467182672709467" at="253,5,254,57" concept="2" />
+      <node id="5251467182672709473" at="254,57,255,96" concept="8" />
+      <node id="5251467182672709479" at="255,96,256,26" concept="2" />
+      <node id="2119866697062966890" at="256,26,257,26" concept="2" />
+      <node id="5251467182672709483" at="257,26,258,79" concept="8" />
+      <node id="5251467182672709487" at="258,79,259,30" concept="2" />
+      <node id="5251467182672709497" at="260,58,261,18" concept="2" />
+      <node id="5251467182672709501" at="262,12,263,23" concept="2" />
+      <node id="5251467182672709503" at="264,5,265,156" concept="2" />
+      <node id="5251467182672709523" at="267,58,268,43" concept="8" />
+      <node id="5251467182672709529" at="269,42,270,117" concept="2" />
+      <node id="5251467182672709550" at="271,5,272,44" concept="8" />
+      <node id="5251467182672709554" at="272,44,273,159" concept="2" />
+      <node id="5251467182672709579" at="280,30,281,81" concept="8" />
+      <node id="5251467182672709585" at="281,81,282,61" concept="8" />
+      <node id="5251467182672709593" at="283,33,284,79" concept="8" />
+      <node id="5251467182672709599" at="284,79,285,37" concept="8" />
+      <node id="5251467182672709609" at="286,18,287,35" concept="8" />
+      <node id="5251467182672709630" at="288,37,289,25" concept="2" />
+      <node id="5251467182672709636" at="290,9,291,50" concept="2" />
+      <node id="5251467182672709641" at="293,5,294,21" concept="2" />
+      <node id="5251467182672710097" at="296,28,297,107" concept="10" />
+      <node id="5251467182672709651" at="297,107,298,81" concept="8" />
+      <node id="5251467182672709657" at="298,81,299,61" concept="8" />
+      <node id="5251467182672709662" at="299,61,300,59" concept="8" />
+      <node id="5251467182672709670" at="301,33,302,74" concept="8" />
+      <node id="5251467182672709684" at="303,39,304,23" concept="2" />
+      <node id="5251467182672709691" at="307,46,308,51" concept="2" />
+      <node id="5251467182672709704" at="315,33,316,81" concept="8" />
+      <node id="5251467182672709721" at="319,70,320,59" concept="2" />
+      <node id="5251467182672709730" at="322,7,323,56" concept="2" />
+      <node id="5251467182672709747" at="326,36,327,81" concept="8" />
+      <node id="5251467182672709755" at="328,58,329,58" concept="2" />
+      <node id="5251467182672709771" at="332,85,333,78" concept="8" />
+      <node id="5251467182672709789" at="334,52,335,60" concept="2" />
+      <node id="5251467182672709795" at="336,5,337,16" concept="9" />
+      <node id="5251467182672709805" at="339,45,340,46" concept="8" />
+      <node id="5251467182672709822" at="341,123,342,106" concept="9" />
+      <node id="5251467182672709832" at="343,5,344,17" concept="9" />
+      <node id="2119866697062805113" at="350,40,351,46" concept="8" />
+      <node id="2119866697062805122" at="352,23,353,18" concept="9" />
+      <node id="2119866697062805125" at="354,5,355,46" concept="8" />
+      <node id="2119866697062805142" at="356,123,357,75" concept="9" />
+      <node id="2119866697062805150" at="358,5,359,16" concept="9" />
+      <node id="2119866697062805161" at="361,49,362,26" concept="2" />
+      <node id="2119866697062805165" at="362,26,363,22" concept="2" />
+      <node id="2119866697062805167" at="363,22,364,18" concept="2" />
+      <node id="2119866697062805173" at="366,38,367,74" concept="2" />
+      <node id="2119866697062805179" at="367,74,368,62" concept="2" />
+      <node id="2119866697062805182" at="368,62,369,56" concept="2" />
+      <node id="2119866697062805191" at="375,56,376,56" concept="8" />
+      <node id="2119866697062805194" at="376,56,377,103" concept="2" />
+      <node id="2119866697062805207" at="377,103,378,103" concept="2" />
+      <node id="2119866697062805220" at="378,103,379,113" concept="2" />
+      <node id="2119866697062805246" at="379,113,380,25" concept="2" />
+      <node id="2119866697062807171" at="383,61,384,38" concept="2" />
+      <node id="2119866697062807182" at="387,52,388,64" concept="2" />
+      <node id="2119866697062807193" at="392,57,393,38" concept="9" />
+      <node id="2119866697062805288" at="395,7,396,17" concept="9" />
+      <node id="2119866697062805298" at="404,0,405,0" concept="3" trace="myLabel" />
+      <node id="2119866697062805302" at="405,0,406,0" concept="3" trace="myOperation" />
+      <node id="2119866697062806591" at="406,118,407,19" concept="13" />
+      <node id="2119866697062805321" at="407,19,408,22" concept="2" />
+      <node id="2119866697062805325" at="408,22,409,30" concept="2" />
+      <node id="2119866697062805338" at="412,50,413,44" concept="8" />
+      <node id="2119866697062805498" at="414,58,415,95" concept="10" />
+      <node id="2119866697062805350" at="415,95,416,88" concept="2" />
+      <node id="2119866697062805357" at="416,88,417,46" concept="2" />
+      <node id="2119866697062805361" at="417,46,418,15" concept="9" />
+      <node id="2119866697062805362" at="419,7,420,80" concept="2" />
+      <node id="2119866697062805514" at="420,80,421,109" concept="10" />
+      <node id="2119866697062805371" at="421,109,422,113" concept="2" />
+      <node id="2119866697062805389" at="425,59,426,44" concept="8" />
+      <node id="2119866697062805402" at="427,61,428,74" concept="2" />
+      <node id="2119866697062805413" at="433,55,434,36" concept="9" />
+      <node id="5251467182672756788" at="438,31,439,100" concept="13" />
+      <node id="5251467182672709856" at="443,22,444,15" concept="9" />
+      <node id="5251467182672709857" at="445,7,446,23" concept="2" />
+      <node id="7780165236373730962" at="446,23,447,225" concept="10" />
+      <node id="5251467182672756820" at="449,28,450,26" concept="2" />
+      <node id="5251467182672756824" at="450,26,451,24" concept="2" />
+      <node id="5251467182672709897" at="456,50,457,51" concept="2" />
+      <node id="5251467182672709908" at="461,55,462,36" concept="9" />
+      <node id="5251467182672709914" at="465,55,466,41" concept="9" />
+      <node id="5251467182672709919" at="468,39,469,57" concept="2" />
+      <node id="5251467182672709926" at="472,25,473,22" concept="2" />
+      <node id="5251467182672709930" at="473,22,474,22" concept="2" />
+      <node id="5251467182672709932" at="474,22,475,64" concept="2" />
+      <node id="5251467182672709936" at="475,64,476,36" concept="2" />
+      <node id="5251467182672709940" at="476,36,477,54" concept="2" />
+      <node id="5251467182676876233" at="207,16,209,11" concept="0" />
+      <node id="5251467182672709446" at="240,10,242,5" concept="0" />
+      <node id="5251467182672709499" at="262,10,264,5" concept="0" />
+      <node id="5251467182676768160" at="191,72,194,11" concept="6" />
+      <node id="2119866697063259263" at="217,56,220,9" concept="6" />
+      <node id="2119866697063259269" at="220,9,223,9" concept="6" />
+      <node id="2119866697063259277" at="223,9,226,9" concept="6" />
+      <node id="5251467182672709462" at="250,30,253,5" concept="6" />
+      <node id="5251467182672709526" at="268,43,271,5" concept="5" />
+      <node id="5251467182672709617" at="287,35,290,9" concept="4" />
+      <node id="5251467182672709675" at="302,74,305,7" concept="6" />
+      <node id="5251467182672709688" at="306,5,309,5" concept="5" />
+      <node id="5251467182672709715" at="318,61,321,9" concept="6" />
+      <node id="5251467182672709752" at="327,81,330,5" concept="5" />
+      <node id="5251467182672709776" at="333,78,336,5" concept="4" />
+      <node id="5251467182672709808" at="340,46,343,5" concept="6" />
+      <node id="2119866697062805116" at="351,46,354,5" concept="6" />
+      <node id="2119866697062805128" at="355,46,358,5" concept="6" />
+      <node id="2119866697062805392" at="426,44,429,7" concept="6" />
+      <node id="5251467182672709839" at="438,0,441,0" concept="1" trace="RerunAction#()V" />
+      <node id="5251467182672709852" at="442,59,445,7" concept="6" />
+      <node id="5251467182672709912" at="465,0,468,0" concept="7" trace="getPreferredFocusComponent#()Ljavax/swing/JComponent;" />
+      <node id="5251467182672709917" at="468,0,471,0" concept="7" trace="focusFilterField#()V" />
+      <node id="5251467182673584925" at="115,0,119,0" concept="7" trace="actionPerformed#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182673415341" at="121,0,125,0" concept="7" trace="actionPerformed#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182673348529" at="131,0,135,0" concept="7" trace="textChanged#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="5251467182672709213" at="150,108,154,7" concept="2" />
+      <node id="2119866697062807165" at="382,0,386,0" concept="7" trace="actionPerformed#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="2119866697062807176" at="386,0,390,0" concept="7" trace="update#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182672756816" at="448,54,452,9" concept="6" />
+      <node id="5251467182672709891" at="455,0,459,0" concept="7" trace="update#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182672709153" at="136,83,141,7" concept="2" />
+      <node id="5251467182676876228" at="204,50,209,11" concept="6" />
+      <node id="5251467182672709439" at="237,67,242,5" concept="6" />
+      <node id="5251467182672709490" at="259,30,264,5" concept="6" />
+      <node id="5251467182672709712" at="317,58,322,7" concept="5" />
+      <node id="2119866697062805157" at="361,0,366,0" concept="7" trace="setRuleFilter#(Lcom/jetbrains/mpsext/filteredchecker/core/RuleFilter;)V" />
+      <node id="2119866697062805171" at="366,0,371,0" concept="7" trace="updateRuleFilterRow#()V" />
+      <node id="2119866697062807189" at="390,0,395,0" concept="7" trace="getActionUpdateThread#()Lcom/intellij/openapi/actionSystem/ActionUpdateThread;" />
+      <node id="2119866697062805310" at="406,0,411,0" concept="1" trace="RuleFilterAction#(Ljava/lang/String;Ljava/util/function/BiFunction;)V" />
+      <node id="2119866697062805409" at="431,0,436,0" concept="7" trace="getActionUpdateThread#()Lcom/intellij/openapi/actionSystem/ActionUpdateThread;" />
+      <node id="5251467182672709904" at="459,0,464,0" concept="7" trace="getActionUpdateThread#()Lcom/intellij/openapi/actionSystem/ActionUpdateThread;" />
+      <node id="5251467182672709086" at="113,35,119,7" concept="2" />
+      <node id="5251467182672709104" at="119,7,125,7" concept="2" />
+      <node id="5251467182672709138" at="129,500,135,7" concept="2" />
+      <node id="5251467182672709687" at="300,59,306,5" concept="15" />
+      <node id="5251467182672709744" at="326,0,332,0" concept="7" trace="collapseToModules#()V" />
+      <node id="2119866697062805341" at="413,44,419,7" concept="6" />
+      <node id="5251467182672709861" at="447,225,453,42" concept="2" />
+      <node id="5251467182672709177" at="142,83,149,5" concept="5" />
+      <node id="5251467182676768142" at="189,46,196,9" concept="6" />
+      <node id="5251467182676876219" at="203,50,210,9" concept="6" />
+      <node id="5251467182672709602" at="285,37,292,7" concept="6" />
+      <node id="5251467182672709766" at="332,0,339,0" concept="12" trace="children#(Ljavax/swing/tree/DefaultMutableTreeNode;)Ljava/util/List;" />
+      <node id="5251467182672709800" at="339,0,346,0" concept="7" trace="navigateTo#(Ljavax/swing/tree/TreePath;)Z" />
+      <node id="2119866697062805382" at="424,0,431,0" concept="7" trace="actionPerformed#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182672709518" at="267,0,275,0" concept="7" trace="updateLabels#(Lcom/jetbrains/mpsext/filteredchecker/core/IssueFilter/Outcome;)V" />
+      <node id="5251467182672709709" at="316,81,324,5" concept="5" />
+      <node id="5251467182672709923" at="471,0,479,0" concept="7" trace="dispose#()V" />
+      <node id="5251467182672709433" at="237,0,246,0" concept="7" trace="setSeverityShown#(Lcom/jetbrains/mpsext/filteredchecker/core/Severity;Z)V" />
+      <node id="5251467182676768137" at="188,0,198,0" concept="7" trace="mouseClicked#(Ljava/awt/event/MouseEvent;)V" />
+      <node id="5251467182672709037" at="100,0,111,0" concept="1" trace="ResultPanel#(Ljetbrains/mps/project/MPSProject;Lcom/jetbrains/mpsext/filteredchecker/lib/mps/CheckScope;Ljava/util/List;)V" />
+      <node id="5251467182676876208" at="201,0,212,0" concept="7" trace="actionPerformed#(Ljava/awt/event/ActionEvent;)V" />
+      <node id="5251467182672709640" at="282,61,293,5" concept="15" />
+      <node id="5251467182672709701" at="315,0,326,0" concept="7" trace="expandToModels#()V" />
+      <node id="2119866697062805110" at="350,0,361,0" concept="7" trace="selectedRecord#()Lcom/jetbrains/mpsext/filteredchecker/core/IssueRecord;" />
+      <node id="5251467182672709344" at="186,62,198,7" concept="2" />
+      <node id="5251467182672709390" at="199,123,212,7" concept="2" />
+      <node id="2119866697062805331" at="411,0,424,0" concept="7" trace="update#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182672709846" at="441,0,455,0" concept="7" trace="actionPerformed#(Lcom/intellij/openapi/actionSystem/AnActionEvent;)V" />
+      <node id="5251467182672709648" at="296,0,311,0" concept="7" trace="expandAll#()V" />
+      <node id="2119866697062805248" at="380,25,395,7" concept="2" />
+      <node id="2119866697063259248" at="215,0,231,0" concept="7" trace="invokePopup#(Ljava/awt/Component;II)V" />
+      <node id="5251467182672709576" at="280,0,296,0" concept="7" trace="refreshRows#()V" />
+      <node id="5251467182672709460" at="250,0,267,0" concept="7" trace="applyFilter#()V" />
+      <node id="2119866697063258781" at="213,86,231,7" concept="2" />
+      <node id="2119866697062805188" at="375,0,398,0" concept="7" trace="createRuleFilterActions#()Lcom/intellij/openapi/actionSystem/DefaultActionGroup;" />
+      <node id="5251467182672709284" at="176,0,233,0" concept="7" trace="setupTree#()V" />
+      <node id="5251467182672709077" at="111,0,176,0" concept="7" trace="createHeader#()Ljavax/swing/JComponent;" />
+      <scope id="5251467182673584930" at="116,61,117,20" />
+      <scope id="5251467182673415346" at="122,61,123,28" />
+      <scope id="5251467182673348534" at="132,60,133,29" />
+      <scope id="5251467182676768167" at="192,49,193,24" />
+      <scope id="5251467182676876240" at="205,40,206,38" />
+      <scope id="5251467182676876234" at="207,18,208,36" />
+      <scope id="2119866697063259267" at="218,27,219,17" />
+      <scope id="2119866697063259273" at="221,45,222,40" />
+      <scope id="2119866697063259281" at="224,39,225,17" />
+      <scope id="5251467182672709442" at="238,16,239,33" />
+      <scope id="5251467182672709447" at="240,12,241,36" />
+      <scope id="5251467182672709465" at="251,21,252,13" />
+      <scope id="5251467182672709496" at="260,58,261,18" />
+      <scope id="5251467182672709500" at="262,12,263,23" />
+      <scope id="5251467182672709528" at="269,42,270,117" />
+      <scope id="5251467182672709629" at="288,37,289,25" />
+      <scope id="5251467182672709683" at="303,39,304,23" />
+      <scope id="5251467182672709690" at="307,46,308,51" />
+      <scope id="5251467182672709720" at="319,70,320,59" />
+      <scope id="5251467182672709754" at="328,58,329,58" />
+      <scope id="5251467182672709788" at="334,52,335,60" />
+      <scope id="5251467182672709821" at="341,123,342,106" />
+      <scope id="2119866697062805121" at="352,23,353,18" />
+      <scope id="2119866697062805141" at="356,123,357,75" />
+      <scope id="2119866697062807170" at="383,61,384,38" />
+      <scope id="2119866697062807181" at="387,52,388,64" />
+      <scope id="2119866697062807192" at="392,57,393,38" />
+      <scope id="2119866697062805401" at="427,61,428,74" />
+      <scope id="2119866697062805412" at="433,55,434,36" />
+      <scope id="5251467182672709841" at="438,31,439,100" />
+      <scope id="5251467182672709855" at="443,22,444,15" />
+      <scope id="5251467182672709896" at="456,50,457,51" />
+      <scope id="5251467182672709907" at="461,55,462,36" />
+      <scope id="5251467182672709913" at="465,55,466,41" />
+      <scope id="5251467182672709918" at="468,39,469,57" />
+      <scope id="5251467182674113870" at="151,44,153,20" />
+      <scope id="5251467182672756819" at="449,28,451,24" />
+      <scope id="5251467182673704988" at="137,60,140,36" />
+      <scope id="5251467182672709526" at="268,43,271,5">
+        <var name="s" id="5251467182672709545" />
+      </scope>
+      <scope id="5251467182672709617" at="287,35,290,9">
+        <var name="i" id="5251467182672709618" />
+      </scope>
+      <scope id="5251467182672709688" at="306,5,309,5">
+        <var name="n" id="5251467182672709695" />
+      </scope>
+      <scope id="5251467182672709714" at="318,61,321,9" />
+      <scope id="5251467182672709752" at="327,81,330,5">
+        <var name="module" id="5251467182672709759" />
+      </scope>
+      <scope id="5251467182672709776" at="333,78,336,5">
+        <var name="i" id="5251467182672709777" />
+      </scope>
+      <scope id="2119866697062805160" at="361,49,364,18" />
+      <scope id="2119866697062805172" at="366,38,369,56" />
+      <scope id="2119866697062805320" at="406,118,409,30" />
+      <scope id="5251467182672709839" at="438,0,441,0" />
+      <scope id="5251467182672709912" at="465,0,468,0" />
+      <scope id="5251467182672709917" at="468,0,471,0" />
+      <scope id="5251467182673584925" at="115,0,119,0">
+        <var name="e" id="5251467182673584927" />
+      </scope>
+      <scope id="5251467182673415341" at="121,0,125,0">
+        <var name="e" id="5251467182673415343" />
+      </scope>
+      <scope id="5251467182673348529" at="131,0,135,0">
+        <var name="e" id="5251467182673348531" />
+      </scope>
+      <scope id="5251467182672709668" at="301,33,305,7">
+        <var name="n" id="5251467182672709669" />
+      </scope>
+      <scope id="5251467182672709745" at="326,36,330,5">
+        <var name="root" id="5251467182672709746" />
+      </scope>
+      <scope id="2119866697062807165" at="382,0,386,0">
+        <var name="e" id="2119866697062807167" />
+      </scope>
+      <scope id="2119866697062807176" at="386,0,390,0">
+        <var name="e" id="2119866697062807178" />
+      </scope>
+      <scope id="2119866697062805349" at="414,58,418,15" />
+      <scope id="2119866697062805387" at="425,59,429,7">
+        <var name="record" id="2119866697062805388" />
+      </scope>
+      <scope id="5251467182672756813" at="448,54,452,9" />
+      <scope id="5251467182672709891" at="455,0,459,0">
+        <var name="e" id="5251467182672709893" />
+      </scope>
+      <scope id="5251467182672709179" at="143,48,148,74">
+        <var name="box" id="5251467182672709180" />
+      </scope>
+      <scope id="5251467182676768150" at="190,76,195,80">
+        <var name="path" id="5251467182676768152" />
+      </scope>
+      <scope id="5251467182676876227" at="204,50,209,11" />
+      <scope id="5251467182672709607" at="286,18,291,50">
+        <var name="indices" id="5251467182672709608" />
+      </scope>
+      <scope id="5251467182672709712" at="317,58,322,7">
+        <var name="child" id="5251467182672709725" />
+      </scope>
+      <scope id="5251467182672709769" at="332,85,337,16">
+        <var name="list" id="5251467182672709770" />
+      </scope>
+      <scope id="5251467182672709803" at="339,45,344,17">
+        <var name="last" id="5251467182672709804" />
+      </scope>
+      <scope id="2119866697062805157" at="361,0,366,0">
+        <var name="filter" id="2119866697062805158" />
+      </scope>
+      <scope id="2119866697062805171" at="366,0,371,0" />
+      <scope id="2119866697062807189" at="390,0,395,0" />
+      <scope id="2119866697062805310" at="406,0,411,0">
+        <var name="label" id="2119866697062805312" />
+        <var name="operation" id="2119866697062805314" />
+      </scope>
+      <scope id="2119866697062805409" at="431,0,436,0" />
+      <scope id="5251467182672709904" at="459,0,464,0" />
+      <scope id="5251467182672709925" at="472,25,477,54" />
+      <scope id="5251467182672709521" at="267,58,273,159">
+        <var name="shown" id="5251467182672709549" />
+        <var name="stats" id="5251467182672709522" />
+      </scope>
+      <scope id="5251467182672709711" at="317,58,323,56" />
+      <scope id="5251467182672709744" at="326,0,332,0" />
+      <scope id="5251467182672709177" at="142,83,149,5">
+        <var name="s" id="5251467182672709206" />
+      </scope>
+      <scope id="5251467182676768141" at="189,46,196,9" />
+      <scope id="5251467182672709438" at="237,67,244,18" />
+      <scope id="5251467182672709766" at="332,0,339,0">
+        <var name="node" id="5251467182672709767" />
+      </scope>
+      <scope id="5251467182672709800" at="339,0,346,0">
+        <var name="path" id="5251467182672709801" />
+      </scope>
+      <scope id="2119866697062805382" at="424,0,431,0">
+        <var name="e" id="2119866697062805384" />
+      </scope>
+      <scope id="5251467182676876212" at="202,50,210,9">
+        <var name="path" id="5251467182676876214" />
+      </scope>
+      <scope id="5251467182672709518" at="267,0,275,0">
+        <var name="outcome" id="5251467182672709519" />
+      </scope>
+      <scope id="5251467182672709709" at="316,81,324,5">
+        <var name="module" id="5251467182672709734" />
+      </scope>
+      <scope id="5251467182672709923" at="471,0,479,0" />
+      <scope id="5251467182672709046" at="100,92,109,18" />
+      <scope id="5251467182672709433" at="237,0,246,0">
+        <var name="severity" id="5251467182672709434" />
+        <var name="shown" id="5251467182672709436" />
+      </scope>
+      <scope id="5251467182672709591" at="283,33,292,7">
+        <var name="n" id="5251467182672709598" />
+        <var name="parent" id="5251467182672709592" />
+      </scope>
+      <scope id="5251467182672709702" at="315,33,324,5">
+        <var name="root" id="5251467182672709703" />
+      </scope>
+      <scope id="2119866697062805111" at="350,40,359,16">
+        <var name="last" id="2119866697062805124" />
+        <var name="path" id="2119866697062805112" />
+      </scope>
+      <scope id="5251467182676768137" at="188,0,198,0">
+        <var name="e" id="5251467182676768139" />
+      </scope>
+      <scope id="2119866697062805336" at="412,50,422,113">
+        <var name="record" id="2119866697062805337" />
+      </scope>
+      <scope id="5251467182672709037" at="100,0,111,0">
+        <var name="project" id="5251467182672709039" />
+        <var name="records" id="5251467182672709043" />
+        <var name="scope" id="5251467182672709041" />
+      </scope>
+      <scope id="5251467182676876208" at="201,0,212,0">
+        <var name="e" id="5251467182676876210" />
+      </scope>
+      <scope id="5251467182672709701" at="315,0,326,0" />
+      <scope id="2119866697062805110" at="350,0,361,0" />
+      <scope id="5251467182672709851" at="442,59,453,42" />
+      <scope id="2119866697063259256" at="216,61,229,45">
+        <var name="menu" id="2119866697063259284" />
+        <var name="path" id="2119866697063259258" />
+      </scope>
+      <scope id="5251467182672709649" at="296,28,309,5">
+        <var name="e" id="5251467182672709661" />
+        <var name="parents" id="5251467182672709656" />
+        <var name="root" id="5251467182672709650" />
+      </scope>
+      <scope id="2119866697062805331" at="411,0,424,0">
+        <var name="e" id="2119866697062805333" />
+      </scope>
+      <scope id="5251467182672709577" at="280,30,294,21">
+        <var name="e" id="5251467182672709584" />
+        <var name="root" id="5251467182672709578" />
+      </scope>
+      <scope id="5251467182672709846" at="441,0,455,0">
+        <var name="e" id="5251467182672709848" />
+      </scope>
+      <scope id="5251467182672709461" at="250,30,265,156">
+        <var name="outcome" id="5251467182672709472" />
+        <var name="root" id="5251467182672709482" />
+      </scope>
+      <scope id="5251467182672709648" at="296,0,311,0" />
+      <scope id="2119866697063259248" at="215,0,231,0">
+        <var name="comp" id="2119866697063259250" />
+        <var name="x" id="2119866697063259252" />
+        <var name="y" id="2119866697063259254" />
+      </scope>
+      <scope id="5251467182672709576" at="280,0,296,0" />
+      <scope id="5251467182672709460" at="250,0,267,0" />
+      <scope id="2119866697062805189" at="375,56,396,17">
+        <var name="group" id="2119866697062805190" />
+      </scope>
+      <scope id="2119866697062805188" at="375,0,398,0" />
+      <scope id="5251467182672709285" at="176,28,231,7">
+        <var name="renderer" id="5251467182672709292" />
+        <var name="rowHeight" id="5251467182672709307" />
+      </scope>
+      <scope id="5251467182672709284" at="176,0,233,0" />
+      <scope id="5251467182672709078" at="111,37,174,18">
+        <var name="actions" id="5251467182672709079" />
+        <var name="filterRow" id="5251467182672709233" />
+        <var name="header" id="5251467182672709249" />
+        <var name="options" id="5251467182672709168" />
+        <var name="resetRuleFilter" id="2119866697063123900" />
+        <var name="toolbar" id="5251467182672709122" />
+      </scope>
+      <scope id="5251467182672709077" at="111,0,176,0" />
+      <unit id="5251467182673584924" at="114,20,119,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$1" />
+      <unit id="5251467182673415340" at="120,20,125,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$2" />
+      <unit id="5251467182673348528" at="130,42,135,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$3" />
+      <unit id="5251467182676768136" at="187,32,198,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$4" />
+      <unit id="5251467182676876207" at="200,59,212,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$5" />
+      <unit id="2119866697062807164" at="381,18,395,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$7" />
+      <unit id="2119866697063259247" at="214,32,231,5" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$6" />
+      <unit id="5251467182672709836" at="437,0,465,0" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$RerunAction" />
+      <unit id="2119866697062805295" at="403,0,437,0" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel$RuleFilterAction" />
+      <unit id="5251467182672708891" at="63,0,481,0" name="com.jetbrains.mpsext.filteredchecker.lib.ui.ResultPanel" />
+    </file>
+  </root>
+  <root nodeRef="r:511df757-0672-491d-b127-6fa6d5da1278(com.jetbrains.mpsext.filteredchecker.lib.ui)/5251467182675413936">
+    <file name="IssueTreeCellRenderer.java">
+      <node id="5251467182675416241" at="22,0,23,0" concept="11" trace="MATCH_ATTRIBUTES" />
+      <node id="5251467182675416249" at="23,0,24,0" concept="3" trace="myQuery" />
+      <node id="5251467182675416254" at="24,0,25,0" concept="3" trace="myShowRule" />
+      <node id="5251467182675416266" at="31,92,32,20" concept="2" />
+      <node id="5251467182675416270" at="32,20,33,26" concept="2" />
+      <node id="3844844298069403358" at="36,149,37,25" concept="2" />
+      <node id="5251467182675416296" at="37,25,38,125" concept="8" />
+      <node id="5251467182675416315" at="39,55,40,73" concept="8" />
+      <node id="5251467182675416592" at="40,73,41,108" concept="10" />
+      <node id="5251467182675416320" at="41,108,42,103" concept="2" />
+      <node id="5251467182675416331" at="42,103,43,71" concept="2" />
+      <node id="5251467182675416335" at="43,71,44,129" concept="2" />
+      <node id="5251467182675416349" at="44,129,45,13" concept="9" />
+      <node id="5251467182675416357" at="47,44,48,51" concept="8" />
+      <node id="5251467182675416362" at="48,51,49,35" concept="2" />
+      <node id="5251467182675416374" at="50,69,51,97" concept="2" />
+      <node id="5251467182675416382" at="52,7,53,71" concept="2" />
+      <node id="5251467182675416393" at="54,40,55,95" concept="2" />
+      <node id="5251467182675416401" at="56,7,57,44" concept="8" />
+      <node id="5251467182675416410" at="58,40,59,94" concept="2" />
+      <node id="5251467182675416426" at="60,7,61,30" concept="2" />
+      <node id="5251467182675416438" at="64,66,65,62" concept="8" />
+      <node id="5251467182675416446" at="65,62,66,16" concept="8" />
+      <node id="5251467182675416460" at="68,27,69,87" concept="2" />
+      <node id="5251467182675416468" at="70,7,71,67" concept="2" />
+      <node id="5251467182675416478" at="71,67,72,21" concept="2" />
+      <node id="5251467182675416495" at="74,30,75,75" concept="2" />
+      <node id="5251467182675416506" at="82,46,83,70" concept="9" />
+      <node id="5251467182675416531" at="87,17,88,38" concept="9" />
+      <node id="5251467182675416536" at="89,19,90,40" concept="9" />
+      <node id="5251467182675416538" at="91,14,92,44" concept="9" />
+      <node id="5251467182675416552" at="97,18,98,38" concept="9" />
+      <node id="5251467182675416557" at="99,17,100,35" concept="9" />
+      <node id="5251467182675416562" at="101,16,102,42" concept="9" />
+      <node id="5251467182675416564" at="103,14,104,20" concept="9" />
+      <node id="5251467182675416366" at="49,35,52,7" concept="6" />
+      <node id="5251467182675416387" at="53,71,56,7" concept="6" />
+      <node id="5251467182675416404" at="57,44,60,7" concept="6" />
+      <node id="5251467182675416452" at="67,32,70,7" concept="6" />
+      <node id="5251467182675416489" at="73,5,76,5" concept="6" />
+      <node id="5251467182675416502" at="82,0,85,0" concept="12" trace="singleLine#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="5251467182675416258" at="31,0,35,0" concept="1" trace="IssueTreeCellRenderer#(Ljava/util/function/Supplier;Ljava/util/function/BooleanSupplier;)V" />
+      <node id="5251467182675416449" at="66,16,73,5" concept="5" />
+      <node id="5251467182675416308" at="38,125,46,5" concept="6" />
+      <node id="5251467182675416526" at="85,55,93,5" concept="14" />
+      <node id="5251467182675416521" at="85,0,95,0" concept="12" trace="severityIcon#(Lcom/jetbrains/mpsext/filteredchecker/core/IssueRecord;)Ljavax/swing/Icon;" />
+      <node id="5251467182675416547" at="95,67,105,5" concept="14" />
+      <node id="5251467182675416542" at="95,0,107,0" concept="12" trace="groupIcon#(Lcom/jetbrains/mpsext/filteredchecker/core/IssueTreeBuilder/Group/Kind;)Ljavax/swing/Icon;" />
+      <node id="5251467182675416431" at="64,0,78,0" concept="7" trace="appendHighlighted#(Ljava/lang/String;Lcom/jetbrains/mpsext/filteredchecker/core/FilterQuery;)V" />
+      <node id="5251467182675416350" at="46,5,62,5" concept="6" />
+      <node id="5251467182675416277" at="35,0,64,0" concept="7" trace="customizeCellRenderer#(Ljavax/swing/JTree;Ljava/lang/Object;ZZZIZ)V" />
+      <scope id="5251467182675416373" at="50,69,51,97" />
+      <scope id="5251467182675416392" at="54,40,55,95" />
+      <scope id="5251467182675416409" at="58,40,59,94" />
+      <scope id="5251467182675416459" at="68,27,69,87" />
+      <scope id="5251467182675416494" at="74,30,75,75" />
+      <scope id="5251467182675416505" at="82,46,83,70" />
+      <scope id="5251467182675416530" at="87,17,88,38" />
+      <scope id="5251467182675416535" at="89,19,90,40" />
+      <scope id="5251467182675416527" at="91,14,92,44" />
+      <scope id="5251467182675416551" at="97,18,98,38" />
+      <scope id="5251467182675416556" at="99,17,100,35" />
+      <scope id="5251467182675416561" at="101,16,102,42" />
+      <scope id="5251467182675416548" at="103,14,104,20" />
+      <scope id="5251467182675416265" at="31,92,33,26" />
+      <scope id="5251467182675416502" at="82,0,85,0">
+        <var name="s" id="5251467182675416503" />
+      </scope>
+      <scope id="5251467182675416258" at="31,0,35,0">
+        <var name="query" id="5251467182675416260" />
+        <var name="showRule" id="5251467182675416263" />
+      </scope>
+      <scope id="5251467182675416451" at="67,32,72,21" />
+      <scope id="5251467182675416313" at="39,55,45,13">
+        <var name="group" id="5251467182675416314" />
+      </scope>
+      <scope id="5251467182675416449" at="66,16,73,5">
+        <var name="range" id="5251467182675416484" />
+      </scope>
+      <scope id="5251467182675416524" at="85,55,93,5" />
+      <scope id="5251467182675416521" at="85,0,95,0">
+        <var name="issue" id="5251467182675416522" />
+      </scope>
+      <scope id="5251467182675416545" at="95,67,105,5" />
+      <scope id="5251467182675416436" at="64,66,76,5">
+        <var name="pos" id="5251467182675416445" />
+        <var name="ranges" id="5251467182675416437" />
+      </scope>
+      <scope id="5251467182675416542" at="95,0,107,0">
+        <var name="kind" id="5251467182675416543" />
+      </scope>
+      <scope id="5251467182675416355" at="47,44,61,30">
+        <var name="issue" id="5251467182675416356" />
+        <var name="tooltip" id="5251467182675416400" />
+      </scope>
+      <scope id="5251467182675416431" at="64,0,78,0">
+        <var name="query" id="5251467182675416434" />
+        <var name="text" id="5251467182675416432" />
+      </scope>
+      <scope id="5251467182675416294" at="36,149,62,5">
+        <var name="userObject" id="5251467182675416295" />
+      </scope>
+      <scope id="5251467182675416277" at="35,0,64,0">
+        <var name="expanded" id="5251467182675416286" />
+        <var name="hasFocus" id="5251467182675416292" />
+        <var name="leaf" id="5251467182675416288" />
+        <var name="row" id="5251467182675416290" />
+        <var name="selected" id="5251467182675416284" />
+        <var name="tree" id="5251467182675416279" />
+        <var name="value" id="5251467182675416282" />
+      </scope>
+      <unit id="5251467182675413936" at="21,0,109,0" name="com.jetbrains.mpsext.filteredchecker.lib.ui.IssueTreeCellRenderer" />
+    </file>
+  </root>
+</debug-info>
+

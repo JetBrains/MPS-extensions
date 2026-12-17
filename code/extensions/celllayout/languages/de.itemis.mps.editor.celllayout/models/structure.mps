@@ -295,5 +295,41 @@
     <property role="EcuMT" value="8000069645376918054" />
     <ref role="1TJDcQ" node="2nutuZsKn6Q" resolve="BooleanStyle" />
   </node>
+  <node concept="1TIwiD" id="5lAb6HPcwfb">
+    <property role="EcuMT" value="6857178512505662418" />
+    <property role="TrG5h" value="LineBreakGroupStyle" />
+    <property role="34LRSv" value="line-break-group" />
+    <ref role="1TJDcQ" node="43ViAfTtx6N" resolve="StringStyle" />
+  </node>
+  <node concept="1TIwiD" id="5lAb6HPcwiN">
+    <property role="EcuMT" value="7964648410634633015" />
+    <property role="TrG5h" value="AlignGroupStyle" />
+    <property role="34LRSv" value="align-group" />
+    <ref role="1TJDcQ" node="43ViAfTtx6N" resolve="StringStyle" />
+  </node>
+  <node concept="1TIwiD" id="5lAb6HPc$aT">
+    <property role="EcuMT" value="8428404762824130952" />
+    <property role="TrG5h" value="LineBreakBeforeStyle" />
+    <property role="34LRSv" value="line-break-before" />
+    <ref role="1TJDcQ" node="2nutuZsKn6Q" resolve="BooleanStyle" />
+  </node>
+  <node concept="1TIwiD" id="5lAb6HPc$bF">
+    <property role="EcuMT" value="8151163455374001729" />
+    <property role="TrG5h" value="LineBreakAfterStyle" />
+    <property role="34LRSv" value="line-break-after" />
+    <ref role="1TJDcQ" node="2nutuZsKn6Q" resolve="BooleanStyle" />
+  </node>
+  <node concept="1TIwiD" id="5lAb6HPc$cu">
+    <property role="EcuMT" value="7790069501050341621" />
+    <property role="TrG5h" value="LineBreakClosingStyle" />
+    <property role="34LRSv" value="line-break-closing" />
+    <ref role="1TJDcQ" node="2nutuZsKn6Q" resolve="BooleanStyle" />
+  </node>
+  <node concept="1TIwiD" id="5lAb6HPc$di">
+    <property role="EcuMT" value="4427429623847961626" />
+    <property role="TrG5h" value="LineBreakBlockStyle" />
+    <property role="34LRSv" value="line-break-block" />
+    <ref role="1TJDcQ" node="2nutuZsKn6Q" resolve="BooleanStyle" />
+  </node>
 </model>
 

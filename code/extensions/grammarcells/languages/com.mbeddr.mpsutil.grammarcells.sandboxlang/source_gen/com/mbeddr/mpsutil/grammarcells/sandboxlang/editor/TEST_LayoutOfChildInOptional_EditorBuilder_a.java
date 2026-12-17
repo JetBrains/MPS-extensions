@@ -173,12 +173,12 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createSideTransformationSectionCell_0() {
     List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
-    menuParts.add(new GenericMenuPart_a0a1a0());
+    menuParts.add(new GenericMenuPart_a0a1a0_0());
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for TEST_LayoutOfChildInOptional.child", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_aigi30_a1a0");
     return editorCell;
   }
-  private class GenericMenuPart_a0a1a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0a1a0_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override

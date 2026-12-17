@@ -18,10 +18,10 @@
       <unit at="19,0,110,0" name="com.mbeddr.mpsutil.json.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="172,0,175,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="176,0,179,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="134,78,145,11" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$2" />
-      <unit at="41,0,180,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor" />
+      <unit at="176,0,179,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="180,0,183,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="143,76,154,9" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor$2" />
+      <unit at="41,0,184,0" name="com.mbeddr.mpsutil.json.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_Array.java">
       <unit at="44,0,47,0" name="com.mbeddr.mpsutil.json.editor.GrammarCellsSubstituteMenu_Array$CONCEPTS" />

@@ -55,6 +55,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
 
+
   @Override
   public List<SubstituteAction> getConstantReplaceActions(final IOperationContext operationContext, final NodeSubstituteActionsFactoryContext _context, final List<IToken> elementsBefore, final List<IToken> elementsAfter) {
     final List<SubstituteAction> result = ListSequence.fromList(new ArrayList<SubstituteAction>());

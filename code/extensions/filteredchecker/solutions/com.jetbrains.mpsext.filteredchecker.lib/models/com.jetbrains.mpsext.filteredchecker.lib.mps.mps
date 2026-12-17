@@ -2241,7 +2241,7 @@
                 <ref role="3cqZAo" node="4zwXph4_Mi6" resolve="results" />
               </node>
               <node concept="liA8E" id="4zwXph4Ey2L" role="2OqNvi">
-                <ref role="37wK5l" to="9erk:~SearchResults.getSearchResults()" resolve="getSearchResults" />
+                <ref role="37wK5l" to="9erk:~SearchResults.getSearchResults2()" resolve="getSearchResults2" />
               </node>
             </node>
           </node>

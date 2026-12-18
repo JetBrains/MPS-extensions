@@ -77,7 +77,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myBoxModel.getMarginBox().setListener(this);
   }
   /**
-   * The adapter listens to the margin box of its box model itself, rather than through an object of its own per cell.
+   * The adapter listens to the margin box of its box model itself, so that a cell keeps no listener object of its own.
    */
   @Override
   public void xChanged(int delta) {

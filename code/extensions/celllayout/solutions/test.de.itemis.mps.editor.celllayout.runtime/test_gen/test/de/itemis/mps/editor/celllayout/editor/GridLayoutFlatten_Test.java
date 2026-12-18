@@ -63,9 +63,9 @@ public class GridLayoutFlatten_Test extends BaseTransformationTest {
       Assert.assertEquals(ConstantCellExtensions.textRight(MapSequence.fromMap(cellsByText).get("4.1b")), ConstantCellExtensions.textRight(MapSequence.fromMap(cellsByText).get("3.1")));
 
       // a horizontal collection in a flattened vertical one is a row of the grid
-      Assert.assertEquals(ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.1")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.1")));
-      Assert.assertEquals(ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.2")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.2")));
-      Assert.assertEquals(ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.3")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.3")));
+      Assert.assertEquals("6.1, in a horizontal collection in the flattened vertical collection, should start in the column of 1.1", ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.1")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.1")));
+      Assert.assertEquals("6.2, in a horizontal collection in the flattened vertical collection, should start in the column of 1.2", ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.2")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.2")));
+      Assert.assertEquals("6.3, in a horizontal collection in the flattened vertical collection, should start in the column of 1.3", ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("6.3")), ConstantCellExtensions.textLeft(MapSequence.fromMap(cellsByText).get("1.3")));
 
       // the width the comment above row 6 needs beyond the rows goes to the last column
       int endOfFirstColumn = MapSequence.fromMap(cellsByText).get("4.1b").getX() + MapSequence.fromMap(cellsByText).get("4.1b").getWidth();

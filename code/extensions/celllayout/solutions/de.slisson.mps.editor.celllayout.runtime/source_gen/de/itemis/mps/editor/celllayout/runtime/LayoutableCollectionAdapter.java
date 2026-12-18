@@ -45,7 +45,6 @@ import jetbrains.mps.openapi.editor.TextBuilder;
 
 public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter implements ILayoutableContainer {
   private static final Logger LOG = Logger.getLogger(LayoutableCollectionAdapter.class);
-  private static final boolean CACHE_ENABLED = true;
   private static final StyleAttribute<Boolean> PUSH_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-x");
   private static final StyleAttribute<Boolean> PUSH_Y = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-y");
   private static final StyleAttribute<Boolean> GRID_LAYOUT_FLATTEN = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-flatten");
@@ -124,12 +123,10 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
       return MapSequence.fromMap(myFirstLineAlignRows).get(sizeConstraint);
     }
     ColumnAlignment.Row row = ((IndentLayout) getLayouter()).getFirstLineAlignRow(this, sizeConstraint);
-    if (CACHE_ENABLED) {
-      if (myFirstLineAlignRows == null) {
-        myFirstLineAlignRows = new TreeMap<Size, ColumnAlignment.Row>(SIZE_COMPARATOR);
-      }
-      MapSequence.fromMap(myFirstLineAlignRows).put(sizeConstraint, row);
+    if (myFirstLineAlignRows == null) {
+      myFirstLineAlignRows = new TreeMap<Size, ColumnAlignment.Row>(SIZE_COMPARATOR);
     }
+    MapSequence.fromMap(myFirstLineAlignRows).put(sizeConstraint, row);
     return row;
   }
 
@@ -411,7 +408,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
    */
   @Nullable
   private SizeCache cacheSize(@Nullable SizeCache cache, Size innerSizeConstraint, Size size) {
-    if (!(CACHE_ENABLED && cachesSizes())) {
+    if (!(cachesSizes())) {
       return cache;
     }
     SizeCache result = ((cache != null ? cache : new SizeCache()));
@@ -495,7 +492,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     }
     if (ListSequence.fromList(getChildren()).count() > 0) {
       ILayoutable child = (left ? ListSequence.fromList(getChildren()).first() : ListSequence.fromList(getChildren()).last());
-      if (check_z1h9za_a1a1a201(as_z1h9za_a0a1a1a301(child, AbstractLayoutableAdapter.class), left)) {
+      if (check_z1h9za_a1a1a101(as_z1h9za_a0a1a1a201(child, AbstractLayoutableAdapter.class), left)) {
         return true;
       }
     }
@@ -561,13 +558,13 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public TextBuilder toText() {
     return myLayouter.toText(this);
   }
-  private static boolean check_z1h9za_a1a1a201(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
+  private static boolean check_z1h9za_a1a1a101(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.hasBorder(left);
     }
     return false;
   }
-  private static <T> T as_z1h9za_a0a1a1a301(Object o, Class<T> type) {
+  private static <T> T as_z1h9za_a0a1a1a201(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

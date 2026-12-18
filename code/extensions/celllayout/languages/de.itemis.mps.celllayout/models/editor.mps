@@ -456,6 +456,48 @@
         <property role="3cmrfH" value="1" />
       </node>
     </node>
+    <node concept="3t5Usi" id="5lAb6HPcvXn" role="V601i">
+      <property role="TrG5h" value="_line-break-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="17QB3L" id="5lAb6HPcvXo" role="3t5Oan" />
+    </node>
+    <node concept="3t5Usi" id="2Z1i4cz3n6f" role="V601i">
+      <property role="TrG5h" value="_line-break-before" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="10P_77" id="5lAb6HPcr1S" role="3t5Oan" />
+      <node concept="3clFbT" id="5lAb6HPcr1T" role="3t49C2">
+        <property role="3clFbU" value="false" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2Z1i4cz3n6i" role="V601i">
+      <property role="TrG5h" value="_line-break-after" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="10P_77" id="5lAb6HPcrG3" role="3t5Oan" />
+      <node concept="3clFbT" id="5lAb6HPcrG4" role="3t49C2">
+        <property role="3clFbU" value="false" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2Z1i4c$Pkbu" role="V601i">
+      <property role="TrG5h" value="_line-break-closing" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="10P_77" id="5lAb6HPcqO4" role="3t5Oan" />
+      <node concept="3clFbT" id="5lAb6HPcqO5" role="3t49C2">
+        <property role="3clFbU" value="false" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2jwXzmfQxBu" role="V601i">
+      <property role="TrG5h" value="_line-break-block" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="10P_77" id="5lAb6HPcrtP" role="3t5Oan" />
+      <node concept="3clFbT" id="5lAb6HPcrtQ" role="3t49C2">
+        <property role="3clFbU" value="false" />
+      </node>
+    </node>
+    <node concept="3t5Usi" id="2jwXzmkrDqU" role="V601i">
+      <property role="TrG5h" value="_align-group" />
+      <property role="iBDjm" value="7zL4upErSle/simple" />
+      <node concept="17QB3L" id="5lAb6HPcrfP" role="3t5Oan" />
+    </node>
   </node>
   <node concept="PKFIW" id="6SVXTgI9Y1W">
     <property role="TrG5h" value="Dummy" />

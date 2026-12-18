@@ -53,11 +53,23 @@
       </concept>
     </language>
     <language id="1919c723-b60b-4592-9318-9ce96d91da44" name="de.itemis.mps.editor.celllayout">
+      <concept id="8428404762824130952" name="de.itemis.mps.editor.celllayout.structure.LineBreakBeforeStyle" flags="lg" index="2jC7jL" />
       <concept id="4159435463405238565" name="de.itemis.mps.editor.celllayout.structure.TopDownLayoutCell" flags="ng" index="nPN6x">
         <child id="4159435463405238566" name="childCell" index="nPN6y" />
       </concept>
+      <concept id="1059142979230420839" name="de.itemis.mps.editor.celllayout.structure.GridLayoutColumnSpanStyle" flags="lg" index="2tOxIa" />
+      <concept id="8151163455374001729" name="de.itemis.mps.editor.celllayout.structure.LineBreakAfterStyle" flags="lg" index="2AE3AS" />
+      <concept id="4427429623847961626" name="de.itemis.mps.editor.celllayout.structure.LineBreakBlockStyle" flags="lg" index="K3Evj" />
+      <concept id="4682418030829244851" name="de.itemis.mps.editor.celllayout.structure.StringStyle" flags="lg" index="2TzlJg">
+        <property id="1238091709220" name="value" index="1413C4" />
+      </concept>
       <concept id="4682418030828725523" name="de.itemis.mps.editor.celllayout.structure.HorizontalLineCell" flags="ng" index="2T_mXK" />
+      <concept id="7790069501050341621" name="de.itemis.mps.editor.celllayout.structure.LineBreakClosingStyle" flags="lg" index="1_FyC5" />
+      <concept id="6857178512505662418" name="de.itemis.mps.editor.celllayout.structure.LineBreakGroupStyle" flags="lg" index="3CvJLk" />
       <concept id="9000758320091481718" name="de.itemis.mps.editor.celllayout.structure.GridLayoutFlattenStyle" flags="lg" index="1QQdxR" />
+      <concept id="2728748097294192922" name="de.itemis.mps.editor.celllayout.structure.IntegerStyle" flags="lg" index="3To2jP">
+        <property id="1221209241505" name="value" index="1lJzqX" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -400,6 +412,41 @@
           <node concept="2iRfu4" id="256TR2pJ9c6" role="2iSdaV" />
         </node>
         <node concept="2EHx9g" id="256TR2pJ7Zi" role="2iSdaV" />
+        <node concept="3EZMnI" id="5lAb6HOWAJH" role="3EZMnx">
+          <node concept="2iRkQZ" id="5lAb6HOWAJI" role="2iSdaV" />
+          <node concept="VPM3Z" id="5lAb6HOWAJJ" role="3F10Kt" />
+          <node concept="1QQdxR" id="5lAb6HOWAJK" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="3F0ifn" id="5lAb6HOWAJL" role="3EZMnx">
+            <property role="3F0ifm" value="6: a comment above the row, spanning the rest of it, that is much wider than the rows of the grid" />
+            <node concept="2tOxIa" id="5lAb6HOWAJM" role="3F10Kt">
+              <property role="1lJzqX" value="-1" />
+            </node>
+          </node>
+          <node concept="3EZMnI" id="5lAb6HOWAJN" role="3EZMnx">
+            <node concept="2iRfu4" id="5lAb6HOWAJO" role="2iSdaV" />
+            <node concept="VPM3Z" id="5lAb6HOWAJP" role="3F10Kt" />
+            <node concept="3F0ifn" id="5lAb6HOWAJQ" role="3EZMnx">
+              <property role="3F0ifm" value="6.1" />
+              <node concept="VPXOz" id="5lAb6HOWAJR" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+            <node concept="3F0ifn" id="5lAb6HOWAJS" role="3EZMnx">
+              <property role="3F0ifm" value="6.2" />
+              <node concept="VPXOz" id="5lAb6HOWAJT" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+            <node concept="3F0ifn" id="5lAb6HOWAJU" role="3EZMnx">
+              <property role="3F0ifm" value="6.3" />
+              <node concept="VPXOz" id="5lAb6HOWAJV" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="2iRkQZ" id="SxLEcBmB8X" role="2iSdaV" />
     </node>
@@ -1069,6 +1116,122 @@
           <property role="3F0ifm" value="very wide cell to simulate a small editor width setting ---------------------------------------------------------------------------------" />
           <node concept="2SqB2G" id="3QbjcQ60zm8" role="2SqHTX">
             <property role="TrG5h" value="longCell" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="5lAb6HPFRIs">
+    <ref role="1XX52x" to="ayyv:5lAb6HPFRA2" resolve="TestCase_LineBreakGroups" />
+    <node concept="nPN6x" id="5lAb6HPFRIu" role="2wV5jI">
+      <node concept="3EZMnI" id="5lAb6HPFRIw" role="nPN6y">
+        <node concept="2iRkQZ" id="5lAb6HPFRIx" role="2iSdaV" />
+        <node concept="3EZMnI" id="5lAb6HPFRIy" role="3EZMnx">
+          <node concept="l2Vlx" id="5lAb6HPFRIz" role="2iSdaV" />
+          <node concept="VPM3Z" id="5lAb6HPFRI$" role="3F10Kt" />
+          <node concept="3CvJLk" id="5lAb6HPFRI_" role="3F10Kt">
+            <property role="1413C4" value="sum" />
+          </node>
+          <node concept="K3Evj" id="5lAb6HPFRIA" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="3EZMnI" id="5lAb6HPFRIB" role="3EZMnx">
+            <node concept="l2Vlx" id="5lAb6HPFRIC" role="2iSdaV" />
+            <node concept="VPM3Z" id="5lAb6HPFRID" role="3F10Kt" />
+            <node concept="3CvJLk" id="5lAb6HPFRIE" role="3F10Kt">
+              <property role="1413C4" value="sum" />
+            </node>
+            <node concept="K3Evj" id="5lAb6HPFRIF" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIG" role="3EZMnx">
+              <property role="3F0ifm" value="the first operand of the sum, long enough to break the line" />
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIH" role="3EZMnx">
+              <property role="3F0ifm" value="+1" />
+              <node concept="2jC7jL" id="5lAb6HPFRII" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIJ" role="3EZMnx">
+              <property role="3F0ifm" value="the second operand of the sum, long enough to break the line" />
+            </node>
+          </node>
+          <node concept="3F0ifn" id="5lAb6HPFRIK" role="3EZMnx">
+            <property role="3F0ifm" value="+2" />
+            <node concept="2jC7jL" id="5lAb6HPFRIL" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="3EZMnI" id="5lAb6HPFRIM" role="3EZMnx">
+            <node concept="l2Vlx" id="5lAb6HPFRIN" role="2iSdaV" />
+            <node concept="VPM3Z" id="5lAb6HPFRIO" role="3F10Kt" />
+            <node concept="3CvJLk" id="5lAb6HPFRIP" role="3F10Kt">
+              <property role="1413C4" value="product" />
+            </node>
+            <node concept="K3Evj" id="5lAb6HPFRIQ" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIR" role="3EZMnx">
+              <property role="3F0ifm" value="first factor" />
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIS" role="3EZMnx">
+              <property role="3F0ifm" value="*" />
+              <node concept="2jC7jL" id="5lAb6HPFRIT" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPFRIU" role="3EZMnx">
+              <property role="3F0ifm" value="second factor" />
+            </node>
+          </node>
+        </node>
+        <node concept="3EZMnI" id="5lAb6HPFRIV" role="3EZMnx">
+          <node concept="l2Vlx" id="5lAb6HPFRIW" role="2iSdaV" />
+          <node concept="VPM3Z" id="5lAb6HPFRIX" role="3F10Kt" />
+          <node concept="3F0ifn" id="5lAb6HPFRIZ" role="3EZMnx">
+            <property role="3F0ifm" value="a prefix that pushes the lambda after it towards the right margin of the editor, so that it doesn't fit" />
+          </node>
+          <node concept="3EZMnI" id="5lAb6HPHiwo" role="3EZMnx">
+            <node concept="l2Vlx" id="5lAb6HPHiwp" role="2iSdaV" />
+            <node concept="VPM3Z" id="5lAb6HPHiwq" role="3F10Kt" />
+            <node concept="3CvJLk" id="5lAb6HPHiwr" role="3F10Kt">
+              <property role="1413C4" value="lambda" />
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPHiws" role="3EZMnx">
+              <property role="3F0ifm" value="x" />
+              <node concept="2SqB2G" id="5lAb6HPIRzG" role="2SqHTX">
+                <property role="TrG5h" value="lambdaParameter" />
+              </node>
+            </node>
+            <node concept="3F0ifn" id="5lAb6HPHiwt" role="3EZMnx">
+              <property role="3F0ifm" value="=&gt;" />
+              <node concept="2AE3AS" id="5lAb6HPHiwu" role="3F10Kt">
+                <property role="VOm3f" value="true" />
+              </node>
+            </node>
+            <node concept="3EZMnI" id="5lAb6HPHiwv" role="3EZMnx">
+              <node concept="l2Vlx" id="5lAb6HPHiww" role="2iSdaV" />
+              <node concept="VPM3Z" id="5lAb6HPHiwx" role="3F10Kt" />
+              <node concept="3CvJLk" id="5lAb6HPHiwy" role="3F10Kt">
+                <property role="1413C4" value="block" />
+              </node>
+              <node concept="3F0ifn" id="5lAb6HPHiwz" role="3EZMnx">
+                <property role="3F0ifm" value="{" />
+                <node concept="2AE3AS" id="5lAb6HPHiw$" role="3F10Kt">
+                  <property role="VOm3f" value="true" />
+                </node>
+              </node>
+              <node concept="3F0ifn" id="5lAb6HPHiw_" role="3EZMnx">
+                <property role="3F0ifm" value="the only statement" />
+              </node>
+              <node concept="3F0ifn" id="5lAb6HPHiwA" role="3EZMnx">
+                <property role="3F0ifm" value="}" />
+                <node concept="1_FyC5" id="5lAb6HPHiwB" role="3F10Kt">
+                  <property role="VOm3f" value="true" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>

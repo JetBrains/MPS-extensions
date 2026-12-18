@@ -76,6 +76,56 @@ collection. Lines can still wrap between the other cells of the collection.
 To keep a group of cells on one line, put them in a horizontal collection. The indent layout moves a horizontal
 collection to the next line as a whole and never wraps between its cells.
 
+### Indent layout: line break groups
+
+Without these styles, the indent layout wraps a long line after the last cell that fits. Line break groups break it at
+chosen cells instead, the way a pretty printer breaks an expression: at all break points of a group at once, starting
+with the outermost group that doesn't fit.
+
+```
+firstFunction(firstArgument, secondArgument)
+  + secondFunction(thirdArgument)
+  + thirdFunction(fourthArgument)
+```
+
+- **line-break-group** (string) makes a collection a group, named by a key. A collection that is a direct child of a
+  collection with an equal key continues its group. A chain such as `a + b + c`, whose editor nests one collection per
+  operation, breaks as one group.
+- **line-break-before** (flag) makes a cell a break point of the nearest group above it: when the group is broken, the
+  cell starts a line.
+- **line-break-after** (flag) makes the cell after it start a line when the group is broken, for example the body after
+  the `=>` of a lambda.
+- **line-break-closing** (flag) makes a cell, such as a closing `)`, start a line when its group is broken, at the
+  indent of the line where the group starts.
+- **line-break-block** (flag) makes a collection a block of its own group or, if it has no group of its own, of the
+  nearest group above it. The lines the group is broken into start in the first column of the block instead of being
+  indented. If they don't fit there and a line break before the block moves it to the left, the line breaks before the
+  block. A block that starts its line is indented by one level, so that its lines stand out from the next line.
+
+When a line is too long, the outermost group that reaches past the margin is broken at all of its break points, and the
+lines after the first are indented by one level. Groups inside it that fit stay on one line, and cells without a group
+wrap as before. The elements of a broken group in brackets, such as the elements of a list, are put on as few lines as
+needed if each is short and has no group of its own; otherwise each starts a line.
+
+Set the keys with a constant or a query that reads only the node of the cell. The layout finds the groups by comparing
+the keys of the cells, so a query doesn't need to look at the parent or other nodes, which would make the cell depend on
+them.
+
+### Indent layout: align groups
+
+- **align-group** (string) moves the cells with an equal key to the same column if they have the same nearest line break
+  group above them and are on consecutive lines of an indent layout, on the lines a line break group is broken into, or
+  on the first lines of indent layouts next to each other in a vertical collection.
+
+```
+val count     = 1
+val maxLength = 120
+```
+
+If moving a cell would put its line on more lines, the widest cell keeps its column, and the cells before and after it
+are aligned among themselves. If the rest of a line after an aligned cell is broken, its lines stay to the right of the
+aligned cell.
+
 ### Margin
 
 It's possible to specify the space around the cell by specifying one of the margin properties.

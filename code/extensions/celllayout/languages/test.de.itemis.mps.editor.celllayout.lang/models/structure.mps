@@ -78,5 +78,10 @@
     <property role="19KtqR" value="true" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
   </node>
+  <node concept="1TIwiD" id="5lAb6HPFRA2">
+    <property role="EcuMT" value="8140561373523528165" />
+    <property role="TrG5h" value="TestCase_LineBreakGroups" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
 </model>
 

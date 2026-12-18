@@ -91,6 +91,9 @@
       <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
         <property id="1070475926801" name="value" index="Xl_RC" />
       </concept>
+      <concept id="1182160077978" name="jetbrains.mps.baseLanguage.structure.AnonymousClassCreator" flags="nn" index="YeOm9">
+        <child id="1182160096073" name="cls" index="YeSDq" />
+      </concept>
       <concept id="1081236700938" name="jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" flags="ig" index="2YIFZL" />
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
@@ -270,7 +273,9 @@
       <concept id="1146644641414" name="jetbrains.mps.baseLanguage.structure.ProtectedVisibility" flags="nn" index="3Tmbuc" />
       <concept id="1178893518978" name="jetbrains.mps.baseLanguage.structure.ThisConstructorInvocation" flags="nn" index="1VxSAg" />
       <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
-      <concept id="8064396509828172209" name="jetbrains.mps.baseLanguage.structure.UnaryMinus" flags="nn" index="1ZRNhn" />
+      <concept id="1170345865475" name="jetbrains.mps.baseLanguage.structure.AnonymousClass" flags="ig" index="1Y3b0j">
+        <reference id="1170346070688" name="classifier" index="1Y3XeK" />
+      </concept>
     </language>
     <language id="774bf8a0-62e5-41e1-af63-f4812e60e48b" name="jetbrains.mps.baseLanguage.checkedDots">
       <concept id="4079382982702596667" name="jetbrains.mps.baseLanguage.checkedDots.structure.CheckedDotExpression" flags="nn" index="2EnYce" />
@@ -343,6 +348,9 @@
       <concept id="1172650591544" name="jetbrains.mps.baseLanguage.collections.structure.SkipOperation" flags="nn" index="7r0gD">
         <child id="1172658456740" name="elementsToSkip" index="7T0AP" />
       </concept>
+      <concept id="1172664342967" name="jetbrains.mps.baseLanguage.collections.structure.TakeOperation" flags="nn" index="8ftyA">
+        <child id="1172664372046" name="elementsToTake" index="8f$Dv" />
+      </concept>
       <concept id="1204980550705" name="jetbrains.mps.baseLanguage.collections.structure.VisitAllOperation" flags="nn" index="2es0OD" />
       <concept id="1226511727824" name="jetbrains.mps.baseLanguage.collections.structure.SetType" flags="in" index="2hMVRd">
         <child id="1226511765987" name="elementType" index="2hN53Y" />
@@ -367,15 +375,20 @@
         <reference id="1153944258490" name="variable" index="2Gs0qQ" />
       </concept>
       <concept id="1235566554328" name="jetbrains.mps.baseLanguage.collections.structure.AnyOperation" flags="nn" index="2HwmR7" />
+      <concept id="1235566831861" name="jetbrains.mps.baseLanguage.collections.structure.AllOperation" flags="nn" index="2HxqBE" />
       <concept id="1235573135402" name="jetbrains.mps.baseLanguage.collections.structure.SingletonSequenceCreator" flags="nn" index="2HTt$P">
         <child id="1235573175711" name="elementType" index="2HTBi0" />
         <child id="1235573187520" name="singletonValue" index="2HTEbv" />
       </concept>
       <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
+        <child id="1237721435808" name="initValue" index="HW$Y0" />
         <child id="1237721435807" name="elementType" index="HW$YZ" />
         <child id="1237731803878" name="copyFrom" index="I$8f6" />
       </concept>
       <concept id="1227026094155" name="jetbrains.mps.baseLanguage.collections.structure.RemoveLastElementOperation" flags="nn" index="2Kt5_m" />
+      <concept id="1201306600024" name="jetbrains.mps.baseLanguage.collections.structure.ContainsKeyOperation" flags="nn" index="2Nt0df">
+        <child id="1201654602639" name="key" index="38cxEo" />
+      </concept>
       <concept id="1205679737078" name="jetbrains.mps.baseLanguage.collections.structure.SortOperation" flags="nn" index="2S7cBI">
         <child id="1205679832066" name="ascending" index="2S7zOq" />
       </concept>
@@ -385,6 +398,7 @@
         <child id="4611582986551314344" name="requestedType" index="UnYnz" />
       </concept>
       <concept id="1171391069720" name="jetbrains.mps.baseLanguage.collections.structure.GetIndexOfOperation" flags="nn" index="2WmjW8" />
+      <concept id="1160666733551" name="jetbrains.mps.baseLanguage.collections.structure.AddAllElementsOperation" flags="nn" index="X8dFx" />
       <concept id="1162935959151" name="jetbrains.mps.baseLanguage.collections.structure.GetSizeOperation" flags="nn" index="34oBXx" />
       <concept id="1240325842691" name="jetbrains.mps.baseLanguage.collections.structure.AsSequenceOperation" flags="nn" index="39bAoz" />
       <concept id="5232196642625574978" name="jetbrains.mps.baseLanguage.collections.structure.HeadListOperation" flags="nn" index="1eb2ty">
@@ -395,6 +409,14 @@
       </concept>
       <concept id="1201792049884" name="jetbrains.mps.baseLanguage.collections.structure.TranslateOperation" flags="nn" index="3goQfb" />
       <concept id="1178286324487" name="jetbrains.mps.baseLanguage.collections.structure.SortDirection" flags="nn" index="1nlBCl" />
+      <concept id="1197683403723" name="jetbrains.mps.baseLanguage.collections.structure.MapType" flags="in" index="3rvAFt">
+        <child id="1197683466920" name="keyType" index="3rvQeY" />
+        <child id="1197683475734" name="valueType" index="3rvSg0" />
+      </concept>
+      <concept id="1197686869805" name="jetbrains.mps.baseLanguage.collections.structure.HashMapCreator" flags="nn" index="3rGOSV">
+        <child id="1197687026896" name="keyType" index="3rHrn6" />
+        <child id="1197687035757" name="valueType" index="3rHtpV" />
+      </concept>
       <concept id="1225621920911" name="jetbrains.mps.baseLanguage.collections.structure.InsertElementOperation" flags="nn" index="1sK_Qi">
         <child id="1225621943565" name="element" index="1sKFgg" />
         <child id="1225621960341" name="index" index="1sKJu8" />
@@ -412,6 +434,10 @@
       <concept id="1225727723840" name="jetbrains.mps.baseLanguage.collections.structure.FindFirstOperation" flags="nn" index="1z4cxt" />
       <concept id="1202120902084" name="jetbrains.mps.baseLanguage.collections.structure.WhereOperation" flags="nn" index="3zZkjj" />
       <concept id="1202128969694" name="jetbrains.mps.baseLanguage.collections.structure.SelectOperation" flags="nn" index="3$u5V9" />
+      <concept id="1197932370469" name="jetbrains.mps.baseLanguage.collections.structure.MapElement" flags="nn" index="3EllGN">
+        <child id="1197932505799" name="map" index="3ElQJh" />
+        <child id="1197932525128" name="key" index="3ElVtu" />
+      </concept>
       <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
       <concept id="1172254888721" name="jetbrains.mps.baseLanguage.collections.structure.ContainsOperation" flags="nn" index="3JPx81" />
       <concept id="1522217801069396578" name="jetbrains.mps.baseLanguage.collections.structure.FoldLeftOperation" flags="nn" index="1MD8d$">
@@ -690,6 +716,38 @@
       </node>
       <node concept="3Tm1VV" id="5vGqiR9MhWn" role="1B3o_S" />
       <node concept="3clFbS" id="5vGqiR9MhWo" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2bkPmS1R0m8" role="jymVt">
+      <property role="TrG5h" value="getFirstLineAlignRow" />
+      <node concept="P$JXv" id="2bkPmS1R0mc" role="lGtFl">
+        <node concept="TZ5HA" id="2bkPmS1R0md" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS1R0me" role="1dT_Ay">
+            <property role="1dT_AB" value="The first line of the container as a row of the {@link ColumnAlignment} that its parent does, or null if the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmS1R0mf" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS1R0mg" role="1dT_Ay">
+            <property role="1dT_AB" value="container has no such line (see {@link IndentLayout#getFirstLineAlignRow})." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2bkPmS1R0mh" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2bkPmS1R0mi" role="1B3o_S" />
+      <node concept="3uibUv" id="2bkPmS1R0mj" role="3clF45">
+        <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+      </node>
+      <node concept="37vLTG" id="2bkPmS1R0mk" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="2bkPmS1R0mm" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="2bkPmS1R0mn" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2bkPmS1R0mo" role="3clF47" />
     </node>
     <node concept="2tJIrI" id="ZjQ6tppp8E" role="jymVt" />
     <node concept="3Tm1VV" id="ZjQ6tpoyPo" role="1B3o_S" />
@@ -1211,6 +1269,177 @@
       <node concept="10P_77" id="1QBKgmDV6Fu" role="3clF45" />
       <node concept="3Tm1VV" id="1QBKgmDV5SA" role="1B3o_S" />
       <node concept="3clFbS" id="1QBKgmDV5SB" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2Z1i4cz3_fe" role="jymVt">
+      <property role="TrG5h" value="getLineBreakBeforeGroup" />
+      <node concept="P$JXv" id="2Z1i4cz3_fi" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4cz3_fj" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4cz3_fk" role="1dT_Ay">
+            <property role="1dT_AB" value="Cells with an equal line break group form one group. When a line of an indent layout is too long, the outermost" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4cz3_fl" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4cz3_fm" role="1dT_Ay">
+            <property role="1dT_AB" value="group on it is broken: every cell of that group that has it as its before-group starts a new line." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2Z1i4cz3_fn" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4cz3_fo" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4cz3_fp" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4cz3_fq" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2Z1i4cz3_fr" role="jymVt">
+      <property role="TrG5h" value="getLineBreakAfterGroup" />
+      <node concept="P$JXv" id="2Z1i4cz3_fv" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4cz3_fw" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4cz3_fx" role="1dT_Ay">
+            <property role="1dT_AB" value="Like {@link #getLineBreakBeforeGroup()}, but a broken group starts a new line after this cell." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2Z1i4cz3_fy" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4cz3_fz" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4cz3_f$" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4cz3_f_" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2Z1i4c$Pudy" role="jymVt">
+      <property role="TrG5h" value="getLineBreakClosingGroup" />
+      <node concept="P$JXv" id="2Z1i4c$PudA" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4c$PudB" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4c$PudC" role="1dT_Ay">
+            <property role="1dT_AB" value="Like {@link #getLineBreakBeforeGroup()}, but the line this cell starts is indented like the line the group starts on," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4c$PudD" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4c$PudE" role="1dT_Ay">
+            <property role="1dT_AB" value="as for a closing bracket." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2Z1i4c$PudF" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4c$PudG" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4c$PudH" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4c$PudI" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2jwXzmfQHQR" role="jymVt">
+      <property role="TrG5h" value="getLineBreakBlockGroup" />
+      <node concept="P$JXv" id="2jwXzmfQHQV" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmfQHQW" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmfQHQX" role="1dT_Ay">
+            <property role="1dT_AB" value="Makes this cell the block of a line break group. When the group is broken, the lines it starts are aligned with the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmfQHQY" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmfQHQZ" role="1dT_Ay">
+            <property role="1dT_AB" value="first column of this cell. If they don't fit there, the line breaks before this cell instead, and the block starts a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmfQHR0" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmfQHR1" role="1dT_Ay">
+            <property role="1dT_AB" value="line of its own." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2jwXzmfQHR2" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmfQHR3" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmfQHR4" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmfQHR5" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2jwXzmkqiOj" role="jymVt">
+      <property role="TrG5h" value="getAlignGroup" />
+      <node concept="P$JXv" id="2jwXzmkqiOn" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmkqiOo" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkqiOp" role="1dT_Ay">
+            <property role="1dT_AB" value="Cells with the same align group on consecutive lines of an indent layout, or on the first lines of containers next" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmkqiOq" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkqiOr" role="1dT_Ay">
+            <property role="1dT_AB" value="to each other in a vertical layout, are moved to the same column (see {@link ColumnAlignment}). If the rest of the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOLXG_5" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLXG_6" role="1dT_Ay">
+            <property role="1dT_AB" value="line after an aligned cell is broken into several lines, they are indented relative to the column the rest starts" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOLXG_7" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLXG_8" role="1dT_Ay">
+            <property role="1dT_AB" value="at, so that they stay right of the aligned cell." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2jwXzmkqiOs" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkqiOt" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmkqiOu" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmkqiOv" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="zmSkOQ9o2m" role="jymVt">
+      <property role="TrG5h" value="mayHaveLineBreakOrAlignGroups" />
+      <node concept="P$JXv" id="zmSkOQ9o2q" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOQ9o2r" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOQ9o2s" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether this cell or a cell below it may have a line break group, a block group or an align group. An indent layout" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOQ9o2t" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOQ9o2u" role="1dT_Ay">
+            <property role="1dT_AB" value="looks for the groups only in a container that may have them." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="zmSkOQ9o2v" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQ9o2w" role="3clF45" />
+      <node concept="3clFbS" id="zmSkOQ9o2x" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2jwXzmkqiOw" role="jymVt">
+      <property role="TrG5h" value="getAlignPadding" />
+      <node concept="P$JXv" id="2jwXzmkqiO$" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmkqiO_" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkqiOA" role="1dT_Ay">
+            <property role="1dT_AB" value="The space the parent layout puts before the first cell with an align group on the first line of this container, to" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmkqiOB" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkqiOC" role="1dT_Ay">
+            <property role="1dT_AB" value="align it with the cells of the containers next to it, or -1 if it isn't aligned with them." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkqiOD" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmkqiOE" role="3clF45" />
+      <node concept="3clFbS" id="2jwXzmkqiOF" role="3clF47" />
+    </node>
+    <node concept="3clFb_" id="2jwXzmkqiOG" role="jymVt">
+      <property role="TrG5h" value="setAlignPadding" />
+      <node concept="3Tm1VV" id="2jwXzmkqiOK" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmkqiOL" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmkqiOM" role="3clF46">
+        <property role="TrG5h" value="padding" />
+        <node concept="10Oyi0" id="2jwXzmkqiOO" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmkqiOP" role="3clF47" />
     </node>
     <node concept="3clFb_" id="3uJMZ8xBwaW" role="jymVt">
       <property role="TrG5h" value="getMaxWidth" />
@@ -1962,6 +2191,636 @@
     </node>
     <node concept="3uibUv" id="1XCA2wmsKJu" role="1zkMxy">
       <ref role="3uigEE" node="40e1npHrxV9" resolve="AbstractGridLayout" />
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlRXWv" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlRXWw" role="jymVt">
+      <property role="TrG5h" value="layout" />
+      <node concept="2AHcQZ" id="2jwXzmlRXW$" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlRXW_" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmlRXWA" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlRXWB" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlRXWD" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlRXWE" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="2jwXzmlRXWG" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="2jwXzmlRXWH" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlRXWI" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HNfRz7" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfRza" role="3clFbw">
+            <node concept="2YIFZM" id="5lAb6HNfRzd" role="3uHU7B">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfRze" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlRXWB" resolve="container" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfRzf" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfRzg" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfRzh" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXWJ" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmlRXWL" role="3clFbG">
+            <ref role="37wK5l" node="2jwXzmlRXXI" resolve="alignFirstLines" />
+            <node concept="37vLTw" id="2jwXzmlRXWM" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXWB" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXWN" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXWE" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXWO" role="3cqZAp">
+          <node concept="3nyPlj" id="2jwXzmlRXWQ" role="3clFbG">
+            <ref role="37wK5l" node="40e1npHrxVI" resolve="layout" />
+            <node concept="37vLTw" id="2jwXzmlRXWR" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXWB" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXWS" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXWE" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlRXWT" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlRXWU" role="jymVt">
+      <property role="TrG5h" value="getPreferredInnerSize" />
+      <node concept="2AHcQZ" id="2jwXzmlRXWY" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+      </node>
+      <node concept="2AHcQZ" id="2jwXzmlRXWZ" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlRXX0" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmlRXX1" role="3clF45">
+        <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmlRXX2" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlRXX4" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlRXX5" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="2jwXzmlRXX7" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="2jwXzmlRXX8" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlRXX9" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HNfRzi" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfRzl" role="3clFbw">
+            <node concept="2YIFZM" id="5lAb6HNfRzo" role="3uHU7B">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfRzp" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlRXX2" resolve="container" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfRzq" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfRzr" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfRzs" role="3cqZAp">
+              <node concept="10M0yZ" id="5lAb6HNfRzt" role="3cqZAk">
+                <ref role="1PxDUh" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                <ref role="3cqZAo" to="rtot:3bNiYZ6T7Wm" resolve="ZERO" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXXa" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmlRXXc" role="3clFbG">
+            <ref role="37wK5l" node="2jwXzmlRXXI" resolve="alignFirstLines" />
+            <node concept="37vLTw" id="2jwXzmlRXXd" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXX2" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXXe" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXX5" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXXf" role="3cqZAp">
+          <node concept="3nyPlj" id="2jwXzmlRXXh" role="3clFbG">
+            <ref role="37wK5l" node="40e1npHrxWd" resolve="getPreferredInnerSize" />
+            <node concept="37vLTw" id="2jwXzmlRXXi" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXX2" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXXj" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXX5" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlRXXk" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HNfRzu" role="jymVt">
+      <property role="TrG5h" value="getMinInnerSize" />
+      <node concept="2AHcQZ" id="5lAb6HNfRzy" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+      </node>
+      <node concept="2AHcQZ" id="5lAb6HNfRzz" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="5lAb6HNfRz$" role="1B3o_S" />
+      <node concept="3uibUv" id="5lAb6HNfRz_" role="3clF45">
+        <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HNfRzA" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="5lAb6HNfRzC" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HNfRzD" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="5lAb6HNfRzF" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="5lAb6HNfRzG" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5lAb6HNfRzH" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HNfRzI" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfRzL" role="3clFbw">
+            <node concept="2YIFZM" id="5lAb6HNfRzO" role="3uHU7B">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfRzP" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HNfRzA" resolve="container" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfRzQ" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfRzR" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfRzS" role="3cqZAp">
+              <node concept="10M0yZ" id="5lAb6HNfRzT" role="3cqZAk">
+                <ref role="1PxDUh" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                <ref role="3cqZAo" to="rtot:3bNiYZ6T7Wm" resolve="ZERO" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HNfRzU" role="3cqZAp">
+          <node concept="3nyPlj" id="5lAb6HNfRzW" role="3clFbG">
+            <ref role="37wK5l" node="40e1npHrxWq" resolve="getMinInnerSize" />
+            <node concept="37vLTw" id="5lAb6HNfRzX" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HNfRzA" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HNfRzY" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HNfRzD" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="5lAb6HNfRzZ" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HNfR$0" role="jymVt">
+      <property role="TrG5h" value="getMaxInnerSize" />
+      <node concept="2AHcQZ" id="5lAb6HNfR$4" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+      </node>
+      <node concept="2AHcQZ" id="5lAb6HNfR$5" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="5lAb6HNfR$6" role="1B3o_S" />
+      <node concept="3uibUv" id="5lAb6HNfR$7" role="3clF45">
+        <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HNfR$8" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="5lAb6HNfR$a" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HNfR$b" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="5lAb6HNfR$d" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="5lAb6HNfR$e" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5lAb6HNfR$f" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HNfR$g" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfR$j" role="3clFbw">
+            <node concept="2YIFZM" id="5lAb6HNfR$m" role="3uHU7B">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfR$n" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HNfR$8" resolve="container" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfR$o" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfR$p" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfR$q" role="3cqZAp">
+              <node concept="10M0yZ" id="5lAb6HNfR$r" role="3cqZAk">
+                <ref role="1PxDUh" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                <ref role="3cqZAo" to="rtot:JPngvNsflE" resolve="UNLIMITED_SIZE" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HNfR$s" role="3cqZAp">
+          <node concept="3nyPlj" id="5lAb6HNfR$u" role="3clFbG">
+            <ref role="37wK5l" node="40e1npHrxWB" resolve="getMaxInnerSize" />
+            <node concept="37vLTw" id="5lAb6HNfR$v" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HNfR$8" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HNfR$w" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HNfR$b" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="5lAb6HNfR$x" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlRXXl" role="jymVt">
+      <property role="TrG5h" value="getAscent" />
+      <node concept="2AHcQZ" id="2jwXzmlRXXp" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlRXXq" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmlRXXr" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlRXXs" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlRXXu" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlRXXv" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="3uibUv" id="2jwXzmlRXXx" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlRXXy" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HNfR$y" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfR$_" role="3clFbw">
+            <node concept="2YIFZM" id="5lAb6HNfR$C" role="3uHU7B">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfR$D" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlRXXs" resolve="container" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfR$E" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfR$F" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfR$G" role="3cqZAp">
+              <node concept="3cmrfG" id="5lAb6HNfR$H" role="3cqZAk">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXXz" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmlRXX_" role="3clFbG">
+            <ref role="37wK5l" node="2jwXzmlRXXI" resolve="alignFirstLines" />
+            <node concept="37vLTw" id="2jwXzmlRXXA" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXXs" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXXB" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXXv" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlRXXC" role="3cqZAp">
+          <node concept="3nyPlj" id="2jwXzmlRXXE" role="3clFbG">
+            <ref role="37wK5l" node="40e1npHrxWO" resolve="getAscent" />
+            <node concept="37vLTw" id="2jwXzmlRXXF" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXXs" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlRXXG" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlRXXv" resolve="sizeConstraint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="5lAb6HNfR$I" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HNfR$J" role="jymVt">
+      <property role="TrG5h" value="getCellsForSelectionPainting" />
+      <node concept="2AHcQZ" id="5lAb6HNfR$N" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="5lAb6HNfR$O" role="1B3o_S" />
+      <node concept="A3Dl8" id="5lAb6HNfR$P" role="3clF45">
+        <node concept="3uibUv" id="5lAb6HNfR$R" role="A3Ik2">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HNfR$S" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="5lAb6HNfR$U" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5lAb6HNfR$V" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HNfR$W" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HNfR$Z" role="3cpWs9">
+            <property role="TrG5h" value="enclosingLayout" />
+            <node concept="3uibUv" id="5lAb6HNfR_1" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
+            </node>
+            <node concept="2YIFZM" id="5lAb6HNfR_2" role="33vP2m">
+              <ref role="1Pybhc" node="40e1npHzpxe" resolve="IndentLayout" />
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="5lAb6HNfR_3" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HNfR$S" resolve="container" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5lAb6HNfR_4" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HNfR_7" role="3clFbw">
+            <node concept="37vLTw" id="5lAb6HNfR_a" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HNfR$Z" resolve="enclosingLayout" />
+            </node>
+            <node concept="10Nm6u" id="5lAb6HNfR_b" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5lAb6HNfR_c" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HNfR_d" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HNfR_e" role="3cqZAk">
+                <node concept="37vLTw" id="5lAb6HNfR_h" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HNfR$Z" resolve="enclosingLayout" />
+                </node>
+                <node concept="liA8E" id="5lAb6HNfR_i" role="2OqNvi">
+                  <ref role="37wK5l" node="6m4uG_HCqLu" resolve="getCellsForSelectionPainting" />
+                  <node concept="37vLTw" id="5lAb6HNfR_j" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HNfR$S" resolve="container" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HNfR_k" role="3cqZAp">
+          <node concept="3nyPlj" id="5lAb6HNfR_m" role="3clFbG">
+            <ref role="37wK5l" node="6m4uG_HCdIe" resolve="getCellsForSelectionPainting" />
+            <node concept="37vLTw" id="5lAb6HNfR_n" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HNfR$S" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlRXXH" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlRXXI" role="jymVt">
+      <property role="TrG5h" value="alignFirstLines" />
+      <node concept="P$JXv" id="2jwXzmlRXXM" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlRXXN" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlRXXO" role="1dT_Ay">
+            <property role="1dT_AB" value="Aligns the cells with an align group on the first lines of the children laid out by an {@link IndentLayout} (see" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmlRXXP" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlRXXQ" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link ColumnAlignment} and {@link ILayoutableContainer#getFirstLineAlignRow})." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlRXXR" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmlRXXS" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlRXXT" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlRXXV" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlRXXW" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="3uibUv" id="2jwXzmlRXXY" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlRXXZ" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmlRXY0" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlRXY3" role="3cpWs9">
+            <property role="TrG5h" value="children" />
+            <node concept="_YKpA" id="2jwXzmlRXY5" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmlRXY7" role="_ZDj9">
+                <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlRXY8" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmlRXYb" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlRXXT" resolve="container" />
+              </node>
+              <node concept="liA8E" id="2jwXzmlRXYc" role="2OqNvi">
+                <ref role="37wK5l" node="ZjQ6tpoyQj" resolve="getChildren" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlRXYd" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlRXYg" role="3cpWs9">
+            <property role="TrG5h" value="rows" />
+            <node concept="_YKpA" id="2jwXzmlRXYi" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmlRXYk" role="_ZDj9">
+                <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2jwXzmlRXYl" role="33vP2m">
+              <node concept="Tc6Ow" id="2jwXzmlRXYn" role="2ShVmc">
+                <node concept="3uibUv" id="2jwXzmlRXYo" role="HW$YZ">
+                  <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlRXYp" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlRXYs" role="3cpWs9">
+            <property role="TrG5h" value="hasRows" />
+            <node concept="10P_77" id="2jwXzmlRXYu" role="1tU5fm" />
+            <node concept="3clFbT" id="2jwXzmlRXYv" role="33vP2m">
+              <property role="3clFbU" value="false" />
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="2jwXzmlRXYw" role="3cqZAp">
+          <node concept="2GrKxI" id="2jwXzmlRXY$" role="2Gsz3X">
+            <property role="TrG5h" value="child" />
+          </node>
+          <node concept="37vLTw" id="2jwXzmlRXY_" role="2GsD0m">
+            <ref role="3cqZAo" node="2jwXzmlRXY3" resolve="children" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlRXYA" role="2LFqv$">
+            <node concept="3cpWs8" id="2jwXzmlRXYB" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmlRXYE" role="3cpWs9">
+                <property role="TrG5h" value="row" />
+                <node concept="3uibUv" id="2jwXzmlRXYG" role="1tU5fm">
+                  <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+                </node>
+                <node concept="1eOMI4" id="2bkPmS25G8P" role="33vP2m">
+                  <node concept="3K4zz7" id="2bkPmS25G8R" role="1eOMHV">
+                    <node concept="2ZW3vV" id="2bkPmS25G8V" role="3K4Cdx">
+                      <node concept="2GrUjf" id="2bkPmS25G8Y" role="2ZW6bz">
+                        <ref role="2Gs0qQ" node="2jwXzmlRXY$" resolve="child" />
+                      </node>
+                      <node concept="3uibUv" id="2bkPmS25G8Z" role="2ZW6by">
+                        <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="2bkPmS25G90" role="3K4E3e">
+                      <node concept="1eOMI4" id="2bkPmS25G93" role="2Oq$k0">
+                        <node concept="10QFUN" id="2bkPmS25G95" role="1eOMHV">
+                          <node concept="3uibUv" id="2bkPmS25G98" role="10QFUM">
+                            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                          </node>
+                          <node concept="2GrUjf" id="2bkPmS25G99" role="10QFUP">
+                            <ref role="2Gs0qQ" node="2jwXzmlRXY$" resolve="child" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="2bkPmS25G9a" role="2OqNvi">
+                        <ref role="37wK5l" node="2bkPmS1R0m8" resolve="getFirstLineAlignRow" />
+                        <node concept="37vLTw" id="2bkPmS25G9b" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmlRXXW" resolve="sizeConstraint" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="2bkPmS25G9c" role="3K4GZi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlRY0c" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmlRY0e" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmlRY0h" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmlRXYs" resolve="hasRows" />
+                </node>
+                <node concept="22lmx$" id="2jwXzmlRY0i" role="37vLTx">
+                  <node concept="37vLTw" id="2jwXzmlRY0l" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmlRXYs" resolve="hasRows" />
+                  </node>
+                  <node concept="3y3z36" id="2jwXzmlRY0m" role="3uHU7w">
+                    <node concept="37vLTw" id="2jwXzmlRY0p" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmlRXYE" resolve="row" />
+                    </node>
+                    <node concept="10Nm6u" id="2jwXzmlRY0q" role="3uHU7w" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlRY0r" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlRY0t" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmlRY0w" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlRXYg" resolve="rows" />
+                </node>
+                <node concept="TSZUe" id="2jwXzmlRY0x" role="2OqNvi">
+                  <node concept="37vLTw" id="2jwXzmlRY0z" role="25WWJ7">
+                    <ref role="3cqZAo" node="2jwXzmlRXYE" resolve="row" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlRY0$" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlRY0B" role="3cpWs9">
+            <property role="TrG5h" value="paddings" />
+            <node concept="10Q1$e" id="2jwXzmlRY0D" role="1tU5fm">
+              <node concept="10Oyi0" id="2jwXzmlRY0F" role="10Q1$1" />
+            </node>
+            <node concept="1eOMI4" id="2jwXzmlRY0G" role="33vP2m">
+              <node concept="3K4zz7" id="2jwXzmlRY0I" role="1eOMHV">
+                <node concept="37vLTw" id="2jwXzmlRY0M" role="3K4Cdx">
+                  <ref role="3cqZAo" node="2jwXzmlRXYs" resolve="hasRows" />
+                </node>
+                <node concept="2YIFZM" id="2jwXzmlRY0N" role="3K4E3e">
+                  <ref role="1Pybhc" node="2jwXzmkq9t_" resolve="ColumnAlignment" />
+                  <ref role="37wK5l" node="2jwXzmkq9tD" resolve="align" />
+                  <node concept="37vLTw" id="2jwXzmlRY0O" role="37wK5m">
+                    <ref role="3cqZAo" node="2jwXzmlRXYg" resolve="rows" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="2jwXzmlRY0P" role="3K4GZi" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmlRY0Q" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlRY0T" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmlRY0V" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmlRY0W" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmlRY0X" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmlRY10" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmlRY0T" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlRY11" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmlRY14" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlRXY3" resolve="children" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmlRY15" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmlRY16" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmlRY18" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmlRY0T" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlRY19" role="2LFqv$">
+            <node concept="3clFbF" id="2jwXzmlRY1a" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlRY1c" role="3clFbG">
+                <node concept="1y4W85" id="2jwXzmlRY1f" role="2Oq$k0">
+                  <node concept="37vLTw" id="2jwXzmlRY1i" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmlRXY3" resolve="children" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmlRY1j" role="1y58nS">
+                    <ref role="3cqZAo" node="2jwXzmlRY0T" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="2jwXzmlRY1k" role="2OqNvi">
+                  <ref role="37wK5l" node="2jwXzmkqiOG" resolve="setAlignPadding" />
+                  <node concept="3K4zz7" id="2jwXzmlRY1l" role="37wK5m">
+                    <node concept="3clFbC" id="2jwXzmlRY1p" role="3K4Cdx">
+                      <node concept="37vLTw" id="2jwXzmlRY1s" role="3uHU7B">
+                        <ref role="3cqZAo" node="2jwXzmlRY0B" resolve="paddings" />
+                      </node>
+                      <node concept="10Nm6u" id="2jwXzmlRY1t" role="3uHU7w" />
+                    </node>
+                    <node concept="3cmrfG" id="2jwXzmlRY1u" role="3K4E3e">
+                      <property role="3cmrfH" value="-1" />
+                    </node>
+                    <node concept="AH0OO" id="zmSkOLXVGA" role="3K4GZi">
+                      <node concept="37vLTw" id="zmSkOLXVGD" role="AHHXb">
+                        <ref role="3cqZAo" node="2jwXzmlRY0B" resolve="paddings" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkOLXVGE" role="AHEQo">
+                        <ref role="3cqZAo" node="2jwXzmlRY0T" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="40e1npHrxV9">
@@ -4768,6 +5627,15 @@
             <node concept="10Nm6u" id="7ndnMNt8VGl" role="33vP2m" />
           </node>
         </node>
+        <node concept="3cpWs8" id="zmSkOYhBys" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYhByv" role="3cpWs9">
+            <property role="TrG5h" value="wantedWidths" />
+            <node concept="10Q1$e" id="zmSkOYhByx" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkOYhByz" role="10Q1$1" />
+            </node>
+            <node concept="10Nm6u" id="zmSkOYhBy$" role="33vP2m" />
+          </node>
+        </node>
         <node concept="3cpWs8" id="17yTjuE1_a" role="3cqZAp">
           <node concept="3cpWsn" id="17yTjuE1_d" role="3cpWs9">
             <property role="TrG5h" value="timeout" />
@@ -4833,6 +5701,28 @@
                     </node>
                   </node>
                 </node>
+                <node concept="3clFbF" id="zmSkOYhBy_" role="3cqZAp">
+                  <node concept="37vLTI" id="zmSkOYhByB" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOYhByE" role="37vLTJ">
+                      <ref role="3cqZAo" node="zmSkOYhByv" resolve="wantedWidths" />
+                    </node>
+                    <node concept="2ShNRf" id="zmSkOYhByF" role="37vLTx">
+                      <node concept="3$_iS1" id="zmSkOYhByH" role="2ShVmc">
+                        <node concept="10Oyi0" id="zmSkOYhByK" role="3$_nBY" />
+                        <node concept="3$GHV9" id="zmSkOYhByL" role="3$GQph">
+                          <node concept="2OqwBi" id="zmSkOYhByM" role="3$I4v7">
+                            <node concept="37vLTw" id="zmSkOYhByP" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1XCA2wmskek" resolve="grid" />
+                            </node>
+                            <node concept="liA8E" id="zmSkOYhByQ" role="2OqNvi">
+                              <ref role="37wK5l" node="40e1npHtdUj" resolve="getSizeX" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
                 <node concept="1Dw8fO" id="7ndnMNt8Szb" role="3cqZAp">
                   <node concept="3clFbS" id="7ndnMNt8Szd" role="2LFqv$">
                     <node concept="3clFbF" id="7ndnMNt8Twh" role="3cqZAp">
@@ -4852,6 +5742,29 @@
                           </node>
                           <node concept="37vLTw" id="7ndnMNt8Twf" role="AHHXb">
                             <ref role="3cqZAo" node="7ndnMNt8S8k" resolve="columnMinWidths" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="zmSkOYhByR" role="3cqZAp">
+                      <node concept="37vLTI" id="zmSkOYhByT" role="3clFbG">
+                        <node concept="AH0OO" id="zmSkOYhByW" role="37vLTJ">
+                          <node concept="37vLTw" id="zmSkOYhByZ" role="AHHXb">
+                            <ref role="3cqZAo" node="zmSkOYhByv" resolve="wantedWidths" />
+                          </node>
+                          <node concept="37vLTw" id="zmSkOYhBz0" role="AHEQo">
+                            <ref role="3cqZAo" node="7ndnMNt8Sze" resolve="x" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="zmSkOYhBz1" role="37vLTx">
+                          <node concept="37vLTw" id="zmSkOYhBz4" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1XCA2wmskek" resolve="grid" />
+                          </node>
+                          <node concept="liA8E" id="zmSkOYhBz5" role="2OqNvi">
+                            <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                            <node concept="37vLTw" id="zmSkOYhBz6" role="37wK5m">
+                              <ref role="3cqZAo" node="7ndnMNt8Sze" resolve="x" />
+                            </node>
                           </node>
                         </node>
                       </node>
@@ -5148,145 +6061,11 @@
               </node>
             </node>
             <node concept="3clFbH" id="17yTjuDXAz" role="3cqZAp" />
-            <node concept="3SKdUt" id="6SVXTgI2ul8" role="3cqZAp">
-              <node concept="1PaTwC" id="7WTFIQIcXsN" role="1aUNEU">
-                <node concept="3oM_SD" id="7WTFIQIcXsO" role="1PaTwD">
-                  <property role="3oM_SC" value="update" />
-                </node>
-                <node concept="3oM_SD" id="7WTFIQIcXsP" role="1PaTwD">
-                  <property role="3oM_SC" value="heights" />
-                </node>
-              </node>
-            </node>
-            <node concept="2Gpval" id="6SVXTgI2h7Q" role="3cqZAp">
-              <node concept="2GrKxI" id="6SVXTgI2h7R" role="2Gsz3X">
-                <property role="TrG5h" value="element" />
-              </node>
-              <node concept="3clFbS" id="6SVXTgI2h7S" role="2LFqv$">
-                <node concept="3cpWs8" id="6SVXTgI2h7T" role="3cqZAp">
-                  <node concept="3cpWsn" id="6SVXTgI2h7U" role="3cpWs9">
-                    <property role="TrG5h" value="childSizeConstraint" />
-                    <node concept="3uibUv" id="6SVXTgI2h7V" role="1tU5fm">
-                      <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
-                    </node>
-                    <node concept="2YIFZM" id="6SVXTgI2h7W" role="33vP2m">
-                      <ref role="37wK5l" to="rtot:7ndnMNt6JtZ" resolve="limitedWidth" />
-                      <ref role="1Pybhc" to="rtot:ZjQ6tpoDFn" resolve="Size" />
-                      <node concept="2OqwBi" id="6SVXTgI2h7X" role="37wK5m">
-                        <node concept="2GrUjf" id="6SVXTgI2h7Y" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="6SVXTgI2h7R" resolve="element" />
-                        </node>
-                        <node concept="liA8E" id="6SVXTgI2h7Z" role="2OqNvi">
-                          <ref role="37wK5l" node="40e1npHvZeS" resolve="getWidth" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3cpWs8" id="6SVXTgI2h80" role="3cqZAp">
-                  <node concept="3cpWsn" id="6SVXTgI2h81" role="3cpWs9">
-                    <property role="TrG5h" value="preferredSize" />
-                    <node concept="3uibUv" id="6SVXTgI2h82" role="1tU5fm">
-                      <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
-                    </node>
-                    <node concept="2OqwBi" id="6SVXTgI2h83" role="33vP2m">
-                      <node concept="2OqwBi" id="6SVXTgI2h84" role="2Oq$k0">
-                        <node concept="2GrUjf" id="6SVXTgI2h85" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="6SVXTgI2h7R" resolve="element" />
-                        </node>
-                        <node concept="liA8E" id="6SVXTgI2h86" role="2OqNvi">
-                          <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="6SVXTgI2h87" role="2OqNvi">
-                        <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
-                        <node concept="37vLTw" id="6SVXTgI2h88" role="37wK5m">
-                          <ref role="3cqZAo" node="6SVXTgI2h7U" resolve="childSizeConstraint" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3cpWs8" id="6SVXTgI2h89" role="3cqZAp">
-                  <node concept="3cpWsn" id="6SVXTgI2h8a" role="3cpWs9">
-                    <property role="TrG5h" value="ascent" />
-                    <node concept="10Oyi0" id="6SVXTgI2h8b" role="1tU5fm" />
-                    <node concept="2OqwBi" id="6SVXTgI2h8c" role="33vP2m">
-                      <node concept="2OqwBi" id="6SVXTgI2h8d" role="2Oq$k0">
-                        <node concept="2GrUjf" id="6SVXTgI2h8e" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="6SVXTgI2h7R" resolve="element" />
-                        </node>
-                        <node concept="liA8E" id="6SVXTgI2h8f" role="2OqNvi">
-                          <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="6SVXTgI2h8g" role="2OqNvi">
-                        <ref role="37wK5l" node="40e1npHncHU" resolve="getAscent" />
-                        <node concept="37vLTw" id="6SVXTgI2h8h" role="37wK5m">
-                          <ref role="3cqZAo" node="6SVXTgI2h81" resolve="preferredSize" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbF" id="6SVXTgI2h8i" role="3cqZAp">
-                  <node concept="2OqwBi" id="6SVXTgI2h8j" role="3clFbG">
-                    <node concept="2GrUjf" id="6SVXTgI2h8k" role="2Oq$k0">
-                      <ref role="2Gs0qQ" node="6SVXTgI2h7R" resolve="element" />
-                    </node>
-                    <node concept="liA8E" id="6SVXTgI2h8l" role="2OqNvi">
-                      <ref role="37wK5l" node="40e1npHvQOx" resolve="extendHeight" />
-                      <node concept="37vLTw" id="6SVXTgI2h8m" role="37wK5m">
-                        <ref role="3cqZAo" node="6SVXTgI2h8a" resolve="ascent" />
-                      </node>
-                      <node concept="3cpWsd" id="6SVXTgI2h8n" role="37wK5m">
-                        <node concept="37vLTw" id="6SVXTgI2h8o" role="3uHU7w">
-                          <ref role="3cqZAo" node="6SVXTgI2h8a" resolve="ascent" />
-                        </node>
-                        <node concept="2OqwBi" id="6SVXTgI2h8p" role="3uHU7B">
-                          <node concept="37vLTw" id="6SVXTgI2h8q" role="2Oq$k0">
-                            <ref role="3cqZAo" node="6SVXTgI2h81" resolve="preferredSize" />
-                          </node>
-                          <node concept="liA8E" id="6SVXTgI2h8r" role="2OqNvi">
-                            <ref role="37wK5l" to="rtot:ZjQ6tpoDOC" resolve="getHeight" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="2OqwBi" id="4BfDHEqdui" role="2GsD0m">
-                <node concept="2OqwBi" id="6SVXTgI2h8s" role="2Oq$k0">
-                  <node concept="37vLTw" id="6SVXTgI2h8x" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1XCA2wmskek" resolve="grid" />
-                  </node>
-                  <node concept="liA8E" id="6SVXTgI2h8u" role="2OqNvi">
-                    <ref role="37wK5l" node="40e1npHwxQb" resolve="getValidElements" />
-                  </node>
-                </node>
-                <node concept="2S7cBI" id="4BfDHEqdFj" role="2OqNvi">
-                  <node concept="1bVj0M" id="4BfDHEqdFl" role="23t8la">
-                    <node concept="3clFbS" id="4BfDHEqdFm" role="1bW5cS">
-                      <node concept="3clFbF" id="4BfDHEqdIn" role="3cqZAp">
-                        <node concept="2OqwBi" id="4BfDHEqdLo" role="3clFbG">
-                          <node concept="37vLTw" id="4BfDHEqdIm" role="2Oq$k0">
-                            <ref role="3cqZAo" node="524LU1t$dFL" resolve="it" />
-                          </node>
-                          <node concept="liA8E" id="4BfDHEqdQF" role="2OqNvi">
-                            <ref role="37wK5l" node="4BfDHEq63y" resolve="getRowSpan" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="gl6BB" id="524LU1t$dFL" role="1bW2Oz">
-                      <property role="TrG5h" value="it" />
-                      <node concept="2jxLKc" id="524LU1t$dFM" role="1tU5fm" />
-                    </node>
-                  </node>
-                  <node concept="1nlBCl" id="4BfDHEqdFp" role="2S7zOq">
-                    <property role="3clFbU" value="true" />
-                  </node>
+            <node concept="3clFbF" id="zmSkOYhBz7" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkOYhBz9" role="3clFbG">
+                <ref role="37wK5l" node="zmSkOYekAb" resolve="extendHeights" />
+                <node concept="37vLTw" id="zmSkOYhBza" role="37wK5m">
+                  <ref role="3cqZAo" node="1XCA2wmskek" resolve="grid" />
                 </node>
               </node>
             </node>
@@ -5436,6 +6215,27 @@
             </node>
             <node concept="3cmrfG" id="5h2rxDjVCbh" role="3uHU7w">
               <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOYhBzb" role="3cqZAp">
+          <node concept="3y3z36" id="zmSkOYhBze" role="3clFbw">
+            <node concept="37vLTw" id="zmSkOYhBzh" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOYhByv" resolve="wantedWidths" />
+            </node>
+            <node concept="10Nm6u" id="zmSkOYhBzi" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="zmSkOYhBzj" role="3clFbx">
+            <node concept="3clFbF" id="zmSkOYhBzk" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkOYhBzm" role="3clFbG">
+                <ref role="37wK5l" node="zmSkOYgyhi" resolve="fitColumnsToCells" />
+                <node concept="37vLTw" id="zmSkOYhBzn" role="37wK5m">
+                  <ref role="3cqZAo" node="1XCA2wmskek" resolve="grid" />
+                </node>
+                <node concept="37vLTw" id="zmSkOYhBzt" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOYhByv" resolve="wantedWidths" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -5700,6 +6500,1422 @@
               </node>
               <node concept="liA8E" id="4rMwD1Wpq8f" role="2OqNvi">
                 <ref role="37wK5l" to="rtot:7ndnMNt6whe" resolve="isHeightLimited" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOYgyhi" role="jymVt">
+      <property role="TrG5h" value="fitColumnsToCells" />
+      <node concept="P$JXv" id="zmSkOYgyhm" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOYgyhn" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYgyho" role="1dT_Ay">
+            <property role="1dT_AB" value="Once the columns are scaled down, the cells of a column may break into lines narrower than the column. Such a column" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYgyhp" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYgyhq" role="1dT_Ay">
+            <property role="1dT_AB" value="becomes as wide as its cells, so that no space is left between them and the next column. The width this frees goes to" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYgyhr" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYgyhs" role="1dT_Ay">
+            <property role="1dT_AB" value="the columns that are narrower than &lt;code&gt;wantedWidths&lt;/code&gt;: first to those it makes as wide as they want, the one that" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYgyht" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYgyhu" role="1dT_Ay">
+            <property role="1dT_AB" value="misses the least first, then to the others in proportion to what they miss. The rest goes to the last column, because" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOY$3wZ" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOY$3x0" role="1dT_Ay">
+            <property role="1dT_AB" value="the grid has to keep its width: its parent lays it out again within the width it took." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOYgyhv" role="1B3o_S" />
+      <node concept="3cqZAl" id="zmSkOYgyhw" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOYgyhx" role="3clF46">
+        <property role="TrG5h" value="grid" />
+        <node concept="3uibUv" id="zmSkOYgyhz" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHtdCs" resolve="Grid" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOYgyhB" role="3clF46">
+        <property role="TrG5h" value="wantedWidths" />
+        <node concept="10Q1$e" id="zmSkOYgyhD" role="1tU5fm">
+          <node concept="10Oyi0" id="zmSkOYgyhF" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOYgyhG" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOY$3x1" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOY$3x4" role="3cpWs9">
+            <property role="TrG5h" value="gridWidth" />
+            <node concept="10Oyi0" id="zmSkOY$3x6" role="1tU5fm" />
+            <node concept="2OqwBi" id="zmSkOY$3x7" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOY$3xa" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+              </node>
+              <node concept="liA8E" id="zmSkOY$3xb" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHvx8n" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOYgyhH" role="3cqZAp">
+          <node concept="1rXfSq" id="zmSkOYgyhJ" role="3clFbG">
+            <ref role="37wK5l" node="zmSkOYfjI8" resolve="shrinkColumnsToCells" />
+            <node concept="37vLTw" id="zmSkOYgyhK" role="37wK5m">
+              <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="zmSkOYgyhL" role="3cqZAp" />
+        <node concept="3cpWs8" id="zmSkOYgyhM" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYgyhP" role="3cpWs9">
+            <property role="TrG5h" value="freeWidth" />
+            <node concept="10Oyi0" id="zmSkOYgyhR" role="1tU5fm" />
+            <node concept="3cpWsd" id="zmSkOYgyhS" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOYgyhV" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOY$3x4" resolve="gridWidth" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOYgyhW" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOYgyhZ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                </node>
+                <node concept="liA8E" id="zmSkOYgyi0" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHvx8n" resolve="getWidth" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOY$3xc" role="3cqZAp">
+          <node concept="3eOSWO" id="zmSkOYEpvX" role="3clFbw">
+            <node concept="37vLTw" id="zmSkOYEpw0" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOYgyhP" resolve="freeWidth" />
+            </node>
+            <node concept="3cmrfG" id="zmSkOYEpw1" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOY$3xk" role="3clFbx">
+            <node concept="3cpWs8" id="zmSkOYEpw2" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYEpw5" role="3cpWs9">
+                <property role="TrG5h" value="columns" />
+                <node concept="_YKpA" id="zmSkOYEpw7" role="1tU5fm">
+                  <node concept="10Oyi0" id="zmSkOYEpw9" role="_ZDj9" />
+                </node>
+                <node concept="2ShNRf" id="zmSkOYEpwa" role="33vP2m">
+                  <node concept="Tc6Ow" id="zmSkOYEpwc" role="2ShVmc">
+                    <node concept="10Oyi0" id="zmSkOYEpwd" role="HW$YZ" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1Dw8fO" id="zmSkOYEpwe" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYEpwh" role="1Duv9x">
+                <property role="TrG5h" value="x" />
+                <node concept="10Oyi0" id="zmSkOYEpwj" role="1tU5fm" />
+                <node concept="3cmrfG" id="zmSkOYEpwk" role="33vP2m">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3eOVzh" id="zmSkOYEpwl" role="1Dwp0S">
+                <node concept="37vLTw" id="zmSkOYEpwo" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOYEpwh" resolve="x" />
+                </node>
+                <node concept="2OqwBi" id="zmSkOYEpwp" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOYEpws" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOYEpwt" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npHtdUj" resolve="getSizeX" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3uNrnE" id="zmSkOYEpwu" role="1Dwrff">
+                <node concept="37vLTw" id="zmSkOYEpww" role="2$L3a6">
+                  <ref role="3cqZAo" node="zmSkOYEpwh" resolve="x" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOYEpwx" role="2LFqv$">
+                <node concept="3clFbJ" id="zmSkOYEpwy" role="3cqZAp">
+                  <node concept="3eOVzh" id="zmSkOYEpw_" role="3clFbw">
+                    <node concept="2OqwBi" id="zmSkOYEpwC" role="3uHU7B">
+                      <node concept="37vLTw" id="zmSkOYEpwF" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYEpwG" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                        <node concept="37vLTw" id="zmSkOYEpwH" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOYEpwh" resolve="x" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="AH0OO" id="zmSkOYEpwI" role="3uHU7w">
+                      <node concept="37vLTw" id="zmSkOYEpwL" role="AHHXb">
+                        <ref role="3cqZAo" node="zmSkOYgyhB" resolve="wantedWidths" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkOYEpwM" role="AHEQo">
+                        <ref role="3cqZAo" node="zmSkOYEpwh" resolve="x" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="zmSkOYEpwN" role="3clFbx">
+                    <node concept="3clFbF" id="zmSkOYEpwO" role="3cqZAp">
+                      <node concept="2OqwBi" id="zmSkOYEpwQ" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkOYEpwT" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYEpw5" resolve="columns" />
+                        </node>
+                        <node concept="TSZUe" id="zmSkOYEpwU" role="2OqNvi">
+                          <node concept="37vLTw" id="zmSkOYEpwW" role="25WWJ7">
+                            <ref role="3cqZAo" node="zmSkOYEpwh" resolve="x" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYEpwX" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYEpx0" role="3cpWs9">
+                <property role="TrG5h" value="weights" />
+                <node concept="10Q1$e" id="zmSkOYEpx2" role="1tU5fm">
+                  <node concept="10OMs4" id="zmSkOYEpx4" role="10Q1$1" />
+                </node>
+                <node concept="2ShNRf" id="zmSkOYEpx5" role="33vP2m">
+                  <node concept="3$_iS1" id="zmSkOYEpx7" role="2ShVmc">
+                    <node concept="10OMs4" id="zmSkOYEpxa" role="3$_nBY" />
+                    <node concept="3$GHV9" id="zmSkOYEpxb" role="3$GQph">
+                      <node concept="2OqwBi" id="zmSkOYEpxc" role="3$I4v7">
+                        <node concept="37vLTw" id="zmSkOYEpxf" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYEpxg" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHtdUj" resolve="getSizeX" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYEpxh" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYEpxk" role="3cpWs9">
+                <property role="TrG5h" value="anyStillNarrow" />
+                <node concept="10P_77" id="zmSkOYEpxm" role="1tU5fm" />
+                <node concept="3clFbT" id="zmSkOYEpxn" role="33vP2m">
+                  <property role="3clFbU" value="false" />
+                </node>
+              </node>
+            </node>
+            <node concept="2Gpval" id="zmSkOYEpxo" role="3cqZAp">
+              <node concept="2GrKxI" id="zmSkOYEpxs" role="2Gsz3X">
+                <property role="TrG5h" value="x" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOYEpxt" role="2GsD0m">
+                <node concept="2OqwBi" id="zmSkOYEpxw" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOYEpxz" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYEpw5" resolve="columns" />
+                  </node>
+                  <node concept="2S7cBI" id="zmSkOYEpx$" role="2OqNvi">
+                    <node concept="1bVj0M" id="zmSkOYEpxE" role="23t8la">
+                      <node concept="gl6BB" id="zmSkOYEpxG" role="1bW2Oz">
+                        <property role="TrG5h" value="it" />
+                        <node concept="2jxLKc" id="zmSkOYEpxH" role="1tU5fm" />
+                      </node>
+                      <node concept="3clFbS" id="zmSkOYEpxI" role="1bW5cS">
+                        <node concept="3clFbF" id="zmSkOYEpxJ" role="3cqZAp">
+                          <node concept="3cpWsd" id="zmSkOYEpxL" role="3clFbG">
+                            <node concept="AH0OO" id="zmSkOYEpxO" role="3uHU7B">
+                              <node concept="37vLTw" id="zmSkOYEpxR" role="AHHXb">
+                                <ref role="3cqZAo" node="zmSkOYgyhB" resolve="wantedWidths" />
+                              </node>
+                              <node concept="37vLTw" id="zmSkOYEpxS" role="AHEQo">
+                                <ref role="3cqZAo" node="zmSkOYEpxG" resolve="it" />
+                              </node>
+                            </node>
+                            <node concept="2OqwBi" id="zmSkOYEpxT" role="3uHU7w">
+                              <node concept="37vLTw" id="zmSkOYEpxW" role="2Oq$k0">
+                                <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                              </node>
+                              <node concept="liA8E" id="zmSkOYEpxX" role="2OqNvi">
+                                <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                                <node concept="37vLTw" id="zmSkOYEpxY" role="37wK5m">
+                                  <ref role="3cqZAo" node="zmSkOYEpxG" resolve="it" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1nlBCl" id="zmSkOYEpxZ" role="2S7zOq">
+                      <property role="3clFbU" value="true" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="ANE8D" id="zmSkOYEpy0" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="zmSkOYEpy1" role="2LFqv$">
+                <node concept="3cpWs8" id="zmSkOYEpy2" role="3cqZAp">
+                  <node concept="3cpWsn" id="zmSkOYEpy5" role="3cpWs9">
+                    <property role="TrG5h" value="missing" />
+                    <node concept="10Oyi0" id="zmSkOYEpy7" role="1tU5fm" />
+                    <node concept="3cpWsd" id="zmSkOYEpy8" role="33vP2m">
+                      <node concept="AH0OO" id="zmSkOYEpyb" role="3uHU7B">
+                        <node concept="37vLTw" id="zmSkOYEpye" role="AHHXb">
+                          <ref role="3cqZAo" node="zmSkOYgyhB" resolve="wantedWidths" />
+                        </node>
+                        <node concept="2GrUjf" id="zmSkOYEpyf" role="AHEQo">
+                          <ref role="2Gs0qQ" node="zmSkOYEpxs" resolve="x" />
+                        </node>
+                      </node>
+                      <node concept="2OqwBi" id="zmSkOYEpyg" role="3uHU7w">
+                        <node concept="37vLTw" id="zmSkOYEpyj" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYEpyk" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                          <node concept="2GrUjf" id="zmSkOYEpyl" role="37wK5m">
+                            <ref role="2Gs0qQ" node="zmSkOYEpxs" resolve="x" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="zmSkOYEpym" role="3cqZAp">
+                  <node concept="2dkUwp" id="zmSkOYEpyp" role="3clFbw">
+                    <node concept="37vLTw" id="zmSkOYEpys" role="3uHU7B">
+                      <ref role="3cqZAo" node="zmSkOYEpy5" resolve="missing" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOYEpyt" role="3uHU7w">
+                      <ref role="3cqZAo" node="zmSkOYgyhP" resolve="freeWidth" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="zmSkOYEpyu" role="3clFbx">
+                    <node concept="3clFbF" id="zmSkOYEpyv" role="3cqZAp">
+                      <node concept="2OqwBi" id="zmSkOYEpyx" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkOYEpy$" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYEpy_" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHEk0E" resolve="setColumnWidth" />
+                          <node concept="2GrUjf" id="zmSkOYEpyA" role="37wK5m">
+                            <ref role="2Gs0qQ" node="zmSkOYEpxs" resolve="x" />
+                          </node>
+                          <node concept="AH0OO" id="zmSkOYEpyB" role="37wK5m">
+                            <node concept="37vLTw" id="zmSkOYEpyE" role="AHHXb">
+                              <ref role="3cqZAo" node="zmSkOYgyhB" resolve="wantedWidths" />
+                            </node>
+                            <node concept="2GrUjf" id="zmSkOYEpyF" role="AHEQo">
+                              <ref role="2Gs0qQ" node="zmSkOYEpxs" resolve="x" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="zmSkOYEpyG" role="3cqZAp">
+                      <node concept="d5anL" id="zmSkOYEpyI" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkOYEpyL" role="37vLTJ">
+                          <ref role="3cqZAo" node="zmSkOYgyhP" resolve="freeWidth" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOYEpyM" role="37vLTx">
+                          <ref role="3cqZAo" node="zmSkOYEpy5" resolve="missing" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="9aQIb" id="zmSkOYEpyN" role="9aQIa">
+                    <node concept="3clFbS" id="zmSkOYEpyP" role="9aQI4">
+                      <node concept="3clFbF" id="zmSkOYEpyQ" role="3cqZAp">
+                        <node concept="37vLTI" id="zmSkOYEpyS" role="3clFbG">
+                          <node concept="AH0OO" id="zmSkOYEpyV" role="37vLTJ">
+                            <node concept="37vLTw" id="zmSkOYEpyY" role="AHHXb">
+                              <ref role="3cqZAo" node="zmSkOYEpx0" resolve="weights" />
+                            </node>
+                            <node concept="2GrUjf" id="zmSkOYEpyZ" role="AHEQo">
+                              <ref role="2Gs0qQ" node="zmSkOYEpxs" resolve="x" />
+                            </node>
+                          </node>
+                          <node concept="37vLTw" id="zmSkOYEpz0" role="37vLTx">
+                            <ref role="3cqZAo" node="zmSkOYEpy5" resolve="missing" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbF" id="zmSkOYEpz1" role="3cqZAp">
+                        <node concept="37vLTI" id="zmSkOYEpz3" role="3clFbG">
+                          <node concept="37vLTw" id="zmSkOYEpz6" role="37vLTJ">
+                            <ref role="3cqZAo" node="zmSkOYEpxk" resolve="anyStillNarrow" />
+                          </node>
+                          <node concept="3clFbT" id="zmSkOYEpz7" role="37vLTx">
+                            <property role="3clFbU" value="true" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkOYEpz8" role="3cqZAp">
+              <node concept="1Wc70l" id="zmSkOYEpzb" role="3clFbw">
+                <node concept="37vLTw" id="zmSkOYEpze" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOYEpxk" resolve="anyStillNarrow" />
+                </node>
+                <node concept="3eOSWO" id="zmSkOYEpzf" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOYEpzi" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkOYgyhP" resolve="freeWidth" />
+                  </node>
+                  <node concept="3cmrfG" id="zmSkOYEpzj" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOYEpzk" role="3clFbx">
+                <node concept="3clFbF" id="zmSkOYEpzl" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkOYEpzn" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOYEpzq" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYEpzr" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHvfYV" resolve="scaleWidth" />
+                      <node concept="3cpWs3" id="zmSkOYEpzs" role="37wK5m">
+                        <node concept="2OqwBi" id="zmSkOYEpzv" role="3uHU7B">
+                          <node concept="37vLTw" id="zmSkOYEpzy" role="2Oq$k0">
+                            <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                          </node>
+                          <node concept="liA8E" id="zmSkOYEpzz" role="2OqNvi">
+                            <ref role="37wK5l" node="40e1npHvx8n" resolve="getWidth" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="zmSkOYEpz$" role="3uHU7w">
+                          <ref role="3cqZAo" node="zmSkOYgyhP" resolve="freeWidth" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="zmSkOYEpz_" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOYEpx0" resolve="weights" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOYEpzA" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkOYEpzC" role="3clFbG">
+                <ref role="37wK5l" node="zmSkOYfjI8" resolve="shrinkColumnsToCells" />
+                <node concept="37vLTw" id="zmSkOYEpzD" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="zmSkOYEpzE" role="3cqZAp" />
+            <node concept="3cpWs8" id="zmSkOYEpzF" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYEpzI" role="3cpWs9">
+                <property role="TrG5h" value="lastColumn" />
+                <node concept="10Oyi0" id="zmSkOYEpzK" role="1tU5fm" />
+                <node concept="3cpWsd" id="zmSkOYEpzL" role="33vP2m">
+                  <node concept="2OqwBi" id="zmSkOYEpzO" role="3uHU7B">
+                    <node concept="37vLTw" id="zmSkOYEpzR" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYEpzS" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHtdUj" resolve="getSizeX" />
+                    </node>
+                  </node>
+                  <node concept="3cmrfG" id="zmSkOYEpzT" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOYEpzU" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOYEpzW" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOYEpzZ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                </node>
+                <node concept="liA8E" id="zmSkOYEp$0" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHEk0E" resolve="setColumnWidth" />
+                  <node concept="37vLTw" id="zmSkOYEp$1" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOYEpzI" resolve="lastColumn" />
+                  </node>
+                  <node concept="3cpWsd" id="zmSkOYEp$2" role="37wK5m">
+                    <node concept="3cpWs3" id="zmSkOYEp$5" role="3uHU7B">
+                      <node concept="2OqwBi" id="zmSkOYEp$8" role="3uHU7B">
+                        <node concept="37vLTw" id="zmSkOYEp$b" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYEp$c" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                          <node concept="37vLTw" id="zmSkOYEp$d" role="37wK5m">
+                            <ref role="3cqZAo" node="zmSkOYEpzI" resolve="lastColumn" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="zmSkOYEp$e" role="3uHU7w">
+                        <ref role="3cqZAo" node="zmSkOY$3x4" resolve="gridWidth" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="zmSkOYEp$f" role="3uHU7w">
+                      <node concept="37vLTw" id="zmSkOYEp$i" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYEp$j" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npHvx8n" resolve="getWidth" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOYgylW" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOYgylY" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOYgym1" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+            </node>
+            <node concept="liA8E" id="zmSkOYgym2" role="2OqNvi">
+              <ref role="37wK5l" node="40e1npHvG5M" resolve="resetHeights" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOYgym3" role="3cqZAp">
+          <node concept="1rXfSq" id="zmSkOYgym5" role="3clFbG">
+            <ref role="37wK5l" node="zmSkOYekAb" resolve="extendHeights" />
+            <node concept="37vLTw" id="zmSkOYgym6" role="37wK5m">
+              <ref role="3cqZAo" node="zmSkOYgyhx" resolve="grid" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOYfjI8" role="jymVt">
+      <property role="TrG5h" value="shrinkColumnsToCells" />
+      <node concept="P$JXv" id="zmSkOYfjIc" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOYfjId" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYfjIe" role="1dT_Ay">
+            <property role="1dT_AB" value="Narrows each column to the width its cells take within it, unless one of them pushes it wider or would break into more" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYfjIf" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYfjIg" role="1dT_Ay">
+            <property role="1dT_AB" value="lines. A cell that spans several columns keeps the width it takes within them." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOYfjIh" role="1B3o_S" />
+      <node concept="3cqZAl" id="zmSkOYfjIi" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOYfjIj" role="3clF46">
+        <property role="TrG5h" value="grid" />
+        <node concept="3uibUv" id="zmSkOYfjIl" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHtdCs" resolve="Grid" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOYfjIm" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOYfjIn" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYfjIq" role="3cpWs9">
+            <property role="TrG5h" value="spanningElements" />
+            <node concept="_YKpA" id="zmSkOYfjIs" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkOYfjIu" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="zmSkOYfjIv" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOYfjIy" role="2Oq$k0">
+                <node concept="2OqwBi" id="zmSkOYfjI_" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOYfjIC" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOYfjID" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npHwxQb" resolve="getValidElements" />
+                  </node>
+                </node>
+                <node concept="3zZkjj" id="zmSkOYfjIE" role="2OqNvi">
+                  <node concept="1bVj0M" id="zmSkOYfjIJ" role="23t8la">
+                    <node concept="gl6BB" id="zmSkOYfjIL" role="1bW2Oz">
+                      <property role="TrG5h" value="it" />
+                      <node concept="2jxLKc" id="zmSkOYfjIM" role="1tU5fm" />
+                    </node>
+                    <node concept="3clFbS" id="zmSkOYfjIN" role="1bW5cS">
+                      <node concept="3clFbF" id="zmSkOYfjIO" role="3cqZAp">
+                        <node concept="3eOSWO" id="zmSkOYfjIQ" role="3clFbG">
+                          <node concept="2OqwBi" id="zmSkOYfjIT" role="3uHU7B">
+                            <node concept="37vLTw" id="zmSkOYfjIW" role="2Oq$k0">
+                              <ref role="3cqZAo" node="zmSkOYfjIL" resolve="it" />
+                            </node>
+                            <node concept="liA8E" id="zmSkOYfjIX" role="2OqNvi">
+                              <ref role="37wK5l" node="4BfDHEq63i" resolve="getColumnSpan" />
+                            </node>
+                          </node>
+                          <node concept="3cmrfG" id="zmSkOYfjIY" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="zmSkOYfjIZ" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYfjJ0" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYfjJ3" role="3cpWs9">
+            <property role="TrG5h" value="spanningWidths" />
+            <node concept="10Q1$e" id="zmSkOYfjJ5" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkOYfjJ7" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOYfjJ8" role="33vP2m">
+              <node concept="3$_iS1" id="zmSkOYfjJa" role="2ShVmc">
+                <node concept="10Oyi0" id="zmSkOYfjJd" role="3$_nBY" />
+                <node concept="3$GHV9" id="zmSkOYfjJe" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkOYfjJf" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkOYfjJi" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYfjIq" resolve="spanningElements" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkOYfjJj" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="zmSkOYfjJk" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYfjJn" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkOYfjJp" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkOYfjJq" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkOYfjJr" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkOYfjJu" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOYfjJn" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYfjJv" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOYfjJy" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYfjIq" resolve="spanningElements" />
+              </node>
+              <node concept="34oBXx" id="zmSkOYfjJz" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkOYfjJ$" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOYfjJA" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkOYfjJn" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOYfjJB" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOYfjJC" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkOYfjJE" role="3clFbG">
+                <node concept="AH0OO" id="zmSkOYfjJH" role="37vLTJ">
+                  <node concept="37vLTw" id="zmSkOYfjJK" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkOYfjJ3" resolve="spanningWidths" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOYfjJL" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkOYfjJn" resolve="i" />
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="zmSkOYfjJM" role="37vLTx">
+                  <ref role="37wK5l" node="zmSkOYdka3" resolve="getUsedWidth" />
+                  <node concept="1y4W85" id="zmSkOYfjJN" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOYfjJQ" role="1y566C">
+                      <ref role="3cqZAo" node="zmSkOYfjIq" resolve="spanningElements" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOYfjJR" role="1y58nS">
+                      <ref role="3cqZAo" node="zmSkOYfjJn" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="zmSkOYfjJS" role="3cqZAp" />
+        <node concept="1Dw8fO" id="zmSkOYfjJT" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYfjJW" role="1Duv9x">
+            <property role="TrG5h" value="x" />
+            <node concept="10Oyi0" id="zmSkOYfjJY" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkOYfjJZ" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkOYfjK0" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkOYfjK3" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOYfjJW" resolve="x" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYfjK4" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOYfjK7" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+              </node>
+              <node concept="liA8E" id="zmSkOYfjK8" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHtdUj" resolve="getSizeX" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkOYfjK9" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOYfjKb" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkOYfjJW" resolve="x" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOYfjKc" role="2LFqv$">
+            <node concept="3cpWs8" id="zmSkOYfjKd" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYfjKg" role="3cpWs9">
+                <property role="TrG5h" value="elements" />
+                <node concept="_YKpA" id="zmSkOYxERT" role="1tU5fm">
+                  <node concept="3uibUv" id="zmSkOYxERV" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+                  </node>
+                </node>
+                <node concept="2ShNRf" id="zmSkOYxERW" role="33vP2m">
+                  <node concept="Tc6Ow" id="zmSkOYxERY" role="2ShVmc">
+                    <node concept="3uibUv" id="zmSkOYxERZ" role="HW$YZ">
+                      <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYfjKk" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYfjKn" role="3cpWs9">
+                <property role="TrG5h" value="pushed" />
+                <node concept="10P_77" id="zmSkOYfjKp" role="1tU5fm" />
+                <node concept="3clFbT" id="zmSkOYfjKq" role="33vP2m">
+                  <property role="3clFbU" value="false" />
+                </node>
+              </node>
+            </node>
+            <node concept="1Dw8fO" id="zmSkOYfjKr" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYfjKu" role="1Duv9x">
+                <property role="TrG5h" value="y" />
+                <node concept="10Oyi0" id="zmSkOYfjKw" role="1tU5fm" />
+                <node concept="3cmrfG" id="zmSkOYfjKx" role="33vP2m">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3eOVzh" id="zmSkOYfjKy" role="1Dwp0S">
+                <node concept="37vLTw" id="zmSkOYfjK_" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOYfjKu" resolve="y" />
+                </node>
+                <node concept="2OqwBi" id="zmSkOYfjKA" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOYfjKD" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOYfjKE" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npHte3_" resolve="getSizeY" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3uNrnE" id="zmSkOYfjKF" role="1Dwrff">
+                <node concept="37vLTw" id="zmSkOYfjKH" role="2$L3a6">
+                  <ref role="3cqZAo" node="zmSkOYfjKu" resolve="y" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOYfjKI" role="2LFqv$">
+                <node concept="3cpWs8" id="zmSkOYfjKJ" role="3cqZAp">
+                  <node concept="3cpWsn" id="zmSkOYfjKM" role="3cpWs9">
+                    <property role="TrG5h" value="element" />
+                    <node concept="3uibUv" id="zmSkOYfjKO" role="1tU5fm">
+                      <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+                    </node>
+                    <node concept="2OqwBi" id="zmSkOYfjKP" role="33vP2m">
+                      <node concept="37vLTw" id="zmSkOYfjKS" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYfjKT" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npHtdKn" resolve="getElement" />
+                        <node concept="37vLTw" id="zmSkOYfjKU" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOYfjJW" resolve="x" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOYfjKV" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOYfjKu" resolve="y" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="zmSkOYfjKW" role="3cqZAp">
+                  <node concept="22lmx$" id="zmSkOYfjKZ" role="3clFbw">
+                    <node concept="3clFbC" id="zmSkOYfjL2" role="3uHU7B">
+                      <node concept="2OqwBi" id="zmSkOYfjL5" role="3uHU7B">
+                        <node concept="37vLTw" id="zmSkOYfjL8" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYfjKM" resolve="element" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYfjL9" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+                        </node>
+                      </node>
+                      <node concept="10Nm6u" id="zmSkOYfjLa" role="3uHU7w" />
+                    </node>
+                    <node concept="3y3z36" id="zmSkOYfjLb" role="3uHU7w">
+                      <node concept="2OqwBi" id="zmSkOYfjLe" role="3uHU7B">
+                        <node concept="37vLTw" id="zmSkOYfjLh" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkOYfjKM" resolve="element" />
+                        </node>
+                        <node concept="liA8E" id="zmSkOYfjLi" role="2OqNvi">
+                          <ref role="37wK5l" node="4BfDHEq63i" resolve="getColumnSpan" />
+                        </node>
+                      </node>
+                      <node concept="3cmrfG" id="zmSkOYfjLj" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="zmSkOYfjLk" role="3clFbx">
+                    <node concept="3N13vt" id="zmSkOYfjLl" role="3cqZAp" />
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="zmSkOYfjLm" role="3cqZAp">
+                  <node concept="1rXfSq" id="zmSkOYfjLp" role="3clFbw">
+                    <ref role="37wK5l" node="7lS0O506$P0" resolve="isChildPushX" />
+                    <node concept="2OqwBi" id="zmSkOYfjLq" role="37wK5m">
+                      <node concept="37vLTw" id="zmSkOYfjLt" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYfjKM" resolve="element" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYfjLu" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="zmSkOYfjLv" role="3clFbx">
+                    <node concept="3clFbF" id="zmSkOYfjLw" role="3cqZAp">
+                      <node concept="37vLTI" id="zmSkOYfjLy" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkOYfjL_" role="37vLTJ">
+                          <ref role="3cqZAo" node="zmSkOYfjKn" resolve="pushed" />
+                        </node>
+                        <node concept="3clFbT" id="zmSkOYfjLA" role="37vLTx">
+                          <property role="3clFbU" value="true" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3zACq4" id="zmSkOYfjLB" role="3cqZAp" />
+                  </node>
+                </node>
+                <node concept="3clFbF" id="zmSkOYfjLC" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkOYxES0" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOYxES3" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYfjKg" resolve="elements" />
+                    </node>
+                    <node concept="TSZUe" id="zmSkOYxES4" role="2OqNvi">
+                      <node concept="37vLTw" id="zmSkOYxES6" role="25WWJ7">
+                        <ref role="3cqZAo" node="zmSkOYfjKM" resolve="element" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkOYfjLM" role="3cqZAp">
+              <node concept="22lmx$" id="zmSkOYxES7" role="3clFbw">
+                <node concept="37vLTw" id="zmSkOYxESa" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOYfjKn" resolve="pushed" />
+                </node>
+                <node concept="2OqwBi" id="zmSkOYxESb" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOYxESe" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYfjKg" resolve="elements" />
+                  </node>
+                  <node concept="1v1jN8" id="zmSkOYxESf" role="2OqNvi" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOYfjMd" role="3clFbx">
+                <node concept="3N13vt" id="zmSkOYxESg" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYxESh" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYxESk" role="3cpWs9">
+                <property role="TrG5h" value="usedWidth" />
+                <node concept="10Oyi0" id="zmSkOYxESm" role="1tU5fm" />
+                <node concept="3cmrfG" id="zmSkOYxESn" role="33vP2m">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+            </node>
+            <node concept="2Gpval" id="zmSkOYxESo" role="3cqZAp">
+              <node concept="2GrKxI" id="zmSkOYxESs" role="2Gsz3X">
+                <property role="TrG5h" value="element" />
+              </node>
+              <node concept="37vLTw" id="zmSkOYxESt" role="2GsD0m">
+                <ref role="3cqZAo" node="zmSkOYfjKg" resolve="elements" />
+              </node>
+              <node concept="3clFbS" id="zmSkOYxESu" role="2LFqv$">
+                <node concept="3clFbF" id="zmSkOYxESv" role="3cqZAp">
+                  <node concept="37vLTI" id="zmSkOYxESx" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOYxES$" role="37vLTJ">
+                      <ref role="3cqZAo" node="zmSkOYxESk" resolve="usedWidth" />
+                    </node>
+                    <node concept="2YIFZM" id="zmSkOYxES_" role="37vLTx">
+                      <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                      <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                      <node concept="37vLTw" id="zmSkOYxESA" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOYxESk" resolve="usedWidth" />
+                      </node>
+                      <node concept="1rXfSq" id="zmSkOYxESB" role="37wK5m">
+                        <ref role="37wK5l" node="zmSkOYdka3" resolve="getUsedWidth" />
+                        <node concept="2GrUjf" id="zmSkOYxESC" role="37wK5m">
+                          <ref role="2Gs0qQ" node="zmSkOYxESs" resolve="element" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYxESD" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYxESG" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="width" />
+                <node concept="10Oyi0" id="zmSkOYxESI" role="1tU5fm" />
+                <node concept="37vLTw" id="zmSkOYxESJ" role="33vP2m">
+                  <ref role="3cqZAo" node="zmSkOYxESk" resolve="usedWidth" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkOYxESK" role="3cqZAp">
+              <node concept="1Wc70l" id="zmSkOYxESN" role="3clFbw">
+                <node concept="3eOVzh" id="zmSkOYxESQ" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkOYxEST" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkOYxESG" resolve="width" />
+                  </node>
+                  <node concept="2OqwBi" id="zmSkOYxESU" role="3uHU7w">
+                    <node concept="37vLTw" id="zmSkOYxESX" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYxESY" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHw1U9" resolve="getColumnWidth" />
+                      <node concept="37vLTw" id="zmSkOYxESZ" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOYfjJW" resolve="x" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="zmSkOYxET0" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOYxET3" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYfjKg" resolve="elements" />
+                  </node>
+                  <node concept="2HxqBE" id="zmSkOYxET4" role="2OqNvi">
+                    <node concept="1bVj0M" id="zmSkOYxET9" role="23t8la">
+                      <node concept="gl6BB" id="zmSkOYxETb" role="1bW2Oz">
+                        <property role="TrG5h" value="it" />
+                        <node concept="2jxLKc" id="zmSkOYxETc" role="1tU5fm" />
+                      </node>
+                      <node concept="3clFbS" id="zmSkOYxETd" role="1bW5cS">
+                        <node concept="3clFbF" id="zmSkOYxETe" role="3cqZAp">
+                          <node concept="1rXfSq" id="zmSkOYxETg" role="3clFbG">
+                            <ref role="37wK5l" node="zmSkOYwuGe" resolve="keepsItsLines" />
+                            <node concept="37vLTw" id="zmSkOYxETh" role="37wK5m">
+                              <ref role="3cqZAo" node="zmSkOYxETb" resolve="it" />
+                            </node>
+                            <node concept="37vLTw" id="zmSkOYxETi" role="37wK5m">
+                              <ref role="3cqZAo" node="zmSkOYxESG" resolve="width" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOYxETj" role="3clFbx">
+                <node concept="3clFbF" id="zmSkOYxETk" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkOYxETm" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOYxETp" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOYfjIj" resolve="grid" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYxETq" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHEk0E" resolve="setColumnWidth" />
+                      <node concept="37vLTw" id="zmSkOYxETr" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOYfjJW" resolve="x" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkOYxETs" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOYxESG" resolve="width" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="zmSkOYfjMn" role="3cqZAp" />
+        <node concept="1Dw8fO" id="zmSkOYfjMo" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYfjMr" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkOYfjMt" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkOYfjMu" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkOYfjMv" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkOYfjMy" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOYfjMr" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYfjMz" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOYfjMA" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYfjIq" resolve="spanningElements" />
+              </node>
+              <node concept="34oBXx" id="zmSkOYfjMB" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkOYfjMC" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOYfjME" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkOYfjMr" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOYfjMF" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOYfjMG" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOYfjMI" role="3clFbG">
+                <node concept="1y4W85" id="zmSkOYfjML" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOYfjMO" role="1y566C">
+                    <ref role="3cqZAo" node="zmSkOYfjIq" resolve="spanningElements" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOYfjMP" role="1y58nS">
+                    <ref role="3cqZAo" node="zmSkOYfjMr" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="zmSkOYfjMQ" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHvQli" resolve="extendWidth" />
+                  <node concept="AH0OO" id="zmSkOYfjMR" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOYfjMU" role="AHHXb">
+                      <ref role="3cqZAo" node="zmSkOYfjJ3" resolve="spanningWidths" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOYfjMV" role="AHEQo">
+                      <ref role="3cqZAo" node="zmSkOYfjMr" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOYdka3" role="jymVt">
+      <property role="TrG5h" value="getUsedWidth" />
+      <node concept="P$JXv" id="zmSkOYdka7" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOYdka8" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYdka9" role="1dT_Ay">
+            <property role="1dT_AB" value="The width the cell of &lt;code&gt;element&lt;/code&gt; takes within the columns of &lt;code&gt;element&lt;/code&gt;." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOYdkaa" role="1B3o_S" />
+      <node concept="10Oyi0" id="zmSkOYdkab" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOYdkac" role="3clF46">
+        <property role="TrG5h" value="element" />
+        <node concept="3uibUv" id="zmSkOYdkae" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOYdkaf" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOYdkag" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYdkaj" role="3cpWs9">
+            <property role="TrG5h" value="layoutable" />
+            <node concept="3uibUv" id="zmSkOYdkal" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYdkam" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOYdkap" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYdkac" resolve="element" />
+              </node>
+              <node concept="liA8E" id="zmSkOYdkaq" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYdkar" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYdkau" role="3cpWs9">
+            <property role="TrG5h" value="constraint" />
+            <node concept="3uibUv" id="zmSkOYdkaw" role="1tU5fm">
+              <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+            </node>
+            <node concept="2YIFZM" id="zmSkOYdkax" role="33vP2m">
+              <ref role="1Pybhc" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+              <ref role="37wK5l" to="rtot:7ndnMNt6JtZ" resolve="limitedWidth" />
+              <node concept="2OqwBi" id="zmSkOYdkay" role="37wK5m">
+                <node concept="37vLTw" id="zmSkOYdka_" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYdkac" resolve="element" />
+                </node>
+                <node concept="liA8E" id="zmSkOYdkaA" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHvZeS" resolve="getWidth" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYdkaB" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYdkaE" role="3cpWs9">
+            <property role="TrG5h" value="preferredWidth" />
+            <node concept="10Oyi0" id="zmSkOYdkaG" role="1tU5fm" />
+            <node concept="2OqwBi" id="zmSkOYdkaH" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOYdkaK" role="2Oq$k0">
+                <node concept="2OqwBi" id="zmSkOYdkaN" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOYdkaQ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYdkaj" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOYdkaR" role="2OqNvi">
+                    <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                    <node concept="37vLTw" id="zmSkOYdkaS" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOYdkau" resolve="constraint" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="AQDAd" id="zmSkOYdkaT" role="2OqNvi">
+                  <ref role="37wK5l" node="6aN_eBJ18H4" resolve="zeroIfOverflow" />
+                  <node concept="37vLTw" id="zmSkOYdkaU" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOYdkaj" resolve="layoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOYdkaV" role="2OqNvi">
+                <ref role="37wK5l" to="rtot:ZjQ6tpoDOy" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYdkaW" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYdkaZ" role="3cpWs9">
+            <property role="TrG5h" value="minWidth" />
+            <node concept="10Oyi0" id="zmSkOYdkb1" role="1tU5fm" />
+            <node concept="2OqwBi" id="zmSkOYdkb2" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOYdkb5" role="2Oq$k0">
+                <node concept="2OqwBi" id="zmSkOYdkb8" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOYdkbb" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOYdkaj" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOYdkbc" role="2OqNvi">
+                    <ref role="37wK5l" node="ZjQ6tpoIjT" resolve="getMinSize" />
+                    <node concept="37vLTw" id="zmSkOYdkbd" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOYdkau" resolve="constraint" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="AQDAd" id="zmSkOYdkbe" role="2OqNvi">
+                  <ref role="37wK5l" node="6aN_eBJ18H4" resolve="zeroIfOverflow" />
+                  <node concept="37vLTw" id="zmSkOYdkbf" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOYdkaj" resolve="layoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOYdkbg" role="2OqNvi">
+                <ref role="37wK5l" to="rtot:ZjQ6tpoDOy" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="zmSkOYdkbh" role="3cqZAp">
+          <node concept="2YIFZM" id="zmSkOYdkbi" role="3cqZAk">
+            <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+            <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+            <node concept="37vLTw" id="zmSkOYdkbj" role="37wK5m">
+              <ref role="3cqZAo" node="zmSkOYdkaE" resolve="preferredWidth" />
+            </node>
+            <node concept="37vLTw" id="zmSkOYdkbk" role="37wK5m">
+              <ref role="3cqZAo" node="zmSkOYdkaZ" resolve="minWidth" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOYwuGe" role="jymVt">
+      <property role="TrG5h" value="keepsItsLines" />
+      <node concept="P$JXv" id="zmSkOYwuGi" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOYwuGj" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYwuGk" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether the cell of &lt;code&gt;element&lt;/code&gt; fits into &lt;code&gt;width&lt;/code&gt; with no more lines than it takes within the columns of" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYwuGl" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYwuGm" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;element&lt;/code&gt;. A cell can break differently within the width it takes than within a wider one." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOYwuGn" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOYwuGo" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOYwuGp" role="3clF46">
+        <property role="TrG5h" value="element" />
+        <node concept="3uibUv" id="zmSkOYwuGr" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHtdGy" resolve="GridElement" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOYwuGs" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="zmSkOYwuGu" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="zmSkOYwuGv" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOYwuGw" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYwuGz" role="3cpWs9">
+            <property role="TrG5h" value="layoutable" />
+            <node concept="3uibUv" id="zmSkOYwuG_" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYwuGA" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOYwuGD" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYwuGp" resolve="element" />
+              </node>
+              <node concept="liA8E" id="zmSkOYwuGE" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYwuGF" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYwuGI" role="3cpWs9">
+            <property role="TrG5h" value="within" />
+            <node concept="3uibUv" id="zmSkOYwuGK" role="1tU5fm">
+              <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYwuGL" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOYwuGO" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOYwuGR" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYwuGz" resolve="layoutable" />
+                </node>
+                <node concept="liA8E" id="zmSkOYwuGS" role="2OqNvi">
+                  <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                  <node concept="2YIFZM" id="zmSkOYwuGT" role="37wK5m">
+                    <ref role="1Pybhc" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                    <ref role="37wK5l" to="rtot:7ndnMNt6JtZ" resolve="limitedWidth" />
+                    <node concept="37vLTw" id="zmSkOYwuGU" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOYwuGs" resolve="width" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="AQDAd" id="zmSkOYwuGV" role="2OqNvi">
+                <ref role="37wK5l" node="6aN_eBJ18H4" resolve="zeroIfOverflow" />
+                <node concept="37vLTw" id="zmSkOYwuGW" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOYwuGz" resolve="layoutable" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOYwuGX" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOYwuH0" role="3cpWs9">
+            <property role="TrG5h" value="before" />
+            <node concept="3uibUv" id="zmSkOYwuH2" role="1tU5fm">
+              <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOYwuH3" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOYwuH6" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOYwuH9" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYwuGz" resolve="layoutable" />
+                </node>
+                <node concept="liA8E" id="zmSkOYwuHa" role="2OqNvi">
+                  <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                  <node concept="2YIFZM" id="zmSkOYwuHb" role="37wK5m">
+                    <ref role="1Pybhc" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                    <ref role="37wK5l" to="rtot:7ndnMNt6JtZ" resolve="limitedWidth" />
+                    <node concept="2OqwBi" id="zmSkOYwuHc" role="37wK5m">
+                      <node concept="37vLTw" id="zmSkOYwuHf" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYwuGp" resolve="element" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYwuHg" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npHvZeS" resolve="getWidth" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="AQDAd" id="zmSkOYwuHh" role="2OqNvi">
+                <ref role="37wK5l" node="6aN_eBJ18H4" resolve="zeroIfOverflow" />
+                <node concept="37vLTw" id="zmSkOYwuHi" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOYwuGz" resolve="layoutable" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="zmSkOYwuHj" role="3cqZAp">
+          <node concept="1Wc70l" id="zmSkOYwuHk" role="3cqZAk">
+            <node concept="2dkUwp" id="zmSkOYwuHn" role="3uHU7B">
+              <node concept="2OqwBi" id="zmSkOYwuHq" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOYwuHt" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYwuGI" resolve="within" />
+                </node>
+                <node concept="liA8E" id="zmSkOYwuHu" role="2OqNvi">
+                  <ref role="37wK5l" to="rtot:ZjQ6tpoDOy" resolve="getWidth" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="zmSkOYwuHv" role="3uHU7w">
+                <ref role="3cqZAo" node="zmSkOYwuGs" resolve="width" />
+              </node>
+            </node>
+            <node concept="2dkUwp" id="zmSkOYwuHw" role="3uHU7w">
+              <node concept="2OqwBi" id="zmSkOYwuHz" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOYwuHA" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYwuGI" resolve="within" />
+                </node>
+                <node concept="liA8E" id="zmSkOYwuHB" role="2OqNvi">
+                  <ref role="37wK5l" to="rtot:ZjQ6tpoDOC" resolve="getHeight" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="zmSkOYwuHC" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOYwuHF" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOYwuH0" resolve="before" />
+                </node>
+                <node concept="liA8E" id="zmSkOYwuHG" role="2OqNvi">
+                  <ref role="37wK5l" to="rtot:ZjQ6tpoDOC" resolve="getHeight" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOYekAb" role="jymVt">
+      <property role="TrG5h" value="extendHeights" />
+      <node concept="P$JXv" id="zmSkOYekAf" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOYekAg" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYekAh" role="1dT_Ay">
+            <property role="1dT_AB" value="Extends the rows to the heights the cells take within the widths of their columns." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOYekAi" role="1B3o_S" />
+      <node concept="3cqZAl" id="zmSkOYekAj" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOYekAk" role="3clF46">
+        <property role="TrG5h" value="grid" />
+        <node concept="3uibUv" id="zmSkOYekAm" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHtdCs" resolve="Grid" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOYekAn" role="3clF47">
+        <node concept="2Gpval" id="zmSkOYekAo" role="3cqZAp">
+          <node concept="2GrKxI" id="zmSkOYekAs" role="2Gsz3X">
+            <property role="TrG5h" value="element" />
+          </node>
+          <node concept="2OqwBi" id="zmSkOYekAt" role="2GsD0m">
+            <node concept="2OqwBi" id="zmSkOYekAw" role="2Oq$k0">
+              <node concept="37vLTw" id="zmSkOYekAz" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOYekAk" resolve="grid" />
+              </node>
+              <node concept="liA8E" id="zmSkOYekA$" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHwxQb" resolve="getValidElements" />
+              </node>
+            </node>
+            <node concept="2S7cBI" id="zmSkOYekA_" role="2OqNvi">
+              <node concept="1bVj0M" id="zmSkOYekAF" role="23t8la">
+                <node concept="gl6BB" id="zmSkOYekAH" role="1bW2Oz">
+                  <property role="TrG5h" value="it" />
+                  <node concept="2jxLKc" id="zmSkOYekAI" role="1tU5fm" />
+                </node>
+                <node concept="3clFbS" id="zmSkOYekAJ" role="1bW5cS">
+                  <node concept="3clFbF" id="zmSkOYekAK" role="3cqZAp">
+                    <node concept="2OqwBi" id="zmSkOYekAM" role="3clFbG">
+                      <node concept="37vLTw" id="zmSkOYekAP" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYekAH" resolve="it" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYekAQ" role="2OqNvi">
+                        <ref role="37wK5l" node="4BfDHEq63y" resolve="getRowSpan" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1nlBCl" id="zmSkOYekAR" role="2S7zOq">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOYekAS" role="2LFqv$">
+            <node concept="3cpWs8" id="zmSkOYekAT" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYekAW" role="3cpWs9">
+                <property role="TrG5h" value="childSizeConstraint" />
+                <node concept="3uibUv" id="zmSkOYekAY" role="1tU5fm">
+                  <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                </node>
+                <node concept="2YIFZM" id="zmSkOYekAZ" role="33vP2m">
+                  <ref role="1Pybhc" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                  <ref role="37wK5l" to="rtot:7ndnMNt6JtZ" resolve="limitedWidth" />
+                  <node concept="2OqwBi" id="zmSkOYekB0" role="37wK5m">
+                    <node concept="2GrUjf" id="zmSkOYekB3" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="zmSkOYekAs" resolve="element" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYekB4" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHvZeS" resolve="getWidth" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYekB5" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYekB8" role="3cpWs9">
+                <property role="TrG5h" value="preferredSize" />
+                <node concept="3uibUv" id="zmSkOYekBa" role="1tU5fm">
+                  <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+                </node>
+                <node concept="2OqwBi" id="zmSkOYekBb" role="33vP2m">
+                  <node concept="2OqwBi" id="zmSkOYekBe" role="2Oq$k0">
+                    <node concept="2GrUjf" id="zmSkOYekBh" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="zmSkOYekAs" resolve="element" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYekBi" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="zmSkOYekBj" role="2OqNvi">
+                    <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                    <node concept="37vLTw" id="zmSkOYekBk" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOYekAW" resolve="childSizeConstraint" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOYekBl" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOYekBo" role="3cpWs9">
+                <property role="TrG5h" value="ascent" />
+                <node concept="10Oyi0" id="zmSkOYekBq" role="1tU5fm" />
+                <node concept="2OqwBi" id="zmSkOYekBr" role="33vP2m">
+                  <node concept="2OqwBi" id="zmSkOYekBu" role="2Oq$k0">
+                    <node concept="2GrUjf" id="zmSkOYekBx" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="zmSkOYekAs" resolve="element" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOYekBy" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHtFkJ" resolve="getLayoutable" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="zmSkOYekBz" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npHncHU" resolve="getAscent" />
+                    <node concept="37vLTw" id="zmSkOYekB$" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOYekB8" resolve="preferredSize" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOYekB_" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOYekBB" role="3clFbG">
+                <node concept="2GrUjf" id="zmSkOYekBE" role="2Oq$k0">
+                  <ref role="2Gs0qQ" node="zmSkOYekAs" resolve="element" />
+                </node>
+                <node concept="liA8E" id="zmSkOYekBF" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHvQOx" resolve="extendHeight" />
+                  <node concept="37vLTw" id="zmSkOYekBG" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOYekBo" resolve="ascent" />
+                  </node>
+                  <node concept="3cpWsd" id="zmSkOYekBH" role="37wK5m">
+                    <node concept="2OqwBi" id="zmSkOYekBK" role="3uHU7B">
+                      <node concept="37vLTw" id="zmSkOYekBN" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkOYekB8" resolve="preferredSize" />
+                      </node>
+                      <node concept="liA8E" id="zmSkOYekBO" role="2OqNvi">
+                        <ref role="37wK5l" to="rtot:ZjQ6tpoDOC" resolve="getHeight" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="zmSkOYekBP" role="3uHU7w">
+                      <ref role="3cqZAo" node="zmSkOYekBo" resolve="ascent" />
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -8373,54 +10589,177 @@
         </node>
       </node>
       <node concept="3clFbS" id="rlw0Q01mmz" role="3clF47">
-        <node concept="3cpWs8" id="256TR2pHeo8" role="3cqZAp">
-          <node concept="3cpWsn" id="256TR2pHeo9" role="3cpWs9">
-            <property role="TrG5h" value="parentLayout" />
-            <node concept="3uibUv" id="256TR2pHeo2" role="1tU5fm">
-              <ref role="3uigEE" node="1p6ZfyCPG$4" resolve="ILayouter" />
-            </node>
-            <node concept="2EnYce" id="256TR2pHeoa" role="33vP2m">
-              <node concept="2OqwBi" id="256TR2pHeob" role="2Oq$k0">
-                <node concept="37vLTw" id="256TR2pHeoc" role="2Oq$k0">
-                  <ref role="3cqZAo" node="rlw0Q01mon" resolve="container" />
-                </node>
-                <node concept="liA8E" id="256TR2pHeod" role="2OqNvi">
-                  <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
-                </node>
+        <node concept="3cpWs6" id="zmSkP0spUq" role="3cqZAp">
+          <node concept="3y3z36" id="zmSkP0spUr" role="3cqZAk">
+            <node concept="1rXfSq" id="zmSkP0spUu" role="3uHU7B">
+              <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+              <node concept="37vLTw" id="zmSkP0spUv" role="37wK5m">
+                <ref role="3cqZAo" node="rlw0Q01mon" resolve="container" />
               </node>
-              <node concept="liA8E" id="256TR2pHeoe" role="2OqNvi">
-                <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+            </node>
+            <node concept="10Nm6u" id="zmSkP0spUw" role="3uHU7w" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtI6" role="jymVt" />
+    <node concept="2YIFZL" id="zmSkP0mMRk" role="jymVt">
+      <property role="TrG5h" value="getEnclosingLayout" />
+      <node concept="P$JXv" id="zmSkP0mMRo" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkP0mMRp" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP0mMRq" role="1dT_Ay">
+            <property role="1dT_AB" value="The indent layout that lays out the cells of the container on its own lines, or null if the container lays them out" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP0mMRr" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP0mMRs" role="1dT_Ay">
+            <property role="1dT_AB" value="itself: the layout of its parent, or of the flattened vertical collection it is in (see {@link #isFlattenedVertical})," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP0mMRt" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP0mMRu" role="1dT_Ay">
+            <property role="1dT_AB" value="if the container is an intermediate collection of it." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="zmSkP0mMRv" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="zmSkP0mMRw" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkP0mMRx" role="3clF45">
+        <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
+      </node>
+      <node concept="37vLTG" id="zmSkP0mMRy" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="zmSkP0mMR$" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkP0mMR_" role="3clF47">
+        <node concept="3cpWs8" id="zmSkP0mMRA" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkP0mMRD" role="3cpWs9">
+            <property role="TrG5h" value="parent" />
+            <node concept="3uibUv" id="zmSkP0mMRF" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+            </node>
+            <node concept="2OqwBi" id="zmSkP0mMRG" role="33vP2m">
+              <node concept="37vLTw" id="zmSkP0mMRJ" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkP0mMRy" resolve="container" />
+              </node>
+              <node concept="liA8E" id="zmSkP0mMRK" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="rlw0Q01mob" role="3cqZAp">
-          <node concept="1Wc70l" id="256TR2pHqms" role="3cqZAk">
-            <node concept="2OqwBi" id="256TR2pHCOJ" role="3uHU7w">
-              <node concept="1eOMI4" id="256TR2pH$3T" role="2Oq$k0">
-                <node concept="10QFUN" id="256TR2pH$3U" role="1eOMHV">
-                  <node concept="37vLTw" id="256TR2pH$3S" role="10QFUP">
-                    <ref role="3cqZAo" node="256TR2pHeo9" resolve="parentLayout" />
-                  </node>
-                  <node concept="3uibUv" id="256TR2pHArV" role="10QFUM">
+        <node concept="3clFbJ" id="zmSkP0mMRL" role="3cqZAp">
+          <node concept="3clFbC" id="zmSkP0mMRO" role="3clFbw">
+            <node concept="37vLTw" id="zmSkP0mMRR" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkP0mMRD" resolve="parent" />
+            </node>
+            <node concept="10Nm6u" id="zmSkP0mMRS" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="zmSkP0mMRT" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkP0mMRU" role="3cqZAp">
+              <node concept="10Nm6u" id="zmSkP0mMRV" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkP0mMRW" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkP0mMRZ" role="3cpWs9">
+            <property role="TrG5h" value="layout" />
+            <node concept="3uibUv" id="zmSkP0mMS1" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
+            </node>
+            <node concept="10Nm6u" id="zmSkP0mMS2" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkP0mMS3" role="3cqZAp">
+          <node concept="2ZW3vV" id="zmSkP0mMS6" role="3clFbw">
+            <node concept="2OqwBi" id="zmSkP0mMS9" role="2ZW6bz">
+              <node concept="37vLTw" id="zmSkP0mMSc" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkP0mMRD" resolve="parent" />
+              </node>
+              <node concept="liA8E" id="zmSkP0mMSd" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="zmSkP0mMSe" role="2ZW6by">
+              <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkP0mMSf" role="3clFbx">
+            <node concept="3clFbF" id="zmSkP0mMSg" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkP0mMSi" role="3clFbG">
+                <node concept="37vLTw" id="zmSkP0mMSl" role="37vLTJ">
+                  <ref role="3cqZAo" node="zmSkP0mMRZ" resolve="layout" />
+                </node>
+                <node concept="10QFUN" id="zmSkP0mMSm" role="37vLTx">
+                  <node concept="3uibUv" id="zmSkP0mMSp" role="10QFUM">
                     <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
                   </node>
-                </node>
-              </node>
-              <node concept="liA8E" id="256TR2pHFoz" role="2OqNvi">
-                <ref role="37wK5l" node="rlw0PZWM48" resolve="isIntermediateCollection" />
-                <node concept="37vLTw" id="256TR2pHKcL" role="37wK5m">
-                  <ref role="3cqZAo" node="rlw0Q01mon" resolve="container" />
+                  <node concept="2OqwBi" id="zmSkP0mMSq" role="10QFUP">
+                    <node concept="37vLTw" id="zmSkP0mMSt" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkP0mMRD" resolve="parent" />
+                    </node>
+                    <node concept="liA8E" id="zmSkP0mMSu" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
-            <node concept="2ZW3vV" id="3SkWSRBARkC" role="3uHU7B">
-              <node concept="3uibUv" id="3SkWSRBATX2" role="2ZW6by">
-                <ref role="3uigEE" node="40e1npHzpxe" resolve="IndentLayout" />
+          </node>
+          <node concept="3eNFk2" id="zmSkP0mMSv" role="3eNLev">
+            <node concept="1rXfSq" id="zmSkP0mMSy" role="3eO9$A">
+              <ref role="37wK5l" node="zmSkP06j6m" resolve="isFlattenedVertical" />
+              <node concept="37vLTw" id="zmSkP0mMSz" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkP0mMRD" resolve="parent" />
               </node>
-              <node concept="37vLTw" id="256TR2pHeof" role="2ZW6bz">
-                <ref role="3cqZAo" node="256TR2pHeo9" resolve="parentLayout" />
+            </node>
+            <node concept="3clFbS" id="zmSkP0mMS$" role="3eOfB_">
+              <node concept="3clFbF" id="zmSkP0mMS_" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkP0mMSB" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkP0mMSE" role="37vLTJ">
+                    <ref role="3cqZAo" node="zmSkP0mMRZ" resolve="layout" />
+                  </node>
+                  <node concept="1rXfSq" id="zmSkP0mMSF" role="37vLTx">
+                    <ref role="37wK5l" node="zmSkP0mMRk" resolve="getEnclosingLayout" />
+                    <node concept="37vLTw" id="zmSkP0mMSG" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkP0mMRD" resolve="parent" />
+                    </node>
+                  </node>
+                </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="zmSkP0mMSH" role="3cqZAp">
+          <node concept="1eOMI4" id="zmSkP0mMSI" role="3cqZAk">
+            <node concept="3K4zz7" id="zmSkP0mMSK" role="1eOMHV">
+              <node concept="1Wc70l" id="zmSkP0mMSO" role="3K4Cdx">
+                <node concept="3y3z36" id="zmSkP0mMSR" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkP0mMSU" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkP0mMRZ" resolve="layout" />
+                  </node>
+                  <node concept="10Nm6u" id="zmSkP0mMSV" role="3uHU7w" />
+                </node>
+                <node concept="2OqwBi" id="zmSkP0mMSW" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkP0mMSZ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkP0mMRZ" resolve="layout" />
+                  </node>
+                  <node concept="liA8E" id="zmSkP0mMT0" role="2OqNvi">
+                    <ref role="37wK5l" node="rlw0PZWM48" resolve="isIntermediateCollection" />
+                    <node concept="37vLTw" id="zmSkP0mMT1" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkP0mMRy" resolve="container" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="zmSkP0mMT2" role="3K4E3e">
+                <ref role="3cqZAo" node="zmSkP0mMRZ" resolve="layout" />
+              </node>
+              <node concept="10Nm6u" id="zmSkP0mMT3" role="3K4GZi" />
             </node>
           </node>
         </node>
@@ -8512,6 +10851,59 @@
           </node>
         </node>
         <node concept="3clFbH" id="3Osd_yxbfFu" role="3cqZAp" />
+        <node concept="3clFbJ" id="zmSkP0HDX9" role="3cqZAp">
+          <node concept="1Wc70l" id="zmSkP0HDXc" role="3clFbw">
+            <node concept="1Wc70l" id="zmSkP0HDXf" role="3uHU7B">
+              <node concept="3eOSWO" id="zmSkP0HDXi" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkP0HDXl" role="3uHU7B">
+                  <ref role="3cqZAo" node="3Osd_ywXylN" resolve="treeDepth" />
+                </node>
+                <node concept="3cmrfG" id="zmSkP0HDXm" role="3uHU7w">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="1rXfSq" id="zmSkP0HDXn" role="3uHU7w">
+                <ref role="37wK5l" node="zmSkP06j6m" resolve="isFlattenedVertical" />
+                <node concept="37vLTw" id="zmSkP0HDXo" role="37wK5m">
+                  <ref role="3cqZAo" node="40e1npHzDJW" resolve="container" />
+                </node>
+              </node>
+            </node>
+            <node concept="1rXfSq" id="zmSkP0HDXp" role="3uHU7w">
+              <ref role="37wK5l" node="rlw0PZWM48" resolve="isIntermediateCollection" />
+              <node concept="37vLTw" id="zmSkP0HDXq" role="37wK5m">
+                <ref role="3cqZAo" node="40e1npHzDJW" resolve="container" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkP0HDXr" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkP0HDXs" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkP0HDXt" role="3cqZAk">
+                <ref role="37wK5l" node="zmSkP0$PN6" resolve="loadRows" />
+                <node concept="10QFUN" id="zmSkP0HDXu" role="37wK5m">
+                  <node concept="3uibUv" id="zmSkP0HDXx" role="10QFUM">
+                    <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkP0HDXy" role="10QFUP">
+                    <ref role="3cqZAo" node="40e1npHzDJW" resolve="container" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="zmSkP0HDXz" role="37wK5m">
+                  <ref role="3cqZAo" node="3Osd_ywXylN" resolve="treeDepth" />
+                </node>
+                <node concept="37vLTw" id="zmSkP0HDX$" role="37wK5m">
+                  <ref role="3cqZAo" node="3Osd_yxa_yR" resolve="indentLevel" />
+                </node>
+                <node concept="37vLTw" id="zmSkP0HDX_" role="37wK5m">
+                  <ref role="3cqZAo" node="3uJMZ8xCsJ$" resolve="maxWidth" />
+                </node>
+                <node concept="37vLTw" id="zmSkP0HDXA" role="37wK5m">
+                  <ref role="3cqZAo" node="7HQUZCSNc9k" resolve="sizeGetter" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbJ" id="40e1npHzEet" role="3cqZAp">
           <node concept="3clFbS" id="40e1npHzEeu" role="3clFbx">
             <node concept="3cpWs6" id="40e1npHzGkI" role="3cqZAp">
@@ -8653,6 +11045,202 @@
         </node>
       </node>
     </node>
+    <node concept="2tJIrI" id="zmSkOZZtI2" role="jymVt" />
+    <node concept="3clFb_" id="zmSkP0$PN6" role="jymVt">
+      <property role="TrG5h" value="loadRows" />
+      <node concept="P$JXv" id="zmSkP0$PNa" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkP0$PNb" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP0$PNc" role="1dT_Ay">
+            <property role="1dT_AB" value="The words of the children of a flattened vertical collection (see {@link #isFlattenedVertical}). The first word of" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP0$PNd" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP0$PNe" role="1dT_Ay">
+            <property role="1dT_AB" value="the collection and the first word of each later row are marked, so that the rows are laid out on lines of their own." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkP0$PNf" role="1B3o_S" />
+      <node concept="_YKpA" id="zmSkP0$PNg" role="3clF45">
+        <node concept="3uibUv" id="zmSkP0$PNi" role="_ZDj9">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkP0$PNj" role="3clF46">
+        <property role="TrG5h" value="collection" />
+        <node concept="3uibUv" id="zmSkP0$PNl" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkP0$PNm" role="3clF46">
+        <property role="TrG5h" value="treeDepth" />
+        <node concept="10Oyi0" id="zmSkP0$PNo" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="zmSkP0$PNp" role="3clF46">
+        <property role="TrG5h" value="indentLevel" />
+        <node concept="10Oyi0" id="zmSkP0$PNr" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="zmSkP0$PNs" role="3clF46">
+        <property role="TrG5h" value="maxWidth" />
+        <node concept="10Oyi0" id="zmSkP0$PNu" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="zmSkP0$PNv" role="3clF46">
+        <property role="TrG5h" value="sizeGetter" />
+        <node concept="1ajhzC" id="zmSkP0$PNx" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkP0$PNz" role="1ajw0F">
+            <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+          </node>
+          <node concept="10Oyi0" id="zmSkP0$PN$" role="1ajw0F" />
+          <node concept="3uibUv" id="zmSkP0$PN_" role="1ajl9A">
+            <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkP0$PNA" role="3clF47">
+        <node concept="3cpWs8" id="zmSkP0$PNB" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkP0$PNE" role="3cpWs9">
+            <property role="TrG5h" value="words" />
+            <node concept="_YKpA" id="zmSkP0$PNG" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkP0$PNI" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="zmSkP0$PNJ" role="33vP2m">
+              <node concept="Tc6Ow" id="zmSkP0$PNL" role="2ShVmc">
+                <node concept="3uibUv" id="zmSkP0$PNM" role="HW$YZ">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="zmSkP0$PNN" role="3cqZAp">
+          <node concept="2GrKxI" id="zmSkP0$PNR" role="2Gsz3X">
+            <property role="TrG5h" value="child" />
+          </node>
+          <node concept="2OqwBi" id="zmSkP0$PNS" role="2GsD0m">
+            <node concept="37vLTw" id="zmSkP0$PNV" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkP0$PNj" resolve="collection" />
+            </node>
+            <node concept="liA8E" id="zmSkP0$PNW" role="2OqNvi">
+              <ref role="37wK5l" node="ZjQ6tpoyQj" resolve="getChildren" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkP0$PNX" role="2LFqv$">
+            <node concept="3cpWs8" id="zmSkP0$PNY" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkP0$PO1" role="3cpWs9">
+                <property role="TrG5h" value="rowWords" />
+                <node concept="_YKpA" id="zmSkP0$PO3" role="1tU5fm">
+                  <node concept="3uibUv" id="zmSkP0$PO5" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="zmSkP0$PO6" role="33vP2m">
+                  <node concept="1rXfSq" id="zmSkP0$PO9" role="2Oq$k0">
+                    <ref role="37wK5l" node="40e1npHzDhx" resolve="loadWords" />
+                    <node concept="2GrUjf" id="zmSkP0$POa" role="37wK5m">
+                      <ref role="2Gs0qQ" node="zmSkP0$PNR" resolve="child" />
+                    </node>
+                    <node concept="3cpWs3" id="zmSkP0$POb" role="37wK5m">
+                      <node concept="37vLTw" id="zmSkP0$POe" role="3uHU7B">
+                        <ref role="3cqZAo" node="zmSkP0$PNm" resolve="treeDepth" />
+                      </node>
+                      <node concept="3cmrfG" id="zmSkP0$POf" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="zmSkP0$POg" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkP0$PNp" resolve="indentLevel" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkP0$POh" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkP0$PNs" resolve="maxWidth" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkP0$POi" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkP0$PNv" resolve="sizeGetter" />
+                    </node>
+                  </node>
+                  <node concept="ANE8D" id="zmSkP0$POj" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkP0$POk" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkP0$POn" role="3clFbw">
+                <node concept="37vLTw" id="zmSkP0$POq" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkP0$PO1" resolve="rowWords" />
+                </node>
+                <node concept="1v1jN8" id="zmSkP0$POr" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="zmSkP0$POs" role="3clFbx">
+                <node concept="3N13vt" id="zmSkP0$POt" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkP0$POu" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkP0$POx" role="3clFbw">
+                <node concept="37vLTw" id="zmSkP0$PO$" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkP0$PNE" resolve="words" />
+                </node>
+                <node concept="1v1jN8" id="zmSkP0$PO_" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="zmSkP0$POA" role="3clFbx">
+                <node concept="3clFbF" id="zmSkP0$POB" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkP0$POD" role="3clFbG">
+                    <node concept="2OqwBi" id="zmSkP0$POG" role="2Oq$k0">
+                      <node concept="37vLTw" id="zmSkP0$POJ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="zmSkP0$PO1" resolve="rowWords" />
+                      </node>
+                      <node concept="1uHKPH" id="zmSkP0$POK" role="2OqNvi" />
+                    </node>
+                    <node concept="liA8E" id="zmSkP0$POL" role="2OqNvi">
+                      <ref role="37wK5l" node="zmSkOZS$bu" resolve="addStartedRowCollection" />
+                      <node concept="37vLTw" id="zmSkP0$POM" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkP0$PNj" resolve="collection" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="9aQIb" id="zmSkP0$PON" role="9aQIa">
+                <node concept="3clFbS" id="zmSkP0$POP" role="9aQI4">
+                  <node concept="3clFbF" id="zmSkP0$POQ" role="3cqZAp">
+                    <node concept="2OqwBi" id="zmSkP0$POS" role="3clFbG">
+                      <node concept="2OqwBi" id="zmSkP0$POV" role="2Oq$k0">
+                        <node concept="37vLTw" id="zmSkP0$POY" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkP0$PO1" resolve="rowWords" />
+                        </node>
+                        <node concept="1uHKPH" id="zmSkP0$POZ" role="2OqNvi" />
+                      </node>
+                      <node concept="liA8E" id="zmSkP0$PP0" role="2OqNvi">
+                        <ref role="37wK5l" node="zmSkOZS$ah" resolve="setRowCollection" />
+                        <node concept="37vLTw" id="zmSkP0$PP1" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkP0$PNj" resolve="collection" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkP0$PP2" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkP0$PP4" role="3clFbG">
+                <node concept="37vLTw" id="zmSkP0$PP7" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkP0$PNE" resolve="words" />
+                </node>
+                <node concept="X8dFx" id="zmSkP0$PP8" role="2OqNvi">
+                  <node concept="37vLTw" id="zmSkP0$PPa" role="25WWJ7">
+                    <ref role="3cqZAo" node="zmSkP0$PO1" resolve="rowWords" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkP0$PPb" role="3cqZAp">
+          <node concept="37vLTw" id="zmSkP0$PPd" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkP0$PNE" resolve="words" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2tJIrI" id="3uJMZ8xAHsh" role="jymVt" />
     <node concept="3clFb_" id="3uJMZ8xAMqq" role="jymVt">
       <property role="TrG5h" value="getMaxWidth" />
@@ -8755,14 +11343,24 @@
             </node>
           </node>
           <node concept="1Wc70l" id="3Osd_ywW4lg" role="3clFbw">
-            <node concept="1rXfSq" id="3Osd_ywWh7w" role="3uHU7w">
-              <ref role="37wK5l" node="3Osd_ywW95H" resolve="isIndentLayout" />
-              <node concept="10QFUN" id="3Osd_ywW4ll" role="37wK5m">
-                <node concept="3uibUv" id="3Osd_ywW4lm" role="10QFUM">
-                  <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+            <node concept="1eOMI4" id="zmSkP0Qsvl" role="3uHU7w">
+              <node concept="22lmx$" id="zmSkP0Qsvn" role="1eOMHV">
+                <node concept="1rXfSq" id="zmSkP0Qsvq" role="3uHU7B">
+                  <ref role="37wK5l" node="3Osd_ywW95H" resolve="isIndentLayout" />
+                  <node concept="10QFUN" id="zmSkP0Qsvr" role="37wK5m">
+                    <node concept="3uibUv" id="zmSkP0Qsvu" role="10QFUM">
+                      <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkP0Qsvv" role="10QFUP">
+                      <ref role="3cqZAo" node="3Osd_ywW4kS" resolve="container" />
+                    </node>
+                  </node>
                 </node>
-                <node concept="37vLTw" id="3Osd_ywW4ln" role="10QFUP">
-                  <ref role="3cqZAo" node="3Osd_ywW4kS" resolve="container" />
+                <node concept="1rXfSq" id="zmSkP0Qsvw" role="3uHU7w">
+                  <ref role="37wK5l" node="zmSkP06j6m" resolve="isFlattenedVertical" />
+                  <node concept="37vLTw" id="zmSkP0Qsvx" role="37wK5m">
+                    <ref role="3cqZAo" node="3Osd_ywW4kS" resolve="container" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -8872,15 +11470,25 @@
                   <ref role="3cqZAo" node="rlw0PZXiMV" resolve="layoutable" />
                 </node>
               </node>
-              <node concept="1rXfSq" id="rlw0PZXu5m" role="3uHU7w">
-                <ref role="37wK5l" node="3Osd_ywW95H" resolve="isIndentLayout" />
-                <node concept="1eOMI4" id="rlw0PZXulA" role="37wK5m">
-                  <node concept="10QFUN" id="rlw0PZXulz" role="1eOMHV">
-                    <node concept="37vLTw" id="rlw0PZXuJ_" role="10QFUP">
-                      <ref role="3cqZAo" node="rlw0PZXiMV" resolve="layoutable" />
+              <node concept="1eOMI4" id="zmSkP0ewln" role="3uHU7w">
+                <node concept="22lmx$" id="zmSkP0ewlp" role="1eOMHV">
+                  <node concept="1rXfSq" id="zmSkP0ewls" role="3uHU7B">
+                    <ref role="37wK5l" node="3Osd_ywW95H" resolve="isIndentLayout" />
+                    <node concept="1eOMI4" id="zmSkP0ewlt" role="37wK5m">
+                      <node concept="10QFUN" id="zmSkP0ewlv" role="1eOMHV">
+                        <node concept="3uibUv" id="zmSkP0ewly" role="10QFUM">
+                          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkP0ewlz" role="10QFUP">
+                          <ref role="3cqZAo" node="rlw0PZXiMV" resolve="layoutable" />
+                        </node>
+                      </node>
                     </node>
-                    <node concept="3uibUv" id="rlw0PZXunl" role="10QFUM">
-                      <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                  </node>
+                  <node concept="1rXfSq" id="zmSkP0ewl$" role="3uHU7w">
+                    <ref role="37wK5l" node="zmSkP06j6m" resolve="isFlattenedVertical" />
+                    <node concept="37vLTw" id="zmSkP0ewl_" role="37wK5m">
+                      <ref role="3cqZAo" node="rlw0PZXiMV" resolve="layoutable" />
                     </node>
                   </node>
                 </node>
@@ -8893,6 +11501,91 @@
         <property role="TrG5h" value="layoutable" />
         <node concept="3uibUv" id="rlw0PZXiMU" role="1tU5fm">
           <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtI4" role="jymVt" />
+    <node concept="2YIFZL" id="zmSkP06j6m" role="jymVt">
+      <property role="TrG5h" value="isFlattenedVertical" />
+      <node concept="P$JXv" id="zmSkP06j6q" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkP06j6r" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP06j6s" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether the layoutable is a vertical collection with grid-layout-flatten. An indent layout that contains one lays out" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP06j6t" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP06j6u" role="1dT_Ay">
+            <property role="1dT_AB" value="its children as rows on its own lines: each row after the first starts a line at the column where the collection" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP06j6v" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP06j6w" role="1dT_Ay">
+            <property role="1dT_AB" value="starts, and the cells after the collection continue the line of its last row. This puts a comment above the node it" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkP06j6x" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkP06j6y" role="1dT_Ay">
+            <property role="1dT_AB" value="is attached to, for example, while the cells after the node follow it." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="zmSkP06j6z" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkP06j6$" role="3clF45" />
+      <node concept="37vLTG" id="zmSkP06j6_" role="3clF46">
+        <property role="TrG5h" value="layoutable" />
+        <node concept="3uibUv" id="zmSkP06j6B" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkP06j6C" role="3clF47">
+        <node concept="3clFbF" id="zmSkP06j6D" role="3cqZAp">
+          <node concept="1Wc70l" id="zmSkP06j6F" role="3clFbG">
+            <node concept="1Wc70l" id="zmSkP06j6I" role="3uHU7B">
+              <node concept="2ZW3vV" id="zmSkP06j6L" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkP06j6O" role="2ZW6bz">
+                  <ref role="3cqZAo" node="zmSkP06j6_" resolve="layoutable" />
+                </node>
+                <node concept="3uibUv" id="zmSkP06j6P" role="2ZW6by">
+                  <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                </node>
+              </node>
+              <node concept="2ZW3vV" id="zmSkP06j6Q" role="3uHU7w">
+                <node concept="2OqwBi" id="zmSkP06j6T" role="2ZW6bz">
+                  <node concept="1eOMI4" id="zmSkP06j6W" role="2Oq$k0">
+                    <node concept="10QFUN" id="zmSkP06j6Y" role="1eOMHV">
+                      <node concept="3uibUv" id="zmSkP06j71" role="10QFUM">
+                        <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkP06j72" role="10QFUP">
+                        <ref role="3cqZAo" node="zmSkP06j6_" resolve="layoutable" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="zmSkP06j73" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+                  </node>
+                </node>
+                <node concept="3uibUv" id="zmSkP06j74" role="2ZW6by">
+                  <ref role="3uigEE" node="40e1npHo2go" resolve="VerticalLayout" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="zmSkP06j75" role="3uHU7w">
+              <node concept="1eOMI4" id="zmSkP06j78" role="2Oq$k0">
+                <node concept="10QFUN" id="zmSkP06j7a" role="1eOMHV">
+                  <node concept="3uibUv" id="zmSkP06j7d" role="10QFUM">
+                    <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkP06j7e" role="10QFUP">
+                    <ref role="3cqZAo" node="zmSkP06j6_" resolve="layoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkP06j7f" role="2OqNvi">
+                <ref role="37wK5l" node="7ND7w4acJwy" resolve="isFlattenInGrid" />
+              </node>
+            </node>
+          </node>
         </node>
       </node>
     </node>
@@ -8986,132 +11679,9980 @@
       </node>
       <node concept="3Tmbuc" id="40e1npHzyA7" role="1B3o_S" />
       <node concept="3clFbS" id="40e1npHzyut" role="3clF47">
-        <node concept="3cpWs8" id="40e1npHzzec" role="3cqZAp">
-          <node concept="3cpWsn" id="40e1npHzzed" role="3cpWs9">
+        <node concept="3clFbF" id="2jwXzmlQnda" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmlQndc" role="3clFbG">
+            <ref role="37wK5l" node="2jwXzmlQndm" resolve="loadText" />
+            <node concept="37vLTw" id="2jwXzmlQndd" role="37wK5m">
+              <ref role="3cqZAo" node="40e1npHzAaZ" resolve="width" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlQnde" role="37wK5m">
+              <ref role="3cqZAo" node="40e1npHA1Eu" resolve="container" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlQndf" role="37wK5m">
+              <ref role="3cqZAo" node="40e1npHzZTN" resolve="words" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQndg" role="37wK5m">
+              <node concept="37vLTw" id="2jwXzmlQndj" role="2Oq$k0">
+                <ref role="3cqZAo" node="40e1npHA1Eu" resolve="container" />
+              </node>
+              <node concept="liA8E" id="2jwXzmlQndk" role="2OqNvi">
+                <ref role="37wK5l" node="2jwXzmkqiOw" resolve="getAlignPadding" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQndl" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQndm" role="jymVt">
+      <property role="TrG5h" value="loadText" />
+      <node concept="P$JXv" id="2jwXzmlQndq" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQndr" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnds" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;firstLinePadding&lt;/code&gt; is put before the first cell with an align group on the first line (see" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmlQndt" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQndu" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link ILayoutable#getAlignPadding()})." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlQndv" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmlQndw" role="3clF45">
+        <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQndx" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2jwXzmlQndz" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnd$" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlQndA" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQndB" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="A3Dl8" id="2jwXzmlQndD" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmlQndF" role="A3Ik2">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQndG" role="3clF46">
+        <property role="TrG5h" value="firstLinePadding" />
+        <node concept="10Oyi0" id="2jwXzmlQndI" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQndJ" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmlQndK" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQndN" role="3cpWs9">
+            <property role="TrG5h" value="wordList" />
+            <node concept="_YKpA" id="2jwXzmlQndP" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmlQndR" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQndS" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmlQndV" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlQndB" resolve="words" />
+              </node>
+              <node concept="ANE8D" id="2jwXzmlQndW" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkP0ZFeN" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkP0ZFeQ" role="3cpWs9">
+            <property role="TrG5h" value="hasRows" />
+            <node concept="10P_77" id="zmSkP0ZFeS" role="1tU5fm" />
+            <node concept="2OqwBi" id="zmSkP0ZFeT" role="33vP2m">
+              <node concept="37vLTw" id="zmSkP0ZFeW" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+              </node>
+              <node concept="2HwmR7" id="zmSkP0ZFeX" role="2OqNvi">
+                <node concept="1bVj0M" id="zmSkP0ZFf2" role="23t8la">
+                  <node concept="gl6BB" id="zmSkP0ZFf4" role="1bW2Oz">
+                    <property role="TrG5h" value="it" />
+                    <node concept="2jxLKc" id="zmSkP0ZFf5" role="1tU5fm" />
+                  </node>
+                  <node concept="3clFbS" id="zmSkP0ZFf6" role="1bW5cS">
+                    <node concept="3clFbF" id="zmSkP0ZFf7" role="3cqZAp">
+                      <node concept="3y3z36" id="zmSkP0ZFf9" role="3clFbG">
+                        <node concept="2OqwBi" id="zmSkP0ZFfc" role="3uHU7B">
+                          <node concept="37vLTw" id="zmSkP0ZFff" role="2Oq$k0">
+                            <ref role="3cqZAo" node="zmSkP0ZFf4" resolve="it" />
+                          </node>
+                          <node concept="liA8E" id="zmSkP0ZFfg" role="2OqNvi">
+                            <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                          </node>
+                        </node>
+                        <node concept="10Nm6u" id="zmSkP0ZFfh" role="3uHU7w" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkP0ZFfi" role="3cqZAp">
+          <node concept="1Wc70l" id="zmSkP0ZFfl" role="3clFbw">
+            <node concept="3fqX7Q" id="zmSkP0ZFfo" role="3uHU7B">
+              <node concept="1eOMI4" id="zmSkP0ZFfq" role="3fr31v">
+                <node concept="2OqwBi" id="zmSkP0ZFfs" role="1eOMHV">
+                  <node concept="37vLTw" id="zmSkP0ZFfv" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmlQnd$" resolve="container" />
+                  </node>
+                  <node concept="liA8E" id="zmSkP0ZFfw" role="2OqNvi">
+                    <ref role="37wK5l" node="zmSkOQ9o2m" resolve="mayHaveLineBreakOrAlignGroups" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="zmSkP0ZFfx" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkP0ZFfz" role="3fr31v">
+                <ref role="3cqZAo" node="zmSkP0ZFeQ" resolve="hasRows" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkP0ZFf$" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkP0ZFf_" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkP0ZFfA" role="3cqZAk">
+                <ref role="37wK5l" node="2Z1i4czd0rg" resolve="loadTextWithoutBreakGroups" />
+                <node concept="37vLTw" id="zmSkP0ZFfB" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQndx" resolve="width" />
+                </node>
+                <node concept="37vLTw" id="zmSkP0ZFfC" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQndX" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQne0" role="3cpWs9">
+            <property role="TrG5h" value="hasBreakGroups" />
+            <node concept="10P_77" id="2jwXzmlQne2" role="1tU5fm" />
+            <node concept="3clFbT" id="2jwXzmlQne3" role="33vP2m">
+              <property role="3clFbU" value="false" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQne4" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQne7" role="3cpWs9">
+            <property role="TrG5h" value="hasAlignGroups" />
+            <node concept="10P_77" id="2jwXzmlQne9" role="1tU5fm" />
+            <node concept="3clFbT" id="2jwXzmlQnea" role="33vP2m">
+              <property role="3clFbU" value="false" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmlQneb" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnee" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmlQneg" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmlQneh" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmlQnei" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmlQnel" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQnem" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmlQnep" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmlQneq" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmlQner" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmlQnet" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQneu" role="2LFqv$">
+            <node concept="3cpWs8" id="2jwXzmlQnev" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmlQney" role="3cpWs9">
+                <property role="TrG5h" value="word" />
+                <node concept="3uibUv" id="2jwXzmlQne$" role="1tU5fm">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+                <node concept="1y4W85" id="2jwXzmlQne_" role="33vP2m">
+                  <node concept="37vLTw" id="2jwXzmlQneC" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmlQneD" role="1y58nS">
+                    <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlQneE" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlQneG" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmlQneJ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQney" resolve="word" />
+                </node>
+                <node concept="liA8E" id="2jwXzmlQneK" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czd0w9" resolve="clearBreakGroups" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmlQnfe" role="3cqZAp">
+              <node concept="3eOSWO" id="2jwXzmlQnfh" role="3clFbw">
+                <node concept="37vLTw" id="2jwXzmlQnfk" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+                </node>
+                <node concept="3cmrfG" id="2jwXzmlQnfl" role="3uHU7w">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmlQnfm" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmlQnfn" role="3cqZAp">
+                  <node concept="1rXfSq" id="2jwXzmlQnfp" role="3clFbG">
+                    <ref role="37wK5l" node="2Z1i4czd0gC" resolve="collectAfterGroups" />
+                    <node concept="37vLTw" id="2jwXzmlQnfq" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmlQnd$" resolve="container" />
+                    </node>
+                    <node concept="1y4W85" id="2jwXzmlQnfr" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmlQnfu" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+                      </node>
+                      <node concept="3cpWsd" id="2jwXzmlQnfv" role="1y58nS">
+                        <node concept="37vLTw" id="2jwXzmlQnfy" role="3uHU7B">
+                          <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmlQnfz" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmlQnf$" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmlQney" resolve="word" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2bkPmRZ4XxL" role="3cqZAp">
+              <node concept="1rXfSq" id="2bkPmRZ4XxN" role="3clFbG">
+                <ref role="37wK5l" node="2jwXzmg5W0i" resolve="collectGroups" />
+                <node concept="37vLTw" id="2bkPmRZ4XxO" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnd$" resolve="container" />
+                </node>
+                <node concept="37vLTw" id="2bkPmRZ4XxP" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQney" resolve="word" />
+                </node>
+                <node concept="3eOSWO" id="2bkPmRZ4XxQ" role="37wK5m">
+                  <node concept="37vLTw" id="2bkPmRZ4XxT" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmlQnee" resolve="i" />
+                  </node>
+                  <node concept="3cmrfG" id="2bkPmRZ4XxU" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2bkPmRZ4XxV" role="3cqZAp">
+              <node concept="37vLTI" id="2bkPmRZ4XxX" role="3clFbG">
+                <node concept="37vLTw" id="2bkPmRZ4Xy0" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmlQne0" resolve="hasBreakGroups" />
+                </node>
+                <node concept="22lmx$" id="2bkPmRZ4Xy1" role="37vLTx">
+                  <node concept="37vLTw" id="2bkPmRZ4Xy4" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmlQne0" resolve="hasBreakGroups" />
+                  </node>
+                  <node concept="2OqwBi" id="2bkPmRZ4Xy5" role="3uHU7w">
+                    <node concept="37vLTw" id="2bkPmRZ4Xy8" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQney" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmRZ4Xy9" role="2OqNvi">
+                      <ref role="37wK5l" node="2Z1i4czd0xH" resolve="hasBreakGroups" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2bkPmRZ4Xya" role="3cqZAp">
+              <node concept="37vLTI" id="2bkPmRZ4Xyc" role="3clFbG">
+                <node concept="37vLTw" id="2bkPmRZ4Xyf" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmlQne7" resolve="hasAlignGroups" />
+                </node>
+                <node concept="22lmx$" id="2bkPmRZ4Xyg" role="37vLTx">
+                  <node concept="37vLTw" id="2bkPmRZ4Xyj" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmlQne7" resolve="hasAlignGroups" />
+                  </node>
+                  <node concept="3y3z36" id="2bkPmRZ4Xyk" role="3uHU7w">
+                    <node concept="2OqwBi" id="2bkPmRZ4Xyn" role="3uHU7B">
+                      <node concept="37vLTw" id="2bkPmRZ4Xyq" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmlQney" resolve="word" />
+                      </node>
+                      <node concept="liA8E" id="2bkPmRZ4Xyr" role="2OqNvi">
+                        <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="2bkPmRZ4Xys" role="3uHU7w" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmlQnfW" role="3cqZAp">
+          <node concept="3fqX7Q" id="2jwXzmlQnfZ" role="3clFbw">
+            <node concept="1eOMI4" id="2jwXzmlQng1" role="3fr31v">
+              <node concept="22lmx$" id="2jwXzmlQng3" role="1eOMHV">
+                <node concept="22lmx$" id="zmSkP0ZFfD" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkP0ZFfG" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmlQne0" resolve="hasBreakGroups" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkP0ZFfH" role="3uHU7w">
+                    <ref role="3cqZAo" node="2jwXzmlQne7" resolve="hasAlignGroups" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="2jwXzmlQng7" role="3uHU7w">
+                  <ref role="3cqZAo" node="zmSkP0ZFeQ" resolve="hasRows" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQng8" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmlQng9" role="3cqZAp">
+              <node concept="1rXfSq" id="2jwXzmlQnga" role="3cqZAk">
+                <ref role="37wK5l" node="2Z1i4czd0rg" resolve="loadTextWithoutBreakGroups" />
+                <node concept="37vLTw" id="2jwXzmlQngb" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQndx" resolve="width" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmlQngc" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="2jwXzmlQngd" role="3cqZAp" />
+        <node concept="3cpWs8" id="2jwXzmlQnge" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQngh" role="3cpWs9">
+            <property role="TrG5h" value="lines" />
+            <node concept="_YKpA" id="2jwXzmlQngj" role="1tU5fm">
+              <node concept="_YKpA" id="2jwXzmlQngl" role="_ZDj9">
+                <node concept="3uibUv" id="2jwXzmlQngn" role="_ZDj9">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+              </node>
+            </node>
+            <node concept="1rXfSq" id="2jwXzmlQngo" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmlQnhL" resolve="splitIntoForcedLines" />
+              <node concept="37vLTw" id="2jwXzmlQngp" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQndN" resolve="wordList" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmlQngq" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmlQngt" role="3clFbw">
+            <node concept="37vLTw" id="2jwXzmlQngw" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+            </node>
+            <node concept="3GX2aA" id="2jwXzmlQngx" role="2OqNvi" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQngy" role="3clFbx">
+            <node concept="3cpWs8" id="2jwXzmlQngz" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmlQngA" role="3cpWs9">
+                <property role="TrG5h" value="alignIndex" />
+                <node concept="10Oyi0" id="2jwXzmlQngC" role="1tU5fm" />
+                <node concept="1rXfSq" id="2jwXzmlQngD" role="33vP2m">
+                  <ref role="37wK5l" node="2jwXzmlQnu_" resolve="findAlignWord" />
+                  <node concept="2OqwBi" id="2jwXzmlQngE" role="37wK5m">
+                    <node concept="37vLTw" id="2jwXzmlQngH" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+                    </node>
+                    <node concept="1uHKPH" id="2jwXzmlQngI" role="2OqNvi" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HRQKZI" role="37wK5m">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmlQngJ" role="3cqZAp">
+              <node concept="3y3z36" id="2jwXzmlQngM" role="3clFbw">
+                <node concept="37vLTw" id="2jwXzmlQngP" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmlQngA" resolve="alignIndex" />
+                </node>
+                <node concept="3cmrfG" id="2jwXzmlQngQ" role="3uHU7w">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmlQngR" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmlQngS" role="3cqZAp">
+                  <node concept="2OqwBi" id="2jwXzmlQngU" role="3clFbG">
+                    <node concept="1y4W85" id="2jwXzmlQngX" role="2Oq$k0">
+                      <node concept="2OqwBi" id="2jwXzmlQnh0" role="1y566C">
+                        <node concept="37vLTw" id="2jwXzmlQnh3" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+                        </node>
+                        <node concept="1uHKPH" id="2jwXzmlQnh4" role="2OqNvi" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmlQnh5" role="1y58nS">
+                        <ref role="3cqZAo" node="2jwXzmlQngA" resolve="alignIndex" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2jwXzmlQnh6" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmlQnCx" resolve="setAlignPadding" />
+                      <node concept="37vLTw" id="2jwXzmlQnh7" role="37wK5m">
+                        <ref role="3cqZAo" node="2jwXzmlQndG" resolve="firstLinePadding" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlQnh8" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmlQnha" role="3clFbG">
+            <ref role="37wK5l" node="2jwXzmlQnkB" resolve="alignForcedLines" />
+            <node concept="37vLTw" id="2jwXzmlQnhb" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmlQnhc" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlQndx" resolve="width" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkONw7aE" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7aH" role="3cpWs9">
+            <property role="TrG5h" value="extraIndents" />
+            <node concept="10Q1$e" id="zmSkONw7aJ" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkONw7aL" role="10Q1$1" />
+            </node>
+            <node concept="1rXfSq" id="zmSkONw7aM" role="33vP2m">
+              <ref role="37wK5l" node="zmSkONw7bp" resolve="getValueLineIndents" />
+              <node concept="37vLTw" id="zmSkONw7aN" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="2jwXzmlQnhd" role="3cqZAp" />
+        <node concept="3cpWs8" id="2jwXzmlQnhe" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnhh" role="3cpWs9">
             <property role="TrG5h" value="text" />
-            <node concept="3uibUv" id="40e1npHzzee" role="1tU5fm">
+            <node concept="3uibUv" id="2jwXzmlQnhj" role="1tU5fm">
               <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
             </node>
-            <node concept="2ShNRf" id="40e1npHzztJ" role="33vP2m">
-              <node concept="1pGfFk" id="40e1npHzMd3" role="2ShVmc">
+            <node concept="2ShNRf" id="2jwXzmlQnhk" role="33vP2m">
+              <node concept="1pGfFk" id="2jwXzmlQnhm" role="2ShVmc">
                 <ref role="37wK5l" node="40e1npHzM78" resolve="IndentLayout.Text" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbH" id="40e1npHzLEm" role="3cqZAp" />
-        <node concept="2Gpval" id="40e1npH$0iE" role="3cqZAp">
-          <node concept="2GrKxI" id="40e1npH$0iG" role="2Gsz3X">
+        <node concept="1Dw8fO" id="zmSkONw7aO" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7aR" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkONw7aT" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkONw7aU" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkONw7aV" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkONw7aY" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkONw7aZ" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkONw7b2" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+              </node>
+              <node concept="34oBXx" id="zmSkONw7b3" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkONw7b4" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkONw7b6" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkONw7b7" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkONw7b8" role="3cqZAp">
+              <node concept="1rXfSq" id="zmSkONw7ba" role="3clFbG">
+                <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                <node concept="37vLTw" id="zmSkONw7bb" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnhh" resolve="text" />
+                </node>
+                <node concept="1y4W85" id="zmSkONw7bc" role="37wK5m">
+                  <node concept="37vLTw" id="zmSkONw7bf" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkONw7bg" role="1y58nS">
+                    <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="zmSkONw7bh" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQndx" resolve="width" />
+                </node>
+                <node concept="AH0OO" id="zmSkONw7bi" role="37wK5m">
+                  <node concept="37vLTw" id="zmSkONw7bl" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkONw7aH" resolve="extraIndents" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkONw7bm" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="zmSkOXsd3z" role="37wK5m">
+                  <ref role="37wK5l" node="zmSkOX2wES" resolve="getLineStart" />
+                  <node concept="1y4W85" id="zmSkOXsd3$" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOXsd3B" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmlQngh" resolve="lines" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOXsd3C" role="1y58nS">
+                      <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="AH0OO" id="zmSkOXsd3D" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOXsd3G" role="AHHXb">
+                      <ref role="3cqZAo" node="zmSkONw7aH" resolve="extraIndents" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOXsd3H" role="AHEQo">
+                      <ref role="3cqZAo" node="zmSkONw7aR" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlQnhA" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmlQnhC" role="3clFbG">
+            <node concept="37vLTw" id="2jwXzmlQnhF" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmlQnhh" resolve="text" />
+            </node>
+            <node concept="liA8E" id="2jwXzmlQnhG" role="2OqNvi">
+              <ref role="37wK5l" node="3Osd_yx5aDK" resolve="removeLastLineIfEmpty" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlQnhH" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmlQnhJ" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmlQnhh" resolve="text" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnhK" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnhL" role="jymVt">
+      <property role="TrG5h" value="splitIntoForcedLines" />
+      <node concept="P$JXv" id="2jwXzmlQnhP" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQnhQ" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnhR" role="1dT_Ay">
+            <property role="1dT_AB" value="The words split at the line breaks that the cells force." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlQnhS" role="1B3o_S" />
+      <node concept="_YKpA" id="2jwXzmlQnhT" role="3clF45">
+        <node concept="_YKpA" id="2jwXzmlQnhV" role="_ZDj9">
+          <node concept="3uibUv" id="2jwXzmlQnhX" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnhY" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmlQni0" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmlQni2" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQni3" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmlQni4" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQni7" role="3cpWs9">
+            <property role="TrG5h" value="lines" />
+            <node concept="_YKpA" id="2jwXzmlQni9" role="1tU5fm">
+              <node concept="_YKpA" id="2jwXzmlQnib" role="_ZDj9">
+                <node concept="3uibUv" id="2jwXzmlQnid" role="_ZDj9">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2jwXzmlQnie" role="33vP2m">
+              <node concept="Tc6Ow" id="2jwXzmlQnig" role="2ShVmc">
+                <node concept="_YKpA" id="2jwXzmlQnih" role="HW$YZ">
+                  <node concept="3uibUv" id="2jwXzmlQnij" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQnik" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnin" role="3cpWs9">
+            <property role="TrG5h" value="lineWords" />
+            <node concept="_YKpA" id="2jwXzmlQnip" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmlQnir" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2jwXzmlQnis" role="33vP2m">
+              <node concept="Tc6Ow" id="2jwXzmlQniu" role="2ShVmc">
+                <node concept="3uibUv" id="2jwXzmlQniv" role="HW$YZ">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="2jwXzmlQniw" role="3cqZAp">
+          <node concept="2GrKxI" id="2jwXzmlQni$" role="2Gsz3X">
             <property role="TrG5h" value="word" />
           </node>
-          <node concept="3clFbS" id="40e1npH$0iI" role="2LFqv$">
-            <node concept="3clFbJ" id="3Osd_yx4TmL" role="3cqZAp">
-              <node concept="3clFbS" id="3Osd_yx4TmN" role="3clFbx">
-                <node concept="3clFbF" id="3Osd_yx58Ba" role="3cqZAp">
-                  <node concept="2OqwBi" id="3Osd_yx58D4" role="3clFbG">
-                    <node concept="37vLTw" id="3Osd_yx58B8" role="2Oq$k0">
-                      <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+          <node concept="37vLTw" id="2jwXzmlQni_" role="2GsD0m">
+            <ref role="3cqZAo" node="2jwXzmlQnhY" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQniA" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmlQniB" role="3cqZAp">
+              <node concept="1Wc70l" id="2jwXzmlQniE" role="3clFbw">
+                <node concept="2OqwBi" id="2jwXzmlQniH" role="3uHU7B">
+                  <node concept="37vLTw" id="2jwXzmlQniK" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                  </node>
+                  <node concept="3GX2aA" id="2jwXzmlQniL" role="2OqNvi" />
+                </node>
+                <node concept="1rXfSq" id="2jwXzmlQniM" role="3uHU7w">
+                  <ref role="37wK5l" node="2jwXzmlQnk7" resolve="hasNewLineBefore" />
+                  <node concept="2OqwBi" id="2jwXzmlQniN" role="37wK5m">
+                    <node concept="2GrUjf" id="2jwXzmlQniQ" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="2jwXzmlQni$" resolve="word" />
                     </node>
-                    <node concept="liA8E" id="3Osd_yx58GF" role="2OqNvi">
+                    <node concept="liA8E" id="2jwXzmlQniR" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmlQniS" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmlQniT" role="3cqZAp">
+                  <node concept="2OqwBi" id="2jwXzmlQniV" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmlQniY" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQni7" resolve="lines" />
+                    </node>
+                    <node concept="TSZUe" id="2jwXzmlQniZ" role="2OqNvi">
+                      <node concept="37vLTw" id="2jwXzmlQnj1" role="25WWJ7">
+                        <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmlQnj2" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmlQnj4" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmlQnj7" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                    </node>
+                    <node concept="2ShNRf" id="2jwXzmlQnj8" role="37vLTx">
+                      <node concept="Tc6Ow" id="2jwXzmlQnja" role="2ShVmc">
+                        <node concept="3uibUv" id="2jwXzmlQnjb" role="HW$YZ">
+                          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlQnjc" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlQnje" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmlQnjh" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                </node>
+                <node concept="TSZUe" id="2jwXzmlQnji" role="2OqNvi">
+                  <node concept="2GrUjf" id="2jwXzmlQnjk" role="25WWJ7">
+                    <ref role="2Gs0qQ" node="2jwXzmlQni$" resolve="word" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmlQnjl" role="3cqZAp">
+              <node concept="1rXfSq" id="2jwXzmlQnjo" role="3clFbw">
+                <ref role="37wK5l" node="2jwXzmlQnkn" resolve="hasNewLineAfter" />
+                <node concept="2OqwBi" id="2jwXzmlQnjp" role="37wK5m">
+                  <node concept="2GrUjf" id="2jwXzmlQnjs" role="2Oq$k0">
+                    <ref role="2Gs0qQ" node="2jwXzmlQni$" resolve="word" />
+                  </node>
+                  <node concept="liA8E" id="2jwXzmlQnjt" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmlQnju" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmlQnjv" role="3cqZAp">
+                  <node concept="2OqwBi" id="2jwXzmlQnjx" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmlQnj$" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQni7" resolve="lines" />
+                    </node>
+                    <node concept="TSZUe" id="2jwXzmlQnj_" role="2OqNvi">
+                      <node concept="37vLTw" id="2jwXzmlQnjB" role="25WWJ7">
+                        <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmlQnjC" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmlQnjE" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmlQnjH" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                    </node>
+                    <node concept="2ShNRf" id="2jwXzmlQnjI" role="37vLTx">
+                      <node concept="Tc6Ow" id="2jwXzmlQnjK" role="2ShVmc">
+                        <node concept="3uibUv" id="2jwXzmlQnjL" role="HW$YZ">
+                          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmlQnjM" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmlQnjP" role="3clFbw">
+            <node concept="37vLTw" id="2jwXzmlQnjS" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+            </node>
+            <node concept="3GX2aA" id="2jwXzmlQnjT" role="2OqNvi" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnjU" role="3clFbx">
+            <node concept="3clFbF" id="2jwXzmlQnjV" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlQnjX" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmlQnk0" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQni7" resolve="lines" />
+                </node>
+                <node concept="TSZUe" id="2jwXzmlQnk1" role="2OqNvi">
+                  <node concept="37vLTw" id="2jwXzmlQnk3" role="25WWJ7">
+                    <ref role="3cqZAo" node="2jwXzmlQnin" resolve="lineWords" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlQnk4" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmlQnk6" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmlQni7" resolve="lines" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0gB" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnk7" role="jymVt">
+      <property role="TrG5h" value="hasNewLineBefore" />
+      <node concept="3Tmbuc" id="2jwXzmlQnkb" role="1B3o_S" />
+      <node concept="10P_77" id="2jwXzmlQnkc" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnkd" role="3clF46">
+        <property role="TrG5h" value="layoutable" />
+        <node concept="3uibUv" id="2jwXzmlQnkf" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnkg" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmlQnkh" role="3cqZAp">
+          <node concept="2YIFZM" id="2jwXzmlQnkj" role="3clFbG">
+            <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
+            <ref role="37wK5l" to="qxi4:3Osd_yx4QLM" resolve="hasNewLineBefore" />
+            <node concept="2YIFZM" id="2jwXzmlQnkk" role="37wK5m">
+              <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
+              <ref role="37wK5l" to="qxi4:3Osd_yx4VxJ" resolve="getEditorCell" />
+              <node concept="37vLTw" id="2jwXzmlQnkl" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQnkd" resolve="layoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnkm" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnkn" role="jymVt">
+      <property role="TrG5h" value="hasNewLineAfter" />
+      <node concept="3Tmbuc" id="2jwXzmlQnkr" role="1B3o_S" />
+      <node concept="10P_77" id="2jwXzmlQnks" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnkt" role="3clF46">
+        <property role="TrG5h" value="layoutable" />
+        <node concept="3uibUv" id="2jwXzmlQnkv" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnkw" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmlQnkx" role="3cqZAp">
+          <node concept="2YIFZM" id="2jwXzmlQnkz" role="3clFbG">
+            <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
+            <ref role="37wK5l" to="qxi4:3Osd_yx4Qux" resolve="hasNewLineAfter" />
+            <node concept="2YIFZM" id="2jwXzmlQnk$" role="37wK5m">
+              <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
+              <ref role="37wK5l" to="qxi4:3Osd_yx4VxJ" resolve="getEditorCell" />
+              <node concept="37vLTw" id="2jwXzmlQnk_" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQnkt" resolve="layoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnkA" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnkB" role="jymVt">
+      <property role="TrG5h" value="alignForcedLines" />
+      <node concept="P$JXv" id="2jwXzmlQnkF" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQnkG" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnkH" role="1dT_Ay">
+            <property role="1dT_AB" value="Aligns the first cells with an align group of consecutive lines that start at the same indent (see" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmlQnkI" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnkJ" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link ColumnAlignment})." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlQnkK" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmlQnkL" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnkM" role="3clF46">
+        <property role="TrG5h" value="lines" />
+        <node concept="_YKpA" id="2jwXzmlQnkO" role="1tU5fm">
+          <node concept="_YKpA" id="2jwXzmlQnkQ" role="_ZDj9">
+            <node concept="3uibUv" id="2jwXzmlQnkS" role="_ZDj9">
+              <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnkT" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2jwXzmlQnkV" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnkW" role="3clF47">
+        <node concept="3clFbF" id="zmSkOLNqx8" role="3cqZAp">
+          <node concept="1rXfSq" id="zmSkOLNqxa" role="3clFbG">
+            <ref role="37wK5l" node="zmSkOLNqxr" resolve="alignLines" />
+            <node concept="37vLTw" id="zmSkOLNqxb" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlQnkM" resolve="lines" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOLNqxc" role="37wK5m">
+              <node concept="3$_iS1" id="zmSkOLNqxe" role="2ShVmc">
+                <node concept="10Oyi0" id="zmSkOLNqxh" role="3$_nBY" />
+                <node concept="3$GHV9" id="zmSkOLNqxi" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkOLNqxj" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkOLNqxm" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQnkM" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkOLNqxn" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="37vLTw" id="zmSkOLNqxo" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmlQnkT" resolve="width" />
+            </node>
+            <node concept="3cmrfG" id="zmSkOLNqxp" role="37wK5m">
+              <property role="3cmrfH" value="-1" />
+            </node>
+            <node concept="3cmrfG" id="5lAb6HSf81z" role="37wK5m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="3cmrfG" id="5lAb6HSf81$" role="37wK5m">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOX2wES" role="jymVt">
+      <property role="TrG5h" value="getLineStart" />
+      <node concept="P$JXv" id="zmSkOX2wET" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOX2wEU" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOX2wEV" role="1dT_Ay">
+            <property role="1dT_AB" value="The column a line of &lt;code&gt;words&lt;/code&gt; with &lt;code&gt;extraIndent&lt;/code&gt; starts at, or -1 if it is empty." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOX2wEY" role="1B3o_S" />
+      <node concept="10Oyi0" id="zmSkOX9vb6" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOX2wF0" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="zmSkOX2wF1" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkOX9vb7" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOX2wF4" role="3clF46">
+        <property role="TrG5h" value="extraIndent" />
+        <node concept="10Oyi0" id="zmSkOX2wF5" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="zmSkOX2wF6" role="3clF47">
+        <node concept="3clFbJ" id="zmSkOX9vb8" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOX9vbb" role="3clFbw">
+            <node concept="37vLTw" id="zmSkOX9vbe" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOX2wF0" resolve="words" />
+            </node>
+            <node concept="1v1jN8" id="zmSkOX9vbf" role="2OqNvi" />
+          </node>
+          <node concept="3clFbS" id="zmSkOX9vbg" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOX9vbh" role="3cqZAp">
+              <node concept="3cmrfG" id="zmSkOX9vbi" role="3cqZAk">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOX9vbj" role="3cqZAp">
+          <node concept="3cpWs3" id="zmSkOX9vbl" role="3clFbG">
+            <node concept="1rXfSq" id="zmSkOX9vbo" role="3uHU7B">
+              <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+              <node concept="2OqwBi" id="zmSkOX9vbp" role="37wK5m">
+                <node concept="2OqwBi" id="zmSkOX9vbs" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOX9vbv" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOX2wF0" resolve="words" />
+                  </node>
+                  <node concept="1uHKPH" id="zmSkOX9vbw" role="2OqNvi" />
+                </node>
+                <node concept="liA8E" id="zmSkOX9vbx" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                </node>
+              </node>
+            </node>
+            <node concept="37vLTw" id="zmSkOX9vby" role="3uHU7w">
+              <ref role="3cqZAo" node="zmSkOX2wF4" resolve="extraIndent" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOLNqxq" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOLNqxr" role="jymVt">
+      <property role="TrG5h" value="alignLines" />
+      <node concept="P$JXv" id="zmSkOLNqxv" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOLNqxw" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLNqxx" role="1dT_Ay">
+            <property role="1dT_AB" value="Aligns the first cells with an align group of consecutive lines that start at the same indent (see" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOLNqxy" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLNqxz" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link ColumnAlignment}). The first line is aligned from the word at &lt;code&gt;firstLineFrom&lt;/code&gt; on, as if it" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOLNqx$" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLNqx_" role="1dT_Ay">
+            <property role="1dT_AB" value="started there, at &lt;code&gt;firstLineColumn&lt;/code&gt;. Each line is fitted with its extra indent from &lt;code&gt;extraIndents&lt;/code&gt; and with" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOXjm9p" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOXjm9q" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;enclosingColumn&lt;/code&gt;, or the column the line starts at if that is further right, as {@link #fitLine} takes" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HS7RdX" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HS7RdY" role="1dT_Ay">
+            <property role="1dT_AB" value="them." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOLNqxA" role="1B3o_S" />
+      <node concept="3cqZAl" id="zmSkOLNqxB" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOLNqxC" role="3clF46">
+        <property role="TrG5h" value="lines" />
+        <node concept="_YKpA" id="zmSkOLNqxE" role="1tU5fm">
+          <node concept="_YKpA" id="zmSkOLNqxG" role="_ZDj9">
+            <node concept="3uibUv" id="zmSkOLNqxI" role="_ZDj9">
+              <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOLNqxJ" role="3clF46">
+        <property role="TrG5h" value="extraIndents" />
+        <node concept="10Q1$e" id="zmSkOLNqxL" role="1tU5fm">
+          <node concept="10Oyi0" id="zmSkOLNqxN" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOLNqxO" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="zmSkOLNqxQ" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="zmSkOLNqxR" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="enclosingColumn" />
+        <node concept="10Oyi0" id="zmSkOLNqxT" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="zmSkOLNqxU" role="3clF47">
+        <node concept="3clFbJ" id="zmSkOLNqxV" role="3cqZAp">
+          <node concept="3eOVzh" id="zmSkOLNqxY" role="3clFbw">
+            <node concept="2OqwBi" id="zmSkOLNqy1" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkOLNqy4" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+              </node>
+              <node concept="34oBXx" id="zmSkOLNqy5" role="2OqNvi" />
+            </node>
+            <node concept="3cmrfG" id="zmSkOLNqy6" role="3uHU7w">
+              <property role="3cmrfH" value="2" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOLNqy7" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOLNqy8" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOLNqy9" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqyc" role="3cpWs9">
+            <property role="TrG5h" value="rows" />
+            <node concept="_YKpA" id="zmSkOLNqye" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkOLNqyg" role="_ZDj9">
+                <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="zmSkOLNqyh" role="33vP2m">
+              <node concept="Tc6Ow" id="zmSkOLNqyj" role="2ShVmc">
+                <node concept="3uibUv" id="zmSkOLNqyk" role="HW$YZ">
+                  <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOLNqyl" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqyo" role="3cpWs9">
+            <property role="TrG5h" value="alignIndices" />
+            <node concept="10Q1$e" id="zmSkOLNqyq" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkOLNqys" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOLNqyt" role="33vP2m">
+              <node concept="3$_iS1" id="zmSkOLNqyv" role="2ShVmc">
+                <node concept="10Oyi0" id="zmSkOLNqyy" role="3$_nBY" />
+                <node concept="3$GHV9" id="zmSkOLNqyz" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkOLNqy$" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkOLNqyB" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkOLNqyC" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOLNqyD" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqyG" role="3cpWs9">
+            <property role="TrG5h" value="hasRows" />
+            <node concept="10P_77" id="zmSkOLNqyI" role="1tU5fm" />
+            <node concept="3clFbT" id="zmSkOLNqyJ" role="33vP2m">
+              <property role="3clFbU" value="false" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="zmSkOLNqyK" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqyN" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkOLNqyP" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkOLNqyQ" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkOLNqyR" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkOLNqyU" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOLNqyV" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOLNqyY" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+              </node>
+              <node concept="34oBXx" id="zmSkOLNqyZ" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkOLNqz0" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOLNqz2" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOLNqz3" role="2LFqv$">
+            <node concept="3cpWs8" id="zmSkOLNqz4" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOLNqz7" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="lineWords" />
+                <node concept="_YKpA" id="zmSkOLNqz9" role="1tU5fm">
+                  <node concept="3uibUv" id="zmSkOLNqzb" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+                <node concept="1y4W85" id="zmSkOLNqzc" role="33vP2m">
+                  <node concept="37vLTw" id="zmSkOLNqzf" role="1y566C">
+                    <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOLNqzg" role="1y58nS">
+                    <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOLNqzh" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOLNqzk" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="alignIndex" />
+                <node concept="10Oyi0" id="zmSkOLNqzm" role="1tU5fm" />
+                <node concept="1rXfSq" id="zmSkOLNqzn" role="33vP2m">
+                  <ref role="37wK5l" node="2jwXzmlQnu_" resolve="findAlignWord" />
+                  <node concept="37vLTw" id="zmSkOLNqzo" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                  </node>
+                  <node concept="1eOMI4" id="5lAb6HS7Re5" role="37wK5m">
+                    <node concept="3K4zz7" id="5lAb6HS7Re7" role="1eOMHV">
+                      <node concept="3clFbC" id="5lAb6HS7Reb" role="3K4Cdx">
+                        <node concept="37vLTw" id="5lAb6HS7Ree" role="3uHU7B">
+                          <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HS7Ref" role="3uHU7w">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HS7Reg" role="3K4E3e">
+                        <ref role="3cqZAo" node="5lAb6HS7RdZ" resolve="firstLineFrom" />
+                      </node>
+                      <node concept="3cmrfG" id="5lAb6HS7Reh" role="3K4GZi">
+                        <property role="3cmrfH" value="0" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOLNqzp" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkOLNqzr" role="3clFbG">
+                <node concept="AH0OO" id="zmSkOLNqzu" role="37vLTJ">
+                  <node concept="37vLTw" id="zmSkOLNqzx" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkOLNqyo" resolve="alignIndices" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOLNqzy" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="zmSkOLNqzz" role="37vLTx">
+                  <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkOLNqz$" role="3cqZAp">
+              <node concept="3clFbC" id="zmSkOLNqzB" role="3clFbw">
+                <node concept="37vLTw" id="zmSkOLNqzE" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                </node>
+                <node concept="3cmrfG" id="zmSkOLNqzF" role="3uHU7w">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOLNqzG" role="3clFbx">
+                <node concept="3clFbF" id="zmSkOLNqzH" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkOLNqzJ" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkOLNqzM" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOLNqyc" resolve="rows" />
+                    </node>
+                    <node concept="TSZUe" id="zmSkOLNqzN" role="2OqNvi">
+                      <node concept="10Nm6u" id="zmSkOLNqzP" role="25WWJ7" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3N13vt" id="zmSkOLNqzQ" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOLNqzR" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkOLNqzT" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOLNqzW" role="37vLTJ">
+                  <ref role="3cqZAo" node="zmSkOLNqyG" resolve="hasRows" />
+                </node>
+                <node concept="3clFbT" id="zmSkOLNqzX" role="37vLTx">
+                  <property role="3clFbU" value="true" />
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOLNqzY" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOLNq$1" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="extraIndent" />
+                <node concept="10Oyi0" id="zmSkOLNq$3" role="1tU5fm" />
+                <node concept="AH0OO" id="zmSkOLNq$4" role="33vP2m">
+                  <node concept="37vLTw" id="zmSkOLNq$7" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkOLNqxJ" resolve="extraIndents" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOLNq$8" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOLNq$9" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOLNq$c" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="lineStart" />
+                <node concept="10Oyi0" id="zmSkOXjm9r" role="1tU5fm" />
+                <node concept="1eOMI4" id="5lAb6HS7Rei" role="33vP2m">
+                  <node concept="3K4zz7" id="5lAb6HS7Rek" role="1eOMHV">
+                    <node concept="1Wc70l" id="5lAb6HS7Reo" role="3K4Cdx">
+                      <node concept="3clFbC" id="5lAb6HS7Rer" role="3uHU7B">
+                        <node concept="37vLTw" id="5lAb6HS7Reu" role="3uHU7B">
+                          <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HS7Rev" role="3uHU7w">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOSWO" id="5lAb6HS7Rew" role="3uHU7w">
+                        <node concept="37vLTw" id="5lAb6HS7Rez" role="3uHU7B">
+                          <ref role="3cqZAo" node="5lAb6HS7RdZ" resolve="firstLineFrom" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HS7Re$" role="3uHU7w">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HS7Re_" role="3K4E3e">
+                      <ref role="3cqZAo" node="5lAb6HS7Re2" resolve="firstLineColumn" />
+                    </node>
+                    <node concept="1rXfSq" id="5lAb6HS7ReA" role="3K4GZi">
+                      <ref role="37wK5l" node="zmSkOX2wES" resolve="getLineStart" />
+                      <node concept="37vLTw" id="5lAb6HS7ReB" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HS7ReC" role="37wK5m">
+                        <ref role="3cqZAo" node="zmSkOLNq$1" resolve="extraIndent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOXjm9v" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOXjm9y" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="key" />
+                <node concept="3uibUv" id="zmSkOXjm9$" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="2ShNRf" id="zmSkOXjm9_" role="33vP2m">
+                  <node concept="Tc6Ow" id="zmSkOXjm9B" role="2ShVmc">
+                    <node concept="3uibUv" id="zmSkOXjm9C" role="HW$YZ">
+                      <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                    </node>
+                    <node concept="2OqwBi" id="zmSkOXjm9D" role="HW$Y0">
+                      <node concept="1y4W85" id="zmSkOXjm9G" role="2Oq$k0">
+                        <node concept="37vLTw" id="zmSkOXjm9J" role="1y566C">
+                          <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOXjm9K" role="1y58nS">
+                          <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="zmSkOXjm9L" role="2OqNvi">
+                        <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="zmSkOXjm9M" role="HW$Y0">
+                      <ref role="3cqZAo" node="zmSkOLNq$c" resolve="lineStart" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkOLNq$E" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOLNq$H" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="column" />
+                <node concept="10Oyi0" id="zmSkOLNq$J" role="1tU5fm" />
+                <node concept="1eOMI4" id="5lAb6HS7ReD" role="33vP2m">
+                  <node concept="3K4zz7" id="5lAb6HS7ReF" role="1eOMHV">
+                    <node concept="1Wc70l" id="5lAb6HS7ReJ" role="3K4Cdx">
+                      <node concept="3clFbC" id="5lAb6HS7ReM" role="3uHU7B">
+                        <node concept="37vLTw" id="5lAb6HS7ReP" role="3uHU7B">
+                          <ref role="3cqZAo" node="zmSkOLNqyN" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HS7ReQ" role="3uHU7w">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOSWO" id="5lAb6HS7ReR" role="3uHU7w">
+                        <node concept="37vLTw" id="5lAb6HS7ReU" role="3uHU7B">
+                          <ref role="3cqZAo" node="5lAb6HS7RdZ" resolve="firstLineFrom" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HS7ReV" role="3uHU7w">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWsd" id="5lAb6HS7ReW" role="3K4E3e">
+                      <node concept="3cpWs3" id="5lAb6HS7ReZ" role="3uHU7B">
+                        <node concept="37vLTw" id="5lAb6HS7Rf2" role="3uHU7B">
+                          <ref role="3cqZAo" node="5lAb6HS7Re2" resolve="firstLineColumn" />
+                        </node>
+                        <node concept="1rXfSq" id="5lAb6HS7Rf3" role="3uHU7w">
+                          <ref role="37wK5l" node="2jwXzmlQnvv" resolve="getAlignColumn" />
+                          <node concept="37vLTw" id="5lAb6HS7Rf4" role="37wK5m">
+                            <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HS7Rf5" role="37wK5m">
+                            <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="1rXfSq" id="5lAb6HS7Rf6" role="3uHU7w">
+                        <ref role="37wK5l" node="2jwXzmlQnvv" resolve="getAlignColumn" />
+                        <node concept="37vLTw" id="5lAb6HS7Rf7" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HS7Rf8" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HS7RdZ" resolve="firstLineFrom" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs3" id="5lAb6HS7Rf9" role="3K4GZi">
+                      <node concept="1rXfSq" id="5lAb6HS7Rfc" role="3uHU7B">
+                        <ref role="37wK5l" node="2jwXzmlQnvv" resolve="getAlignColumn" />
+                        <node concept="37vLTw" id="5lAb6HS7Rfd" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HS7Rfe" role="37wK5m">
+                          <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HS7Rff" role="3uHU7w">
+                        <ref role="3cqZAo" node="zmSkOLNq$1" resolve="extraIndent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOLNq$R" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOLNq$T" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOLNq$W" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOLNqyc" resolve="rows" />
+                </node>
+                <node concept="TSZUe" id="zmSkOLNq$X" role="2OqNvi">
+                  <node concept="2ShNRf" id="zmSkOLNq$Z" role="25WWJ7">
+                    <node concept="YeOm9" id="zmSkOLNq_1" role="2ShVmc">
+                      <node concept="1Y3b0j" id="zmSkOLNq_4" role="YeSDq">
+                        <property role="2bfB8j" value="true" />
+                        <ref role="1Y3XeK" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+                        <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                        <node concept="3clFb_" id="zmSkOLNq_6" role="jymVt">
+                          <property role="TrG5h" value="getAlignKey" />
+                          <node concept="3Tm1VV" id="zmSkOLNq_a" role="1B3o_S" />
+                          <node concept="3uibUv" id="zmSkOLNq_b" role="3clF45">
+                            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                          </node>
+                          <node concept="3clFbS" id="zmSkOLNq_c" role="3clF47">
+                            <node concept="3clFbF" id="zmSkOLNq_d" role="3cqZAp">
+                              <node concept="37vLTw" id="zmSkOLNq_f" role="3clFbG">
+                                <ref role="3cqZAo" node="zmSkOXjm9y" resolve="key" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFb_" id="zmSkOLNq_g" role="jymVt">
+                          <property role="TrG5h" value="getAlignColumn" />
+                          <node concept="3Tm1VV" id="zmSkOLNq_k" role="1B3o_S" />
+                          <node concept="10Oyi0" id="zmSkOLNq_l" role="3clF45" />
+                          <node concept="3clFbS" id="zmSkOLNq_m" role="3clF47">
+                            <node concept="3clFbF" id="zmSkOLNq_n" role="3cqZAp">
+                              <node concept="37vLTw" id="zmSkOLNq_p" role="3clFbG">
+                                <ref role="3cqZAo" node="zmSkOLNq$H" resolve="column" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFb_" id="zmSkOLNq_q" role="jymVt">
+                          <property role="TrG5h" value="getLineCount" />
+                          <node concept="3Tm1VV" id="zmSkOLNq_u" role="1B3o_S" />
+                          <node concept="10Oyi0" id="zmSkOLNq_v" role="3clF45" />
+                          <node concept="37vLTG" id="zmSkOLNq_w" role="3clF46">
+                            <property role="TrG5h" value="padding" />
+                            <node concept="10Oyi0" id="zmSkOLNq_y" role="1tU5fm" />
+                          </node>
+                          <node concept="3clFbS" id="zmSkOLNq_z" role="3clF47">
+                            <node concept="3cpWs8" id="zmSkOLNq_$" role="3cqZAp">
+                              <node concept="3cpWsn" id="zmSkOLNq_B" role="3cpWs9">
+                                <property role="TrG5h" value="copies" />
+                                <node concept="_YKpA" id="zmSkOLNq_D" role="1tU5fm">
+                                  <node concept="3uibUv" id="zmSkOLNq_F" role="_ZDj9">
+                                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                                  </node>
+                                </node>
+                                <node concept="2OqwBi" id="zmSkOLNq_G" role="33vP2m">
+                                  <node concept="2OqwBi" id="zmSkOLNq_J" role="2Oq$k0">
+                                    <node concept="37vLTw" id="zmSkOLNq_M" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="zmSkOLNqz7" resolve="lineWords" />
+                                    </node>
+                                    <node concept="3$u5V9" id="zmSkOLNq_N" role="2OqNvi">
+                                      <node concept="1bVj0M" id="zmSkOLNq_S" role="23t8la">
+                                        <node concept="gl6BB" id="zmSkOLNq_U" role="1bW2Oz">
+                                          <property role="TrG5h" value="it" />
+                                          <node concept="2jxLKc" id="zmSkOLNq_V" role="1tU5fm" />
+                                        </node>
+                                        <node concept="3clFbS" id="zmSkOLNq_W" role="1bW5cS">
+                                          <node concept="3clFbF" id="zmSkOLNq_X" role="3cqZAp">
+                                            <node concept="2ShNRf" id="zmSkOLNq_Z" role="3clFbG">
+                                              <node concept="1pGfFk" id="zmSkOLNqA1" role="2ShVmc">
+                                                <ref role="37wK5l" node="2jwXzmlQn_1" resolve="IndentLayout.Word" />
+                                                <node concept="37vLTw" id="zmSkOLNqA2" role="37wK5m">
+                                                  <ref role="3cqZAo" node="zmSkOLNq_U" resolve="it" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="ANE8D" id="zmSkOLNqA3" role="2OqNvi" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbF" id="zmSkOLNqA4" role="3cqZAp">
+                              <node concept="2OqwBi" id="zmSkOLNqA6" role="3clFbG">
+                                <node concept="1y4W85" id="zmSkOLNqA9" role="2Oq$k0">
+                                  <node concept="37vLTw" id="zmSkOLNqAc" role="1y566C">
+                                    <ref role="3cqZAo" node="zmSkOLNq_B" resolve="copies" />
+                                  </node>
+                                  <node concept="37vLTw" id="zmSkOLNqAd" role="1y58nS">
+                                    <ref role="3cqZAo" node="zmSkOLNqzk" resolve="alignIndex" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="zmSkOLNqAe" role="2OqNvi">
+                                  <ref role="37wK5l" node="2jwXzmlQnCx" resolve="setAlignPadding" />
+                                  <node concept="37vLTw" id="zmSkOLNqAf" role="37wK5m">
+                                    <ref role="3cqZAo" node="zmSkOLNq_w" resolve="padding" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3cpWs8" id="zmSkOLNqAg" role="3cqZAp">
+                              <node concept="3cpWsn" id="zmSkOLNqAj" role="3cpWs9">
+                                <property role="TrG5h" value="trial" />
+                                <node concept="3uibUv" id="zmSkOLNqAl" role="1tU5fm">
+                                  <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+                                </node>
+                                <node concept="2ShNRf" id="zmSkOLNqAm" role="33vP2m">
+                                  <node concept="1pGfFk" id="zmSkOLNqAo" role="2ShVmc">
+                                    <ref role="37wK5l" node="2bkPmS2Qr6g" resolve="IndentLayout.Text" />
+                                    <node concept="3clFbT" id="2bkPmS3ekI1" role="37wK5m">
+                                      <property role="3clFbU" value="true" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbF" id="zmSkOLNqAp" role="3cqZAp">
+                              <node concept="1rXfSq" id="zmSkOLNqAr" role="3clFbG">
+                                <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                                <node concept="37vLTw" id="zmSkOLNqAs" role="37wK5m">
+                                  <ref role="3cqZAo" node="zmSkOLNqAj" resolve="trial" />
+                                </node>
+                                <node concept="37vLTw" id="zmSkOLNqAt" role="37wK5m">
+                                  <ref role="3cqZAo" node="zmSkOLNq_B" resolve="copies" />
+                                </node>
+                                <node concept="37vLTw" id="zmSkOLNqAu" role="37wK5m">
+                                  <ref role="3cqZAo" node="zmSkOLNqxO" resolve="width" />
+                                </node>
+                                <node concept="37vLTw" id="zmSkOLNqAv" role="37wK5m">
+                                  <ref role="3cqZAo" node="zmSkOLNq$1" resolve="extraIndent" />
+                                </node>
+                                <node concept="2YIFZM" id="zmSkOXjm9N" role="37wK5m">
+                                  <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                                  <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                                  <node concept="37vLTw" id="zmSkOXjm9O" role="37wK5m">
+                                    <ref role="3cqZAo" node="zmSkOLNqxR" resolve="enclosingColumn" />
+                                  </node>
+                                  <node concept="37vLTw" id="zmSkOXjm9P" role="37wK5m">
+                                    <ref role="3cqZAo" node="zmSkOLNq$c" resolve="lineStart" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbF" id="zmSkOLNqAx" role="3cqZAp">
+                              <node concept="2OqwBi" id="zmSkOLNqAz" role="3clFbG">
+                                <node concept="37vLTw" id="zmSkOLNqAA" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="zmSkOLNqAj" resolve="trial" />
+                                </node>
+                                <node concept="liA8E" id="zmSkOLNqAB" role="2OqNvi">
+                                  <ref role="37wK5l" node="3Osd_yx5aDK" resolve="removeLastLineIfEmpty" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbF" id="zmSkOLNqAC" role="3cqZAp">
+                              <node concept="2OqwBi" id="zmSkOLNqAE" role="3clFbG">
+                                <node concept="2OqwBi" id="zmSkOLNqAH" role="2Oq$k0">
+                                  <node concept="37vLTw" id="zmSkOLNqAK" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="zmSkOLNqAj" resolve="trial" />
+                                  </node>
+                                  <node concept="liA8E" id="zmSkOLNqAL" role="2OqNvi">
+                                    <ref role="37wK5l" node="40e1npHzRP4" resolve="getLines" />
+                                  </node>
+                                </node>
+                                <node concept="34oBXx" id="zmSkOLNqAM" role="2OqNvi" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOLNqAN" role="3cqZAp">
+          <node concept="3fqX7Q" id="zmSkOLNqAQ" role="3clFbw">
+            <node concept="37vLTw" id="2bkPmS6Pup9" role="3fr31v">
+              <ref role="3cqZAo" node="zmSkOLNqyG" resolve="hasRows" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOLNqAV" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOLNqAW" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOLNqAX" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqB0" role="3cpWs9">
+            <property role="TrG5h" value="paddings" />
+            <node concept="10Q1$e" id="zmSkOLNqB2" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkOLNqB4" role="10Q1$1" />
+            </node>
+            <node concept="2YIFZM" id="zmSkOLNqB5" role="33vP2m">
+              <ref role="1Pybhc" node="2jwXzmkq9t_" resolve="ColumnAlignment" />
+              <ref role="37wK5l" node="2jwXzmkq9tD" resolve="align" />
+              <node concept="37vLTw" id="zmSkOLNqB6" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOLNqyc" resolve="rows" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="zmSkOLNqB7" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOLNqBa" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkOLNqBc" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkOLNqBd" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkOLNqBe" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkOLNqBh" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOLNqBi" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOLNqBl" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+              </node>
+              <node concept="34oBXx" id="zmSkOLNqBm" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkOLNqBn" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOLNqBp" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOLNqBq" role="2LFqv$">
+            <node concept="3clFbJ" id="zmSkOLNqBr" role="3cqZAp">
+              <node concept="3y3z36" id="zmSkOLNqBu" role="3clFbw">
+                <node concept="AH0OO" id="zmSkOLNqBx" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkOLNqB$" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkOLNqB0" resolve="paddings" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOLNqB_" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+                  </node>
+                </node>
+                <node concept="3cmrfG" id="zmSkOLNqBA" role="3uHU7w">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOLNqBB" role="3clFbx">
+                <node concept="3clFbF" id="zmSkOLNqBC" role="3cqZAp">
+                  <node concept="2OqwBi" id="zmSkOLNqBE" role="3clFbG">
+                    <node concept="1y4W85" id="zmSkOLNqBH" role="2Oq$k0">
+                      <node concept="1y4W85" id="zmSkOLNqBK" role="1y566C">
+                        <node concept="37vLTw" id="zmSkOLNqBN" role="1y566C">
+                          <ref role="3cqZAo" node="zmSkOLNqxC" resolve="lines" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOLNqBO" role="1y58nS">
+                          <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+                        </node>
+                      </node>
+                      <node concept="AH0OO" id="zmSkOLNqBP" role="1y58nS">
+                        <node concept="37vLTw" id="zmSkOLNqBS" role="AHHXb">
+                          <ref role="3cqZAo" node="zmSkOLNqyo" resolve="alignIndices" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOLNqBT" role="AHEQo">
+                          <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="zmSkOLNqBU" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmlQnCx" resolve="setAlignPadding" />
+                      <node concept="AH0OO" id="zmSkOLNqBV" role="37wK5m">
+                        <node concept="37vLTw" id="zmSkOLNqBY" role="AHHXb">
+                          <ref role="3cqZAo" node="zmSkOLNqB0" resolve="paddings" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkOLNqBZ" role="AHEQo">
+                          <ref role="3cqZAo" node="zmSkOLNqBa" resolve="i" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HS7RdZ" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="firstLineFrom" />
+        <node concept="10Oyi0" id="5lAb6HS7Re1" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HS7Re2" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="firstLineColumn" />
+        <node concept="10Oyi0" id="5lAb6HS7Re4" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnqI" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnqJ" role="jymVt">
+      <property role="TrG5h" value="getFirstLineAlignRow" />
+      <node concept="P$JXv" id="2jwXzmlQnqN" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQnqO" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnqP" role="1dT_Ay">
+            <property role="1dT_AB" value="The first line of the container as a row of the {@link ColumnAlignment} that its parent layout does, or null if the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmlQnqQ" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnqR" role="1dT_Ay">
+            <property role="1dT_AB" value="container is laid out by its parent, none of its children has an align group or its first line has no cell with an" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmlQnqS" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnqT" role="1dT_Ay">
+            <property role="1dT_AB" value="align group. The column is relative to the inner x of the container. The row keeps the line counts it computes," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmS2gstA" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS2gstB" role="1dT_Ay">
+            <property role="1dT_AB" value="because the container keeps the row until it changes (see {@link ILayoutableContainer#getFirstLineAlignRow})." />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="2jwXzmlQnqU" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmlQnqV" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmlQnqW" role="3clF45">
+        <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnqX" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmlQnqZ" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnr0" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="2jwXzmlQnr2" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="2jwXzmlQnr3" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnr4" role="3clF47">
+        <node concept="3clFbJ" id="2jwXzmlQnr5" role="3cqZAp">
+          <node concept="22lmx$" id="2bkPmS2gstC" role="3clFbw">
+            <node concept="22lmx$" id="2bkPmS2gstF" role="3uHU7B">
+              <node concept="1rXfSq" id="2bkPmS2gstI" role="3uHU7B">
+                <ref role="37wK5l" node="rlw0Q01mq2" resolve="isLayoutedByParent" />
+                <node concept="37vLTw" id="2bkPmS2gstJ" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                </node>
+              </node>
+              <node concept="3fqX7Q" id="2bkPmS2gstK" role="3uHU7w">
+                <node concept="1eOMI4" id="2bkPmS2gstM" role="3fr31v">
+                  <node concept="2OqwBi" id="2bkPmS2gstO" role="1eOMHV">
+                    <node concept="37vLTw" id="2bkPmS2gstR" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmS2gstS" role="2OqNvi">
+                      <ref role="37wK5l" node="zmSkOQ9o2m" resolve="mayHaveLineBreakOrAlignGroups" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="2bkPmS2gstT" role="3uHU7w">
+              <node concept="1eOMI4" id="2bkPmS2gstV" role="3fr31v">
+                <node concept="2OqwBi" id="2bkPmS2gstX" role="1eOMHV">
+                  <node concept="2OqwBi" id="2bkPmS2gsu0" role="2Oq$k0">
+                    <node concept="37vLTw" id="2bkPmS2gsu3" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmS2gsu4" role="2OqNvi">
+                      <ref role="37wK5l" node="ZjQ6tpoyQj" resolve="getChildren" />
+                    </node>
+                  </node>
+                  <node concept="2HwmR7" id="2bkPmS2gsu5" role="2OqNvi">
+                    <node concept="1bVj0M" id="2bkPmS2gsua" role="23t8la">
+                      <node concept="gl6BB" id="2bkPmS2gsuc" role="1bW2Oz">
+                        <property role="TrG5h" value="it" />
+                        <node concept="2jxLKc" id="2bkPmS2gsud" role="1tU5fm" />
+                      </node>
+                      <node concept="3clFbS" id="2bkPmS2gsue" role="1bW5cS">
+                        <node concept="3clFbF" id="2bkPmS2gsuf" role="3cqZAp">
+                          <node concept="3y3z36" id="2bkPmS2gsuh" role="3clFbG">
+                            <node concept="2OqwBi" id="2bkPmS2gsuk" role="3uHU7B">
+                              <node concept="37vLTw" id="2bkPmS2gsun" role="2Oq$k0">
+                                <ref role="3cqZAo" node="2bkPmS2gsuc" resolve="it" />
+                              </node>
+                              <node concept="liA8E" id="2bkPmS2gsuo" role="2OqNvi">
+                                <ref role="37wK5l" node="2jwXzmkqiOj" resolve="getAlignGroup" />
+                              </node>
+                            </node>
+                            <node concept="10Nm6u" id="2bkPmS2gsup" role="3uHU7w" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnra" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmlQnrb" role="3cqZAp">
+              <node concept="10Nm6u" id="2jwXzmlQnrc" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQnrd" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnrg" role="3cpWs9">
+            <property role="TrG5h" value="words" />
+            <node concept="_YKpA" id="2jwXzmlQnri" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmlQnrk" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQnrl" role="33vP2m">
+              <node concept="1rXfSq" id="2jwXzmlQnro" role="2Oq$k0">
+                <ref role="37wK5l" node="3Osd_ywXGLE" resolve="loadWords" />
+                <node concept="37vLTw" id="2jwXzmlQnrp" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                </node>
+                <node concept="1bVj0M" id="2jwXzmlQnrq" role="37wK5m">
+                  <node concept="37vLTG" id="2jwXzmlQnrs" role="1bW2Oz">
+                    <property role="TrG5h" value="l" />
+                    <node concept="3uibUv" id="2jwXzmlQnru" role="1tU5fm">
+                      <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+                    </node>
+                  </node>
+                  <node concept="37vLTG" id="2jwXzmlQnrv" role="1bW2Oz">
+                    <property role="TrG5h" value="indentSize" />
+                    <node concept="10Oyi0" id="2jwXzmlQnrx" role="1tU5fm" />
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmlQnry" role="1bW5cS">
+                    <node concept="3clFbF" id="2jwXzmlQnrz" role="3cqZAp">
+                      <node concept="2OqwBi" id="2jwXzmlQnr_" role="3clFbG">
+                        <node concept="37vLTw" id="2jwXzmlQnrC" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmlQnrs" resolve="l" />
+                        </node>
+                        <node concept="liA8E" id="2jwXzmlQnrD" role="2OqNvi">
+                          <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                          <node concept="2OqwBi" id="2jwXzmlQnrE" role="37wK5m">
+                            <node concept="37vLTw" id="2jwXzmlQnrH" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2jwXzmlQnr0" resolve="sizeConstraint" />
+                            </node>
+                            <node concept="liA8E" id="2jwXzmlQnrI" role="2OqNvi">
+                              <ref role="37wK5l" to="rtot:40e1npHpZ8R" resolve="subtract" />
+                              <node concept="37vLTw" id="2jwXzmlQnrJ" role="37wK5m">
+                                <ref role="3cqZAo" node="2jwXzmlQnrv" resolve="indentSize" />
+                              </node>
+                              <node concept="3cmrfG" id="2jwXzmlQnrK" role="37wK5m">
+                                <property role="3cmrfH" value="0" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="2jwXzmlQnrL" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="2jwXzmlQnrM" role="3cqZAp">
+          <node concept="2GrKxI" id="2jwXzmlQnrQ" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="2jwXzmlQnrR" role="2GsD0m">
+            <ref role="3cqZAo" node="2jwXzmlQnrg" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnrS" role="2LFqv$">
+            <node concept="3clFbF" id="2jwXzmlQnrT" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmlQnrV" role="3clFbG">
+                <node concept="2GrUjf" id="2jwXzmlQnrY" role="2Oq$k0">
+                  <ref role="2Gs0qQ" node="2jwXzmlQnrQ" resolve="word" />
+                </node>
+                <node concept="liA8E" id="2jwXzmlQnrZ" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czd0w9" resolve="clearBreakGroups" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmlQns0" role="3cqZAp">
+              <node concept="1rXfSq" id="2jwXzmlQns2" role="3clFbG">
+                <ref role="37wK5l" node="2jwXzmg5W0i" resolve="collectGroups" />
+                <node concept="37vLTw" id="2jwXzmlQns3" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                </node>
+                <node concept="2GrUjf" id="2jwXzmlQns4" role="37wK5m">
+                  <ref role="2Gs0qQ" node="2jwXzmlQnrQ" resolve="word" />
+                </node>
+                <node concept="3clFbT" id="2bkPmRZgtJY" role="37wK5m">
+                  <property role="3clFbU" value="false" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQns5" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQns8" role="3cpWs9">
+            <property role="TrG5h" value="lines" />
+            <node concept="_YKpA" id="2jwXzmlQnsa" role="1tU5fm">
+              <node concept="_YKpA" id="2jwXzmlQnsc" role="_ZDj9">
+                <node concept="3uibUv" id="2jwXzmlQnse" role="_ZDj9">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+              </node>
+            </node>
+            <node concept="1rXfSq" id="2jwXzmlQnsf" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmlQnhL" resolve="splitIntoForcedLines" />
+              <node concept="37vLTw" id="2jwXzmlQnsg" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQnrg" resolve="words" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmlQnsh" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmlQnsk" role="3clFbw">
+            <node concept="37vLTw" id="2jwXzmlQnsn" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+            </node>
+            <node concept="1v1jN8" id="2jwXzmlQnso" role="2OqNvi" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnsp" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmlQnsq" role="3cqZAp">
+              <node concept="10Nm6u" id="2jwXzmlQnsr" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQnss" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnsv" role="3cpWs9">
+            <property role="TrG5h" value="alignIndex" />
+            <node concept="10Oyi0" id="2jwXzmlQnsx" role="1tU5fm" />
+            <node concept="1rXfSq" id="2jwXzmlQnsy" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmlQnu_" resolve="findAlignWord" />
+              <node concept="2OqwBi" id="2jwXzmlQnsz" role="37wK5m">
+                <node concept="37vLTw" id="2jwXzmlQnsA" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+                </node>
+                <node concept="1uHKPH" id="2jwXzmlQnsB" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HRQKZJ" role="37wK5m">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmlQnsC" role="3cqZAp">
+          <node concept="3clFbC" id="2jwXzmlQnsF" role="3clFbw">
+            <node concept="37vLTw" id="2jwXzmlQnsI" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmlQnsv" resolve="alignIndex" />
+            </node>
+            <node concept="3cmrfG" id="2jwXzmlQnsJ" role="3uHU7w">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnsK" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmlQnsL" role="3cqZAp">
+              <node concept="10Nm6u" id="2jwXzmlQnsM" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQnsN" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnsQ" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="key" />
+            <node concept="3uibUv" id="2jwXzmlQnsS" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQnsT" role="33vP2m">
+              <node concept="1y4W85" id="2jwXzmlQnsW" role="2Oq$k0">
+                <node concept="2OqwBi" id="2jwXzmlQnsZ" role="1y566C">
+                  <node concept="37vLTw" id="2jwXzmlQnt2" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+                  </node>
+                  <node concept="1uHKPH" id="2jwXzmlQnt3" role="2OqNvi" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmlQnt4" role="1y58nS">
+                  <ref role="3cqZAo" node="2jwXzmlQnsv" resolve="alignIndex" />
+                </node>
+              </node>
+              <node concept="liA8E" id="2jwXzmlQnt5" role="2OqNvi">
+                <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmlQnt6" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnt9" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="column" />
+            <node concept="10Oyi0" id="2jwXzmlQntb" role="1tU5fm" />
+            <node concept="1rXfSq" id="2jwXzmlQntc" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmlQnvv" resolve="getAlignColumn" />
+              <node concept="2OqwBi" id="2jwXzmlQntd" role="37wK5m">
+                <node concept="37vLTw" id="2jwXzmlQntg" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+                </node>
+                <node concept="1uHKPH" id="2jwXzmlQnth" role="2OqNvi" />
+              </node>
+              <node concept="37vLTw" id="2jwXzmlQnti" role="37wK5m">
+                <ref role="3cqZAo" node="2jwXzmlQnsv" resolve="alignIndex" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOQKstj" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOQKstm" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="oneLineWidth" />
+            <node concept="10Oyi0" id="zmSkOQKsto" role="1tU5fm" />
+            <node concept="1eOMI4" id="zmSkOQKstp" role="33vP2m">
+              <node concept="3K4zz7" id="zmSkOQKstr" role="1eOMHV">
+                <node concept="3clFbC" id="zmSkOQKstv" role="3K4Cdx">
+                  <node concept="2OqwBi" id="zmSkOQKsty" role="3uHU7B">
+                    <node concept="37vLTw" id="zmSkOQKst_" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkOQKstA" role="2OqNvi" />
+                  </node>
+                  <node concept="3cmrfG" id="zmSkOQKstB" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="zmSkOQKstC" role="3K4E3e">
+                  <ref role="37wK5l" node="zmSkOQKsux" resolve="getWidthOnOneLine" />
+                  <node concept="2OqwBi" id="zmSkOQKstD" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOQKstG" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmlQns8" resolve="lines" />
+                    </node>
+                    <node concept="1uHKPH" id="zmSkOQKstH" role="2OqNvi" />
+                  </node>
+                </node>
+                <node concept="3cmrfG" id="zmSkOQKstI" role="3K4GZi">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2bkPmS2gsuq" role="3cqZAp">
+          <node concept="3cpWsn" id="2bkPmS2gsut" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="lineCounts" />
+            <node concept="3rvAFt" id="2bkPmS2gsuv" role="1tU5fm">
+              <node concept="3uibUv" id="2bkPmS2gsuy" role="3rvQeY">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+              <node concept="3uibUv" id="2bkPmS2gsuz" role="3rvSg0">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2bkPmS2gsu$" role="33vP2m">
+              <node concept="3rGOSV" id="2bkPmS2gsuA" role="2ShVmc">
+                <node concept="3uibUv" id="2bkPmS2gsuB" role="3rHrn6">
+                  <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                </node>
+                <node concept="3uibUv" id="2bkPmS2gsuC" role="3rHtpV">
+                  <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2jwXzmlQntj" role="3cqZAp">
+          <node concept="2ShNRf" id="2jwXzmlQntk" role="3cqZAk">
+            <node concept="YeOm9" id="2jwXzmlQntm" role="2ShVmc">
+              <node concept="1Y3b0j" id="2jwXzmlQntp" role="YeSDq">
+                <property role="2bfB8j" value="true" />
+                <ref role="1Y3XeK" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+                <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                <node concept="3clFb_" id="2jwXzmlQntr" role="jymVt">
+                  <property role="TrG5h" value="getAlignKey" />
+                  <node concept="3Tm1VV" id="2jwXzmlQntv" role="1B3o_S" />
+                  <node concept="3uibUv" id="2jwXzmlQntw" role="3clF45">
+                    <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmlQntx" role="3clF47">
+                    <node concept="3clFbF" id="2jwXzmlQnty" role="3cqZAp">
+                      <node concept="37vLTw" id="2jwXzmlQnt$" role="3clFbG">
+                        <ref role="3cqZAo" node="2jwXzmlQnsQ" resolve="key" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFb_" id="2jwXzmlQnt_" role="jymVt">
+                  <property role="TrG5h" value="getAlignColumn" />
+                  <node concept="3Tm1VV" id="2jwXzmlQntD" role="1B3o_S" />
+                  <node concept="10Oyi0" id="2jwXzmlQntE" role="3clF45" />
+                  <node concept="3clFbS" id="2jwXzmlQntF" role="3clF47">
+                    <node concept="3clFbF" id="2jwXzmlQntG" role="3cqZAp">
+                      <node concept="37vLTw" id="2jwXzmlQntI" role="3clFbG">
+                        <ref role="3cqZAo" node="2jwXzmlQnt9" resolve="column" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFb_" id="2jwXzmlQntJ" role="jymVt">
+                  <property role="TrG5h" value="getLineCount" />
+                  <node concept="3Tm1VV" id="2jwXzmlQntN" role="1B3o_S" />
+                  <node concept="10Oyi0" id="2jwXzmlQntO" role="3clF45" />
+                  <node concept="37vLTG" id="2jwXzmlQntP" role="3clF46">
+                    <property role="TrG5h" value="padding" />
+                    <node concept="10Oyi0" id="2jwXzmlQntR" role="1tU5fm" />
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmlQntS" role="3clF47">
+                    <node concept="3SKdUt" id="zmSkOQKstJ" role="3cqZAp">
+                      <node concept="1PaTwC" id="zmSkOQKstN" role="1aUNEU">
+                        <node concept="3oM_SD" id="zmSkOQKstP" role="1PaTwD">
+                          <property role="3oM_SC" value="Without" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstQ" role="1PaTwD">
+                          <property role="3oM_SC" value="forced" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstR" role="1PaTwD">
+                          <property role="3oM_SC" value="line" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstS" role="1PaTwD">
+                          <property role="3oM_SC" value="breaks," />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstT" role="1PaTwD">
+                          <property role="3oM_SC" value="the" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstU" role="1PaTwD">
+                          <property role="3oM_SC" value="words" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstV" role="1PaTwD">
+                          <property role="3oM_SC" value="stay" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstW" role="1PaTwD">
+                          <property role="3oM_SC" value="on" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstX" role="1PaTwD">
+                          <property role="3oM_SC" value="one" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstY" role="1PaTwD">
+                          <property role="3oM_SC" value="line" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKstZ" role="1PaTwD">
+                          <property role="3oM_SC" value="as" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKsu0" role="1PaTwD">
+                          <property role="3oM_SC" value="long" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKsu1" role="1PaTwD">
+                          <property role="3oM_SC" value="as" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKsu2" role="1PaTwD">
+                          <property role="3oM_SC" value="they" />
+                        </node>
+                        <node concept="3oM_SD" id="zmSkOQKsu3" role="1PaTwD">
+                          <property role="3oM_SC" value="fit" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="zmSkOQKsu4" role="3cqZAp">
+                      <node concept="1Wc70l" id="zmSkOQKsu7" role="3clFbw">
+                        <node concept="3y3z36" id="zmSkOQKsua" role="3uHU7B">
+                          <node concept="37vLTw" id="zmSkOQKsud" role="3uHU7B">
+                            <ref role="3cqZAo" node="zmSkOQKstm" resolve="oneLineWidth" />
+                          </node>
+                          <node concept="3cmrfG" id="zmSkOQKsue" role="3uHU7w">
+                            <property role="3cmrfH" value="-1" />
+                          </node>
+                        </node>
+                        <node concept="2dkUwp" id="zmSkOQKsuf" role="3uHU7w">
+                          <node concept="3cpWs3" id="zmSkOQKsui" role="3uHU7B">
+                            <node concept="37vLTw" id="zmSkOQKsul" role="3uHU7B">
+                              <ref role="3cqZAo" node="zmSkOQKstm" resolve="oneLineWidth" />
+                            </node>
+                            <node concept="2YIFZM" id="zmSkOQKsum" role="3uHU7w">
+                              <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                              <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                              <node concept="3cmrfG" id="zmSkOQKsun" role="37wK5m">
+                                <property role="3cmrfH" value="0" />
+                              </node>
+                              <node concept="37vLTw" id="zmSkOQKsuo" role="37wK5m">
+                                <ref role="3cqZAo" node="2jwXzmlQntP" resolve="padding" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="zmSkOQKsup" role="3uHU7w">
+                            <node concept="37vLTw" id="zmSkOQKsus" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2jwXzmlQnr0" resolve="sizeConstraint" />
+                            </node>
+                            <node concept="liA8E" id="zmSkOQKsut" role="2OqNvi">
+                              <ref role="37wK5l" to="rtot:ZjQ6tpoDOy" resolve="getWidth" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="zmSkOQKsuu" role="3clFbx">
+                        <node concept="3cpWs6" id="zmSkOQKsuv" role="3cqZAp">
+                          <node concept="3cmrfG" id="zmSkOQKsuw" role="3cqZAk">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="2bkPmS2gsuD" role="3cqZAp">
+                      <node concept="3cpWsn" id="2bkPmS2gsuG" role="3cpWs9">
+                        <property role="TrG5h" value="count" />
+                        <node concept="3uibUv" id="2bkPmS2gsuI" role="1tU5fm">
+                          <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                        </node>
+                        <node concept="3EllGN" id="2bkPmS2gsuJ" role="33vP2m">
+                          <node concept="37vLTw" id="2bkPmS2gsuM" role="3ElQJh">
+                            <ref role="3cqZAo" node="2bkPmS2gsut" resolve="lineCounts" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmS2gsuN" role="3ElVtu">
+                            <ref role="3cqZAo" node="2jwXzmlQntP" resolve="padding" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="2bkPmS2gsuO" role="3cqZAp">
+                      <node concept="3clFbC" id="2bkPmS2gsuR" role="3clFbw">
+                        <node concept="37vLTw" id="2bkPmS2gsuU" role="3uHU7B">
+                          <ref role="3cqZAo" node="2bkPmS2gsuG" resolve="count" />
+                        </node>
+                        <node concept="10Nm6u" id="2bkPmS2gsuV" role="3uHU7w" />
+                      </node>
+                      <node concept="3clFbS" id="2bkPmS2gsuW" role="3clFbx">
+                        <node concept="3clFbF" id="2bkPmS2gsuX" role="3cqZAp">
+                          <node concept="37vLTI" id="2bkPmS2gsuZ" role="3clFbG">
+                            <node concept="37vLTw" id="2bkPmS2gsv2" role="37vLTJ">
+                              <ref role="3cqZAo" node="2bkPmS2gsuG" resolve="count" />
+                            </node>
+                            <node concept="2OqwBi" id="2bkPmS2gsv3" role="37vLTx">
+                              <node concept="2OqwBi" id="2bkPmS2gsv6" role="2Oq$k0">
+                                <node concept="1rXfSq" id="2bkPmS2gsv9" role="2Oq$k0">
+                                  <ref role="37wK5l" node="2jwXzmlQndm" resolve="loadText" />
+                                  <node concept="2OqwBi" id="2bkPmS2gsva" role="37wK5m">
+                                    <node concept="37vLTw" id="2bkPmS2gsvd" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="2jwXzmlQnr0" resolve="sizeConstraint" />
+                                    </node>
+                                    <node concept="liA8E" id="2bkPmS2gsve" role="2OqNvi">
+                                      <ref role="37wK5l" to="rtot:ZjQ6tpoDOy" resolve="getWidth" />
+                                    </node>
+                                  </node>
+                                  <node concept="37vLTw" id="2bkPmS2gsvf" role="37wK5m">
+                                    <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                                  </node>
+                                  <node concept="1rXfSq" id="2bkPmS2gsvg" role="37wK5m">
+                                    <ref role="37wK5l" node="3Osd_ywXGLE" resolve="loadWords" />
+                                    <node concept="37vLTw" id="2bkPmS2gsvh" role="37wK5m">
+                                      <ref role="3cqZAo" node="2jwXzmlQnqX" resolve="container" />
+                                    </node>
+                                    <node concept="1bVj0M" id="2bkPmS2gsvi" role="37wK5m">
+                                      <node concept="37vLTG" id="2bkPmS2gsvk" role="1bW2Oz">
+                                        <property role="TrG5h" value="l" />
+                                        <node concept="3uibUv" id="2bkPmS2gsvm" role="1tU5fm">
+                                          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+                                        </node>
+                                      </node>
+                                      <node concept="37vLTG" id="2bkPmS2gsvn" role="1bW2Oz">
+                                        <property role="TrG5h" value="indentSize" />
+                                        <node concept="10Oyi0" id="2bkPmS2gsvp" role="1tU5fm" />
+                                      </node>
+                                      <node concept="3clFbS" id="2bkPmS2gsvq" role="1bW5cS">
+                                        <node concept="3clFbF" id="2bkPmS2gsvr" role="3cqZAp">
+                                          <node concept="2OqwBi" id="2bkPmS2gsvt" role="3clFbG">
+                                            <node concept="37vLTw" id="2bkPmS2gsvw" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="2bkPmS2gsvk" resolve="l" />
+                                            </node>
+                                            <node concept="liA8E" id="2bkPmS2gsvx" role="2OqNvi">
+                                              <ref role="37wK5l" node="ZjQ6tpoId6" resolve="getPreferredSize" />
+                                              <node concept="2OqwBi" id="2bkPmS2gsvy" role="37wK5m">
+                                                <node concept="37vLTw" id="2bkPmS2gsv_" role="2Oq$k0">
+                                                  <ref role="3cqZAo" node="2jwXzmlQnr0" resolve="sizeConstraint" />
+                                                </node>
+                                                <node concept="liA8E" id="2bkPmS2gsvA" role="2OqNvi">
+                                                  <ref role="37wK5l" to="rtot:40e1npHpZ8R" resolve="subtract" />
+                                                  <node concept="37vLTw" id="2bkPmS2gsvB" role="37wK5m">
+                                                    <ref role="3cqZAo" node="2bkPmS2gsvn" resolve="indentSize" />
+                                                  </node>
+                                                  <node concept="3cmrfG" id="2bkPmS2gsvC" role="37wK5m">
+                                                    <property role="3cmrfH" value="0" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="37vLTw" id="2bkPmS2gsvD" role="37wK5m">
+                                    <ref role="3cqZAo" node="2jwXzmlQntP" resolve="padding" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="2bkPmS2gsvE" role="2OqNvi">
+                                  <ref role="37wK5l" node="40e1npHzRP4" resolve="getLines" />
+                                </node>
+                              </node>
+                              <node concept="34oBXx" id="2bkPmS2gsvF" role="2OqNvi" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="2bkPmS2gsvG" role="3cqZAp">
+                          <node concept="37vLTI" id="2bkPmS2gsvI" role="3clFbG">
+                            <node concept="3EllGN" id="2bkPmS2gsvL" role="37vLTJ">
+                              <node concept="37vLTw" id="2bkPmS2gsvO" role="3ElQJh">
+                                <ref role="3cqZAo" node="2bkPmS2gsut" resolve="lineCounts" />
+                              </node>
+                              <node concept="37vLTw" id="2bkPmS2gsvP" role="3ElVtu">
+                                <ref role="3cqZAo" node="2jwXzmlQntP" resolve="padding" />
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="2bkPmS2gsvQ" role="37vLTx">
+                              <ref role="3cqZAo" node="2bkPmS2gsuG" resolve="count" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="2bkPmS2gsvR" role="3cqZAp">
+                      <node concept="37vLTw" id="2bkPmS2gsvT" role="3clFbG">
+                        <ref role="3cqZAo" node="2bkPmS2gsuG" resolve="count" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnu$" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOQKsux" role="jymVt">
+      <property role="TrG5h" value="getWidthOnOneLine" />
+      <node concept="P$JXv" id="zmSkOQKsu_" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOQKsuA" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOQKsuB" role="1dT_Ay">
+            <property role="1dT_AB" value="The width of the words if they are on one line." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOQKsuC" role="1B3o_S" />
+      <node concept="10Oyi0" id="zmSkOQKsuD" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOQKsuE" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="zmSkOQKsuG" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkOQKsuI" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOQKsuJ" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOQKsuK" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOQKsuN" role="3cpWs9">
+            <property role="TrG5h" value="line" />
+            <node concept="3uibUv" id="zmSkOQKsuP" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOQKsuQ" role="33vP2m">
+              <node concept="1pGfFk" id="zmSkOQKsuS" role="2ShVmc">
+                <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
+                <node concept="2ShNRf" id="zmSkOQKsuT" role="37wK5m">
+                  <node concept="1pGfFk" id="zmSkOQKsuV" role="2ShVmc">
+                    <ref role="37wK5l" node="40e1npHzM78" resolve="IndentLayout.Text" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="zmSkOQKsuW" role="3cqZAp">
+          <node concept="2GrKxI" id="zmSkOQKsv0" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="zmSkOQKsv1" role="2GsD0m">
+            <ref role="3cqZAo" node="zmSkOQKsuE" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="zmSkOQKsv2" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOQKsv3" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOQKsv5" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOQKsv8" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOQKsuN" resolve="line" />
+                </node>
+                <node concept="liA8E" id="zmSkOQKsv9" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHzOrq" resolve="addWord" />
+                  <node concept="2GrUjf" id="zmSkOQKsva" role="37wK5m">
+                    <ref role="2Gs0qQ" node="zmSkOQKsv0" resolve="word" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQKsvb" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOQKsvd" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOQKsvg" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOQKsuN" resolve="line" />
+            </node>
+            <node concept="liA8E" id="zmSkOQKsvh" role="2OqNvi">
+              <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOQKsvi" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnu_" role="jymVt">
+      <property role="TrG5h" value="findAlignWord" />
+      <node concept="P$JXv" id="2jwXzmlQnuD" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQnuE" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnuF" role="1dT_Ay">
+            <property role="1dT_AB" value="The index of the first word after the word at &lt;code&gt;from&lt;/code&gt; that has an align group, or -1." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlQnuG" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmlQnuH" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnuI" role="3clF46">
+        <property role="TrG5h" value="lineWords" />
+        <node concept="_YKpA" id="2jwXzmlQnuK" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmlQnuM" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnuN" role="3clF47">
+        <node concept="1Dw8fO" id="2jwXzmlQnuO" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmlQnuR" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmlQnuT" role="1tU5fm" />
+            <node concept="3cpWs3" id="5lAb6HROTJD" role="33vP2m">
+              <node concept="37vLTw" id="5lAb6HROTJG" role="3uHU7B">
+                <ref role="3cqZAo" node="5lAb6HROTJA" resolve="from" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HROTJH" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmlQnuV" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmlQnuY" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmlQnuR" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmlQnuZ" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmlQnv2" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmlQnuI" resolve="lineWords" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmlQnv3" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmlQnv4" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmlQnv6" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmlQnuR" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmlQnv7" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmlQnv8" role="3cqZAp">
+              <node concept="3y3z36" id="2jwXzmlQnvb" role="3clFbw">
+                <node concept="2OqwBi" id="2jwXzmlQnve" role="3uHU7B">
+                  <node concept="1y4W85" id="2jwXzmlQnvh" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmlQnvk" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmlQnuI" resolve="lineWords" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmlQnvl" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmlQnuR" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmlQnvm" role="2OqNvi">
+                    <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="2jwXzmlQnvn" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2jwXzmlQnvo" role="3clFbx">
+                <node concept="3cpWs6" id="2jwXzmlQnvp" role="3cqZAp">
+                  <node concept="37vLTw" id="2jwXzmlQnvq" role="3cqZAk">
+                    <ref role="3cqZAo" node="2jwXzmlQnuR" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmlQnvr" role="3cqZAp">
+          <node concept="3cmrfG" id="2jwXzmlQnvt" role="3clFbG">
+            <property role="3cmrfH" value="-1" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HROTJA" role="3clF46">
+        <property role="TrG5h" value="from" />
+        <node concept="10Oyi0" id="5lAb6HROTJC" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnvu" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnvv" role="jymVt">
+      <property role="TrG5h" value="getAlignColumn" />
+      <node concept="P$JXv" id="2jwXzmlQnvz" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmlQnv$" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmlQnv_" role="1dT_Ay">
+            <property role="1dT_AB" value="Where the word at &lt;code&gt;index&lt;/code&gt; starts if the words are on one line, without align padding." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmlQnvA" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmlQnvB" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnvC" role="3clF46">
+        <property role="TrG5h" value="lineWords" />
+        <node concept="_YKpA" id="2jwXzmlQnvE" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmlQnvG" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnvH" role="3clF46">
+        <property role="TrG5h" value="index" />
+        <node concept="10Oyi0" id="2jwXzmlQnvJ" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnvK" role="3clF47">
+        <node concept="3clFbF" id="5lAb6HLs_yJ" role="3cqZAp">
+          <node concept="3cpWsd" id="5lAb6HLs_yL" role="3clFbG">
+            <node concept="AH0OO" id="5lAb6HLs_yO" role="3uHU7B">
+              <node concept="1rXfSq" id="5lAb6HLs_yR" role="AHHXb">
+                <ref role="37wK5l" node="5lAb6HLajaz" resolve="getWordEnds" />
+                <node concept="1rXfSq" id="5lAb6HLs_yS" role="37wK5m">
+                  <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                  <node concept="2OqwBi" id="5lAb6HLs_yT" role="37wK5m">
+                    <node concept="2OqwBi" id="5lAb6HLs_yW" role="2Oq$k0">
+                      <node concept="37vLTw" id="5lAb6HLs_yZ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmlQnvC" resolve="lineWords" />
+                      </node>
+                      <node concept="1uHKPH" id="5lAb6HLs_z0" role="2OqNvi" />
+                    </node>
+                    <node concept="liA8E" id="5lAb6HLs_z1" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="37vLTw" id="5lAb6HLs_z2" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmlQnvC" resolve="lineWords" />
+                </node>
+                <node concept="3clFbT" id="5lAb6HLs_z3" role="37wK5m">
+                  <property role="3clFbU" value="false" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="5lAb6HLs_z4" role="AHEQo">
+                <ref role="3cqZAo" node="2jwXzmlQnvH" resolve="index" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="5lAb6HLs_z5" role="3uHU7w">
+              <node concept="1y4W85" id="5lAb6HLs_z8" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HLs_zb" role="1y566C">
+                  <ref role="3cqZAo" node="2jwXzmlQnvC" resolve="lineWords" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HLs_zc" role="1y58nS">
+                  <ref role="3cqZAo" node="2jwXzmlQnvH" resolve="index" />
+                </node>
+              </node>
+              <node concept="liA8E" id="5lAb6HLs_zd" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnwX" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmlQnwY" role="jymVt">
+      <property role="TrG5h" value="getGap" />
+      <node concept="3Tmbuc" id="2jwXzmlQnx2" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmlQnx3" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmlQnx4" role="3clF46">
+        <property role="TrG5h" value="left" />
+        <node concept="3uibUv" id="2jwXzmlQnx6" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmlQnx7" role="3clF46">
+        <property role="TrG5h" value="right" />
+        <node concept="3uibUv" id="2jwXzmlQnx9" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmlQnxa" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmlQnxb" role="3cqZAp">
+          <node concept="3cpWs3" id="2jwXzmlQnxd" role="3clFbG">
+            <node concept="1rXfSq" id="2jwXzmlQnxg" role="3uHU7B">
+              <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
+              <node concept="2OqwBi" id="2jwXzmlQnxh" role="37wK5m">
+                <node concept="37vLTw" id="2jwXzmlQnxk" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQnx4" resolve="left" />
+                </node>
+                <node concept="liA8E" id="2jwXzmlQnxl" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQnxm" role="37wK5m">
+                <node concept="37vLTw" id="2jwXzmlQnxp" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQnx7" resolve="right" />
+                </node>
+                <node concept="liA8E" id="2jwXzmlQnxq" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                </node>
+              </node>
+            </node>
+            <node concept="2YIFZM" id="zmSkOMdSNf" role="3uHU7w">
+              <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+              <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+              <node concept="3cmrfG" id="zmSkOMdSNg" role="37wK5m">
+                <property role="3cmrfH" value="0" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOMdSNh" role="37wK5m">
+                <node concept="37vLTw" id="zmSkOMdSNk" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQnx7" resolve="right" />
+                </node>
+                <node concept="liA8E" id="zmSkOMdSNl" role="2OqNvi">
+                  <ref role="37wK5l" node="2jwXzmlQnCj" resolve="getAlignPadding" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmlQnxw" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0gC" role="jymVt">
+      <property role="TrG5h" value="collectAfterGroups" />
+      <node concept="P$JXv" id="2Z1i4czd0gG" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4czd0gH" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0gI" role="1dT_Ay">
+            <property role="1dT_AB" value="Records on &lt;code&gt;target&lt;/code&gt; the after-groups of the cell of &lt;code&gt;source&lt;/code&gt; and of the collections it is the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czd0gJ" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0gK" role="1dT_Ay">
+            <property role="1dT_AB" value="last cell of, below the laid out container." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2Z1i4czd0gL" role="1B3o_S" />
+      <node concept="3cqZAl" id="2Z1i4czd0gM" role="3clF45" />
+      <node concept="37vLTG" id="2Z1i4czd0gN" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2Z1i4czd0gP" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0gQ" role="3clF46">
+        <property role="TrG5h" value="source" />
+        <node concept="3uibUv" id="2Z1i4czd0gS" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0gT" role="3clF46">
+        <property role="TrG5h" value="target" />
+        <node concept="3uibUv" id="2Z1i4czd0gV" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czd0gZ" role="3clF47">
+        <node concept="3cpWs8" id="2Z1i4czd0h0" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0h3" role="3cpWs9">
+            <property role="TrG5h" value="layoutable" />
+            <node concept="3uibUv" id="2Z1i4czd0h5" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="2OqwBi" id="2Z1i4czd0h6" role="33vP2m">
+              <node concept="37vLTw" id="2Z1i4czd0h9" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czd0gQ" resolve="source" />
+              </node>
+              <node concept="liA8E" id="2Z1i4czd0ha" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2Z1i4czd0hb" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0he" role="3cpWs9">
+            <property role="TrG5h" value="depth" />
+            <node concept="10Oyi0" id="2Z1i4czd0hg" role="1tU5fm" />
+            <node concept="2OqwBi" id="2Z1i4czd0hh" role="33vP2m">
+              <node concept="37vLTw" id="2Z1i4czd0hk" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czd0gQ" resolve="source" />
+              </node>
+              <node concept="liA8E" id="2Z1i4czd0hl" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_ywY7Cc" resolve="getTreeDepth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="2Z1i4czd0hm" role="3cqZAp">
+          <node concept="1Wc70l" id="2Z1i4czd0hp" role="2$JKZa">
+            <node concept="3y3z36" id="2Z1i4czd0hs" role="3uHU7B">
+              <node concept="37vLTw" id="2Z1i4czd0hv" role="3uHU7B">
+                <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+              </node>
+              <node concept="10Nm6u" id="2Z1i4czd0hw" role="3uHU7w" />
+            </node>
+            <node concept="3y3z36" id="2Z1i4czd0hx" role="3uHU7w">
+              <node concept="37vLTw" id="2Z1i4czd0h$" role="3uHU7B">
+                <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+              </node>
+              <node concept="37vLTw" id="2Z1i4czd0h_" role="3uHU7w">
+                <ref role="3cqZAo" node="2Z1i4czd0gN" resolve="container" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czd0hA" role="2LFqv$">
+            <node concept="3cpWs8" id="2Z1i4czd0hB" role="3cqZAp">
+              <node concept="3cpWsn" id="2Z1i4czd0hE" role="3cpWs9">
+                <property role="TrG5h" value="group" />
+                <node concept="3uibUv" id="2Z1i4czd0hG" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="2OqwBi" id="2bkPmRYTqZL" role="33vP2m">
+                  <node concept="37vLTw" id="2bkPmRYTqZO" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="2bkPmRYTqZP" role="2OqNvi">
+                    <ref role="37wK5l" node="2Z1i4cz3_fr" resolve="getLineBreakAfterGroup" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2Z1i4czd0hY" role="3cqZAp">
+              <node concept="3y3z36" id="2Z1i4czd0i1" role="3clFbw">
+                <node concept="37vLTw" id="2Z1i4czd0i4" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czd0hE" resolve="group" />
+                </node>
+                <node concept="10Nm6u" id="2Z1i4czd0i5" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2Z1i4czd0i6" role="3clFbx">
+                <node concept="3clFbF" id="2Z1i4czd0i7" role="3cqZAp">
+                  <node concept="2OqwBi" id="2Z1i4czd0i9" role="3clFbG">
+                    <node concept="37vLTw" id="2Z1i4czd0ic" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0gT" resolve="target" />
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czd0id" role="2OqNvi">
+                      <ref role="37wK5l" node="2Z1i4czd0wv" resolve="addBreakGroup" />
+                      <node concept="37vLTw" id="2Z1i4czd0ie" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0hE" resolve="group" />
+                      </node>
+                      <node concept="37vLTw" id="2Z1i4czd0if" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0he" resolve="depth" />
+                      </node>
+                      <node concept="37vLTw" id="2Z1i4czQPvm" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+                      </node>
+                      <node concept="3clFbT" id="2Z1i4c$SY0g" role="37wK5m">
+                        <property role="3clFbU" value="false" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="2Z1i4czd0ig" role="3cqZAp">
+              <node concept="3cpWsn" id="2Z1i4czd0ij" role="3cpWs9">
+                <property role="TrG5h" value="parent" />
+                <node concept="3uibUv" id="2Z1i4czd0il" role="1tU5fm">
+                  <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                </node>
+                <node concept="2OqwBi" id="2Z1i4czd0im" role="33vP2m">
+                  <node concept="37vLTw" id="2Z1i4czd0ip" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4czd0iq" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2Z1i4czd0ir" role="3cqZAp">
+              <node concept="22lmx$" id="2bkPmRYTqZQ" role="3clFbw">
+                <node concept="3clFbC" id="2bkPmRYTqZT" role="3uHU7B">
+                  <node concept="37vLTw" id="2bkPmRYTqZW" role="3uHU7B">
+                    <ref role="3cqZAo" node="2Z1i4czd0ij" resolve="parent" />
+                  </node>
+                  <node concept="10Nm6u" id="2bkPmRYTqZX" role="3uHU7w" />
+                </node>
+                <node concept="3y3z36" id="2bkPmRYTqZY" role="3uHU7w">
+                  <node concept="2OqwBi" id="2bkPmRYTr01" role="3uHU7B">
+                    <node concept="2OqwBi" id="2bkPmRYTr04" role="2Oq$k0">
+                      <node concept="37vLTw" id="2bkPmRYTr07" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Z1i4czd0ij" resolve="parent" />
+                      </node>
+                      <node concept="liA8E" id="2bkPmRYTr08" role="2OqNvi">
+                        <ref role="37wK5l" node="ZjQ6tpoyQj" resolve="getChildren" />
+                      </node>
+                    </node>
+                    <node concept="1yVyf7" id="2bkPmRYTr09" role="2OqNvi" />
+                  </node>
+                  <node concept="37vLTw" id="2bkPmRYTr0a" role="3uHU7w">
+                    <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czd0iz" role="3clFbx">
+                <node concept="3zACq4" id="2Z1i4czd0i$" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbF" id="2Z1i4czd0je" role="3cqZAp">
+              <node concept="37vLTI" id="2Z1i4czd0jg" role="3clFbG">
+                <node concept="37vLTw" id="2Z1i4czd0jj" role="37vLTJ">
+                  <ref role="3cqZAo" node="2Z1i4czd0h3" resolve="layoutable" />
+                </node>
+                <node concept="37vLTw" id="2Z1i4czd0jk" role="37vLTx">
+                  <ref role="3cqZAo" node="2Z1i4czd0ij" resolve="parent" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2Z1i4czd0jl" role="3cqZAp">
+              <node concept="3uO5VW" id="2Z1i4czd0jn" role="3clFbG">
+                <node concept="37vLTw" id="2Z1i4czd0jp" role="2$L3a6">
+                  <ref role="3cqZAo" node="2Z1i4czd0he" resolve="depth" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0jq" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmg5W0i" role="jymVt">
+      <property role="TrG5h" value="collectGroups" />
+      <node concept="P$JXv" id="2jwXzmg5W0m" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmg5W0n" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W0o" role="1dT_Ay">
+            <property role="1dT_AB" value="Records on &lt;code&gt;word&lt;/code&gt; the groups of its cell and of the collections it is the first cell of, up to and" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmg5W0p" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W0q" role="1dT_Ay">
+            <property role="1dT_AB" value="including the laid out container: the groups whose block it starts, the innermost align group and, if the word is" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmRYH5Px" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmRYH5Py" role="1dT_Ay">
+            <property role="1dT_AB" value="a break point, the before- and closing-groups below the container." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmg5W0r" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmg5W0s" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmg5W0t" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="2jwXzmg5W0v" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W0w" role="3clF46">
+        <property role="TrG5h" value="word" />
+        <node concept="3uibUv" id="2jwXzmg5W0y" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmg5W0z" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmg5W0$" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmg5W0B" role="3cpWs9">
+            <property role="TrG5h" value="layoutable" />
+            <node concept="3uibUv" id="2jwXzmg5W0D" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmg5W0E" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmg5W0H" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+              </node>
+              <node concept="liA8E" id="2jwXzmg5W0I" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2bkPmRYH5PA" role="3cqZAp">
+          <node concept="3cpWsn" id="2bkPmRYH5PD" role="3cpWs9">
+            <property role="TrG5h" value="depth" />
+            <node concept="10Oyi0" id="2bkPmRYH5PF" role="1tU5fm" />
+            <node concept="2OqwBi" id="2bkPmRYH5PG" role="33vP2m">
+              <node concept="37vLTw" id="2bkPmRYH5PJ" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+              </node>
+              <node concept="liA8E" id="2bkPmRYH5PK" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_ywY7Cc" resolve="getTreeDepth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="2jwXzmg5W0J" role="3cqZAp">
+          <node concept="3y3z36" id="2jwXzmg5W0M" role="2$JKZa">
+            <node concept="37vLTw" id="2jwXzmg5W0P" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+            </node>
+            <node concept="10Nm6u" id="2jwXzmg5W0Q" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="2jwXzmg5W0R" role="2LFqv$">
+            <node concept="3clFbJ" id="2bkPmRYH5PL" role="3cqZAp">
+              <node concept="1Wc70l" id="2bkPmRYH5PO" role="3clFbw">
+                <node concept="37vLTw" id="2bkPmRYH5PR" role="3uHU7B">
+                  <ref role="3cqZAo" node="2bkPmRYH5Pz" resolve="breakPoint" />
+                </node>
+                <node concept="3y3z36" id="2bkPmRYH5PS" role="3uHU7w">
+                  <node concept="37vLTw" id="2bkPmRYH5PV" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                  </node>
+                  <node concept="37vLTw" id="2bkPmRYH5PW" role="3uHU7w">
+                    <ref role="3cqZAo" node="2jwXzmg5W0t" resolve="container" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2bkPmRYH5PX" role="3clFbx">
+                <node concept="3cpWs8" id="2bkPmRYH5PY" role="3cqZAp">
+                  <node concept="3cpWsn" id="2bkPmRYH5Q1" role="3cpWs9">
+                    <property role="TrG5h" value="group" />
+                    <node concept="3uibUv" id="2bkPmRYH5Q3" role="1tU5fm">
+                      <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                    </node>
+                    <node concept="2OqwBi" id="2bkPmRYH5Q4" role="33vP2m">
+                      <node concept="37vLTw" id="2bkPmRYH5Q7" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                      </node>
+                      <node concept="liA8E" id="2bkPmRYH5Q8" role="2OqNvi">
+                        <ref role="37wK5l" node="2Z1i4cz3_fe" resolve="getLineBreakBeforeGroup" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2bkPmRYH5Q9" role="3cqZAp">
+                  <node concept="3y3z36" id="2bkPmRYH5Qc" role="3clFbw">
+                    <node concept="37vLTw" id="2bkPmRYH5Qf" role="3uHU7B">
+                      <ref role="3cqZAo" node="2bkPmRYH5Q1" resolve="group" />
+                    </node>
+                    <node concept="10Nm6u" id="2bkPmRYH5Qg" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="2bkPmRYH5Qh" role="3clFbx">
+                    <node concept="3clFbF" id="2bkPmRYH5Qi" role="3cqZAp">
+                      <node concept="2OqwBi" id="2bkPmRYH5Qk" role="3clFbG">
+                        <node concept="37vLTw" id="2bkPmRYH5Qn" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+                        </node>
+                        <node concept="liA8E" id="2bkPmRYH5Qo" role="2OqNvi">
+                          <ref role="37wK5l" node="2Z1i4czd0wv" resolve="addBreakGroup" />
+                          <node concept="37vLTw" id="2bkPmRYH5Qp" role="37wK5m">
+                            <ref role="3cqZAo" node="2bkPmRYH5Q1" resolve="group" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmRYH5Qq" role="37wK5m">
+                            <ref role="3cqZAo" node="2bkPmRYH5PD" resolve="depth" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmRYH5Qr" role="37wK5m">
+                            <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                          </node>
+                          <node concept="3clFbT" id="2bkPmRYH5Qs" role="37wK5m">
+                            <property role="3clFbU" value="false" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="2bkPmRYH5Qt" role="3cqZAp">
+                  <node concept="3cpWsn" id="2bkPmRYH5Qw" role="3cpWs9">
+                    <property role="TrG5h" value="closingGroup" />
+                    <node concept="3uibUv" id="2bkPmRYH5Qy" role="1tU5fm">
+                      <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                    </node>
+                    <node concept="2OqwBi" id="2bkPmRYH5Qz" role="33vP2m">
+                      <node concept="37vLTw" id="2bkPmRYH5QA" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                      </node>
+                      <node concept="liA8E" id="2bkPmRYH5QB" role="2OqNvi">
+                        <ref role="37wK5l" node="2Z1i4c$Pudy" resolve="getLineBreakClosingGroup" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2bkPmRYH5QC" role="3cqZAp">
+                  <node concept="3y3z36" id="2bkPmRYH5QF" role="3clFbw">
+                    <node concept="37vLTw" id="2bkPmRYH5QI" role="3uHU7B">
+                      <ref role="3cqZAo" node="2bkPmRYH5Qw" resolve="closingGroup" />
+                    </node>
+                    <node concept="10Nm6u" id="2bkPmRYH5QJ" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="2bkPmRYH5QK" role="3clFbx">
+                    <node concept="3clFbF" id="2bkPmRYH5QL" role="3cqZAp">
+                      <node concept="2OqwBi" id="2bkPmRYH5QN" role="3clFbG">
+                        <node concept="37vLTw" id="2bkPmRYH5QQ" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+                        </node>
+                        <node concept="liA8E" id="2bkPmRYH5QR" role="2OqNvi">
+                          <ref role="37wK5l" node="2Z1i4czd0wv" resolve="addBreakGroup" />
+                          <node concept="37vLTw" id="2bkPmRYH5QS" role="37wK5m">
+                            <ref role="3cqZAo" node="2bkPmRYH5Qw" resolve="closingGroup" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmRYH5QT" role="37wK5m">
+                            <ref role="3cqZAo" node="2bkPmRYH5PD" resolve="depth" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmRYH5QU" role="37wK5m">
+                            <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                          </node>
+                          <node concept="3clFbT" id="2bkPmRYH5QV" role="37wK5m">
+                            <property role="3clFbU" value="true" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="2bkPmRYH5QW" role="3cqZAp">
+              <node concept="3cpWsn" id="2bkPmRYH5QZ" role="3cpWs9">
+                <property role="TrG5h" value="blockGroup" />
+                <node concept="3uibUv" id="2bkPmRYH5R1" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="2OqwBi" id="2bkPmRYH5R2" role="33vP2m">
+                  <node concept="37vLTw" id="2bkPmRYH5R5" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="2bkPmRYH5R6" role="2OqNvi">
+                    <ref role="37wK5l" node="2jwXzmfQHQR" resolve="getLineBreakBlockGroup" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2bkPmRYH5R7" role="3cqZAp">
+              <node concept="3y3z36" id="2bkPmRYH5Ra" role="3clFbw">
+                <node concept="37vLTw" id="2bkPmRYH5Rd" role="3uHU7B">
+                  <ref role="3cqZAo" node="2bkPmRYH5QZ" resolve="blockGroup" />
+                </node>
+                <node concept="10Nm6u" id="2bkPmRYH5Re" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2bkPmRYH5Rf" role="3clFbx">
+                <node concept="3clFbF" id="2bkPmRYH5Rg" role="3cqZAp">
+                  <node concept="2OqwBi" id="2bkPmRYH5Ri" role="3clFbG">
+                    <node concept="37vLTw" id="2bkPmRYH5Rl" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmRYH5Rm" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmg5Wbd" resolve="addBlockGroup" />
+                      <node concept="37vLTw" id="2bkPmRYH5Rn" role="37wK5m">
+                        <ref role="3cqZAo" node="2bkPmRYH5QZ" resolve="blockGroup" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2bkPmRYH5Ro" role="3cqZAp">
+              <node concept="3clFbC" id="2bkPmRYH5Rr" role="3clFbw">
+                <node concept="2OqwBi" id="2bkPmRYH5Ru" role="3uHU7B">
+                  <node concept="37vLTw" id="2bkPmRYH5Rx" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+                  </node>
+                  <node concept="liA8E" id="2bkPmRYH5Ry" role="2OqNvi">
+                    <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="2bkPmRYH5Rz" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2bkPmRYH5R$" role="3clFbx">
+                <node concept="3clFbF" id="2bkPmRYH5R_" role="3cqZAp">
+                  <node concept="2OqwBi" id="2bkPmRYH5RB" role="3clFbG">
+                    <node concept="37vLTw" id="2bkPmRYH5RE" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmg5W0w" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmRYH5RF" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmlQnC1" resolve="setAlignGroup" />
+                      <node concept="2OqwBi" id="2bkPmRYH5RG" role="37wK5m">
+                        <node concept="37vLTw" id="2bkPmRYH5RJ" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                        </node>
+                        <node concept="liA8E" id="2bkPmRYH5RK" role="2OqNvi">
+                          <ref role="37wK5l" node="2jwXzmkqiOj" resolve="getAlignGroup" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="2jwXzmg5W1k" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmg5W1n" role="3cpWs9">
+                <property role="TrG5h" value="parent" />
+                <node concept="3uibUv" id="2jwXzmg5W1p" role="1tU5fm">
+                  <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                </node>
+                <node concept="2OqwBi" id="2jwXzmg5W1q" role="33vP2m">
+                  <node concept="37vLTw" id="2jwXzmg5W1t" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                  </node>
+                  <node concept="liA8E" id="2jwXzmg5W1u" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmg5W1v" role="3cqZAp">
+              <node concept="22lmx$" id="2jwXzmg5W1y" role="3clFbw">
+                <node concept="22lmx$" id="2jwXzmg5W1_" role="3uHU7B">
+                  <node concept="3clFbC" id="2jwXzmg5W1C" role="3uHU7B">
+                    <node concept="37vLTw" id="2jwXzmg5W1F" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmg5W1G" role="3uHU7w">
+                      <ref role="3cqZAo" node="2jwXzmg5W0t" resolve="container" />
+                    </node>
+                  </node>
+                  <node concept="3clFbC" id="2jwXzmg5W1H" role="3uHU7w">
+                    <node concept="37vLTw" id="2jwXzmg5W1K" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmg5W1n" resolve="parent" />
+                    </node>
+                    <node concept="10Nm6u" id="2jwXzmg5W1L" role="3uHU7w" />
+                  </node>
+                </node>
+                <node concept="3y3z36" id="2jwXzmg5W1M" role="3uHU7w">
+                  <node concept="2OqwBi" id="2jwXzmg5W1P" role="3uHU7B">
+                    <node concept="2OqwBi" id="2jwXzmg5W1S" role="2Oq$k0">
+                      <node concept="37vLTw" id="2jwXzmg5W1V" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmg5W1n" resolve="parent" />
+                      </node>
+                      <node concept="liA8E" id="2jwXzmg5W1W" role="2OqNvi">
+                        <ref role="37wK5l" node="ZjQ6tpoyQj" resolve="getChildren" />
+                      </node>
+                    </node>
+                    <node concept="1uHKPH" id="2jwXzmg5W1X" role="2OqNvi" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmg5W1Y" role="3uHU7w">
+                    <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmg5W1Z" role="3clFbx">
+                <node concept="3zACq4" id="2jwXzmg5W20" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmg5W21" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmg5W23" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmg5W26" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmg5W0B" resolve="layoutable" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmg5W27" role="37vLTx">
+                  <ref role="3cqZAo" node="2jwXzmg5W1n" resolve="parent" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2bkPmRYH5RL" role="3cqZAp">
+              <node concept="3uO5VW" id="2bkPmRYH5RN" role="3clFbG">
+                <node concept="37vLTw" id="2bkPmRYH5RP" role="2$L3a6">
+                  <ref role="3cqZAo" node="2bkPmRYH5PD" resolve="depth" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2bkPmRYH5Pz" role="3clF46">
+        <property role="TrG5h" value="breakPoint" />
+        <node concept="10P_77" id="2bkPmRYH5P_" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmg5W28" role="jymVt" />
+    <node concept="2tJIrI" id="2jwXzmlQnzo" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0jr" role="jymVt">
+      <property role="TrG5h" value="fitLine" />
+      <node concept="P$JXv" id="2Z1i4czd0jv" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4czd0jw" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0jx" role="1dT_Ay">
+            <property role="1dT_AB" value="Lays out one line that only the width and the rows of flattened vertical collections can break. If it is too long," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czd0jy" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0jz" role="1dT_Ay">
+            <property role="1dT_AB" value="the outermost break group on it is broken and each part is fitted on its own. If that group would only split off a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czd0j$" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0j_" role="1dT_Ay">
+            <property role="1dT_AB" value="last part after brackets that the first part is broken at anyway, the brackets are broken instead, so that the last" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4c$SY0S" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4c$SY0T" role="1dT_Ay">
+            <property role="1dT_AB" value="part follows the closing bracket (see {@link #findBracketsBeforeLastPart}). If the group would only split off a last" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmg5W29" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W2a" role="1dT_Ay">
+            <property role="1dT_AB" value="part that starts with an opening bracket, the brackets are broken instead, so that the opening bracket stays on the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhw8XQ" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw8XR" role="1dT_Ay">
+            <property role="1dT_AB" value="line (see {@link #findBracketsOfLastPart}). The parts after the first are indented" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhFR1r" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhFR1s" role="1dT_Ay">
+            <property role="1dT_AB" value="relative to the line the group starts on, unless they start at a closing break. If the group has a block on the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhFR1t" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhFR1u" role="1dT_Ay">
+            <property role="1dT_AB" value="line, they are aligned with the block instead, or, if they don't fit there and a line break before the block would" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhFR1v" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhFR1w" role="1dT_Ay">
+            <property role="1dT_AB" value="move it to the left, the line is broken before the block first. The parts between the opening and closing part of" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmiHsAg" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmiHsAh" role="1dT_Ay">
+            <property role="1dT_AB" value="a bracketed group are filled into lines if they are short and simple (see {@link #isFillable}); otherwise each part" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOLNqC0" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOLNqC1" role="1dT_Ay">
+            <property role="1dT_AB" value="starts a line, and the cells with an align group of the parts are aligned (see {@link #alignLines}), those of the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOOtTHF" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTHG" role="1dT_Ay">
+            <property role="1dT_AB" value="first part from the block on, if the group has a block that keeps its column, unless the text only counts its lines (see {@link IndentLayout.Text#onlyCountsLines})." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOOtTHH" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTHI" role="1dT_Ay">
+            <property role="1dT_AB" value="A line with the rows of a flattened vertical collection is broken even if it is not too long: at the outermost group" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOWU1N5" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOWU1N6" role="1dT_Ay">
+            <property role="1dT_AB" value="that breaks before the collection, if there is one (see {@link #getGroupBeforeRows}), otherwise between the rows (see" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOWU1N7" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOWU1N8" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link #fitRows})." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HMtaPj" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMtaPk" role="1dT_Ay">
+            <property role="1dT_AB" value="Without a break group the line is wrapped where it gets too long, but not before a cell that fits into the rest of the line (see {@link #fitLastWordIntoLine})." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HMtaPl" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMtaPm" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;enclosingColumn&lt;/code&gt; is the column a block on the line has to stay right of: the column the parts of the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HMtaPn" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMtaPo" role="1dT_Ay">
+            <property role="1dT_AB" value="enclosing broken group are aligned at, or the column a line that the cells force starts at. A block that starts in" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HPBghV" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPBghW" role="1dT_Ay">
+            <property role="1dT_AB" value="this column, or left of it because the enclosing group's own block was indented this way, is not aligned with, but" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HPBghX" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPBghY" role="1dT_Ay">
+            <property role="1dT_AB" value="indented relative to this column, so that its lines can be told apart from those of the enclosing group, and from" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HSp3j0" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HSp3j1" role="1dT_Ay">
+            <property role="1dT_AB" value="the next line that starts in this column." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2Z1i4czd0jA" role="1B3o_S" />
+      <node concept="3cqZAl" id="2Z1i4czd0jB" role="3clF45" />
+      <node concept="37vLTG" id="2Z1i4czd0jC" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="2Z1i4czd0jE" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0jF" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2Z1i4czd0jH" role="1tU5fm">
+          <node concept="3uibUv" id="2Z1i4czd0jJ" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0jK" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2Z1i4czd0jM" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0jN" role="3clF46">
+        <property role="TrG5h" value="extraIndent" />
+        <node concept="10Oyi0" id="2Z1i4czd0jP" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4czd0jQ" role="3clF47">
+        <node concept="3cpWs8" id="2Z1i4czd0jR" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0jU" role="3cpWs9">
+            <property role="TrG5h" value="line" />
+            <node concept="3uibUv" id="2Z1i4czd0jW" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+            </node>
+            <node concept="2ShNRf" id="2Z1i4czd0jX" role="33vP2m">
+              <node concept="1pGfFk" id="2Z1i4czd0jZ" role="2ShVmc">
+                <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
+                <node concept="37vLTw" id="2Z1i4czd0k0" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2Z1i4czd0k1" role="3cqZAp">
+          <node concept="2OqwBi" id="2Z1i4czd0k3" role="3clFbG">
+            <node concept="37vLTw" id="2Z1i4czd0k6" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+            </node>
+            <node concept="liA8E" id="2Z1i4czd0k7" role="2OqNvi">
+              <ref role="37wK5l" node="2Z1i4czd0vd" resolve="setExtraIndent" />
+              <node concept="37vLTw" id="2Z1i4czd0k8" role="37wK5m">
+                <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="2Z1i4czd0k9" role="3cqZAp">
+          <node concept="2GrKxI" id="2Z1i4czd0kd" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="2Z1i4czd0ke" role="2GsD0m">
+            <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="2Z1i4czd0kf" role="2LFqv$">
+            <node concept="3clFbF" id="2Z1i4czd0kg" role="3cqZAp">
+              <node concept="2OqwBi" id="2Z1i4czd0ki" role="3clFbG">
+                <node concept="37vLTw" id="2Z1i4czd0kl" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                </node>
+                <node concept="liA8E" id="2Z1i4czd0km" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHzOrq" resolve="addWord" />
+                  <node concept="2GrUjf" id="2Z1i4czd0kn" role="37wK5m">
+                    <ref role="2Gs0qQ" node="2Z1i4czd0kd" resolve="word" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HMtaPp" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMtaPs" role="3cpWs9">
+            <property role="TrG5h" value="rowStart" />
+            <node concept="10Oyi0" id="5lAb6HMtaPu" role="1tU5fm" />
+            <node concept="1eOMI4" id="5lAb6HMtaPv" role="33vP2m">
+              <node concept="3K4zz7" id="5lAb6HMtaPx" role="1eOMHV">
+                <node concept="3eOSWO" id="5lAb6HMtaP_" role="3K4Cdx">
+                  <node concept="2OqwBi" id="5lAb6HMtaPC" role="3uHU7B">
+                    <node concept="37vLTw" id="5lAb6HMtaPF" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                    </node>
+                    <node concept="34oBXx" id="5lAb6HMtaPG" role="2OqNvi" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HMtaPH" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="5lAb6HMtaPI" role="3K4E3e">
+                  <ref role="37wK5l" node="5lAb6HLJ1$w" resolve="findRowStart" />
+                  <node concept="37vLTw" id="5lAb6HMtaPJ" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                  </node>
+                </node>
+                <node concept="3cmrfG" id="5lAb6HMtaPK" role="3K4GZi">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5lAb6HMtaPL" role="3cqZAp">
+          <node concept="22lmx$" id="5lAb6HMtaPO" role="3clFbw">
+            <node concept="3y3z36" id="5lAb6HMtaPR" role="3uHU7B">
+              <node concept="37vLTw" id="5lAb6HMtaPU" role="3uHU7B">
+                <ref role="3cqZAo" node="5lAb6HMtaPs" resolve="rowStart" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HMtaPV" role="3uHU7w">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+            <node concept="1Wc70l" id="5lAb6HMtaPW" role="3uHU7w">
+              <node concept="3eOSWO" id="5lAb6HMtaPZ" role="3uHU7B">
+                <node concept="2OqwBi" id="5lAb6HMtaQ2" role="3uHU7B">
+                  <node concept="37vLTw" id="5lAb6HMtaQ5" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                  </node>
+                  <node concept="34oBXx" id="5lAb6HMtaQ6" role="2OqNvi" />
+                </node>
+                <node concept="3cmrfG" id="5lAb6HMtaQ7" role="3uHU7w">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+              <node concept="3eOSWO" id="5lAb6HMtaQ8" role="3uHU7w">
+                <node concept="2OqwBi" id="5lAb6HMtaQb" role="3uHU7B">
+                  <node concept="37vLTw" id="5lAb6HMtaQe" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                  </node>
+                  <node concept="liA8E" id="5lAb6HMtaQf" role="2OqNvi">
+                    <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="5lAb6HMtaQg" role="3uHU7w">
+                  <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HMtaQh" role="3clFbx">
+            <node concept="3cpWs8" id="5lAb6HMtaQi" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HMtaQl" role="3cpWs9">
+                <property role="TrG5h" value="valueColumn" />
+                <node concept="10Oyi0" id="5lAb6HMtaQn" role="1tU5fm" />
+                <node concept="1rXfSq" id="5lAb6HMtaQo" role="33vP2m">
+                  <ref role="37wK5l" node="zmSkOMdSNS" resolve="getAlignedValueColumn" />
+                  <node concept="37vLTw" id="5lAb6HMtaQp" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HMtaQq" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="5lAb6HMtaQr" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HMtaQu" role="3cpWs9">
+                <property role="TrG5h" value="group" />
+                <node concept="3uibUv" id="5lAb6HMtaQw" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="1eOMI4" id="5lAb6HMtaQx" role="33vP2m">
+                  <node concept="3K4zz7" id="5lAb6HMtaQz" role="1eOMHV">
+                    <node concept="1Wc70l" id="5lAb6HMDJ$t" role="3K4Cdx">
+                      <node concept="3eOSWO" id="5lAb6HMDJ$w" role="3uHU7B">
+                        <node concept="2OqwBi" id="5lAb6HMDJ$z" role="3uHU7B">
+                          <node concept="37vLTw" id="5lAb6HMDJ$A" role="2Oq$k0">
+                            <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                          </node>
+                          <node concept="34oBXx" id="5lAb6HMDJ$B" role="2OqNvi" />
+                        </node>
+                        <node concept="3cmrfG" id="5lAb6HMDJ$C" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                      <node concept="3eOSWO" id="5lAb6HMDJ$D" role="3uHU7w">
+                        <node concept="2OqwBi" id="5lAb6HMDJ$G" role="3uHU7B">
+                          <node concept="37vLTw" id="5lAb6HMDJ$J" role="2Oq$k0">
+                            <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                          </node>
+                          <node concept="liA8E" id="5lAb6HMDJ$K" role="2OqNvi">
+                            <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJ$L" role="3uHU7w">
+                          <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1rXfSq" id="5lAb6HMtaQG" role="3K4E3e">
+                      <ref role="37wK5l" node="2Z1i4czd0nM" resolve="findOutermostBreakGroup" />
+                      <node concept="37vLTw" id="5lAb6HMtaQH" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMtaQI" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMDJ$M" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HMDJ$N" role="3K4GZi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="5lAb6HMtaRe" role="3cqZAp">
+              <node concept="3y3z36" id="5lAb6HMtaRh" role="3clFbw">
+                <node concept="37vLTw" id="5lAb6HMtaRk" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                </node>
+                <node concept="10Nm6u" id="5lAb6HMtaRl" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="5lAb6HMtaRm" role="3clFbx">
+                <node concept="3cpWs8" id="5lAb6HMtaRn" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMtaRq" role="3cpWs9">
+                    <property role="TrG5h" value="brackets" />
+                    <node concept="3uibUv" id="5lAb6HMtaRs" role="1tU5fm">
+                      <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                    </node>
+                    <node concept="1rXfSq" id="5lAb6HMtaRt" role="33vP2m">
+                      <ref role="37wK5l" node="zmSkOOtTIb" resolve="findBracketsBeforeLastPart" />
+                      <node concept="37vLTw" id="5lAb6HMtaRu" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMtaRv" role="37wK5m">
+                        <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMtaRw" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMtaRx" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="5lAb6HPBghZ" role="3cqZAp">
+                  <node concept="3clFbC" id="5lAb6HPBgi2" role="3clFbw">
+                    <node concept="37vLTw" id="5lAb6HPBgi5" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HMtaRq" resolve="brackets" />
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HPBgi6" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HPBgi7" role="3clFbx">
+                    <node concept="3clFbF" id="5lAb6HPBgi8" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HPBgia" role="3clFbG">
+                        <node concept="37vLTw" id="5lAb6HPBgid" role="37vLTJ">
+                          <ref role="3cqZAo" node="5lAb6HMtaRq" resolve="brackets" />
+                        </node>
+                        <node concept="1rXfSq" id="5lAb6HPBgie" role="37vLTx">
+                          <ref role="37wK5l" node="5lAb6HPrNs7" resolve="findBracketsOfLastPart" />
+                          <node concept="37vLTw" id="5lAb6HPBgif" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HPBgig" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HPBgih" role="37wK5m">
+                            <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HPBgii" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="5lAb6HMtaRy" role="3cqZAp">
+                  <node concept="3y3z36" id="5lAb6HMtaR_" role="3clFbw">
+                    <node concept="37vLTw" id="5lAb6HMtaRC" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HMtaRq" resolve="brackets" />
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HMtaRD" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HMtaRE" role="3clFbx">
+                    <node concept="3clFbF" id="5lAb6HMtaRF" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HMtaRH" role="3clFbG">
+                        <node concept="37vLTw" id="5lAb6HMtaRK" role="37vLTJ">
+                          <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMtaRL" role="37vLTx">
+                          <ref role="3cqZAo" node="5lAb6HMtaRq" resolve="brackets" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3eNFk2" id="5lAb6HMDJ$O" role="3eNLev">
+                <node concept="3y3z36" id="5lAb6HMDJ$R" role="3eO9$A">
+                  <node concept="37vLTw" id="5lAb6HMDJ$U" role="3uHU7B">
+                    <ref role="3cqZAo" node="5lAb6HMtaPs" resolve="rowStart" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HMDJ$V" role="3uHU7w">
+                    <property role="3cmrfH" value="-1" />
+                  </node>
+                </node>
+                <node concept="3clFbS" id="5lAb6HMDJ$W" role="3eOfB_">
+                  <node concept="3clFbF" id="5lAb6HMDJ$X" role="3cqZAp">
+                    <node concept="37vLTI" id="5lAb6HMDJ$Z" role="3clFbG">
+                      <node concept="37vLTw" id="5lAb6HMDJ_2" role="37vLTJ">
+                        <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                      </node>
+                      <node concept="1rXfSq" id="5lAb6HMDJ_3" role="37vLTx">
+                        <ref role="37wK5l" node="5lAb6HLSyao" resolve="getGroupBeforeRows" />
+                        <node concept="37vLTw" id="5lAb6HMDJ_4" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJ_5" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMtaPs" resolve="rowStart" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbJ" id="5lAb6HMDJ_6" role="3cqZAp">
+                    <node concept="3clFbC" id="5lAb6HMDJ_9" role="3clFbw">
+                      <node concept="37vLTw" id="5lAb6HMDJ_c" role="3uHU7B">
+                        <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                      </node>
+                      <node concept="10Nm6u" id="5lAb6HMDJ_d" role="3uHU7w" />
+                    </node>
+                    <node concept="3clFbS" id="5lAb6HMDJ_e" role="3clFbx">
+                      <node concept="3clFbF" id="5lAb6HMDJ_f" role="3cqZAp">
+                        <node concept="1rXfSq" id="5lAb6HMDJ_h" role="3clFbG">
+                          <ref role="37wK5l" node="5lAb6HMiMFY" resolve="fitRows" />
+                          <node concept="37vLTw" id="5lAb6HMDJ_i" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJ_j" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJ_k" role="37wK5m">
+                            <ref role="3cqZAo" node="5lAb6HMtaPs" resolve="rowStart" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJ_l" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJ_m" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJ_n" role="37wK5m">
+                            <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3cpWs6" id="5lAb6HMDJ_o" role="3cqZAp" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="5lAb6HMDJ_p" role="3cqZAp">
+              <node concept="3y3z36" id="5lAb6HMDJ_s" role="3clFbw">
+                <node concept="37vLTw" id="5lAb6HMDJ_v" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                </node>
+                <node concept="10Nm6u" id="5lAb6HMDJ_w" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="5lAb6HMDJ_x" role="3clFbx">
+                <node concept="3cpWs8" id="5lAb6HMDJ_y" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJ__" role="3cpWs9">
+                    <property role="TrG5h" value="groupIndent" />
+                    <node concept="10Oyi0" id="5lAb6HMDJ_B" role="1tU5fm" />
+                    <node concept="2YIFZM" id="5lAb6HMDJ_C" role="33vP2m">
+                      <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                      <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                      <node concept="2OqwBi" id="5lAb6HMDJ_D" role="37wK5m">
+                        <node concept="37vLTw" id="5lAb6HMDJ_G" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                        </node>
+                        <node concept="liA8E" id="5lAb6HMDJ_H" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMDJ_I" role="37wK5m">
+                        <ref role="3cqZAo" node="5lAb6HMtaQl" resolve="valueColumn" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HMDJ_J" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJ_M" role="3cpWs9">
+                    <property role="TrG5h" value="continuationIndent" />
+                    <node concept="10Oyi0" id="5lAb6HMDJ_O" role="1tU5fm" />
+                    <node concept="3cpWs3" id="5lAb6HMDJ_P" role="33vP2m">
+                      <node concept="37vLTw" id="5lAb6HMDJ_S" role="3uHU7B">
+                        <ref role="3cqZAo" node="5lAb6HMDJ__" resolve="groupIndent" />
+                      </node>
+                      <node concept="1rXfSq" id="5lAb6HMDJ_T" role="3uHU7w">
+                        <ref role="37wK5l" node="2Z1i4czd0pP" resolve="getContinuationIndent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HMDJ_U" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJ_X" role="3cpWs9">
+                    <property role="TrG5h" value="blockStart" />
+                    <node concept="10Oyi0" id="5lAb6HMDJ_Z" role="1tU5fm" />
+                    <node concept="1rXfSq" id="5lAb6HMDJA0" role="33vP2m">
+                      <ref role="37wK5l" node="2jwXzmg5W6C" resolve="findBlockStart" />
+                      <node concept="37vLTw" id="5lAb6HMDJA1" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMDJA2" role="37wK5m">
+                        <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HSp3j2" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HSp3j5" role="3cpWs9">
+                    <property role="TrG5h" value="firstLineFrom" />
+                    <node concept="10Oyi0" id="5lAb6HSp3j7" role="1tU5fm" />
+                    <node concept="3cmrfG" id="5lAb6HSp3j8" role="33vP2m">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="5lAb6HMDJA3" role="3cqZAp">
+                  <node concept="3y3z36" id="5lAb6HMDJA6" role="3clFbw">
+                    <node concept="37vLTw" id="5lAb6HMDJA9" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                    </node>
+                    <node concept="3cmrfG" id="5lAb6HMDJAa" role="3uHU7w">
+                      <property role="3cmrfH" value="-1" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HMDJAb" role="3clFbx">
+                    <node concept="3cpWs8" id="5lAb6HMDJAc" role="3cqZAp">
+                      <node concept="3cpWsn" id="5lAb6HMDJAf" role="3cpWs9">
+                        <property role="TrG5h" value="wordEnds" />
+                        <node concept="10Q1$e" id="5lAb6HMDJAh" role="1tU5fm">
+                          <node concept="10Oyi0" id="5lAb6HMDJAj" role="10Q1$1" />
+                        </node>
+                        <node concept="1rXfSq" id="5lAb6HMDJAk" role="33vP2m">
+                          <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+                          <node concept="37vLTw" id="5lAb6HMDJAl" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJAm" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="5lAb6HMDJAn" role="3cqZAp">
+                      <node concept="3cpWsn" id="5lAb6HMDJAq" role="3cpWs9">
+                        <property role="TrG5h" value="blockX" />
+                        <node concept="10Oyi0" id="5lAb6HMDJAs" role="1tU5fm" />
+                        <node concept="3cpWsd" id="5lAb6HMDJAt" role="33vP2m">
+                          <node concept="AH0OO" id="5lAb6HMDJAw" role="3uHU7B">
+                            <node concept="37vLTw" id="5lAb6HMDJAz" role="AHHXb">
+                              <ref role="3cqZAo" node="5lAb6HMDJAf" resolve="wordEnds" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJA$" role="AHEQo">
+                              <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="5lAb6HMDJA_" role="3uHU7w">
+                            <node concept="1y4W85" id="5lAb6HMDJAC" role="2Oq$k0">
+                              <node concept="37vLTw" id="5lAb6HMDJAF" role="1y566C">
+                                <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJAG" role="1y58nS">
+                                <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                              </node>
+                            </node>
+                            <node concept="liA8E" id="5lAb6HMDJAH" role="2OqNvi">
+                              <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="5lAb6HSp3j9" role="3cqZAp">
+                      <node concept="3cpWsn" id="5lAb6HSp3jc" role="3cpWs9">
+                        <property role="TrG5h" value="alignX" />
+                        <node concept="10Oyi0" id="5lAb6HSp3je" role="1tU5fm" />
+                        <node concept="37vLTw" id="5lAb6HSp3jf" role="33vP2m">
+                          <ref role="3cqZAo" node="5lAb6HMDJAq" resolve="blockX" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="5lAb6HMDJAI" role="3cqZAp">
+                      <node concept="2dkUwp" id="5lAb6HMDJAL" role="3clFbw">
+                        <node concept="37vLTw" id="5lAb6HMDJAO" role="3uHU7B">
+                          <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJAP" role="3uHU7w">
+                          <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="5lAb6HMDJAQ" role="3clFbx">
+                        <node concept="3clFbF" id="5lAb6HMDJAR" role="3cqZAp">
+                          <node concept="37vLTI" id="5lAb6HMDJAT" role="3clFbG">
+                            <node concept="37vLTw" id="5lAb6HMDJAW" role="37vLTJ">
+                              <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                            </node>
+                            <node concept="3cpWs3" id="5lAb6HMDJAX" role="37vLTx">
+                              <node concept="37vLTw" id="5lAb6HMDJB0" role="3uHU7B">
+                                <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                              </node>
+                              <node concept="1rXfSq" id="5lAb6HMDJB1" role="3uHU7w">
+                                <ref role="37wK5l" node="2Z1i4czd0pP" resolve="getContinuationIndent" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="5lAb6HMDJB2" role="3cqZAp">
+                      <node concept="1Wc70l" id="5lAb6HMDJB5" role="3clFbw">
+                        <node concept="1Wc70l" id="5lAb6HMDJB8" role="3uHU7B">
+                          <node concept="3eOSWO" id="5lAb6HMDJBb" role="3uHU7B">
+                            <node concept="37vLTw" id="5lAb6HMDJBe" role="3uHU7B">
+                              <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                            </node>
+                            <node concept="3cmrfG" id="5lAb6HMDJBf" role="3uHU7w">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                          <node concept="3eOVzh" id="5lAb6HMDJBg" role="3uHU7w">
+                            <node concept="37vLTw" id="5lAb6HMDJBj" role="3uHU7B">
+                              <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJBk" role="3uHU7w">
+                              <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3fqX7Q" id="5lAb6HMDJBl" role="3uHU7w">
+                          <node concept="1eOMI4" id="5lAb6HMDJBn" role="3fr31v">
+                            <node concept="1rXfSq" id="5lAb6HMDJBp" role="1eOMHV">
+                              <ref role="37wK5l" node="2jwXzmg5W7W" resolve="fitsAligned" />
+                              <node concept="37vLTw" id="5lAb6HMDJBq" role="37wK5m">
+                                <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJBr" role="37wK5m">
+                                <ref role="3cqZAo" node="5lAb6HMDJAf" resolve="wordEnds" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJBs" role="37wK5m">
+                                <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJBt" role="37wK5m">
+                                <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJBu" role="37wK5m">
+                                <ref role="3cqZAo" node="5lAb6HMDJ__" resolve="groupIndent" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HMDJBv" role="37wK5m">
+                                <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="5lAb6HMDJBw" role="3clFbx">
+                        <node concept="3clFbF" id="5lAb6HMDJBx" role="3cqZAp">
+                          <node concept="1rXfSq" id="5lAb6HMDJBz" role="3clFbG">
+                            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                            <node concept="37vLTw" id="5lAb6HMDJB$" role="37wK5m">
+                              <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                            </node>
+                            <node concept="2OqwBi" id="5lAb6HMDJB_" role="37wK5m">
+                              <node concept="2OqwBi" id="5lAb6HMDJBC" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HMDJBF" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                </node>
+                                <node concept="8ftyA" id="5lAb6HMDJBG" role="2OqNvi">
+                                  <node concept="37vLTw" id="5lAb6HMDJBI" role="8f$Dv">
+                                    <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="ANE8D" id="5lAb6HMDJBJ" role="2OqNvi" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJBK" role="37wK5m">
+                              <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJBL" role="37wK5m">
+                              <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJBM" role="37wK5m">
+                              <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="5lAb6HMDJBN" role="3cqZAp">
+                          <node concept="1rXfSq" id="5lAb6HMDJBP" role="3clFbG">
+                            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                            <node concept="37vLTw" id="5lAb6HMDJBQ" role="37wK5m">
+                              <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                            </node>
+                            <node concept="2OqwBi" id="5lAb6HMDJBR" role="37wK5m">
+                              <node concept="2OqwBi" id="5lAb6HMDJBU" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HMDJBX" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                </node>
+                                <node concept="7r0gD" id="5lAb6HMDJBY" role="2OqNvi">
+                                  <node concept="37vLTw" id="5lAb6HMDJC0" role="7T0AP">
+                                    <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="ANE8D" id="5lAb6HMDJC1" role="2OqNvi" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJC2" role="37wK5m">
+                              <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                            </node>
+                            <node concept="3cpWsd" id="5lAb6HMDJC3" role="37wK5m">
+                              <node concept="37vLTw" id="5lAb6HMDJC6" role="3uHU7B">
+                                <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                              </node>
+                              <node concept="1rXfSq" id="5lAb6HMDJC7" role="3uHU7w">
+                                <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                                <node concept="2OqwBi" id="5lAb6HMDJC8" role="37wK5m">
+                                  <node concept="1y4W85" id="5lAb6HMDJCb" role="2Oq$k0">
+                                    <node concept="37vLTw" id="5lAb6HMDJCe" role="1y566C">
+                                      <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                    </node>
+                                    <node concept="37vLTw" id="5lAb6HMDJCf" role="1y58nS">
+                                      <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="5lAb6HMDJCg" role="2OqNvi">
+                                    <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJCh" role="37wK5m">
+                              <ref role="3cqZAo" node="2jwXzmhFR1x" resolve="enclosingColumn" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3cpWs6" id="5lAb6HMDJCi" role="3cqZAp" />
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="5lAb6HMDJCj" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HMDJCl" role="3clFbG">
+                        <node concept="37vLTw" id="5lAb6HMDJCo" role="37vLTJ">
+                          <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCp" role="37vLTx">
+                          <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="5lAb6HSp3jg" role="3cqZAp">
+                      <node concept="3clFbC" id="5lAb6HSp3jj" role="3clFbw">
+                        <node concept="37vLTw" id="5lAb6HSp3jm" role="3uHU7B">
+                          <ref role="3cqZAo" node="5lAb6HSp3jc" resolve="alignX" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HSp3jn" role="3uHU7w">
+                          <ref role="3cqZAo" node="5lAb6HMDJAq" resolve="blockX" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="5lAb6HSp3jo" role="3clFbx">
+                        <node concept="3clFbF" id="5lAb6HSp3jp" role="3cqZAp">
+                          <node concept="37vLTI" id="5lAb6HSp3jr" role="3clFbG">
+                            <node concept="37vLTw" id="5lAb6HSp3ju" role="37vLTJ">
+                              <ref role="3cqZAo" node="5lAb6HSp3j5" resolve="firstLineFrom" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HSp3jv" role="37vLTx">
+                              <ref role="3cqZAo" node="5lAb6HMDJ_X" resolve="blockStart" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HMDJCq" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJCt" role="3cpWs9">
+                    <property role="TrG5h" value="partStarts" />
+                    <node concept="_YKpA" id="5lAb6HMDJCv" role="1tU5fm">
+                      <node concept="3uibUv" id="5lAb6HMDJCx" role="_ZDj9">
+                        <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                      </node>
+                    </node>
+                    <node concept="1rXfSq" id="5lAb6HMDJCy" role="33vP2m">
+                      <ref role="37wK5l" node="2jwXzmhw8Yn" resolve="getPartStarts" />
+                      <node concept="37vLTw" id="5lAb6HMDJCz" role="37wK5m">
+                        <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HMDJC$" role="37wK5m">
+                        <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="5lAb6HMDJC_" role="3cqZAp">
+                  <node concept="1rXfSq" id="5lAb6HMDJCC" role="3clFbw">
+                    <ref role="37wK5l" node="2jwXzmhw8ZW" resolve="isFillable" />
+                    <node concept="37vLTw" id="5lAb6HMDJCD" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMDJCE" role="37wK5m">
+                      <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMDJCF" role="37wK5m">
+                      <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HMDJCG" role="3clFbx">
+                    <node concept="3clFbF" id="5lAb6HMDJCH" role="3cqZAp">
+                      <node concept="1rXfSq" id="5lAb6HMDJCJ" role="3clFbG">
+                        <ref role="37wK5l" node="2jwXzmhw94v" resolve="fillParts" />
+                        <node concept="37vLTw" id="5lAb6HMDJCK" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCL" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCM" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCN" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCO" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCP" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ__" resolve="groupIndent" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJCQ" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs6" id="5lAb6HMDJCR" role="3cqZAp" />
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HMDJCS" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJCV" role="3cpWs9">
+                    <property role="TrG5h" value="parts" />
+                    <node concept="_YKpA" id="5lAb6HMDJCX" role="1tU5fm">
+                      <node concept="_YKpA" id="5lAb6HMDJCZ" role="_ZDj9">
+                        <node concept="3uibUv" id="5lAb6HMDJD1" role="_ZDj9">
+                          <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2ShNRf" id="5lAb6HMDJD2" role="33vP2m">
+                      <node concept="Tc6Ow" id="5lAb6HMDJD4" role="2ShVmc">
+                        <node concept="_YKpA" id="5lAb6HMDJD5" role="HW$YZ">
+                          <node concept="3uibUv" id="5lAb6HMDJD7" role="_ZDj9">
+                            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HMDJD8" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJDb" role="3cpWs9">
+                    <property role="TrG5h" value="partExtraIndents" />
+                    <node concept="10Q1$e" id="5lAb6HMDJDd" role="1tU5fm">
+                      <node concept="10Oyi0" id="5lAb6HMDJDf" role="10Q1$1" />
+                    </node>
+                    <node concept="2ShNRf" id="5lAb6HMDJDg" role="33vP2m">
+                      <node concept="3$_iS1" id="5lAb6HMDJDi" role="2ShVmc">
+                        <node concept="10Oyi0" id="5lAb6HMDJDl" role="3$_nBY" />
+                        <node concept="3$GHV9" id="5lAb6HMDJDm" role="3$GQph">
+                          <node concept="3cpWsd" id="5lAb6HMDJDn" role="3$I4v7">
+                            <node concept="2OqwBi" id="5lAb6HMDJDq" role="3uHU7B">
+                              <node concept="37vLTw" id="5lAb6HMDJDt" role="2Oq$k0">
+                                <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                              </node>
+                              <node concept="34oBXx" id="5lAb6HMDJDu" role="2OqNvi" />
+                            </node>
+                            <node concept="3cmrfG" id="5lAb6HMDJDv" role="3uHU7w">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="1Dw8fO" id="5lAb6HMDJDw" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJDz" role="1Duv9x">
+                    <property role="TrG5h" value="p" />
+                    <node concept="10Oyi0" id="5lAb6HMDJD_" role="1tU5fm" />
+                    <node concept="3cmrfG" id="5lAb6HMDJDA" role="33vP2m">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                  </node>
+                  <node concept="3eOVzh" id="5lAb6HMDJDB" role="1Dwp0S">
+                    <node concept="37vLTw" id="5lAb6HMDJDE" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HMDJDz" resolve="p" />
+                    </node>
+                    <node concept="3cpWsd" id="5lAb6HMDJDF" role="3uHU7w">
+                      <node concept="2OqwBi" id="5lAb6HMDJDI" role="3uHU7B">
+                        <node concept="37vLTw" id="5lAb6HMDJDL" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                        </node>
+                        <node concept="34oBXx" id="5lAb6HMDJDM" role="2OqNvi" />
+                      </node>
+                      <node concept="3cmrfG" id="5lAb6HMDJDN" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3uNrnE" id="5lAb6HMDJDO" role="1Dwrff">
+                    <node concept="37vLTw" id="5lAb6HMDJDQ" role="2$L3a6">
+                      <ref role="3cqZAo" node="5lAb6HMDJDz" resolve="p" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HMDJDR" role="2LFqv$">
+                    <node concept="3cpWs8" id="5lAb6HMDJDS" role="3cqZAp">
+                      <node concept="3cpWsn" id="5lAb6HMDJDV" role="3cpWs9">
+                        <property role="TrG5h" value="start" />
+                        <node concept="10Oyi0" id="5lAb6HMDJDX" role="1tU5fm" />
+                        <node concept="1y4W85" id="5lAb6HMDJDY" role="33vP2m">
+                          <node concept="37vLTw" id="5lAb6HMDJE1" role="1y566C">
+                            <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJE2" role="1y58nS">
+                            <ref role="3cqZAo" node="5lAb6HMDJDz" resolve="p" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="5lAb6HMDJE3" role="3cqZAp">
+                      <node concept="3cpWsn" id="5lAb6HMDJE6" role="3cpWs9">
+                        <property role="TrG5h" value="partIndent" />
+                        <node concept="10Oyi0" id="5lAb6HMDJE8" role="1tU5fm" />
+                        <node concept="37vLTw" id="5lAb6HMDJE9" role="33vP2m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ__" resolve="groupIndent" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbJ" id="5lAb6HMDJEa" role="3cqZAp">
+                      <node concept="1Wc70l" id="5lAb6HMDJEd" role="3clFbw">
+                        <node concept="3eOSWO" id="5lAb6HMDJEg" role="3uHU7B">
+                          <node concept="37vLTw" id="5lAb6HMDJEj" role="3uHU7B">
+                            <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                          </node>
+                          <node concept="3cmrfG" id="5lAb6HMDJEk" role="3uHU7w">
+                            <property role="3cmrfH" value="0" />
+                          </node>
+                        </node>
+                        <node concept="3fqX7Q" id="5lAb6HMDJEl" role="3uHU7w">
+                          <node concept="1eOMI4" id="5lAb6HMDJEn" role="3fr31v">
+                            <node concept="2OqwBi" id="5lAb6HMDJEp" role="1eOMHV">
+                              <node concept="1y4W85" id="5lAb6HMDJEs" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HMDJEv" role="1y566C">
+                                  <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                </node>
+                                <node concept="37vLTw" id="5lAb6HMDJEw" role="1y58nS">
+                                  <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                                </node>
+                              </node>
+                              <node concept="liA8E" id="5lAb6HMDJEx" role="2OqNvi">
+                                <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                                <node concept="37vLTw" id="5lAb6HMDJEy" role="37wK5m">
+                                  <ref role="3cqZAo" node="5lAb6HMtaQu" resolve="group" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="5lAb6HMDJEz" role="3clFbx">
+                        <node concept="3clFbF" id="5lAb6HMDJE$" role="3cqZAp">
+                          <node concept="37vLTI" id="5lAb6HMDJEA" role="3clFbG">
+                            <node concept="37vLTw" id="5lAb6HMDJED" role="37vLTJ">
+                              <ref role="3cqZAo" node="5lAb6HMDJE6" resolve="partIndent" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJEE" role="37vLTx">
+                              <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="5lAb6HMDJEF" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HMDJEH" role="3clFbG">
+                        <node concept="AH0OO" id="5lAb6HMDJEK" role="37vLTJ">
+                          <node concept="37vLTw" id="5lAb6HMDJEN" role="AHHXb">
+                            <ref role="3cqZAo" node="5lAb6HMDJDb" resolve="partExtraIndents" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJEO" role="AHEQo">
+                            <ref role="3cqZAo" node="5lAb6HMDJDz" resolve="p" />
+                          </node>
+                        </node>
+                        <node concept="1eOMI4" id="5lAb6HMDJEP" role="37vLTx">
+                          <node concept="3K4zz7" id="5lAb6HMDJER" role="1eOMHV">
+                            <node concept="3clFbC" id="5lAb6HMDJEV" role="3K4Cdx">
+                              <node concept="37vLTw" id="5lAb6HMDJEY" role="3uHU7B">
+                                <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                              </node>
+                              <node concept="3cmrfG" id="5lAb6HMDJEZ" role="3uHU7w">
+                                <property role="3cmrfH" value="0" />
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HMDJF0" role="3K4E3e">
+                              <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                            </node>
+                            <node concept="3cpWsd" id="5lAb6HMDJF1" role="3K4GZi">
+                              <node concept="37vLTw" id="5lAb6HMDJF4" role="3uHU7B">
+                                <ref role="3cqZAo" node="5lAb6HMDJE6" resolve="partIndent" />
+                              </node>
+                              <node concept="1rXfSq" id="5lAb6HMDJF5" role="3uHU7w">
+                                <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                                <node concept="2OqwBi" id="5lAb6HMDJF6" role="37wK5m">
+                                  <node concept="1y4W85" id="5lAb6HMDJF9" role="2Oq$k0">
+                                    <node concept="37vLTw" id="5lAb6HMDJFc" role="1y566C">
+                                      <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                    </node>
+                                    <node concept="37vLTw" id="5lAb6HMDJFd" role="1y58nS">
+                                      <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="5lAb6HMDJFe" role="2OqNvi">
+                                    <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="5lAb6HMDJFf" role="3cqZAp">
+                      <node concept="2OqwBi" id="5lAb6HMDJFh" role="3clFbG">
+                        <node concept="37vLTw" id="5lAb6HMDJFk" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5lAb6HMDJCV" resolve="parts" />
+                        </node>
+                        <node concept="TSZUe" id="5lAb6HMDJFl" role="2OqNvi">
+                          <node concept="2OqwBi" id="5lAb6HMDJFn" role="25WWJ7">
+                            <node concept="2OqwBi" id="5lAb6HMDJFq" role="2Oq$k0">
+                              <node concept="2OqwBi" id="5lAb6HMDJFt" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HMDJFw" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+                                </node>
+                                <node concept="7r0gD" id="5lAb6HMDJFx" role="2OqNvi">
+                                  <node concept="37vLTw" id="5lAb6HMDJFz" role="7T0AP">
+                                    <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="8ftyA" id="5lAb6HMDJF$" role="2OqNvi">
+                                <node concept="3cpWsd" id="5lAb6HMDJFA" role="8f$Dv">
+                                  <node concept="1y4W85" id="5lAb6HMDJFD" role="3uHU7B">
+                                    <node concept="37vLTw" id="5lAb6HMDJFG" role="1y566C">
+                                      <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                                    </node>
+                                    <node concept="3cpWs3" id="5lAb6HMDJFH" role="1y58nS">
+                                      <node concept="37vLTw" id="5lAb6HMDJFK" role="3uHU7B">
+                                        <ref role="3cqZAo" node="5lAb6HMDJDz" resolve="p" />
+                                      </node>
+                                      <node concept="3cmrfG" id="5lAb6HMDJFL" role="3uHU7w">
+                                        <property role="3cmrfH" value="1" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="37vLTw" id="5lAb6HMDJFM" role="3uHU7w">
+                                    <ref role="3cqZAo" node="5lAb6HMDJDV" resolve="start" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="ANE8D" id="5lAb6HMDJFN" role="2OqNvi" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2bkPmS3xOI1" role="3cqZAp">
+                  <node concept="3fqX7Q" id="2bkPmS3xOI4" role="3clFbw">
+                    <node concept="1eOMI4" id="2bkPmS3xOI6" role="3fr31v">
+                      <node concept="2OqwBi" id="2bkPmS3xOI8" role="1eOMHV">
+                        <node concept="37vLTw" id="2bkPmS3xOIb" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                        </node>
+                        <node concept="liA8E" id="2bkPmS3xOIc" role="2OqNvi">
+                          <ref role="37wK5l" node="2bkPmS2Qr6G" resolve="onlyCountsLines" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2bkPmS3xOId" role="3clFbx">
+                    <node concept="3clFbF" id="2bkPmS3xOIe" role="3cqZAp">
+                      <node concept="1rXfSq" id="2bkPmS3xOIg" role="3clFbG">
+                        <ref role="37wK5l" node="zmSkOLNqxr" resolve="alignLines" />
+                        <node concept="37vLTw" id="2bkPmS3xOIh" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJCV" resolve="parts" />
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS3xOIi" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJDb" resolve="partExtraIndents" />
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS3xOIj" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS3xOIk" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                        </node>
+                        <node concept="1eOMI4" id="2bkPmS3xOIl" role="37wK5m">
+                          <node concept="3K4zz7" id="2bkPmS3xOIn" role="1eOMHV">
+                            <node concept="3eOVzh" id="2bkPmS3xOIr" role="3K4Cdx">
+                              <node concept="37vLTw" id="2bkPmS3xOIu" role="3uHU7B">
+                                <ref role="3cqZAo" node="5lAb6HSp3j5" resolve="firstLineFrom" />
+                              </node>
+                              <node concept="1y4W85" id="2bkPmS3xOIv" role="3uHU7w">
+                                <node concept="37vLTw" id="2bkPmS3xOIy" role="1y566C">
+                                  <ref role="3cqZAo" node="5lAb6HMDJCt" resolve="partStarts" />
+                                </node>
+                                <node concept="3cmrfG" id="2bkPmS3xOIz" role="1y58nS">
+                                  <property role="3cmrfH" value="1" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="2bkPmS3xOI$" role="3K4E3e">
+                              <ref role="3cqZAo" node="5lAb6HSp3j5" resolve="firstLineFrom" />
+                            </node>
+                            <node concept="3cmrfG" id="2bkPmS3xOI_" role="3K4GZi">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS3xOIA" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="1Dw8fO" id="5lAb6HMDJFV" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HMDJFY" role="1Duv9x">
+                    <property role="TrG5h" value="p" />
+                    <node concept="10Oyi0" id="5lAb6HMDJG0" role="1tU5fm" />
+                    <node concept="3cmrfG" id="5lAb6HMDJG1" role="33vP2m">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                  </node>
+                  <node concept="3eOVzh" id="5lAb6HMDJG2" role="1Dwp0S">
+                    <node concept="37vLTw" id="5lAb6HMDJG5" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HMDJFY" resolve="p" />
+                    </node>
+                    <node concept="2OqwBi" id="5lAb6HMDJG6" role="3uHU7w">
+                      <node concept="37vLTw" id="5lAb6HMDJG9" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5lAb6HMDJCV" resolve="parts" />
+                      </node>
+                      <node concept="34oBXx" id="5lAb6HMDJGa" role="2OqNvi" />
+                    </node>
+                  </node>
+                  <node concept="3uNrnE" id="5lAb6HMDJGb" role="1Dwrff">
+                    <node concept="37vLTw" id="5lAb6HMDJGd" role="2$L3a6">
+                      <ref role="3cqZAo" node="5lAb6HMDJFY" resolve="p" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HMDJGe" role="2LFqv$">
+                    <node concept="3clFbF" id="5lAb6HMDJGf" role="3cqZAp">
+                      <node concept="1rXfSq" id="5lAb6HMDJGh" role="3clFbG">
+                        <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                        <node concept="37vLTw" id="5lAb6HMDJGi" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                        </node>
+                        <node concept="1y4W85" id="5lAb6HMDJGj" role="37wK5m">
+                          <node concept="37vLTw" id="5lAb6HMDJGm" role="1y566C">
+                            <ref role="3cqZAo" node="5lAb6HMDJCV" resolve="parts" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJGn" role="1y58nS">
+                            <ref role="3cqZAo" node="5lAb6HMDJFY" resolve="p" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJGo" role="37wK5m">
+                          <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                        </node>
+                        <node concept="AH0OO" id="5lAb6HMDJGp" role="37wK5m">
+                          <node concept="37vLTw" id="5lAb6HMDJGs" role="AHHXb">
+                            <ref role="3cqZAo" node="5lAb6HMDJDb" resolve="partExtraIndents" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMDJGt" role="AHEQo">
+                            <ref role="3cqZAo" node="5lAb6HMDJFY" resolve="p" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HMDJGu" role="37wK5m">
+                          <ref role="3cqZAo" node="5lAb6HMDJ_M" resolve="continuationIndent" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs6" id="5lAb6HMDJGv" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbH" id="5lAb6HMtaYK" role="3cqZAp" />
+            <node concept="3cpWs8" id="5lAb6HMtaYL" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HMtaYO" role="3cpWs9">
+                <property role="TrG5h" value="wrappedLine" />
+                <node concept="3uibUv" id="5lAb6HMtaYQ" role="1tU5fm">
+                  <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+                </node>
+                <node concept="2ShNRf" id="5lAb6HMtaYR" role="33vP2m">
+                  <node concept="1pGfFk" id="5lAb6HMtaYT" role="2ShVmc">
+                    <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
+                    <node concept="37vLTw" id="5lAb6HMtaYU" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HMtaYV" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HMtaYX" role="3clFbG">
+                <node concept="37vLTw" id="5lAb6HMtaZ0" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HMtaYO" resolve="wrappedLine" />
+                </node>
+                <node concept="liA8E" id="5lAb6HMtaZ1" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czd0vd" resolve="setExtraIndent" />
+                  <node concept="37vLTw" id="5lAb6HMtaZ2" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4czd0jN" resolve="extraIndent" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HMtaZ3" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HMtaZ5" role="3clFbG">
+                <node concept="37vLTw" id="5lAb6HMtaZ8" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HMtaYO" resolve="wrappedLine" />
+                </node>
+                <node concept="liA8E" id="5lAb6HMtaZ9" role="2OqNvi">
+                  <ref role="37wK5l" node="zmSkOMdSPV" resolve="setWrapShift" />
+                  <node concept="2YIFZM" id="5lAb6HMtaZa" role="37wK5m">
+                    <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                    <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                    <node concept="3cmrfG" id="5lAb6HMtaZb" role="37wK5m">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                    <node concept="3cpWsd" id="5lAb6HMtaZc" role="37wK5m">
+                      <node concept="37vLTw" id="5lAb6HMtaZf" role="3uHU7B">
+                        <ref role="3cqZAo" node="5lAb6HMtaQl" resolve="valueColumn" />
+                      </node>
+                      <node concept="2OqwBi" id="5lAb6HMtaZg" role="3uHU7w">
+                        <node concept="37vLTw" id="5lAb6HMtaZj" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+                        </node>
+                        <node concept="liA8E" id="5lAb6HMtaZk" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HMtaZl" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HMtaZn" role="3clFbG">
+                <node concept="37vLTw" id="5lAb6HMtaZq" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                </node>
+                <node concept="liA8E" id="5lAb6HMtaZr" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czd0uc" resolve="appendLine" />
+                  <node concept="37vLTw" id="5lAb6HMtaZs" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HMtaYO" resolve="wrappedLine" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2Gpval" id="5lAb6HMtaZt" role="3cqZAp">
+              <node concept="2GrKxI" id="5lAb6HMtaZx" role="2Gsz3X">
+                <property role="TrG5h" value="word" />
+              </node>
+              <node concept="37vLTw" id="5lAb6HMtaZy" role="2GsD0m">
+                <ref role="3cqZAo" node="2Z1i4czd0jF" resolve="words" />
+              </node>
+              <node concept="3clFbS" id="5lAb6HMtaZz" role="2LFqv$">
+                <node concept="3clFbF" id="5lAb6HMtaZ$" role="3cqZAp">
+                  <node concept="2OqwBi" id="5lAb6HMtaZA" role="3clFbG">
+                    <node concept="37vLTw" id="5lAb6HMtaZD" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                    </node>
+                    <node concept="liA8E" id="5lAb6HMtaZE" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHzLFu" resolve="addWord" />
+                      <node concept="2GrUjf" id="5lAb6HMtaZF" role="37wK5m">
+                        <ref role="2Gs0qQ" node="5lAb6HMtaZx" resolve="word" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="5lAb6HMtaZG" role="3cqZAp">
+                  <node concept="1rXfSq" id="5lAb6HMtaZI" role="3clFbG">
+                    <ref role="37wK5l" node="zmSkOVbw9$" resolve="fitLastWordIntoLine" />
+                    <node concept="37vLTw" id="5lAb6HMtaZJ" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMtaZK" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="5lAb6HMtaZL" role="3cqZAp">
+                  <node concept="1rXfSq" id="5lAb6HMtaZN" role="3clFbG">
+                    <ref role="37wK5l" node="7ndnMNt7zin" resolve="splitLastLineIfToLong" />
+                    <node concept="37vLTw" id="5lAb6HMtaZO" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMtaZP" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="5lAb6HMtaZQ" role="3cqZAp">
+                  <node concept="1rXfSq" id="5lAb6HMtaZS" role="3clFbG">
+                    <ref role="37wK5l" node="2Z1i4czd0q6" resolve="shrinkLastWordIfTooWide" />
+                    <node concept="37vLTw" id="5lAb6HMtaZT" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMtaZU" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HMtaZV" role="3cqZAp">
+              <node concept="1rXfSq" id="5lAb6HMtaZX" role="3clFbG">
+                <ref role="37wK5l" node="7ndnMNt7zin" resolve="splitLastLineIfToLong" />
+                <node concept="37vLTw" id="5lAb6HMtaZY" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMtaZZ" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs6" id="5lAb6HMtb00" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2Z1i4czd0n$" role="3cqZAp">
+          <node concept="2OqwBi" id="2Z1i4czd0nA" role="3clFbG">
+            <node concept="37vLTw" id="2Z1i4czd0nD" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+            </node>
+            <node concept="liA8E" id="2Z1i4czd0nE" role="2OqNvi">
+              <ref role="37wK5l" node="2Z1i4czd0uc" resolve="appendLine" />
+              <node concept="37vLTw" id="2Z1i4czd0nF" role="37wK5m">
+                <ref role="3cqZAo" node="2Z1i4czd0jU" resolve="line" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2Z1i4czd0nG" role="3cqZAp">
+          <node concept="1rXfSq" id="2Z1i4czd0nI" role="3clFbG">
+            <ref role="37wK5l" node="2Z1i4czd0q6" resolve="shrinkLastWordIfTooWide" />
+            <node concept="37vLTw" id="2Z1i4czd0nJ" role="37wK5m">
+              <ref role="3cqZAo" node="2Z1i4czd0jC" resolve="text" />
+            </node>
+            <node concept="37vLTw" id="2Z1i4czd0nK" role="37wK5m">
+              <ref role="3cqZAo" node="2Z1i4czd0jK" resolve="width" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhFR1x" role="3clF46">
+        <property role="TrG5h" value="enclosingColumn" />
+        <node concept="10Oyi0" id="2jwXzmhFR1z" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtIe" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HLJ1$w" role="jymVt">
+      <property role="TrG5h" value="findRowStart" />
+      <node concept="P$JXv" id="5lAb6HLJ1$$" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HLJ1$_" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLJ1$A" role="1dT_Ay">
+            <property role="1dT_AB" value="The index of the first word after the first one that starts a row of a flattened vertical collection, or -1." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HLJ1$B" role="1B3o_S" />
+      <node concept="10Oyi0" id="5lAb6HLJ1$C" role="3clF45" />
+      <node concept="37vLTG" id="5lAb6HLJ1$D" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="5lAb6HLJ1$F" role="1tU5fm">
+          <node concept="3uibUv" id="5lAb6HLJ1$H" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="5lAb6HLJ1$I" role="3clF47">
+        <node concept="1Dw8fO" id="5lAb6HLJ1$J" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLJ1$M" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="5lAb6HLJ1$O" role="1tU5fm" />
+            <node concept="3cmrfG" id="5lAb6HLJ1$P" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="5lAb6HLJ1$Q" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HLJ1$T" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HLJ1$M" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HLJ1$U" role="3uHU7w">
+              <node concept="37vLTw" id="5lAb6HLJ1$X" role="2Oq$k0">
+                <ref role="3cqZAo" node="5lAb6HLJ1$D" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="5lAb6HLJ1$Y" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5lAb6HLJ1$Z" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HLJ1_1" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HLJ1$M" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HLJ1_2" role="2LFqv$">
+            <node concept="3clFbJ" id="5lAb6HLJ1_3" role="3cqZAp">
+              <node concept="3y3z36" id="5lAb6HLJ1_6" role="3clFbw">
+                <node concept="2OqwBi" id="5lAb6HLJ1_9" role="3uHU7B">
+                  <node concept="1y4W85" id="5lAb6HLJ1_c" role="2Oq$k0">
+                    <node concept="37vLTw" id="5lAb6HLJ1_f" role="1y566C">
+                      <ref role="3cqZAo" node="5lAb6HLJ1$D" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HLJ1_g" role="1y58nS">
+                      <ref role="3cqZAo" node="5lAb6HLJ1$M" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5lAb6HLJ1_h" role="2OqNvi">
+                    <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="5lAb6HLJ1_i" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="5lAb6HLJ1_j" role="3clFbx">
+                <node concept="3cpWs6" id="5lAb6HLJ1_k" role="3cqZAp">
+                  <node concept="37vLTw" id="5lAb6HLJ1_l" role="3cqZAk">
+                    <ref role="3cqZAo" node="5lAb6HLJ1$M" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HLJ1_m" role="3cqZAp">
+          <node concept="3cmrfG" id="5lAb6HLJ1_o" role="3clFbG">
+            <property role="3cmrfH" value="-1" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtIc" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HLSyao" role="jymVt">
+      <property role="TrG5h" value="getGroupBeforeRows" />
+      <node concept="P$JXv" id="5lAb6HLSyas" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HLSyat" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLSyau" role="1dT_Ay">
+            <property role="1dT_AB" value="The outermost break group that breaks the line right before the flattened vertical collection with a row at" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HLSyav" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLSyaw" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;rowStart&lt;/code&gt;, or null if the collection starts the line or no group breaks before it. Breaking this group" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HLSyax" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLSyay" role="1dT_Ay">
+            <property role="1dT_AB" value="starts the collection on a line of its own, instead of leaving its rows hanging from the middle of the line." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HLSyaz" role="1B3o_S" />
+      <node concept="3uibUv" id="5lAb6HLSya$" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HLSya_" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="5lAb6HLSyaB" role="1tU5fm">
+          <node concept="3uibUv" id="5lAb6HLSyaD" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HLSyaE" role="3clF46">
+        <property role="TrG5h" value="rowStart" />
+        <node concept="10Oyi0" id="5lAb6HLSyaG" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="5lAb6HLSyaH" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HLSyaI" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLSyaL" role="3cpWs9">
+            <property role="TrG5h" value="rows" />
+            <node concept="3uibUv" id="5lAb6HLSyaN" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HLSyaO" role="33vP2m">
+              <node concept="1y4W85" id="5lAb6HLSyaR" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HLSyaU" role="1y566C">
+                  <ref role="3cqZAo" node="5lAb6HLSya_" resolve="words" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HLSyaV" role="1y58nS">
+                  <ref role="3cqZAo" node="5lAb6HLSyaE" resolve="rowStart" />
+                </node>
+              </node>
+              <node concept="liA8E" id="5lAb6HLSyaW" role="2OqNvi">
+                <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5lAb6HLSyaX" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLSyb0" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="5lAb6HLSyb2" role="1tU5fm" />
+            <node concept="3cmrfG" id="5lAb6HLSyb3" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="5lAb6HLSyb4" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HLSyb7" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HLSyb0" resolve="i" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HLSyb8" role="3uHU7w">
+              <ref role="3cqZAo" node="5lAb6HLSyaE" resolve="rowStart" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5lAb6HLSyb9" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HLSybb" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HLSyb0" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HLSybc" role="2LFqv$">
+            <node concept="3clFbJ" id="5lAb6HLSybd" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HLSybg" role="3clFbw">
+                <node concept="1y4W85" id="5lAb6HLSybj" role="2Oq$k0">
+                  <node concept="37vLTw" id="5lAb6HLSybm" role="1y566C">
+                    <ref role="3cqZAo" node="5lAb6HLSya_" resolve="words" />
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HLSybn" role="1y58nS">
+                    <ref role="3cqZAo" node="5lAb6HLSyb0" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="5lAb6HLSybo" role="2OqNvi">
+                  <ref role="37wK5l" node="zmSkOZS$az" resolve="startsRowCollection" />
+                  <node concept="37vLTw" id="5lAb6HLSybp" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HLSyaL" resolve="rows" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="5lAb6HLSybq" role="3clFbx">
+                <node concept="3cpWs8" id="5lAb6HLSybr" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HLSybu" role="3cpWs9">
+                    <property role="TrG5h" value="group" />
+                    <node concept="3uibUv" id="5lAb6HLSybw" role="1tU5fm">
+                      <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HLSybx" role="33vP2m" />
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="5lAb6HLSyby" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HLSyb_" role="3cpWs9">
+                    <property role="TrG5h" value="depth" />
+                    <node concept="10Oyi0" id="5lAb6HLSybB" role="1tU5fm" />
+                    <node concept="10M0yZ" id="5lAb6HLSybC" role="33vP2m">
+                      <ref role="1PxDUh" to="wyt6:~Integer" resolve="Integer" />
+                      <ref role="3cqZAo" to="wyt6:~Integer.MAX_VALUE" resolve="MAX_VALUE" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2Gpval" id="2bkPmS0kIuq" role="3cqZAp">
+                  <node concept="2GrKxI" id="2bkPmS0kIuu" role="2Gsz3X">
+                    <property role="TrG5h" value="point" />
+                  </node>
+                  <node concept="2OqwBi" id="2bkPmS0kIuv" role="2GsD0m">
+                    <node concept="1y4W85" id="2bkPmS0kIuy" role="2Oq$k0">
+                      <node concept="37vLTw" id="2bkPmS0kIu_" role="1y566C">
+                        <ref role="3cqZAo" node="5lAb6HLSya_" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="2bkPmS0kIuA" role="1y58nS">
+                        <ref role="3cqZAo" node="5lAb6HLSyb0" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2bkPmS0kIuB" role="2OqNvi">
+                      <ref role="37wK5l" node="2Z1i4czQPB1" resolve="getBreakPoints" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2bkPmS0kIuC" role="2LFqv$">
+                    <node concept="3clFbJ" id="2bkPmS0kIuD" role="3cqZAp">
+                      <node concept="3eOVzh" id="2bkPmS0kIuG" role="3clFbw">
+                        <node concept="2OqwBi" id="2bkPmS0kIuJ" role="3uHU7B">
+                          <node concept="2GrUjf" id="2bkPmS0kIuM" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="2bkPmS0kIuu" resolve="point" />
+                          </node>
+                          <node concept="liA8E" id="2bkPmS0kIuN" role="2OqNvi">
+                            <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS0kIuO" role="3uHU7w">
+                          <ref role="3cqZAo" node="5lAb6HLSyb_" resolve="depth" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="2bkPmS0kIuP" role="3clFbx">
+                        <node concept="3clFbF" id="2bkPmS0kIuQ" role="3cqZAp">
+                          <node concept="37vLTI" id="2bkPmS0kIuS" role="3clFbG">
+                            <node concept="37vLTw" id="2bkPmS0kIuV" role="37vLTJ">
+                              <ref role="3cqZAo" node="5lAb6HLSybu" resolve="group" />
+                            </node>
+                            <node concept="2OqwBi" id="2bkPmS0kIuW" role="37vLTx">
+                              <node concept="2GrUjf" id="2bkPmS0kIuZ" role="2Oq$k0">
+                                <ref role="2Gs0qQ" node="2bkPmS0kIuu" resolve="point" />
+                              </node>
+                              <node concept="liA8E" id="2bkPmS0kIv0" role="2OqNvi">
+                                <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="2bkPmS0kIv1" role="3cqZAp">
+                          <node concept="37vLTI" id="2bkPmS0kIv3" role="3clFbG">
+                            <node concept="37vLTw" id="2bkPmS0kIv6" role="37vLTJ">
+                              <ref role="3cqZAo" node="5lAb6HLSyb_" resolve="depth" />
+                            </node>
+                            <node concept="2OqwBi" id="2bkPmS0kIv7" role="37vLTx">
+                              <node concept="2GrUjf" id="2bkPmS0kIva" role="2Oq$k0">
+                                <ref role="2Gs0qQ" node="2bkPmS0kIuu" resolve="point" />
+                              </node>
+                              <node concept="liA8E" id="2bkPmS0kIvb" role="2OqNvi">
+                                <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs6" id="5lAb6HLSycN" role="3cqZAp">
+                  <node concept="37vLTw" id="5lAb6HLSycO" role="3cqZAk">
+                    <ref role="3cqZAo" node="5lAb6HLSybu" resolve="group" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HLSycP" role="3cqZAp">
+          <node concept="10Nm6u" id="5lAb6HLSycR" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtIa" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HMiMFY" role="jymVt">
+      <property role="TrG5h" value="fitRows" />
+      <node concept="P$JXv" id="5lAb6HMiMG2" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HMiMG3" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMiMG4" role="1dT_Ay">
+            <property role="1dT_AB" value="Lays out a line that the rows of a flattened vertical collection break, if no group breaks it before the collection" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HMiMG5" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMiMG6" role="1dT_Ay">
+            <property role="1dT_AB" value="(see {@link #getGroupBeforeRows}): the words up to the second row stay on the line, and each further row starts a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HMiMG7" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HMiMG8" role="1dT_Ay">
+            <property role="1dT_AB" value="line of its own at the column where the collection starts. The words after the collection follow its last row." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HMiMG9" role="1B3o_S" />
+      <node concept="3cqZAl" id="5lAb6HMiMGa" role="3clF45" />
+      <node concept="37vLTG" id="5lAb6HMiMGb" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="5lAb6HMiMGd" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HMiMGe" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="5lAb6HMiMGg" role="1tU5fm">
+          <node concept="3uibUv" id="5lAb6HMiMGi" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HMiMGj" role="3clF46">
+        <property role="TrG5h" value="rowStart" />
+        <node concept="10Oyi0" id="5lAb6HMiMGl" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HMiMGm" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="5lAb6HMiMGo" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HMiMGp" role="3clF46">
+        <property role="TrG5h" value="extraIndent" />
+        <node concept="10Oyi0" id="5lAb6HMiMGr" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HMiMGs" role="3clF46">
+        <property role="TrG5h" value="enclosingColumn" />
+        <node concept="10Oyi0" id="5lAb6HMiMGu" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="5lAb6HMiMGv" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HMiMGw" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMiMGz" role="3cpWs9">
+            <property role="TrG5h" value="rows" />
+            <node concept="3uibUv" id="5lAb6HMiMG_" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HMiMGA" role="33vP2m">
+              <node concept="1y4W85" id="5lAb6HMiMGD" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HMiMGG" role="1y566C">
+                  <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMGH" role="1y58nS">
+                  <ref role="3cqZAo" node="5lAb6HMiMGj" resolve="rowStart" />
+                </node>
+              </node>
+              <node concept="liA8E" id="5lAb6HMiMGI" role="2OqNvi">
+                <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HMiMGJ" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMiMGM" role="3cpWs9">
+            <property role="TrG5h" value="starts" />
+            <node concept="_YKpA" id="5lAb6HMiMGO" role="1tU5fm">
+              <node concept="3uibUv" id="5lAb6HMiMGQ" role="_ZDj9">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="5lAb6HMiMGR" role="33vP2m">
+              <node concept="Tc6Ow" id="5lAb6HMiMGT" role="2ShVmc">
+                <node concept="3uibUv" id="5lAb6HMiMGU" role="HW$YZ">
+                  <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5lAb6HMiMGV" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMiMGY" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="5lAb6HMiMH0" role="1tU5fm" />
+            <node concept="37vLTw" id="5lAb6HMiMH1" role="33vP2m">
+              <ref role="3cqZAo" node="5lAb6HMiMGj" resolve="rowStart" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="5lAb6HMiMH2" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HMiMH5" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HMiMGY" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HMiMH6" role="3uHU7w">
+              <node concept="37vLTw" id="5lAb6HMiMH9" role="2Oq$k0">
+                <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="5lAb6HMiMHa" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5lAb6HMiMHb" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HMiMHd" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HMiMGY" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HMiMHe" role="2LFqv$">
+            <node concept="3clFbJ" id="5lAb6HMiMHf" role="3cqZAp">
+              <node concept="3clFbC" id="5lAb6HMiMHi" role="3clFbw">
+                <node concept="2OqwBi" id="5lAb6HMiMHl" role="3uHU7B">
+                  <node concept="1y4W85" id="5lAb6HMiMHo" role="2Oq$k0">
+                    <node concept="37vLTw" id="5lAb6HMiMHr" role="1y566C">
+                      <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HMiMHs" role="1y58nS">
+                      <ref role="3cqZAo" node="5lAb6HMiMGY" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5lAb6HMiMHt" role="2OqNvi">
+                    <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMHu" role="3uHU7w">
+                  <ref role="3cqZAo" node="5lAb6HMiMGz" resolve="rows" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5lAb6HMiMHv" role="3clFbx">
+                <node concept="3clFbF" id="5lAb6HMiMHw" role="3cqZAp">
+                  <node concept="2OqwBi" id="5lAb6HMiMHy" role="3clFbG">
+                    <node concept="37vLTw" id="5lAb6HMiMH_" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+                    </node>
+                    <node concept="TSZUe" id="5lAb6HMiMHA" role="2OqNvi">
+                      <node concept="37vLTw" id="5lAb6HMiMHC" role="25WWJ7">
+                        <ref role="3cqZAo" node="5lAb6HMiMGY" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HMiMHD" role="3cqZAp">
+          <node concept="2OqwBi" id="5lAb6HMiMHF" role="3clFbG">
+            <node concept="37vLTw" id="5lAb6HMiMHI" role="2Oq$k0">
+              <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+            </node>
+            <node concept="TSZUe" id="5lAb6HMiMHJ" role="2OqNvi">
+              <node concept="2OqwBi" id="5lAb6HMiMHL" role="25WWJ7">
+                <node concept="37vLTw" id="5lAb6HMiMHO" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+                </node>
+                <node concept="34oBXx" id="5lAb6HMiMHP" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HMiMHQ" role="3cqZAp">
+          <node concept="1rXfSq" id="5lAb6HMiMHS" role="3clFbG">
+            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+            <node concept="37vLTw" id="5lAb6HMiMHT" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HMiMGb" resolve="text" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HMiMHU" role="37wK5m">
+              <node concept="2OqwBi" id="5lAb6HMiMHX" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HMiMI0" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+                </node>
+                <node concept="8ftyA" id="5lAb6HMiMI1" role="2OqNvi">
+                  <node concept="37vLTw" id="5lAb6HMiMI3" role="8f$Dv">
+                    <ref role="3cqZAo" node="5lAb6HMiMGj" resolve="rowStart" />
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="5lAb6HMiMI4" role="2OqNvi" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HMiMI5" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HMiMGm" resolve="width" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HMiMI6" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HMiMGp" resolve="extraIndent" />
+            </node>
+            <node concept="37vLTw" id="5lAb6HMiMI7" role="37wK5m">
+              <ref role="3cqZAo" node="5lAb6HMiMGs" resolve="enclosingColumn" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HMiMI8" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMiMIb" role="3cpWs9">
+            <property role="TrG5h" value="shift" />
+            <node concept="10Oyi0" id="5lAb6HMiMId" role="1tU5fm" />
+            <node concept="1rXfSq" id="5lAb6HMiMIe" role="33vP2m">
+              <ref role="37wK5l" node="5lAb6HM8O6M" resolve="getRowColumnShift" />
+              <node concept="37vLTw" id="5lAb6HMiMIf" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HMiMGb" resolve="text" />
+              </node>
+              <node concept="37vLTw" id="5lAb6HMiMIg" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HMiMGz" resolve="rows" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5lAb6HMiMIh" role="3cqZAp">
+          <node concept="3clFbC" id="5lAb6HMiMIk" role="3clFbw">
+            <node concept="37vLTw" id="5lAb6HMiMIn" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HMiMIb" resolve="shift" />
+            </node>
+            <node concept="10M0yZ" id="5lAb6HMiMIo" role="3uHU7w">
+              <ref role="1PxDUh" to="wyt6:~Integer" resolve="Integer" />
+              <ref role="3cqZAo" to="wyt6:~Integer.MIN_VALUE" resolve="MIN_VALUE" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HMiMIp" role="3clFbx">
+            <node concept="3clFbF" id="5lAb6HMiMIq" role="3cqZAp">
+              <node concept="37vLTI" id="5lAb6HMiMIs" role="3clFbG">
+                <node concept="37vLTw" id="5lAb6HMiMIv" role="37vLTJ">
+                  <ref role="3cqZAo" node="5lAb6HMiMIb" resolve="shift" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMIw" role="37vLTx">
+                  <ref role="3cqZAo" node="5lAb6HMiMGp" resolve="extraIndent" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5lAb6HMiMIx" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HMiMI$" role="1Duv9x">
+            <property role="TrG5h" value="r" />
+            <node concept="10Oyi0" id="5lAb6HMiMIA" role="1tU5fm" />
+            <node concept="3cmrfG" id="5lAb6HMiMIB" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="5lAb6HMiMIC" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HMiMIF" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HMiMI$" resolve="r" />
+            </node>
+            <node concept="3cpWsd" id="5lAb6HMiMIG" role="3uHU7w">
+              <node concept="2OqwBi" id="5lAb6HMiMIJ" role="3uHU7B">
+                <node concept="37vLTw" id="5lAb6HMiMIM" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+                </node>
+                <node concept="34oBXx" id="5lAb6HMiMIN" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HMiMIO" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5lAb6HMiMIP" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HMiMIR" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HMiMI$" resolve="r" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HMiMIS" role="2LFqv$">
+            <node concept="3cpWs8" id="5lAb6HMiMIT" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HMiMIW" role="3cpWs9">
+                <property role="TrG5h" value="row" />
+                <node concept="_YKpA" id="5lAb6HMiMIY" role="1tU5fm">
+                  <node concept="3uibUv" id="5lAb6HMiMJ0" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="5lAb6HMiMJ1" role="33vP2m">
+                  <node concept="2OqwBi" id="5lAb6HMiMJ4" role="2Oq$k0">
+                    <node concept="2OqwBi" id="5lAb6HMiMJ7" role="2Oq$k0">
+                      <node concept="37vLTw" id="5lAb6HMiMJa" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5lAb6HMiMGe" resolve="words" />
+                      </node>
+                      <node concept="7r0gD" id="5lAb6HMiMJb" role="2OqNvi">
+                        <node concept="1y4W85" id="5lAb6HMiMJd" role="7T0AP">
+                          <node concept="37vLTw" id="5lAb6HMiMJg" role="1y566C">
+                            <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMiMJh" role="1y58nS">
+                            <ref role="3cqZAo" node="5lAb6HMiMI$" resolve="r" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="8ftyA" id="5lAb6HMiMJi" role="2OqNvi">
+                      <node concept="3cpWsd" id="5lAb6HMiMJk" role="8f$Dv">
+                        <node concept="1y4W85" id="5lAb6HMiMJn" role="3uHU7B">
+                          <node concept="37vLTw" id="5lAb6HMiMJq" role="1y566C">
+                            <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+                          </node>
+                          <node concept="3cpWs3" id="5lAb6HMiMJr" role="1y58nS">
+                            <node concept="37vLTw" id="5lAb6HMiMJu" role="3uHU7B">
+                              <ref role="3cqZAo" node="5lAb6HMiMI$" resolve="r" />
+                            </node>
+                            <node concept="3cmrfG" id="5lAb6HMiMJv" role="3uHU7w">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="1y4W85" id="5lAb6HMiMJw" role="3uHU7w">
+                          <node concept="37vLTw" id="5lAb6HMiMJz" role="1y566C">
+                            <ref role="3cqZAo" node="5lAb6HMiMGM" resolve="starts" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HMiMJ$" role="1y58nS">
+                            <ref role="3cqZAo" node="5lAb6HMiMI$" resolve="r" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="ANE8D" id="5lAb6HMiMJ_" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HMiMJA" role="3cqZAp">
+              <node concept="1rXfSq" id="5lAb6HMiMJC" role="3clFbG">
+                <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                <node concept="37vLTw" id="5lAb6HMiMJD" role="37wK5m">
+                  <ref role="3cqZAo" node="5lAb6HMiMGb" resolve="text" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMJE" role="37wK5m">
+                  <ref role="3cqZAo" node="5lAb6HMiMIW" resolve="row" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMJF" role="37wK5m">
+                  <ref role="3cqZAo" node="5lAb6HMiMGm" resolve="width" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HMiMJG" role="37wK5m">
+                  <ref role="3cqZAo" node="5lAb6HMiMIb" resolve="shift" />
+                </node>
+                <node concept="1rXfSq" id="5lAb6HMiMJH" role="37wK5m">
+                  <ref role="37wK5l" node="zmSkOX2wES" resolve="getLineStart" />
+                  <node concept="37vLTw" id="5lAb6HMiMJI" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HMiMIW" resolve="row" />
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HMiMJJ" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HMiMIb" resolve="shift" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtI8" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HM8O6M" role="jymVt">
+      <property role="TrG5h" value="getRowColumnShift" />
+      <node concept="P$JXv" id="5lAb6HM8O6Q" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HM8O6R" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HM8O6S" role="1dT_Ay">
+            <property role="1dT_AB" value="How far right of the indent of its level the first word of the flattened vertical collection was put in the text, or" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HM8O6T" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HM8O6U" role="1dT_Ay">
+            <property role="1dT_AB" value="{@link Integer#MIN_VALUE} if it isn't in the text." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HM8O6V" role="1B3o_S" />
+      <node concept="10Oyi0" id="5lAb6HM8O6W" role="3clF45" />
+      <node concept="37vLTG" id="5lAb6HM8O6X" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="5lAb6HM8O6Z" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HM8O70" role="3clF46">
+        <property role="TrG5h" value="rows" />
+        <node concept="3uibUv" id="5lAb6HM8O72" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5lAb6HM8O73" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HM8O74" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HM8O77" role="3cpWs9">
+            <property role="TrG5h" value="lines" />
+            <node concept="_YKpA" id="5lAb6HM8O79" role="1tU5fm">
+              <node concept="3uibUv" id="5lAb6HM8O7b" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="5lAb6HM8O7c" role="33vP2m">
+              <node concept="2OqwBi" id="5lAb6HM8O7f" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HM8O7i" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HM8O6X" resolve="text" />
+                </node>
+                <node concept="liA8E" id="5lAb6HM8O7j" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHzRP4" resolve="getLines" />
+                </node>
+              </node>
+              <node concept="ANE8D" id="5lAb6HM8O7k" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5lAb6HM8O7l" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HM8O7o" role="1Duv9x">
+            <property role="TrG5h" value="l" />
+            <node concept="10Oyi0" id="5lAb6HM8O7q" role="1tU5fm" />
+            <node concept="3cpWsd" id="5lAb6HM8O7r" role="33vP2m">
+              <node concept="2OqwBi" id="5lAb6HM8O7u" role="3uHU7B">
+                <node concept="37vLTw" id="5lAb6HM8O7x" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HM8O77" resolve="lines" />
+                </node>
+                <node concept="34oBXx" id="5lAb6HM8O7y" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HM8O7z" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="2d3UOw" id="5lAb6HM8O7$" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HM8O7B" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HM8O7o" resolve="l" />
+            </node>
+            <node concept="3cmrfG" id="5lAb6HM8O7C" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3uO5VW" id="5lAb6HM8O7D" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HM8O7F" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HM8O7o" resolve="l" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HM8O7G" role="2LFqv$">
+            <node concept="3cpWs8" id="5lAb6HM8O7H" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HM8O7K" role="3cpWs9">
+                <property role="TrG5h" value="words" />
+                <node concept="_YKpA" id="5lAb6HM8O7M" role="1tU5fm">
+                  <node concept="3uibUv" id="5lAb6HM8O7O" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="5lAb6HM8O7P" role="33vP2m">
+                  <node concept="1y4W85" id="5lAb6HM8O7S" role="2Oq$k0">
+                    <node concept="37vLTw" id="5lAb6HM8O7V" role="1y566C">
+                      <ref role="3cqZAo" node="5lAb6HM8O77" resolve="lines" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HM8O7W" role="1y58nS">
+                      <ref role="3cqZAo" node="5lAb6HM8O7o" resolve="l" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5lAb6HM8O7X" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx02Zh" resolve="getWords" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="5lAb6HM8O7Y" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HM8O81" role="3cpWs9">
+                <property role="TrG5h" value="wordEnds" />
+                <node concept="10Q1$e" id="5lAb6HM8O83" role="1tU5fm">
+                  <node concept="10Oyi0" id="5lAb6HM8O85" role="10Q1$1" />
+                </node>
+                <node concept="1rXfSq" id="5lAb6HM8O86" role="33vP2m">
+                  <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+                  <node concept="1y4W85" id="5lAb6HM8O87" role="37wK5m">
+                    <node concept="37vLTw" id="5lAb6HM8O8a" role="1y566C">
+                      <ref role="3cqZAo" node="5lAb6HM8O77" resolve="lines" />
+                    </node>
+                    <node concept="37vLTw" id="5lAb6HM8O8b" role="1y58nS">
+                      <ref role="3cqZAo" node="5lAb6HM8O7o" resolve="l" />
+                    </node>
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HM8O8c" role="37wK5m">
+                    <ref role="3cqZAo" node="5lAb6HM8O7K" resolve="words" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1Dw8fO" id="5lAb6HM8O8d" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HM8O8g" role="1Duv9x">
+                <property role="TrG5h" value="i" />
+                <node concept="10Oyi0" id="5lAb6HM8O8i" role="1tU5fm" />
+                <node concept="3cmrfG" id="5lAb6HM8O8j" role="33vP2m">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3eOVzh" id="5lAb6HM8O8k" role="1Dwp0S">
+                <node concept="37vLTw" id="5lAb6HM8O8n" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                </node>
+                <node concept="2OqwBi" id="5lAb6HM8O8o" role="3uHU7w">
+                  <node concept="37vLTw" id="5lAb6HM8O8r" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5lAb6HM8O7K" resolve="words" />
+                  </node>
+                  <node concept="34oBXx" id="5lAb6HM8O8s" role="2OqNvi" />
+                </node>
+              </node>
+              <node concept="3uNrnE" id="5lAb6HM8O8t" role="1Dwrff">
+                <node concept="37vLTw" id="5lAb6HM8O8v" role="2$L3a6">
+                  <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5lAb6HM8O8w" role="2LFqv$">
+                <node concept="3clFbJ" id="5lAb6HM8O8x" role="3cqZAp">
+                  <node concept="2OqwBi" id="5lAb6HM8O8$" role="3clFbw">
+                    <node concept="1y4W85" id="5lAb6HM8O8B" role="2Oq$k0">
+                      <node concept="37vLTw" id="5lAb6HM8O8E" role="1y566C">
+                        <ref role="3cqZAo" node="5lAb6HM8O7K" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HM8O8F" role="1y58nS">
+                        <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="5lAb6HM8O8G" role="2OqNvi">
+                      <ref role="37wK5l" node="zmSkOZS$az" resolve="startsRowCollection" />
+                      <node concept="37vLTw" id="5lAb6HM8O8H" role="37wK5m">
+                        <ref role="3cqZAo" node="5lAb6HM8O70" resolve="rows" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HM8O8I" role="3clFbx">
+                    <node concept="3cpWs6" id="5lAb6HM8O8J" role="3cqZAp">
+                      <node concept="3cpWsd" id="5lAb6HM8O8K" role="3cqZAk">
+                        <node concept="3cpWsd" id="5lAb6HM8O8N" role="3uHU7B">
+                          <node concept="AH0OO" id="5lAb6HM8O8Q" role="3uHU7B">
+                            <node concept="37vLTw" id="5lAb6HM8O8T" role="AHHXb">
+                              <ref role="3cqZAo" node="5lAb6HM8O81" resolve="wordEnds" />
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HM8O8U" role="AHEQo">
+                              <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="5lAb6HM8O8V" role="3uHU7w">
+                            <node concept="1y4W85" id="5lAb6HM8O8Y" role="2Oq$k0">
+                              <node concept="37vLTw" id="5lAb6HM8O91" role="1y566C">
+                                <ref role="3cqZAo" node="5lAb6HM8O7K" resolve="words" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HM8O92" role="1y58nS">
+                                <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                              </node>
+                            </node>
+                            <node concept="liA8E" id="5lAb6HM8O93" role="2OqNvi">
+                              <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="1rXfSq" id="5lAb6HM8O94" role="3uHU7w">
+                          <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                          <node concept="2OqwBi" id="5lAb6HM8O95" role="37wK5m">
+                            <node concept="1y4W85" id="5lAb6HM8O98" role="2Oq$k0">
+                              <node concept="37vLTw" id="5lAb6HM8O9b" role="1y566C">
+                                <ref role="3cqZAo" node="5lAb6HM8O7K" resolve="words" />
+                              </node>
+                              <node concept="37vLTw" id="5lAb6HM8O9c" role="1y58nS">
+                                <ref role="3cqZAo" node="5lAb6HM8O8g" resolve="i" />
+                              </node>
+                            </node>
+                            <node concept="liA8E" id="5lAb6HM8O9d" role="2OqNvi">
+                              <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HM8O9e" role="3cqZAp">
+          <node concept="10M0yZ" id="5lAb6HM8O9g" role="3clFbG">
+            <ref role="1PxDUh" to="wyt6:~Integer" resolve="Integer" />
+            <ref role="3cqZAo" to="wyt6:~Integer.MIN_VALUE" resolve="MIN_VALUE" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkONw7bo" role="jymVt" />
+    <node concept="3clFb_" id="zmSkONw7bp" role="jymVt">
+      <property role="TrG5h" value="getValueLineIndents" />
+      <node concept="P$JXv" id="zmSkONw7bt" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkONw7bu" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkONw7bv" role="1dT_Ay">
+            <property role="1dT_AB" value="The extra indent of each forced line. The forced lines that start inside the cell after an aligned cell, such as the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkONw7bw" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkONw7bx" role="1dT_Ay">
+            <property role="1dT_AB" value="body and the closing bracket of a block, continue the rest of the line with the aligned cell, and are indented" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkONw7by" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkONw7bz" role="1dT_Ay">
+            <property role="1dT_AB" value="relative to the column the rest starts at (see {@link #getAlignedValueColumn})." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkONw7b$" role="1B3o_S" />
+      <node concept="10Q1$e" id="zmSkONw7b_" role="3clF45">
+        <node concept="10Oyi0" id="zmSkONw7bB" role="10Q1$1" />
+      </node>
+      <node concept="37vLTG" id="zmSkONw7bC" role="3clF46">
+        <property role="TrG5h" value="lines" />
+        <node concept="_YKpA" id="zmSkONw7bE" role="1tU5fm">
+          <node concept="_YKpA" id="zmSkONw7bG" role="_ZDj9">
+            <node concept="3uibUv" id="zmSkONw7bI" role="_ZDj9">
+              <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkONw7bJ" role="3clF47">
+        <node concept="3cpWs8" id="zmSkONw7bK" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7bN" role="3cpWs9">
+            <property role="TrG5h" value="extraIndents" />
+            <node concept="10Q1$e" id="zmSkONw7bP" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkONw7bR" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="zmSkONw7bS" role="33vP2m">
+              <node concept="3$_iS1" id="zmSkONw7bU" role="2ShVmc">
+                <node concept="10Oyi0" id="zmSkONw7bX" role="3$_nBY" />
+                <node concept="3$GHV9" id="zmSkONw7bY" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkONw7bZ" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkONw7c2" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkONw7bC" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkONw7c3" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkONw7c4" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7c7" role="3cpWs9">
+            <property role="TrG5h" value="values" />
+            <node concept="10Q1$e" id="zmSkONR4iJ" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkONR4iL" role="10Q1$1">
+                <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="zmSkONR4iM" role="33vP2m">
+              <node concept="3$_iS1" id="zmSkONR4iO" role="2ShVmc">
+                <node concept="3uibUv" id="zmSkONR4iR" role="3$_nBY">
+                  <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+                </node>
+                <node concept="3$GHV9" id="zmSkONR4iS" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkONR4iT" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkONR4iW" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkONw7bC" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkONR4iX" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkONw7cb" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7ce" role="3cpWs9">
+            <property role="TrG5h" value="shifts" />
+            <node concept="10Q1$e" id="zmSkONR4iY" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkONw7cg" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="zmSkONR4j0" role="33vP2m">
+              <node concept="3$_iS1" id="zmSkONR4j2" role="2ShVmc">
+                <node concept="10Oyi0" id="zmSkONR4j5" role="3$_nBY" />
+                <node concept="3$GHV9" id="zmSkONR4j6" role="3$GQph">
+                  <node concept="2OqwBi" id="zmSkONR4j7" role="3$I4v7">
+                    <node concept="37vLTw" id="zmSkONR4ja" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkONw7bC" resolve="lines" />
+                    </node>
+                    <node concept="34oBXx" id="zmSkONR4jb" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkONR4jc" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONR4jf" role="3cpWs9">
+            <property role="TrG5h" value="depth" />
+            <node concept="10Oyi0" id="zmSkONR4jh" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkONR4ji" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="zmSkONw7ci" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONw7cl" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkONw7cn" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkONw7co" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkONw7cp" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkONw7cs" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkONw7cl" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="zmSkONw7ct" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkONw7cw" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkONw7bC" resolve="lines" />
+              </node>
+              <node concept="34oBXx" id="zmSkONw7cx" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkONw7cy" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkONw7c$" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkONw7cl" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkONw7c_" role="2LFqv$">
+            <node concept="3cpWs8" id="zmSkONw7cA" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkONw7cD" role="3cpWs9">
+                <property role="TrG5h" value="lineWords" />
+                <node concept="_YKpA" id="zmSkONw7cF" role="1tU5fm">
+                  <node concept="3uibUv" id="zmSkONw7cH" role="_ZDj9">
+                    <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                  </node>
+                </node>
+                <node concept="1y4W85" id="zmSkONw7cI" role="33vP2m">
+                  <node concept="37vLTw" id="zmSkONw7cL" role="1y566C">
+                    <ref role="3cqZAo" node="zmSkONw7bC" resolve="lines" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkONw7cM" role="1y58nS">
+                    <ref role="3cqZAo" node="zmSkONw7cl" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2$JKZl" id="zmSkONR4jj" role="3cqZAp">
+              <node concept="1Wc70l" id="zmSkONR4jm" role="2$JKZa">
+                <node concept="3eOSWO" id="zmSkONR4jp" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkONR4js" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                  </node>
+                  <node concept="3cmrfG" id="zmSkONR4jt" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+                <node concept="3fqX7Q" id="zmSkONR4ju" role="3uHU7w">
+                  <node concept="1eOMI4" id="zmSkONR4jw" role="3fr31v">
+                    <node concept="1rXfSq" id="zmSkONR4jy" role="1eOMHV">
+                      <ref role="37wK5l" node="2Z1i4czQP_A" resolve="isAncestorOrSelf" />
+                      <node concept="AH0OO" id="zmSkONR4jz" role="37wK5m">
+                        <node concept="37vLTw" id="zmSkONR4jA" role="AHHXb">
+                          <ref role="3cqZAo" node="zmSkONw7c7" resolve="values" />
+                        </node>
+                        <node concept="3cpWsd" id="zmSkONR4jB" role="AHEQo">
+                          <node concept="37vLTw" id="zmSkONR4jE" role="3uHU7B">
+                            <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                          </node>
+                          <node concept="3cmrfG" id="zmSkONR4jF" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2OqwBi" id="zmSkONR4jG" role="37wK5m">
+                        <node concept="2OqwBi" id="zmSkONR4jJ" role="2Oq$k0">
+                          <node concept="37vLTw" id="zmSkONR4jM" role="2Oq$k0">
+                            <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                          </node>
+                          <node concept="1uHKPH" id="zmSkONR4jN" role="2OqNvi" />
+                        </node>
+                        <node concept="liA8E" id="zmSkONR4jO" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkONR4jP" role="2LFqv$">
+                <node concept="3clFbF" id="zmSkONR4jQ" role="3cqZAp">
+                  <node concept="3uO5VW" id="zmSkONR4jS" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkONR4jU" role="2$L3a6">
+                      <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkONR4jV" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkONR4jX" role="3clFbG">
+                <node concept="AH0OO" id="zmSkONR4k0" role="37vLTJ">
+                  <node concept="37vLTw" id="zmSkONR4k3" role="AHHXb">
+                    <ref role="3cqZAo" node="zmSkONw7bN" resolve="extraIndents" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkONR4k4" role="AHEQo">
+                    <ref role="3cqZAo" node="zmSkONw7cl" resolve="i" />
+                  </node>
+                </node>
+                <node concept="1eOMI4" id="zmSkONR4k5" role="37vLTx">
+                  <node concept="3K4zz7" id="zmSkONR4k7" role="1eOMHV">
+                    <node concept="3clFbC" id="zmSkONR4kb" role="3K4Cdx">
+                      <node concept="37vLTw" id="zmSkONR4ke" role="3uHU7B">
+                        <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                      </node>
+                      <node concept="3cmrfG" id="zmSkONR4kf" role="3uHU7w">
+                        <property role="3cmrfH" value="0" />
+                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="zmSkONR4kg" role="3K4E3e">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                    <node concept="AH0OO" id="zmSkONR4kh" role="3K4GZi">
+                      <node concept="37vLTw" id="zmSkONR4kk" role="AHHXb">
+                        <ref role="3cqZAo" node="zmSkONw7ce" resolve="shifts" />
+                      </node>
+                      <node concept="3cpWsd" id="zmSkONR4kl" role="AHEQo">
+                        <node concept="37vLTw" id="zmSkONR4ko" role="3uHU7B">
+                          <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                        </node>
+                        <node concept="3cmrfG" id="zmSkONR4kp" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="zmSkONR4kq" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkONR4kt" role="3cpWs9">
+                <property role="TrG5h" value="alignIndex" />
+                <node concept="10Oyi0" id="zmSkONR4kv" role="1tU5fm" />
+                <node concept="1rXfSq" id="zmSkONR4kw" role="33vP2m">
+                  <ref role="37wK5l" node="zmSkONR4na" resolve="getAlignedWordIndex" />
+                  <node concept="37vLTw" id="zmSkONR4kx" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkONR4ky" role="3cqZAp">
+              <node concept="3y3z36" id="zmSkONR4k_" role="3clFbw">
+                <node concept="37vLTw" id="zmSkONR4kC" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkONR4kt" resolve="alignIndex" />
+                </node>
+                <node concept="3cmrfG" id="zmSkONR4kD" role="3uHU7w">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkONR4kE" role="3clFbx">
+                <node concept="3cpWs8" id="zmSkONR4kF" role="3cqZAp">
+                  <node concept="3cpWsn" id="zmSkONR4kI" role="3cpWs9">
+                    <property role="TrG5h" value="line" />
+                    <node concept="3uibUv" id="zmSkONR4kK" role="1tU5fm">
+                      <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+                    </node>
+                    <node concept="2ShNRf" id="zmSkONR4kL" role="33vP2m">
+                      <node concept="1pGfFk" id="zmSkONR4kN" role="2ShVmc">
+                        <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
+                        <node concept="2ShNRf" id="zmSkONR4kO" role="37wK5m">
+                          <node concept="1pGfFk" id="zmSkONR4kQ" role="2ShVmc">
+                            <ref role="37wK5l" node="40e1npHzM78" resolve="IndentLayout.Text" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2Gpval" id="zmSkONR4kR" role="3cqZAp">
+                  <node concept="2GrKxI" id="zmSkONR4kV" role="2Gsz3X">
+                    <property role="TrG5h" value="word" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkONR4kW" role="2GsD0m">
+                    <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                  </node>
+                  <node concept="3clFbS" id="zmSkONR4kX" role="2LFqv$">
+                    <node concept="3clFbF" id="zmSkONR4kY" role="3cqZAp">
+                      <node concept="2OqwBi" id="zmSkONR4l0" role="3clFbG">
+                        <node concept="37vLTw" id="zmSkONR4l3" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkONR4kI" resolve="line" />
+                        </node>
+                        <node concept="liA8E" id="zmSkONR4l4" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npHzOrq" resolve="addWord" />
+                          <node concept="2GrUjf" id="zmSkONR4l5" role="37wK5m">
+                            <ref role="2Gs0qQ" node="zmSkONR4kV" resolve="word" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="zmSkONR4l6" role="3cqZAp">
+                  <node concept="37vLTI" id="zmSkONR4l8" role="3clFbG">
+                    <node concept="AH0OO" id="zmSkONR4lb" role="37vLTJ">
+                      <node concept="37vLTw" id="zmSkONR4le" role="AHHXb">
+                        <ref role="3cqZAo" node="zmSkONw7c7" resolve="values" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkONR4lf" role="AHEQo">
+                        <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                      </node>
+                    </node>
+                    <node concept="1rXfSq" id="zmSkONR4lg" role="37vLTx">
+                      <ref role="37wK5l" node="zmSkONR4m9" resolve="getValueCell" />
+                      <node concept="2OqwBi" id="zmSkONR4lh" role="37wK5m">
+                        <node concept="1y4W85" id="zmSkONR4lk" role="2Oq$k0">
+                          <node concept="37vLTw" id="zmSkONR4ln" role="1y566C">
+                            <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                          </node>
+                          <node concept="37vLTw" id="zmSkONR4lo" role="1y58nS">
+                            <ref role="3cqZAo" node="zmSkONR4kt" resolve="alignIndex" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="zmSkONR4lp" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                        </node>
+                      </node>
+                      <node concept="2OqwBi" id="zmSkONR4lq" role="37wK5m">
+                        <node concept="1y4W85" id="zmSkONR4lt" role="2Oq$k0">
+                          <node concept="37vLTw" id="zmSkONR4lw" role="1y566C">
+                            <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                          </node>
+                          <node concept="3cpWs3" id="zmSkONR4lx" role="1y58nS">
+                            <node concept="37vLTw" id="zmSkONR4l$" role="3uHU7B">
+                              <ref role="3cqZAo" node="zmSkONR4kt" resolve="alignIndex" />
+                            </node>
+                            <node concept="3cmrfG" id="zmSkONR4l_" role="3uHU7w">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="zmSkONR4lA" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="zmSkONR4lB" role="3cqZAp">
+                  <node concept="37vLTI" id="zmSkONR4lD" role="3clFbG">
+                    <node concept="AH0OO" id="zmSkONR4lG" role="37vLTJ">
+                      <node concept="37vLTw" id="zmSkONR4lJ" role="AHHXb">
+                        <ref role="3cqZAo" node="zmSkONw7ce" resolve="shifts" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkONR4lK" role="AHEQo">
+                        <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                      </node>
+                    </node>
+                    <node concept="3cpWsd" id="zmSkONR4lL" role="37vLTx">
+                      <node concept="3cpWs3" id="zmSkONR4lO" role="3uHU7B">
+                        <node concept="AH0OO" id="zmSkONR4lR" role="3uHU7B">
+                          <node concept="37vLTw" id="zmSkONR4lU" role="AHHXb">
+                            <ref role="3cqZAo" node="zmSkONw7bN" resolve="extraIndents" />
+                          </node>
+                          <node concept="37vLTw" id="zmSkONR4lV" role="AHEQo">
+                            <ref role="3cqZAo" node="zmSkONw7cl" resolve="i" />
+                          </node>
+                        </node>
+                        <node concept="1rXfSq" id="zmSkONR4lW" role="3uHU7w">
+                          <ref role="37wK5l" node="zmSkOMdSNS" resolve="getAlignedValueColumn" />
+                          <node concept="37vLTw" id="zmSkONR4lX" role="37wK5m">
+                            <ref role="3cqZAo" node="zmSkONR4kI" resolve="line" />
+                          </node>
+                          <node concept="37vLTw" id="zmSkONR4lY" role="37wK5m">
+                            <ref role="3cqZAo" node="zmSkONw7cD" resolve="lineWords" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2OqwBi" id="zmSkONR4lZ" role="3uHU7w">
+                        <node concept="37vLTw" id="zmSkONR4m2" role="2Oq$k0">
+                          <ref role="3cqZAo" node="zmSkONR4kI" resolve="line" />
+                        </node>
+                        <node concept="liA8E" id="zmSkONR4m3" role="2OqNvi">
+                          <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="zmSkONR4m4" role="3cqZAp">
+                  <node concept="3uNrnE" id="zmSkONR4m6" role="3clFbG">
+                    <node concept="37vLTw" id="zmSkONR4m8" role="2$L3a6">
+                      <ref role="3cqZAo" node="zmSkONR4jf" resolve="depth" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkONw7eA" role="3cqZAp">
+          <node concept="37vLTw" id="zmSkONw7eC" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkONw7bN" resolve="extraIndents" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0nL" role="jymVt" />
+    <node concept="3clFb_" id="zmSkONR4m9" role="jymVt">
+      <property role="TrG5h" value="getValueCell" />
+      <node concept="P$JXv" id="zmSkONR4md" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkONR4me" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkONR4mf" role="1dT_Ay">
+            <property role="1dT_AB" value="The outermost cell that contains &lt;code&gt;next&lt;/code&gt; but not &lt;code&gt;aligned&lt;/code&gt;." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkONR4mg" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkONR4mh" role="3clF45">
+        <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+      </node>
+      <node concept="37vLTG" id="zmSkONR4mi" role="3clF46">
+        <property role="TrG5h" value="aligned" />
+        <node concept="3uibUv" id="zmSkONR4mk" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkONR4ml" role="3clF46">
+        <property role="TrG5h" value="next" />
+        <node concept="3uibUv" id="zmSkONR4mn" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkONR4mo" role="3clF47">
+        <node concept="3cpWs8" id="zmSkONR4mp" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONR4ms" role="3cpWs9">
+            <property role="TrG5h" value="value" />
+            <node concept="3uibUv" id="zmSkONR4mu" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="37vLTw" id="zmSkONR4mv" role="33vP2m">
+              <ref role="3cqZAo" node="zmSkONR4ml" resolve="next" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="zmSkOO0r2a" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOO0r2d" role="1Duv9x">
+            <property role="TrG5h" value="parent" />
+            <node concept="3uibUv" id="zmSkOO0r2f" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOO0r2g" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOO0r2j" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkONR4ml" resolve="next" />
+              </node>
+              <node concept="liA8E" id="zmSkOO0r2k" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+              </node>
+            </node>
+          </node>
+          <node concept="1Wc70l" id="zmSkOO0r2l" role="1Dwp0S">
+            <node concept="3y3z36" id="zmSkOO0r2o" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkOO0r2r" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOO0r2d" resolve="parent" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOO0r2s" role="3uHU7w" />
+            </node>
+            <node concept="3fqX7Q" id="zmSkOO0r2t" role="3uHU7w">
+              <node concept="1eOMI4" id="zmSkOO0r2v" role="3fr31v">
+                <node concept="1rXfSq" id="zmSkOO0r2x" role="1eOMHV">
+                  <ref role="37wK5l" node="2Z1i4czQP_A" resolve="isAncestorOrSelf" />
+                  <node concept="37vLTw" id="zmSkOO0r2y" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOO0r2d" resolve="parent" />
+                  </node>
+                  <node concept="37vLTw" id="zmSkOO0r2z" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkONR4mi" resolve="aligned" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="37vLTI" id="zmSkOO0r2$" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkOO0r2B" role="37vLTJ">
+              <ref role="3cqZAo" node="zmSkOO0r2d" resolve="parent" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOO0r2C" role="37vLTx">
+              <node concept="37vLTw" id="zmSkOO0r2F" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOO0r2d" resolve="parent" />
+              </node>
+              <node concept="liA8E" id="zmSkOO0r2G" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOO0r2H" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOO0r2I" role="3cqZAp">
+              <node concept="37vLTI" id="zmSkOO0r2K" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOO0r2N" role="37vLTJ">
+                  <ref role="3cqZAo" node="zmSkONR4ms" resolve="value" />
+                </node>
+                <node concept="37vLTw" id="zmSkOO0r2O" role="37vLTx">
+                  <ref role="3cqZAo" node="zmSkOO0r2d" resolve="parent" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkONR4n6" role="3cqZAp">
+          <node concept="37vLTw" id="zmSkONR4n8" role="3clFbG">
+            <ref role="3cqZAo" node="zmSkONR4ms" resolve="value" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkONR4n9" role="jymVt" />
+    <node concept="3clFb_" id="zmSkONR4na" role="jymVt">
+      <property role="TrG5h" value="getAlignedWordIndex" />
+      <node concept="P$JXv" id="zmSkONR4ne" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkONR4nf" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkONR4ng" role="1dT_Ay">
+            <property role="1dT_AB" value="The index of the first aligned cell of the line that is neither its first nor its last cell, or -1." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkONR4nh" role="1B3o_S" />
+      <node concept="10Oyi0" id="zmSkONR4ni" role="3clF45" />
+      <node concept="37vLTG" id="zmSkONR4nj" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="zmSkONR4nl" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkONR4nn" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkONR4no" role="3clF47">
+        <node concept="1Dw8fO" id="zmSkONR4np" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONR4ns" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="zmSkONR4nu" role="1tU5fm" />
+            <node concept="3cmrfG" id="zmSkONR4nv" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="zmSkONR4nw" role="1Dwp0S">
+            <node concept="37vLTw" id="zmSkONR4nz" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkONR4ns" resolve="i" />
+            </node>
+            <node concept="3cpWsd" id="zmSkONR4n$" role="3uHU7w">
+              <node concept="2OqwBi" id="zmSkONR4nB" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkONR4nE" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkONR4nj" resolve="words" />
+                </node>
+                <node concept="34oBXx" id="zmSkONR4nF" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="zmSkONR4nG" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="zmSkONR4nH" role="1Dwrff">
+            <node concept="37vLTw" id="zmSkONR4nJ" role="2$L3a6">
+              <ref role="3cqZAo" node="zmSkONR4ns" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkONR4nK" role="2LFqv$">
+            <node concept="3clFbJ" id="zmSkONR4nL" role="3cqZAp">
+              <node concept="1Wc70l" id="zmSkONR4nO" role="3clFbw">
+                <node concept="3y3z36" id="zmSkONR4nR" role="3uHU7B">
+                  <node concept="2OqwBi" id="zmSkONR4nU" role="3uHU7B">
+                    <node concept="1y4W85" id="zmSkONR4nX" role="2Oq$k0">
+                      <node concept="37vLTw" id="zmSkONR4o0" role="1y566C">
+                        <ref role="3cqZAo" node="zmSkONR4nj" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkONR4o1" role="1y58nS">
+                        <ref role="3cqZAo" node="zmSkONR4ns" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="zmSkONR4o2" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmlQnBQ" resolve="getAlignGroup" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="zmSkONR4o3" role="3uHU7w" />
+                </node>
+                <node concept="2d3UOw" id="zmSkONR4o4" role="3uHU7w">
+                  <node concept="2OqwBi" id="zmSkONR4o7" role="3uHU7B">
+                    <node concept="1y4W85" id="zmSkONR4oa" role="2Oq$k0">
+                      <node concept="37vLTw" id="zmSkONR4od" role="1y566C">
+                        <ref role="3cqZAo" node="zmSkONR4nj" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkONR4oe" role="1y58nS">
+                        <ref role="3cqZAo" node="zmSkONR4ns" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="zmSkONR4of" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmlQnCj" resolve="getAlignPadding" />
+                    </node>
+                  </node>
+                  <node concept="3cmrfG" id="zmSkONR4og" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkONR4oh" role="3clFbx">
+                <node concept="3cpWs6" id="zmSkONR4oi" role="3cqZAp">
+                  <node concept="37vLTw" id="zmSkONR4oj" role="3cqZAk">
+                    <ref role="3cqZAo" node="zmSkONR4ns" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkONR4ok" role="3cqZAp">
+          <node concept="3cmrfG" id="zmSkONR4om" role="3clFbG">
+            <property role="3cmrfH" value="-1" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkONR4on" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOMdSNS" role="jymVt">
+      <property role="TrG5h" value="getAlignedValueColumn" />
+      <node concept="P$JXv" id="zmSkOMdSNW" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOMdSNX" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOMdSNY" role="1dT_Ay">
+            <property role="1dT_AB" value="The column the rest of the line after its first aligned cell starts at, or -1 if no cell of the line is aligned or the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOMdSNZ" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOMdSO0" role="1dT_Ay">
+            <property role="1dT_AB" value="aligned cell ends the line. The lines that the rest is broken into are laid out relative to this column instead of the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOMdSO1" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOMdSO2" role="1dT_Ay">
+            <property role="1dT_AB" value="indent of the line, so that they stay right of the aligned cell." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOMdSO3" role="1B3o_S" />
+      <node concept="10Oyi0" id="zmSkOMdSO4" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOMdSO5" role="3clF46">
+        <property role="TrG5h" value="line" />
+        <node concept="3uibUv" id="zmSkOMdSO7" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOMdSO8" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="zmSkOMdSOa" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkOMdSOc" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="zmSkOMdSOd" role="3clF47">
+        <node concept="3cpWs8" id="zmSkONR4oo" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONR4or" role="3cpWs9">
+            <property role="TrG5h" value="alignIndex" />
+            <node concept="10Oyi0" id="zmSkONR4ot" role="1tU5fm" />
+            <node concept="1rXfSq" id="zmSkONR4ou" role="33vP2m">
+              <ref role="37wK5l" node="zmSkONR4na" resolve="getAlignedWordIndex" />
+              <node concept="37vLTw" id="zmSkONR4ov" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOMdSO8" resolve="words" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkONR4ow" role="3cqZAp">
+          <node concept="3clFbC" id="zmSkONR4oz" role="3clFbw">
+            <node concept="37vLTw" id="zmSkONR4oA" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkONR4or" resolve="alignIndex" />
+            </node>
+            <node concept="3cmrfG" id="zmSkONR4oB" role="3uHU7w">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkONR4oC" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkONR4oD" role="3cqZAp">
+              <node concept="3cmrfG" id="zmSkONR4oE" role="3cqZAk">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkONR4oF" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkONR4oI" role="3cpWs9">
+            <property role="TrG5h" value="wordEnds" />
+            <node concept="10Q1$e" id="zmSkONR4oK" role="1tU5fm">
+              <node concept="10Oyi0" id="zmSkONR4oM" role="10Q1$1" />
+            </node>
+            <node concept="1rXfSq" id="zmSkONR4oN" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+              <node concept="37vLTw" id="zmSkONR4oO" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOMdSO5" resolve="line" />
+              </node>
+              <node concept="37vLTw" id="zmSkONR4oP" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOMdSO8" resolve="words" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkONR4oQ" role="3cqZAp">
+          <node concept="3cpWsd" id="zmSkONR4oS" role="3clFbG">
+            <node concept="AH0OO" id="zmSkONR4oV" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkONR4oY" role="AHHXb">
+                <ref role="3cqZAo" node="zmSkONR4oI" resolve="wordEnds" />
+              </node>
+              <node concept="3cpWs3" id="zmSkONR4oZ" role="AHEQo">
+                <node concept="37vLTw" id="zmSkONR4p2" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkONR4or" resolve="alignIndex" />
+                </node>
+                <node concept="3cmrfG" id="zmSkONR4p3" role="3uHU7w">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="zmSkONR4p4" role="3uHU7w">
+              <node concept="1y4W85" id="zmSkONR4p7" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkONR4pa" role="1y566C">
+                  <ref role="3cqZAo" node="zmSkOMdSO8" resolve="words" />
+                </node>
+                <node concept="3cpWs3" id="zmSkONR4pb" role="1y58nS">
+                  <node concept="37vLTw" id="zmSkONR4pe" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkONR4or" resolve="alignIndex" />
+                  </node>
+                  <node concept="3cmrfG" id="zmSkONR4pf" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkONR4pg" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOMdSPJ" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0nM" role="jymVt">
+      <property role="TrG5h" value="findOutermostBreakGroup" />
+      <node concept="P$JXv" id="2Z1i4czd0nQ" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4czd0nR" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0nS" role="1dT_Ay">
+            <property role="1dT_AB" value="Of the break groups that reach past the right margin, the one whose shallowest cell is closest to the root of the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czd0nT" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czd0nU" role="1dT_Ay">
+            <property role="1dT_AB" value="layout, or null. Breaking a group that ends before the margin would not shorten the line." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czQPvp" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czQPvq" role="1dT_Ay">
+            <property role="1dT_AB" value="The first word is not a break point, as a break before it would leave an empty line." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmS4Frbr" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS4Frbs" role="1dT_Ay">
+            <property role="1dT_AB" value="The end of each group is computed once: the cells of a chain of operators get shallower to the right, so each of them" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmS4Frbt" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS4Frbu" role="1dT_Ay">
+            <property role="1dT_AB" value="would compute the end of the chain again." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2Z1i4czd0nV" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4czd0nW" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQPvr" role="3clF46">
+        <property role="TrG5h" value="line" />
+        <node concept="3uibUv" id="2Z1i4czQPvt" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0nX" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2Z1i4czd0nZ" role="1tU5fm">
+          <node concept="3uibUv" id="2Z1i4czd0o1" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czd0o2" role="3clF47">
+        <node concept="3cpWs8" id="2Z1i4czQPvx" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQPv$" role="3cpWs9">
+            <property role="TrG5h" value="wordEnds" />
+            <node concept="10Q1$e" id="2Z1i4czQPvA" role="1tU5fm">
+              <node concept="10Oyi0" id="2Z1i4czQPvC" role="10Q1$1" />
+            </node>
+            <node concept="1rXfSq" id="2jwXzmg5W4t" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+              <node concept="37vLTw" id="2jwXzmg5W4u" role="37wK5m">
+                <ref role="3cqZAo" node="2Z1i4czQPvr" resolve="line" />
+              </node>
+              <node concept="37vLTw" id="2jwXzmg5W4v" role="37wK5m">
+                <ref role="3cqZAo" node="2Z1i4czd0nX" resolve="words" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2bkPmS4Frbv" role="3cqZAp">
+          <node concept="3cpWsn" id="2bkPmS4Frby" role="3cpWs9">
+            <property role="TrG5h" value="groupEnds" />
+            <node concept="3rvAFt" id="2bkPmS4Frb$" role="1tU5fm">
+              <node concept="3uibUv" id="2bkPmS4FrbB" role="3rvQeY">
+                <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+              </node>
+              <node concept="3uibUv" id="2bkPmS4FrbC" role="3rvSg0">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2bkPmS4FrbD" role="33vP2m">
+              <node concept="3rGOSV" id="2bkPmS4FrbF" role="2ShVmc">
+                <node concept="3uibUv" id="2bkPmS4FrbG" role="3rHrn6">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="3uibUv" id="2bkPmS4FrbH" role="3rHtpV">
+                  <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="2Z1i4czQPxk" role="3cqZAp" />
+        <node concept="3cpWs8" id="2Z1i4czd0o3" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0o6" role="3cpWs9">
+            <property role="TrG5h" value="bestGroup" />
+            <node concept="3uibUv" id="2Z1i4czd0o8" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+            </node>
+            <node concept="10Nm6u" id="2Z1i4czd0o9" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2Z1i4czd0oa" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0od" role="3cpWs9">
+            <property role="TrG5h" value="bestDepth" />
+            <node concept="10Oyi0" id="2Z1i4czd0of" role="1tU5fm" />
+            <node concept="10M0yZ" id="2Z1i4czd0og" role="33vP2m">
+              <ref role="1PxDUh" to="wyt6:~Integer" resolve="Integer" />
+              <ref role="3cqZAo" to="wyt6:~Integer.MAX_VALUE" resolve="MAX_VALUE" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2Z1i4czd0oh" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0ok" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2Z1i4czd0om" role="1tU5fm" />
+            <node concept="3cmrfG" id="2Z1i4czd0on" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2Z1i4czd0oo" role="1Dwp0S">
+            <node concept="37vLTw" id="2Z1i4czd0or" role="3uHU7B">
+              <ref role="3cqZAo" node="2Z1i4czd0ok" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2Z1i4czd0os" role="3uHU7w">
+              <node concept="37vLTw" id="2Z1i4czd0ov" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czd0nX" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="2Z1i4czd0ow" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2Z1i4czd0ox" role="1Dwrff">
+            <node concept="37vLTw" id="2Z1i4czd0oz" role="2$L3a6">
+              <ref role="3cqZAo" node="2Z1i4czd0ok" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czd0o$" role="2LFqv$">
+            <node concept="2Gpval" id="2bkPmS0vEms" role="3cqZAp">
+              <node concept="2GrKxI" id="2bkPmS0vEmw" role="2Gsz3X">
+                <property role="TrG5h" value="point" />
+              </node>
+              <node concept="2OqwBi" id="2bkPmS0vEmx" role="2GsD0m">
+                <node concept="1y4W85" id="2bkPmS0vEm$" role="2Oq$k0">
+                  <node concept="37vLTw" id="2bkPmS0vEmB" role="1y566C">
+                    <ref role="3cqZAo" node="2Z1i4czd0nX" resolve="words" />
+                  </node>
+                  <node concept="37vLTw" id="2bkPmS0vEmC" role="1y58nS">
+                    <ref role="3cqZAo" node="2Z1i4czd0ok" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="2bkPmS0vEmD" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czQPB1" resolve="getBreakPoints" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2bkPmS0vEmE" role="2LFqv$">
+                <node concept="3clFbJ" id="2bkPmS0vEmF" role="3cqZAp">
+                  <node concept="2d3UOw" id="2bkPmS4FrbI" role="3clFbw">
+                    <node concept="2OqwBi" id="2bkPmS4FrbL" role="3uHU7B">
+                      <node concept="2GrUjf" id="2bkPmS4FrbO" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                      </node>
+                      <node concept="liA8E" id="2bkPmS4FrbP" role="2OqNvi">
+                        <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS4FrbQ" role="3uHU7w">
+                      <ref role="3cqZAo" node="2Z1i4czd0od" resolve="bestDepth" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2bkPmS0vEn6" role="3clFbx">
+                    <node concept="3N13vt" id="2bkPmS4FrbR" role="3cqZAp" />
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="2bkPmS4FrbS" role="3cqZAp">
+                  <node concept="3cpWsn" id="2bkPmS4FrbV" role="3cpWs9">
+                    <property role="TrG5h" value="end" />
+                    <node concept="3uibUv" id="2bkPmS4FrbX" role="1tU5fm">
+                      <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                    </node>
+                    <node concept="3EllGN" id="2bkPmS4FrbY" role="33vP2m">
+                      <node concept="37vLTw" id="2bkPmS4Frc1" role="3ElQJh">
+                        <ref role="3cqZAo" node="2bkPmS4Frby" resolve="groupEnds" />
+                      </node>
+                      <node concept="2OqwBi" id="2bkPmS4Frc2" role="3ElVtu">
+                        <node concept="2GrUjf" id="2bkPmS4Frc5" role="2Oq$k0">
+                          <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                        </node>
+                        <node concept="liA8E" id="2bkPmS4Frc6" role="2OqNvi">
+                          <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2bkPmS4Frc7" role="3cqZAp">
+                  <node concept="3clFbC" id="2bkPmS4Frca" role="3clFbw">
+                    <node concept="37vLTw" id="2bkPmS4Frcd" role="3uHU7B">
+                      <ref role="3cqZAo" node="2bkPmS4FrbV" resolve="end" />
+                    </node>
+                    <node concept="10Nm6u" id="2bkPmS4Frce" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="2bkPmS4Frcf" role="3clFbx">
+                    <node concept="3clFbF" id="2bkPmS4Frcg" role="3cqZAp">
+                      <node concept="37vLTI" id="2bkPmS4Frci" role="3clFbG">
+                        <node concept="37vLTw" id="2bkPmS4Frcl" role="37vLTJ">
+                          <ref role="3cqZAo" node="2bkPmS4FrbV" resolve="end" />
+                        </node>
+                        <node concept="1rXfSq" id="2bkPmS4Frcm" role="37vLTx">
+                          <ref role="37wK5l" node="2Z1i4czQPyg" resolve="getGroupEnd" />
+                          <node concept="37vLTw" id="2bkPmS4Frcn" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czd0nX" resolve="words" />
+                          </node>
+                          <node concept="37vLTw" id="2bkPmS4Frco" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czQPv$" resolve="wordEnds" />
+                          </node>
+                          <node concept="2OqwBi" id="2bkPmS4Frcp" role="37wK5m">
+                            <node concept="2GrUjf" id="2bkPmS4Frcs" role="2Oq$k0">
+                              <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                            </node>
+                            <node concept="liA8E" id="2bkPmS4Frct" role="2OqNvi">
+                              <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="2bkPmS4Frcu" role="3cqZAp">
+                      <node concept="37vLTI" id="2bkPmS4Frcw" role="3clFbG">
+                        <node concept="3EllGN" id="2bkPmS4Frcz" role="37vLTJ">
+                          <node concept="37vLTw" id="2bkPmS4FrcA" role="3ElQJh">
+                            <ref role="3cqZAo" node="2bkPmS4Frby" resolve="groupEnds" />
+                          </node>
+                          <node concept="2OqwBi" id="2bkPmS4FrcB" role="3ElVtu">
+                            <node concept="2GrUjf" id="2bkPmS4FrcE" role="2Oq$k0">
+                              <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                            </node>
+                            <node concept="liA8E" id="2bkPmS4FrcF" role="2OqNvi">
+                              <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS4FrcG" role="37vLTx">
+                          <ref role="3cqZAo" node="2bkPmS4FrbV" resolve="end" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2bkPmS4FrcH" role="3cqZAp">
+                  <node concept="3eOSWO" id="2bkPmS4FrcK" role="3clFbw">
+                    <node concept="37vLTw" id="2bkPmS4FrcN" role="3uHU7B">
+                      <ref role="3cqZAo" node="2bkPmS4FrbV" resolve="end" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS4FrcO" role="3uHU7w">
+                      <ref role="3cqZAo" node="2Z1i4czQPvu" resolve="width" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2bkPmS4FrcP" role="3clFbx">
+                    <node concept="3clFbF" id="2bkPmS4FrcQ" role="3cqZAp">
+                      <node concept="37vLTI" id="2bkPmS4FrcS" role="3clFbG">
+                        <node concept="37vLTw" id="2bkPmS4FrcV" role="37vLTJ">
+                          <ref role="3cqZAo" node="2Z1i4czd0o6" resolve="bestGroup" />
+                        </node>
+                        <node concept="2OqwBi" id="2bkPmS4FrcW" role="37vLTx">
+                          <node concept="2GrUjf" id="2bkPmS4FrcZ" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                          </node>
+                          <node concept="liA8E" id="2bkPmS4Frd0" role="2OqNvi">
+                            <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="2bkPmS4Frd1" role="3cqZAp">
+                      <node concept="37vLTI" id="2bkPmS4Frd3" role="3clFbG">
+                        <node concept="37vLTw" id="2bkPmS4Frd6" role="37vLTJ">
+                          <ref role="3cqZAo" node="2Z1i4czd0od" resolve="bestDepth" />
+                        </node>
+                        <node concept="2OqwBi" id="2bkPmS4Frd7" role="37vLTx">
+                          <node concept="2GrUjf" id="2bkPmS4Frda" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="2bkPmS0vEmw" resolve="point" />
+                          </node>
+                          <node concept="liA8E" id="2bkPmS4Frdb" role="2OqNvi">
+                            <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2Z1i4czd0pL" role="3cqZAp">
+          <node concept="37vLTw" id="2Z1i4czd0pN" role="3clFbG">
+            <ref role="3cqZAo" node="2Z1i4czd0o6" resolve="bestGroup" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQPvu" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2Z1i4czQPvw" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOOtTIa" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOOtTIb" role="jymVt">
+      <property role="TrG5h" value="findBracketsBeforeLastPart" />
+      <node concept="P$JXv" id="zmSkOOtTIf" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOOtTIg" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTIh" role="1dT_Ay">
+            <property role="1dT_AB" value="The group of the brackets that the first part is broken at, if &lt;code&gt;group&lt;/code&gt; breaks the line into just two parts" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOOtTIi" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTIj" role="1dT_Ay">
+            <property role="1dT_AB" value="and the first part doesn't fit, so that it is broken at its brackets anyway; otherwise null. Breaking the line at the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOOtTIk" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTIl" role="1dT_Ay">
+            <property role="1dT_AB" value="brackets instead keeps the second part on the line that starts with the closing bracket, such as &lt;code&gt;).sum&lt;/code&gt;," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOOtTIm" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOOtTIn" role="1dT_Ay">
+            <property role="1dT_AB" value="rather than on a line of its own." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOOtTIo" role="1B3o_S" />
+      <node concept="3uibUv" id="zmSkOOtTIp" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="37vLTG" id="zmSkOOtTIq" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="zmSkOOtTIs" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkOOtTIu" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOOtTIv" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="zmSkOOtTIx" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOOtTIy" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="zmSkOOtTI$" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="zmSkOOtTI_" role="3clF46">
+        <property role="TrG5h" value="extraIndent" />
+        <node concept="10Oyi0" id="zmSkOOtTIB" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="zmSkOOtTIC" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOOtTID" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOOtTIG" role="3cpWs9">
+            <property role="TrG5h" value="partStarts" />
+            <node concept="_YKpA" id="zmSkOOtTII" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkOOtTIK" role="_ZDj9">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="1rXfSq" id="zmSkOOtTIL" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmhw8Yn" resolve="getPartStarts" />
+              <node concept="37vLTw" id="zmSkOOtTIM" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTIq" resolve="words" />
+              </node>
+              <node concept="37vLTw" id="zmSkOOtTIN" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTIv" resolve="group" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOOtTIO" role="3cqZAp">
+          <node concept="22lmx$" id="zmSkOOtTIR" role="3clFbw">
+            <node concept="3y3z36" id="zmSkOOtTIU" role="3uHU7B">
+              <node concept="2OqwBi" id="zmSkOOtTIX" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOOtTJ0" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOOtTIG" resolve="partStarts" />
+                </node>
+                <node concept="34oBXx" id="zmSkOOtTJ1" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="zmSkOOtTJ2" role="3uHU7w">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="zmSkOOtTJ3" role="3uHU7w">
+              <node concept="1y4W85" id="zmSkOOtTJ6" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOOtTJ9" role="1y566C">
+                  <ref role="3cqZAo" node="zmSkOOtTIq" resolve="words" />
+                </node>
+                <node concept="1y4W85" id="zmSkOOtTJa" role="1y58nS">
+                  <node concept="37vLTw" id="zmSkOOtTJd" role="1y566C">
+                    <ref role="3cqZAo" node="zmSkOOtTIG" resolve="partStarts" />
+                  </node>
+                  <node concept="3cmrfG" id="zmSkOOtTJe" role="1y58nS">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="zmSkOOtTJf" role="2OqNvi">
+                <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                <node concept="37vLTw" id="zmSkOOtTJg" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOOtTIv" resolve="group" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOOtTJh" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOOtTJi" role="3cqZAp">
+              <node concept="10Nm6u" id="zmSkOOtTJj" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOOtTJk" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOOtTJn" role="3cpWs9">
+            <property role="TrG5h" value="firstPart" />
+            <node concept="_YKpA" id="zmSkOOtTJp" role="1tU5fm">
+              <node concept="3uibUv" id="zmSkOOtTJr" role="_ZDj9">
+                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="zmSkOOtTJs" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOOtTJv" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOOtTJy" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOOtTIq" resolve="words" />
+                </node>
+                <node concept="8ftyA" id="zmSkOOtTJz" role="2OqNvi">
+                  <node concept="1y4W85" id="zmSkOOtTJ_" role="8f$Dv">
+                    <node concept="37vLTw" id="zmSkOOtTJC" role="1y566C">
+                      <ref role="3cqZAo" node="zmSkOOtTIG" resolve="partStarts" />
+                    </node>
+                    <node concept="3cmrfG" id="zmSkOOtTJD" role="1y58nS">
+                      <property role="3cmrfH" value="1" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="zmSkOOtTJE" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOOtTJF" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOOtTJI" role="3cpWs9">
+            <property role="TrG5h" value="firstLine" />
+            <node concept="3uibUv" id="zmSkOOtTJK" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOOtTJL" role="33vP2m">
+              <node concept="1pGfFk" id="zmSkOOtTJN" role="2ShVmc">
+                <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
+                <node concept="2ShNRf" id="zmSkOOtTJO" role="37wK5m">
+                  <node concept="1pGfFk" id="zmSkOOtTJQ" role="2ShVmc">
+                    <ref role="37wK5l" node="40e1npHzM78" resolve="IndentLayout.Text" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOOtTJR" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOOtTJT" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOOtTJW" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOOtTJI" resolve="firstLine" />
+            </node>
+            <node concept="liA8E" id="zmSkOOtTJX" role="2OqNvi">
+              <ref role="37wK5l" node="2Z1i4czd0vd" resolve="setExtraIndent" />
+              <node concept="37vLTw" id="zmSkOOtTJY" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTI_" resolve="extraIndent" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="zmSkOOtTJZ" role="3cqZAp">
+          <node concept="2GrKxI" id="zmSkOOtTK3" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="zmSkOOtTK4" role="2GsD0m">
+            <ref role="3cqZAo" node="zmSkOOtTJn" resolve="firstPart" />
+          </node>
+          <node concept="3clFbS" id="zmSkOOtTK5" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOOtTK6" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOOtTK8" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOOtTKb" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOOtTJI" resolve="firstLine" />
+                </node>
+                <node concept="liA8E" id="zmSkOOtTKc" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHzOrq" resolve="addWord" />
+                  <node concept="2GrUjf" id="zmSkOOtTKd" role="37wK5m">
+                    <ref role="2Gs0qQ" node="zmSkOOtTK3" resolve="word" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOOtTKe" role="3cqZAp">
+          <node concept="2dkUwp" id="zmSkOOtTKh" role="3clFbw">
+            <node concept="2OqwBi" id="zmSkOOtTKk" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkOOtTKn" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOOtTJI" resolve="firstLine" />
+              </node>
+              <node concept="liA8E" id="zmSkOOtTKo" role="2OqNvi">
+                <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="zmSkOOtTKp" role="3uHU7w">
+              <ref role="3cqZAo" node="zmSkOOtTIy" resolve="width" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOOtTKq" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOOtTKr" role="3cqZAp">
+              <node concept="10Nm6u" id="zmSkOOtTKs" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOOtTKt" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOOtTKw" role="3cpWs9">
+            <property role="TrG5h" value="brackets" />
+            <property role="3TUv4t" value="true" />
+            <node concept="3uibUv" id="zmSkOOtTKy" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+            </node>
+            <node concept="1rXfSq" id="zmSkOOtTKz" role="33vP2m">
+              <ref role="37wK5l" node="2Z1i4czd0nM" resolve="findOutermostBreakGroup" />
+              <node concept="37vLTw" id="zmSkOOtTK$" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTJI" resolve="firstLine" />
+              </node>
+              <node concept="37vLTw" id="zmSkOOtTK_" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTJn" resolve="firstPart" />
+              </node>
+              <node concept="37vLTw" id="zmSkOOtTKA" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOOtTIy" resolve="width" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOOtTKB" role="3cqZAp">
+          <node concept="1eOMI4" id="zmSkOOtTKD" role="3clFbG">
+            <node concept="3K4zz7" id="zmSkOOtTKF" role="1eOMHV">
+              <node concept="1Wc70l" id="zmSkOOtTKJ" role="3K4Cdx">
+                <node concept="3y3z36" id="zmSkOOtTKM" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkOOtTKP" role="3uHU7B">
+                    <ref role="3cqZAo" node="zmSkOOtTKw" resolve="brackets" />
+                  </node>
+                  <node concept="10Nm6u" id="zmSkOOtTKQ" role="3uHU7w" />
+                </node>
+                <node concept="2OqwBi" id="zmSkOOtTKR" role="3uHU7w">
+                  <node concept="2OqwBi" id="zmSkOOtTKU" role="2Oq$k0">
+                    <node concept="37vLTw" id="zmSkOOtTKX" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOOtTJn" resolve="firstPart" />
+                    </node>
+                    <node concept="7r0gD" id="zmSkOWodwv" role="2OqNvi">
+                      <node concept="3cmrfG" id="zmSkOWodwx" role="7T0AP">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2HwmR7" id="zmSkOWodwy" role="2OqNvi">
+                    <node concept="1bVj0M" id="zmSkOWodwB" role="23t8la">
+                      <node concept="gl6BB" id="zmSkOWodwD" role="1bW2Oz">
+                        <property role="TrG5h" value="it" />
+                        <node concept="2jxLKc" id="zmSkOWodwE" role="1tU5fm" />
+                      </node>
+                      <node concept="3clFbS" id="zmSkOWodwF" role="1bW5cS">
+                        <node concept="3clFbF" id="zmSkOWodwG" role="3cqZAp">
+                          <node concept="2OqwBi" id="zmSkOWodwI" role="3clFbG">
+                            <node concept="37vLTw" id="zmSkOWodwL" role="2Oq$k0">
+                              <ref role="3cqZAo" node="zmSkOWodwD" resolve="it" />
+                            </node>
+                            <node concept="liA8E" id="zmSkOWodwM" role="2OqNvi">
+                              <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                              <node concept="37vLTw" id="zmSkOWodwN" role="37wK5m">
+                                <ref role="3cqZAo" node="zmSkOOtTKw" resolve="brackets" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="zmSkOOtTL1" role="3K4E3e">
+                <ref role="3cqZAo" node="zmSkOOtTKw" resolve="brackets" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOOtTL2" role="3K4GZi" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="5lAb6HPrNs7" role="jymVt">
+      <property role="TrG5h" value="findBracketsOfLastPart" />
+      <node concept="P$JXv" id="5lAb6HPrNsb" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HPrNsc" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPrNsd" role="1dT_Ay">
+            <property role="1dT_AB" value="The group of the brackets that the last part starts with, if &lt;code&gt;group&lt;/code&gt; breaks the line into just two parts," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HPrNse" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPrNsf" role="1dT_Ay">
+            <property role="1dT_AB" value="the second part starts with the opening bracket of a group that closes in it, and this group reaches past the margin" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HPrNsg" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPrNsh" role="1dT_Ay">
+            <property role="1dT_AB" value="too; otherwise null. Breaking the line at these brackets instead keeps the opening bracket on the line of the cell" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HPrNsi" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HPrNsj" role="1dT_Ay">
+            <property role="1dT_AB" value="before it, such as the &lt;code&gt;{&lt;/code&gt; of a block after the &lt;code&gt;=&gt;&lt;/code&gt; of a lambda." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HPrNsk" role="1B3o_S" />
+      <node concept="3uibUv" id="5lAb6HPrNsl" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HPrNsm" role="3clF46">
+        <property role="TrG5h" value="line" />
+        <node concept="3uibUv" id="5lAb6HPrNso" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HPrNsp" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="5lAb6HPrNsr" role="1tU5fm">
+          <node concept="3uibUv" id="5lAb6HPrNst" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HPrNsu" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="5lAb6HPrNsw" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HPrNsx" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="5lAb6HPrNsz" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="5lAb6HPrNs$" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HPrNs_" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HPrNsC" role="3cpWs9">
+            <property role="TrG5h" value="partStarts" />
+            <node concept="_YKpA" id="5lAb6HPrNsE" role="1tU5fm">
+              <node concept="3uibUv" id="5lAb6HPrNsG" role="_ZDj9">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="1rXfSq" id="5lAb6HPrNsH" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmhw8Yn" resolve="getPartStarts" />
+              <node concept="37vLTw" id="5lAb6HPrNsI" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+              </node>
+              <node concept="37vLTw" id="5lAb6HPrNsJ" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HPrNsu" resolve="group" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5lAb6HPrNsK" role="3cqZAp">
+          <node concept="3y3z36" id="5lAb6HPrNsN" role="3clFbw">
+            <node concept="2OqwBi" id="5lAb6HPrNsQ" role="3uHU7B">
+              <node concept="37vLTw" id="5lAb6HPrNsT" role="2Oq$k0">
+                <ref role="3cqZAo" node="5lAb6HPrNsC" resolve="partStarts" />
+              </node>
+              <node concept="34oBXx" id="5lAb6HPrNsU" role="2OqNvi" />
+            </node>
+            <node concept="3cmrfG" id="5lAb6HPrNsV" role="3uHU7w">
+              <property role="3cmrfH" value="3" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HPrNsW" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HPrNsX" role="3cqZAp">
+              <node concept="10Nm6u" id="5lAb6HPrNsY" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HPrNsZ" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HPrNt2" role="3cpWs9">
+            <property role="TrG5h" value="lastPart" />
+            <node concept="10Oyi0" id="5lAb6HPrNt4" role="1tU5fm" />
+            <node concept="1y4W85" id="5lAb6HPrNt5" role="33vP2m">
+              <node concept="37vLTw" id="5lAb6HPrNt8" role="1y566C">
+                <ref role="3cqZAo" node="5lAb6HPrNsC" resolve="partStarts" />
+              </node>
+              <node concept="3cmrfG" id="5lAb6HPrNt9" role="1y58nS">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5lAb6HPrNta" role="3cqZAp">
+          <node concept="22lmx$" id="5lAb6HPrNtd" role="3clFbw">
+            <node concept="2OqwBi" id="5lAb6HPrNtg" role="3uHU7B">
+              <node concept="1y4W85" id="5lAb6HPrNtj" role="2Oq$k0">
+                <node concept="37vLTw" id="5lAb6HPrNtm" role="1y566C">
+                  <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+                </node>
+                <node concept="37vLTw" id="5lAb6HPrNtn" role="1y58nS">
+                  <ref role="3cqZAo" node="5lAb6HPrNt2" resolve="lastPart" />
+                </node>
+              </node>
+              <node concept="liA8E" id="5lAb6HPrNto" role="2OqNvi">
+                <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                <node concept="37vLTw" id="5lAb6HPrNtp" role="37wK5m">
+                  <ref role="3cqZAo" node="5lAb6HPrNsu" resolve="group" />
+                </node>
+              </node>
+            </node>
+            <node concept="2d3UOw" id="5lAb6HPrNtq" role="3uHU7w">
+              <node concept="3cpWs3" id="5lAb6HPrNtt" role="3uHU7B">
+                <node concept="37vLTw" id="5lAb6HPrNtw" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HPrNt2" resolve="lastPart" />
+                </node>
+                <node concept="3cmrfG" id="5lAb6HPrNtx" role="3uHU7w">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="5lAb6HPrNty" role="3uHU7w">
+                <node concept="37vLTw" id="5lAb6HPrNt_" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+                </node>
+                <node concept="34oBXx" id="5lAb6HPrNtA" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HPrNtB" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HPrNtC" role="3cqZAp">
+              <node concept="10Nm6u" id="5lAb6HPrNtD" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HPrNtE" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HPrNtH" role="3cpWs9">
+            <property role="TrG5h" value="wordEnds" />
+            <node concept="10Q1$e" id="5lAb6HPrNtJ" role="1tU5fm">
+              <node concept="10Oyi0" id="5lAb6HPrNtL" role="10Q1$1" />
+            </node>
+            <node concept="1rXfSq" id="5lAb6HPrNtM" role="33vP2m">
+              <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+              <node concept="37vLTw" id="5lAb6HPrNtN" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HPrNsm" resolve="line" />
+              </node>
+              <node concept="37vLTw" id="5lAb6HPrNtO" role="37wK5m">
+                <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="2bkPmS0EAvw" role="3cqZAp">
+          <node concept="2GrKxI" id="2bkPmS0EAv$" role="2Gsz3X">
+            <property role="TrG5h" value="point" />
+          </node>
+          <node concept="2OqwBi" id="2bkPmS0EAv_" role="2GsD0m">
+            <node concept="1y4W85" id="2bkPmS0EAvC" role="2Oq$k0">
+              <node concept="37vLTw" id="2bkPmS0EAvF" role="1y566C">
+                <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+              </node>
+              <node concept="3cpWs3" id="2bkPmS0EAvG" role="1y58nS">
+                <node concept="37vLTw" id="2bkPmS0EAvJ" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HPrNt2" resolve="lastPart" />
+                </node>
+                <node concept="3cmrfG" id="2bkPmS0EAvK" role="3uHU7w">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="2bkPmS0EAvL" role="2OqNvi">
+              <ref role="37wK5l" node="2Z1i4czQPB1" resolve="getBreakPoints" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2bkPmS0EAvM" role="2LFqv$">
+            <node concept="3cpWs8" id="2bkPmS0EAvN" role="3cqZAp">
+              <node concept="3cpWsn" id="2bkPmS0EAvQ" role="3cpWs9">
+                <property role="3TUv4t" value="true" />
+                <property role="TrG5h" value="brackets" />
+                <node concept="3uibUv" id="2bkPmS0EAvS" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="2OqwBi" id="2bkPmS0EAvT" role="33vP2m">
+                  <node concept="2GrUjf" id="2bkPmS0EAvW" role="2Oq$k0">
+                    <ref role="2Gs0qQ" node="2bkPmS0EAv$" resolve="point" />
+                  </node>
+                  <node concept="liA8E" id="2bkPmS0EAvX" role="2OqNvi">
+                    <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2bkPmS0EAvY" role="3cqZAp">
+              <node concept="1Wc70l" id="2bkPmS0EAw1" role="3clFbw">
+                <node concept="1Wc70l" id="2bkPmS0EAw4" role="3uHU7B">
+                  <node concept="3y3z36" id="2bkPmS0EAw7" role="3uHU7B">
+                    <node concept="37vLTw" id="2bkPmS0EAwa" role="3uHU7B">
+                      <ref role="3cqZAo" node="2bkPmS0EAvQ" resolve="brackets" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS0EAwb" role="3uHU7w">
+                      <ref role="3cqZAo" node="5lAb6HPrNsu" resolve="group" />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="2bkPmS0EAwc" role="3uHU7w">
+                    <node concept="2OqwBi" id="2bkPmS0EAwf" role="2Oq$k0">
+                      <node concept="37vLTw" id="2bkPmS0EAwi" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+                      </node>
+                      <node concept="7r0gD" id="2bkPmS0EAwj" role="2OqNvi">
+                        <node concept="3cpWs3" id="2bkPmS0EAwl" role="7T0AP">
+                          <node concept="37vLTw" id="2bkPmS0EAwo" role="3uHU7B">
+                            <ref role="3cqZAo" node="5lAb6HPrNt2" resolve="lastPart" />
+                          </node>
+                          <node concept="3cmrfG" id="2bkPmS0EAwp" role="3uHU7w">
+                            <property role="3cmrfH" value="2" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2HwmR7" id="2bkPmS0EAwq" role="2OqNvi">
+                      <node concept="1bVj0M" id="2bkPmS0EAwv" role="23t8la">
+                        <node concept="gl6BB" id="2bkPmS0EAwx" role="1bW2Oz">
+                          <property role="TrG5h" value="it" />
+                          <node concept="2jxLKc" id="2bkPmS0EAwy" role="1tU5fm" />
+                        </node>
+                        <node concept="3clFbS" id="2bkPmS0EAwz" role="1bW5cS">
+                          <node concept="3clFbF" id="2bkPmS0EAw$" role="3cqZAp">
+                            <node concept="2OqwBi" id="2bkPmS0EAwA" role="3clFbG">
+                              <node concept="37vLTw" id="2bkPmS0EAwD" role="2Oq$k0">
+                                <ref role="3cqZAo" node="2bkPmS0EAwx" resolve="it" />
+                              </node>
+                              <node concept="liA8E" id="2bkPmS0EAwE" role="2OqNvi">
+                                <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                                <node concept="37vLTw" id="2bkPmS0EAwF" role="37wK5m">
+                                  <ref role="3cqZAo" node="2bkPmS0EAvQ" resolve="brackets" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3eOSWO" id="2bkPmS0EAwG" role="3uHU7w">
+                  <node concept="1rXfSq" id="2bkPmS0EAwJ" role="3uHU7B">
+                    <ref role="37wK5l" node="2Z1i4czQPyg" resolve="getGroupEnd" />
+                    <node concept="37vLTw" id="2bkPmS0EAwK" role="37wK5m">
+                      <ref role="3cqZAo" node="5lAb6HPrNsp" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS0EAwL" role="37wK5m">
+                      <ref role="3cqZAo" node="5lAb6HPrNtH" resolve="wordEnds" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS0EAwM" role="37wK5m">
+                      <ref role="3cqZAo" node="2bkPmS0EAvQ" resolve="brackets" />
+                    </node>
+                  </node>
+                  <node concept="37vLTw" id="2bkPmS0EAwN" role="3uHU7w">
+                    <ref role="3cqZAo" node="5lAb6HPrNsx" resolve="width" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2bkPmS0EAwO" role="3clFbx">
+                <node concept="3cpWs6" id="2bkPmS0EAwP" role="3cqZAp">
+                  <node concept="37vLTw" id="2bkPmS0EAwQ" role="3cqZAk">
+                    <ref role="3cqZAo" node="2bkPmS0EAvQ" resolve="brackets" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HPrNvt" role="3cqZAp">
+          <node concept="10Nm6u" id="5lAb6HPrNvv" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmhw8Ym" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmhw8Yn" role="jymVt">
+      <property role="TrG5h" value="getPartStarts" />
+      <node concept="P$JXv" id="2jwXzmhw8Yr" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmhw8Ys" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw8Yt" role="1dT_Ay">
+            <property role="1dT_AB" value="The indices of the words that start the parts of a line broken at the group, followed by the number of words." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmhw8Yu" role="1B3o_S" />
+      <node concept="_YKpA" id="2jwXzmhw8Yv" role="3clF45">
+        <node concept="3uibUv" id="2jwXzmhw8Yx" role="_ZDj9">
+          <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw8Yy" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmhw8Y$" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw8YA" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw8YB" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="2jwXzmhw8YD" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmhw8YE" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmhw8YF" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw8YI" role="3cpWs9">
+            <property role="TrG5h" value="partStarts" />
+            <node concept="_YKpA" id="2jwXzmhw8YK" role="1tU5fm">
+              <node concept="3uibUv" id="2jwXzmhw8YM" role="_ZDj9">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="2jwXzmhw8YN" role="33vP2m">
+              <node concept="Tc6Ow" id="2jwXzmhw8YP" role="2ShVmc">
+                <node concept="3uibUv" id="2jwXzmhw8YQ" role="HW$YZ">
+                  <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw8YR" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmhw8YT" role="3clFbG">
+            <node concept="37vLTw" id="2jwXzmhw8YW" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmhw8YI" resolve="partStarts" />
+            </node>
+            <node concept="TSZUe" id="2jwXzmhw8YX" role="2OqNvi">
+              <node concept="3cmrfG" id="2jwXzmhw8YZ" role="25WWJ7">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmhw8Z0" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw8Z3" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmhw8Z5" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmhw8Z6" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmhw8Z7" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmhw8Za" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmhw8Z3" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmhw8Zb" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmhw8Ze" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmhw8Yy" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmhw8Zf" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmhw8Zg" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmhw8Zi" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmhw8Z3" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmhw8Zj" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmhw8Zk" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmhw8Zn" role="3clFbw">
+                <node concept="1y4W85" id="2jwXzmhw8Zq" role="2Oq$k0">
+                  <node concept="37vLTw" id="2jwXzmhw8Zt" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmhw8Yy" resolve="words" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmhw8Zu" role="1y58nS">
+                    <ref role="3cqZAo" node="2jwXzmhw8Z3" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="2jwXzmhw8Zv" role="2OqNvi">
+                  <ref role="37wK5l" node="2Z1i4czd0xW" resolve="breaksBefore" />
+                  <node concept="37vLTw" id="2jwXzmhw8Zw" role="37wK5m">
+                    <ref role="3cqZAo" node="2jwXzmhw8YB" resolve="group" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmhw8Zx" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmhw8Zy" role="3cqZAp">
+                  <node concept="2OqwBi" id="2jwXzmhw8Z$" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmhw8ZB" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmhw8YI" resolve="partStarts" />
+                    </node>
+                    <node concept="TSZUe" id="2jwXzmhw8ZC" role="2OqNvi">
+                      <node concept="37vLTw" id="2jwXzmhw8ZE" role="25WWJ7">
+                        <ref role="3cqZAo" node="2jwXzmhw8Z3" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw8ZF" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmhw8ZH" role="3clFbG">
+            <node concept="37vLTw" id="2jwXzmhw8ZK" role="2Oq$k0">
+              <ref role="3cqZAo" node="2jwXzmhw8YI" resolve="partStarts" />
+            </node>
+            <node concept="TSZUe" id="2jwXzmhw8ZL" role="2OqNvi">
+              <node concept="2OqwBi" id="2jwXzmhw8ZN" role="25WWJ7">
+                <node concept="37vLTw" id="2jwXzmhw8ZQ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmhw8Yy" resolve="words" />
+                </node>
+                <node concept="34oBXx" id="2jwXzmhw8ZR" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw8ZS" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmhw8ZU" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmhw8YI" resolve="partStarts" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmhw8ZV" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmhw8ZW" role="jymVt">
+      <property role="TrG5h" value="isFillable" />
+      <node concept="P$JXv" id="2jwXzmhw900" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmhw901" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw902" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether the inner parts of the broken group are put on as few lines as fit, instead of one per line. This is done for a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhw903" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw904" role="1dT_Ay">
+            <property role="1dT_AB" value="group that ends with a closing part, such as a list in brackets, if each part between the first and the closing part" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhw905" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw906" role="1dT_Ay">
+            <property role="1dT_AB" value="is at most {@link #getFillPartMaxWidth()} wide and contains no break group that could break it, and no row of a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HL_Kh3" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HL_Kh4" role="1dT_Ay">
+            <property role="1dT_AB" value="flattened vertical collection." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmhw907" role="1B3o_S" />
+      <node concept="10P_77" id="2jwXzmhw908" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmhw909" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmhw90b" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw90d" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw90e" role="3clF46">
+        <property role="TrG5h" value="partStarts" />
+        <node concept="_YKpA" id="2jwXzmhw90g" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw90i" role="_ZDj9">
+            <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw90j" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="2jwXzmhw90l" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmhw90m" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmhw90n" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw90q" role="3cpWs9">
+            <property role="TrG5h" value="parts" />
+            <node concept="10Oyi0" id="2jwXzmhw90s" role="1tU5fm" />
+            <node concept="3cpWsd" id="2jwXzmhw90t" role="33vP2m">
+              <node concept="2OqwBi" id="2jwXzmhw90w" role="3uHU7B">
+                <node concept="37vLTw" id="2jwXzmhw90z" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                </node>
+                <node concept="34oBXx" id="2jwXzmhw90$" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw90_" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2jwXzmhw90A" role="3cqZAp">
+          <node concept="22lmx$" id="2jwXzmhw90D" role="3clFbw">
+            <node concept="3eOVzh" id="2jwXzmhw90G" role="3uHU7B">
+              <node concept="37vLTw" id="2jwXzmhw90J" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw90q" resolve="parts" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw90K" role="3uHU7w">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="2jwXzmhw90L" role="3uHU7w">
+              <node concept="1eOMI4" id="2jwXzmhw90N" role="3fr31v">
+                <node concept="2OqwBi" id="2jwXzmhw90P" role="1eOMHV">
+                  <node concept="1y4W85" id="2jwXzmhw90S" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmhw90V" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw909" resolve="words" />
+                    </node>
+                    <node concept="1y4W85" id="2jwXzmhw90W" role="1y58nS">
+                      <node concept="37vLTw" id="2jwXzmhw90Z" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                      </node>
+                      <node concept="3cpWsd" id="2jwXzmhw910" role="1y58nS">
+                        <node concept="37vLTw" id="2jwXzmhw913" role="3uHU7B">
+                          <ref role="3cqZAo" node="2jwXzmhw90q" resolve="parts" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmhw914" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmhw915" role="2OqNvi">
+                    <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                    <node concept="37vLTw" id="2jwXzmhw916" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw90j" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmhw917" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmhw918" role="3cqZAp">
+              <node concept="3clFbT" id="2jwXzmhw919" role="3cqZAk">
+                <property role="3clFbU" value="false" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmhw91a" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw91d" role="1Duv9x">
+            <property role="TrG5h" value="p" />
+            <node concept="10Oyi0" id="2jwXzmhw91f" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmhw91g" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmhw91h" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmhw91k" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+            </node>
+            <node concept="3cpWsd" id="2jwXzmhw91l" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmhw91o" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw90q" resolve="parts" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw91p" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmhw91q" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmhw91s" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmhw91t" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmhw91u" role="3cqZAp">
+              <node concept="3eOSWO" id="2jwXzmhw91x" role="3clFbw">
+                <node concept="1rXfSq" id="2jwXzmhw91$" role="3uHU7B">
+                  <ref role="37wK5l" node="2jwXzmhw92X" resolve="getPartWidth" />
+                  <node concept="37vLTw" id="2jwXzmhw91_" role="37wK5m">
+                    <ref role="3cqZAo" node="2jwXzmhw909" resolve="words" />
+                  </node>
+                  <node concept="1y4W85" id="2jwXzmhw91A" role="37wK5m">
+                    <node concept="37vLTw" id="2jwXzmhw91D" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw91E" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+                    </node>
+                  </node>
+                  <node concept="1y4W85" id="2jwXzmhw91F" role="37wK5m">
+                    <node concept="37vLTw" id="2jwXzmhw91I" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                    </node>
+                    <node concept="3cpWs3" id="2jwXzmhw91J" role="1y58nS">
+                      <node concept="37vLTw" id="2jwXzmhw91M" role="3uHU7B">
+                        <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+                      </node>
+                      <node concept="3cmrfG" id="2jwXzmhw91N" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="2jwXzmhw91O" role="3uHU7w">
+                  <ref role="37wK5l" node="2jwXzmhw92F" resolve="getFillPartMaxWidth" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmhw91P" role="3clFbx">
+                <node concept="3cpWs6" id="2jwXzmhw91Q" role="3cqZAp">
+                  <node concept="3clFbT" id="2jwXzmhw91R" role="3cqZAk">
+                    <property role="3clFbU" value="false" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1Dw8fO" id="2jwXzmhw91S" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmhw91V" role="1Duv9x">
+                <property role="TrG5h" value="i" />
+                <node concept="10Oyi0" id="2jwXzmhw91X" role="1tU5fm" />
+                <node concept="3cpWs3" id="2jwXzmhw91Y" role="33vP2m">
+                  <node concept="1y4W85" id="2jwXzmhw921" role="3uHU7B">
+                    <node concept="37vLTw" id="2jwXzmhw924" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw925" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+                    </node>
+                  </node>
+                  <node concept="3cmrfG" id="2jwXzmhw926" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3eOVzh" id="2jwXzmhw927" role="1Dwp0S">
+                <node concept="37vLTw" id="2jwXzmhw92a" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmhw91V" resolve="i" />
+                </node>
+                <node concept="1y4W85" id="2jwXzmhw92b" role="3uHU7w">
+                  <node concept="37vLTw" id="2jwXzmhw92e" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmhw90e" resolve="partStarts" />
+                  </node>
+                  <node concept="3cpWs3" id="2jwXzmhw92f" role="1y58nS">
+                    <node concept="37vLTw" id="2jwXzmhw92i" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmhw91d" resolve="p" />
+                    </node>
+                    <node concept="3cmrfG" id="2jwXzmhw92j" role="3uHU7w">
+                      <property role="3cmrfH" value="1" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3uNrnE" id="2jwXzmhw92k" role="1Dwrff">
+                <node concept="37vLTw" id="2jwXzmhw92m" role="2$L3a6">
+                  <ref role="3cqZAo" node="2jwXzmhw91V" resolve="i" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmhw92n" role="2LFqv$">
+                <node concept="3clFbJ" id="2jwXzmhw92o" role="3cqZAp">
+                  <node concept="22lmx$" id="5lAb6HL_Kh5" role="3clFbw">
+                    <node concept="2OqwBi" id="5lAb6HL_Kh8" role="3uHU7B">
+                      <node concept="1y4W85" id="5lAb6HL_Khb" role="2Oq$k0">
+                        <node concept="37vLTw" id="5lAb6HL_Khe" role="1y566C">
+                          <ref role="3cqZAo" node="2jwXzmhw909" resolve="words" />
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HL_Khf" role="1y58nS">
+                          <ref role="3cqZAo" node="2jwXzmhw91V" resolve="i" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="5lAb6HL_Khg" role="2OqNvi">
+                        <ref role="37wK5l" node="2Z1i4czd0xH" resolve="hasBreakGroups" />
+                      </node>
+                    </node>
+                    <node concept="3y3z36" id="5lAb6HL_Khh" role="3uHU7w">
+                      <node concept="2OqwBi" id="5lAb6HL_Khk" role="3uHU7B">
+                        <node concept="1y4W85" id="5lAb6HL_Khn" role="2Oq$k0">
+                          <node concept="37vLTw" id="5lAb6HL_Khq" role="1y566C">
+                            <ref role="3cqZAo" node="2jwXzmhw909" resolve="words" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HL_Khr" role="1y58nS">
+                            <ref role="3cqZAo" node="2jwXzmhw91V" resolve="i" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="5lAb6HL_Khs" role="2OqNvi">
+                          <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                        </node>
+                      </node>
+                      <node concept="10Nm6u" id="5lAb6HL_Kht" role="3uHU7w" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmhw92$" role="3clFbx">
+                    <node concept="3cpWs6" id="2jwXzmhw92_" role="3cqZAp">
+                      <node concept="3clFbT" id="2jwXzmhw92A" role="3cqZAk">
+                        <property role="3clFbU" value="false" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw92B" role="3cqZAp">
+          <node concept="3clFbT" id="2jwXzmhw92D" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmhw92E" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmhw92F" role="jymVt">
+      <property role="TrG5h" value="getFillPartMaxWidth" />
+      <node concept="P$JXv" id="2jwXzmhw92J" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmhw92K" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw92L" role="1dT_Ay">
+            <property role="1dT_AB" value="About ten characters with the usual indent of two characters." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmhw92M" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmhw92N" role="3clF45" />
+      <node concept="3clFbS" id="2jwXzmhw92O" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmhw92P" role="3cqZAp">
+          <node concept="17qRlL" id="2jwXzmhw92R" role="3clFbG">
+            <node concept="1rXfSq" id="2jwXzmhw92U" role="3uHU7B">
+              <ref role="37wK5l" node="3Osd_yx9zUY" resolve="getIndentSize" />
+            </node>
+            <node concept="3cmrfG" id="2jwXzmhw92V" role="3uHU7w">
+              <property role="3cmrfH" value="5" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmhw92W" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmhw92X" role="jymVt">
+      <property role="TrG5h" value="getPartWidth" />
+      <node concept="3Tmbuc" id="2jwXzmhw931" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmhw932" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmhw933" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmhw935" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw937" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw938" role="3clF46">
+        <property role="TrG5h" value="from" />
+        <node concept="10Oyi0" id="2jwXzmhw93a" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw93b" role="3clF46">
+        <property role="TrG5h" value="to" />
+        <node concept="10Oyi0" id="2jwXzmhw93d" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmhw93e" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmhw93f" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw93i" role="3cpWs9">
+            <property role="TrG5h" value="width" />
+            <node concept="10Oyi0" id="2jwXzmhw93k" role="1tU5fm" />
+            <node concept="2OqwBi" id="2jwXzmhw93l" role="33vP2m">
+              <node concept="1y4W85" id="2jwXzmhw93o" role="2Oq$k0">
+                <node concept="37vLTw" id="2jwXzmhw93r" role="1y566C">
+                  <ref role="3cqZAo" node="2jwXzmhw933" resolve="words" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmhw93s" role="1y58nS">
+                  <ref role="3cqZAo" node="2jwXzmhw938" resolve="from" />
+                </node>
+              </node>
+              <node concept="liA8E" id="2jwXzmhw93t" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmhw93u" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw93x" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmhw93z" role="1tU5fm" />
+            <node concept="3cpWs3" id="2jwXzmhw93$" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmhw93B" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw938" resolve="from" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw93C" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmhw93D" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmhw93G" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmhw93x" resolve="i" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhw93H" role="3uHU7w">
+              <ref role="3cqZAo" node="2jwXzmhw93b" resolve="to" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmhw93I" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmhw93K" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmhw93x" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmhw93L" role="2LFqv$">
+            <node concept="3clFbF" id="2jwXzmhw93M" role="3cqZAp">
+              <node concept="d57v9" id="2jwXzmhw93O" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmhw93R" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmhw93i" resolve="width" />
+                </node>
+                <node concept="3cpWs3" id="2jwXzmhw93S" role="37vLTx">
+                  <node concept="1rXfSq" id="2jwXzmhw93V" role="3uHU7B">
+                    <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                    <node concept="1y4W85" id="2jwXzmlQnzp" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmlQnzs" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmhw933" resolve="words" />
+                      </node>
+                      <node concept="3cpWsd" id="2jwXzmlQnzt" role="1y58nS">
+                        <node concept="37vLTw" id="2jwXzmlQnzw" role="3uHU7B">
+                          <ref role="3cqZAo" node="2jwXzmhw93x" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmlQnzx" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1y4W85" id="2jwXzmlQnzy" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmlQnz_" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmhw933" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmlQnzA" role="1y58nS">
+                        <ref role="3cqZAo" node="2jwXzmhw93x" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="2jwXzmhw94i" role="3uHU7w">
+                    <node concept="1y4W85" id="2jwXzmhw94l" role="2Oq$k0">
+                      <node concept="37vLTw" id="2jwXzmhw94o" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmhw933" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmhw94p" role="1y58nS">
+                        <ref role="3cqZAo" node="2jwXzmhw93x" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2jwXzmhw94q" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw94r" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmhw94t" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmhw93i" resolve="width" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmhw94u" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmhw94v" role="jymVt">
+      <property role="TrG5h" value="fillParts" />
+      <node concept="P$JXv" id="2jwXzmhw94z" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmhw94$" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw94_" role="1dT_Ay">
+            <property role="1dT_AB" value="Lays out a group that {@link #isFillable} accepts: the first part, the inner parts on as many lines as they need at" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmhw94A" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmhw94B" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;continuationIndent&lt;/code&gt;, and the closing part at &lt;code&gt;groupIndent&lt;/code&gt;." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmhw94C" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmhw94D" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmhw94E" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="2jwXzmhw94G" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw94H" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmhw94J" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw94L" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw94M" role="3clF46">
+        <property role="TrG5h" value="partStarts" />
+        <node concept="_YKpA" id="2jwXzmhw94O" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmhw94Q" role="_ZDj9">
+            <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw94R" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2jwXzmhw94T" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw94U" role="3clF46">
+        <property role="TrG5h" value="extraIndent" />
+        <node concept="10Oyi0" id="2jwXzmhw94W" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw94X" role="3clF46">
+        <property role="TrG5h" value="groupIndent" />
+        <node concept="10Oyi0" id="2jwXzmhw94Z" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmhw950" role="3clF46">
+        <property role="TrG5h" value="continuationIndent" />
+        <node concept="10Oyi0" id="2jwXzmhw952" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmhw953" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmhw954" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw957" role="3cpWs9">
+            <property role="TrG5h" value="closingStart" />
+            <node concept="10Oyi0" id="2jwXzmhw959" role="1tU5fm" />
+            <node concept="1y4W85" id="2jwXzmhw95a" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmhw95d" role="1y566C">
+                <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+              </node>
+              <node concept="3cpWsd" id="2jwXzmhw95e" role="1y58nS">
+                <node concept="2OqwBi" id="2jwXzmhw95h" role="3uHU7B">
+                  <node concept="37vLTw" id="2jwXzmhw95k" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                  </node>
+                  <node concept="34oBXx" id="2jwXzmhw95l" role="2OqNvi" />
+                </node>
+                <node concept="3cmrfG" id="2jwXzmhw95m" role="3uHU7w">
+                  <property role="3cmrfH" value="2" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw95n" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmhw95p" role="3clFbG">
+            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+            <node concept="37vLTw" id="2jwXzmhw95q" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94E" resolve="text" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmhw95r" role="37wK5m">
+              <node concept="2OqwBi" id="2jwXzmhw95u" role="2Oq$k0">
+                <node concept="37vLTw" id="2jwXzmhw95x" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                </node>
+                <node concept="8ftyA" id="2jwXzmhw95y" role="2OqNvi">
+                  <node concept="1y4W85" id="2jwXzmhw95$" role="8f$Dv">
+                    <node concept="37vLTw" id="2jwXzmhw95B" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                    </node>
+                    <node concept="3cmrfG" id="2jwXzmhw95C" role="1y58nS">
+                      <property role="3cmrfH" value="1" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="2jwXzmhw95D" role="2OqNvi" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhw95E" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94R" resolve="width" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhw95F" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94U" resolve="extraIndent" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhFR2Z" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmhw95G" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw95J" role="3cpWs9">
+            <property role="TrG5h" value="lineStart" />
+            <node concept="10Oyi0" id="2jwXzmhw95L" role="1tU5fm" />
+            <node concept="1y4W85" id="2jwXzmhw95M" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmhw95P" role="1y566C">
+                <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw95Q" role="1y58nS">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmhw95R" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw95U" role="3cpWs9">
+            <property role="TrG5h" value="x" />
+            <node concept="10Oyi0" id="2jwXzmhw95W" role="1tU5fm" />
+            <node concept="3cpWs3" id="2jwXzmhw95X" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmhw960" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+              </node>
+              <node concept="1rXfSq" id="2jwXzmhw961" role="3uHU7w">
+                <ref role="37wK5l" node="2jwXzmhw92X" resolve="getPartWidth" />
+                <node concept="37vLTw" id="2jwXzmhw962" role="37wK5m">
+                  <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                </node>
+                <node concept="1y4W85" id="2jwXzmhw963" role="37wK5m">
+                  <node concept="37vLTw" id="2jwXzmhw966" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                  </node>
+                  <node concept="3cmrfG" id="2jwXzmhw967" role="1y58nS">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="1y4W85" id="2jwXzmhw968" role="37wK5m">
+                  <node concept="37vLTw" id="2jwXzmhw96b" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                  </node>
+                  <node concept="3cmrfG" id="2jwXzmhw96c" role="1y58nS">
+                    <property role="3cmrfH" value="2" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmhw96d" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmhw96g" role="1Duv9x">
+            <property role="TrG5h" value="p" />
+            <node concept="10Oyi0" id="2jwXzmhw96i" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmhw96j" role="33vP2m">
+              <property role="3cmrfH" value="2" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmhw96k" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmhw96n" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmhw96g" resolve="p" />
+            </node>
+            <node concept="3cpWsd" id="2jwXzmhw96o" role="3uHU7w">
+              <node concept="2OqwBi" id="2jwXzmhw96r" role="3uHU7B">
+                <node concept="37vLTw" id="2jwXzmhw96u" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                </node>
+                <node concept="34oBXx" id="2jwXzmhw96v" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmhw96w" role="3uHU7w">
+                <property role="3cmrfH" value="2" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmhw96x" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmhw96z" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmhw96g" resolve="p" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmhw96$" role="2LFqv$">
+            <node concept="3cpWs8" id="2jwXzmhw96_" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmhw96C" role="3cpWs9">
+                <property role="TrG5h" value="partStart" />
+                <node concept="10Oyi0" id="2jwXzmhw96E" role="1tU5fm" />
+                <node concept="1y4W85" id="2jwXzmhw96F" role="33vP2m">
+                  <node concept="37vLTw" id="2jwXzmhw96I" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmhw96J" role="1y58nS">
+                    <ref role="3cqZAo" node="2jwXzmhw96g" resolve="p" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="2jwXzmhw96K" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmhw96N" role="3cpWs9">
+                <property role="TrG5h" value="end" />
+                <node concept="10Oyi0" id="2jwXzmhw96P" role="1tU5fm" />
+                <node concept="3cpWs3" id="2jwXzmhw96Q" role="33vP2m">
+                  <node concept="3cpWs3" id="2jwXzmhw96T" role="3uHU7B">
+                    <node concept="37vLTw" id="2jwXzmhw96W" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmhw95U" resolve="x" />
+                    </node>
+                    <node concept="1rXfSq" id="2jwXzmhw96X" role="3uHU7w">
+                      <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                      <node concept="1y4W85" id="2jwXzmlQnzB" role="37wK5m">
+                        <node concept="37vLTw" id="2jwXzmlQnzE" role="1y566C">
+                          <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                        </node>
+                        <node concept="3cpWsd" id="2jwXzmlQnzF" role="1y58nS">
+                          <node concept="37vLTw" id="2jwXzmlQnzI" role="3uHU7B">
+                            <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                          </node>
+                          <node concept="3cmrfG" id="2jwXzmlQnzJ" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="1y4W85" id="2jwXzmlQnzK" role="37wK5m">
+                        <node concept="37vLTw" id="2jwXzmlQnzN" role="1y566C">
+                          <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmlQnzO" role="1y58nS">
+                          <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="1rXfSq" id="2jwXzmhw97k" role="3uHU7w">
+                    <ref role="37wK5l" node="2jwXzmhw92X" resolve="getPartWidth" />
+                    <node concept="37vLTw" id="2jwXzmhw97l" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw97m" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                    </node>
+                    <node concept="1y4W85" id="2jwXzmhw97n" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmhw97q" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                      </node>
+                      <node concept="3cpWs3" id="2jwXzmhw97r" role="1y58nS">
+                        <node concept="37vLTw" id="2jwXzmhw97u" role="3uHU7B">
+                          <ref role="3cqZAo" node="2jwXzmhw96g" resolve="p" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmhw97v" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmhw97w" role="3cqZAp">
+              <node concept="3eOSWO" id="2jwXzmhw97z" role="3clFbw">
+                <node concept="37vLTw" id="2jwXzmhw97A" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmhw96N" resolve="end" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmhw97B" role="3uHU7w">
+                  <ref role="3cqZAo" node="2jwXzmhw94R" resolve="width" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmhw97C" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmhw97D" role="3cqZAp">
+                  <node concept="1rXfSq" id="2jwXzmhw97F" role="3clFbG">
+                    <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+                    <node concept="37vLTw" id="2jwXzmhw97G" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw94E" resolve="text" />
+                    </node>
+                    <node concept="2OqwBi" id="2jwXzmhw97H" role="37wK5m">
+                      <node concept="2OqwBi" id="2jwXzmhw97K" role="2Oq$k0">
+                        <node concept="2OqwBi" id="2jwXzmhw97N" role="2Oq$k0">
+                          <node concept="37vLTw" id="2jwXzmhw97Q" role="2Oq$k0">
+                            <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                          </node>
+                          <node concept="7r0gD" id="2jwXzmhw97R" role="2OqNvi">
+                            <node concept="37vLTw" id="2jwXzmhw97T" role="7T0AP">
+                              <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="8ftyA" id="2jwXzmhw97U" role="2OqNvi">
+                          <node concept="3cpWsd" id="2jwXzmhw97W" role="8f$Dv">
+                            <node concept="37vLTw" id="2jwXzmhw97Z" role="3uHU7B">
+                              <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmhw980" role="3uHU7w">
+                              <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="ANE8D" id="2jwXzmhw981" role="2OqNvi" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw982" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw94R" resolve="width" />
+                    </node>
+                    <node concept="3cpWsd" id="2jwXzmhw983" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmhw986" role="3uHU7B">
+                        <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+                      </node>
+                      <node concept="1rXfSq" id="2jwXzmhw987" role="3uHU7w">
+                        <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                        <node concept="2OqwBi" id="2jwXzmhw988" role="37wK5m">
+                          <node concept="1y4W85" id="2jwXzmhw98b" role="2Oq$k0">
+                            <node concept="37vLTw" id="2jwXzmhw98e" role="1y566C">
+                              <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmhw98f" role="1y58nS">
+                              <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="2jwXzmhw98g" role="2OqNvi">
+                            <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhFR30" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmhw98h" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmhw98j" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmhw98m" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw98n" role="37vLTx">
+                      <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmhw98o" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmhw98q" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmhw98t" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmhw95U" resolve="x" />
+                    </node>
+                    <node concept="3cpWs3" id="2jwXzmhw98u" role="37vLTx">
+                      <node concept="37vLTw" id="2jwXzmhw98x" role="3uHU7B">
+                        <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+                      </node>
+                      <node concept="1rXfSq" id="2jwXzmhw98y" role="3uHU7w">
+                        <ref role="37wK5l" node="2jwXzmhw92X" resolve="getPartWidth" />
+                        <node concept="37vLTw" id="2jwXzmhw98z" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmhw98$" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmhw96C" resolve="partStart" />
+                        </node>
+                        <node concept="1y4W85" id="2jwXzmhw98_" role="37wK5m">
+                          <node concept="37vLTw" id="2jwXzmhw98C" role="1y566C">
+                            <ref role="3cqZAo" node="2jwXzmhw94M" resolve="partStarts" />
+                          </node>
+                          <node concept="3cpWs3" id="2jwXzmhw98D" role="1y58nS">
+                            <node concept="37vLTw" id="2jwXzmhw98G" role="3uHU7B">
+                              <ref role="3cqZAo" node="2jwXzmhw96g" resolve="p" />
+                            </node>
+                            <node concept="3cmrfG" id="2jwXzmhw98H" role="3uHU7w">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="9aQIb" id="2jwXzmhw98I" role="9aQIa">
+                <node concept="3clFbS" id="2jwXzmhw98K" role="9aQI4">
+                  <node concept="3clFbF" id="2jwXzmhw98L" role="3cqZAp">
+                    <node concept="37vLTI" id="2jwXzmhw98N" role="3clFbG">
+                      <node concept="37vLTw" id="2jwXzmhw98Q" role="37vLTJ">
+                        <ref role="3cqZAo" node="2jwXzmhw95U" resolve="x" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmhw98R" role="37vLTx">
+                        <ref role="3cqZAo" node="2jwXzmhw96N" resolve="end" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw98S" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmhw98U" role="3clFbG">
+            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+            <node concept="37vLTw" id="2jwXzmhw98V" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94E" resolve="text" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmhw98W" role="37wK5m">
+              <node concept="2OqwBi" id="2jwXzmhw98Z" role="2Oq$k0">
+                <node concept="2OqwBi" id="2jwXzmhw992" role="2Oq$k0">
+                  <node concept="37vLTw" id="2jwXzmhw995" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                  </node>
+                  <node concept="7r0gD" id="2jwXzmhw996" role="2OqNvi">
+                    <node concept="37vLTw" id="2jwXzmhw998" role="7T0AP">
+                      <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="8ftyA" id="2jwXzmhw999" role="2OqNvi">
+                  <node concept="3cpWsd" id="2jwXzmhw99b" role="8f$Dv">
+                    <node concept="37vLTw" id="2jwXzmhw99e" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmhw957" resolve="closingStart" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw99f" role="3uHU7w">
+                      <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="2jwXzmhw99g" role="2OqNvi" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhw99h" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94R" resolve="width" />
+            </node>
+            <node concept="3cpWsd" id="2jwXzmhw99i" role="37wK5m">
+              <node concept="37vLTw" id="2jwXzmhw99l" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+              </node>
+              <node concept="1rXfSq" id="2jwXzmhw99m" role="3uHU7w">
+                <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                <node concept="2OqwBi" id="2jwXzmhw99n" role="37wK5m">
+                  <node concept="1y4W85" id="2jwXzmhw99q" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmhw99t" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw99u" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmhw95J" resolve="lineStart" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmhw99v" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="37vLTw" id="2jwXzmhFR31" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmhw99w" role="3cqZAp">
+          <node concept="1rXfSq" id="2jwXzmhw99y" role="3clFbG">
+            <ref role="37wK5l" node="2Z1i4czd0jr" resolve="fitLine" />
+            <node concept="37vLTw" id="2jwXzmhw99z" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94E" resolve="text" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmhw99$" role="37wK5m">
+              <node concept="2OqwBi" id="2jwXzmhw99B" role="2Oq$k0">
+                <node concept="37vLTw" id="2jwXzmhw99E" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                </node>
+                <node concept="7r0gD" id="2jwXzmhw99F" role="2OqNvi">
+                  <node concept="37vLTw" id="2jwXzmhw99H" role="7T0AP">
+                    <ref role="3cqZAo" node="2jwXzmhw957" resolve="closingStart" />
+                  </node>
+                </node>
+              </node>
+              <node concept="ANE8D" id="2jwXzmhw99I" role="2OqNvi" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmhw99J" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw94R" resolve="width" />
+            </node>
+            <node concept="3cpWsd" id="2jwXzmhw99K" role="37wK5m">
+              <node concept="37vLTw" id="2jwXzmhw99N" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmhw94X" resolve="groupIndent" />
+              </node>
+              <node concept="1rXfSq" id="2jwXzmhw99O" role="3uHU7w">
+                <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                <node concept="2OqwBi" id="2jwXzmhw99P" role="37wK5m">
+                  <node concept="1y4W85" id="2jwXzmhw99S" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmhw99V" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmhw94H" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmhw99W" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmhw957" resolve="closingStart" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmhw99X" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="37vLTw" id="2jwXzmhFR32" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmhw950" resolve="continuationIndent" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0pO" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmg5W4w" role="jymVt">
+      <property role="TrG5h" value="getWordEnds" />
+      <node concept="3Tmbuc" id="2jwXzmg5W4$" role="1B3o_S" />
+      <node concept="10Q1$e" id="2jwXzmg5W4_" role="3clF45">
+        <node concept="10Oyi0" id="2jwXzmg5W4B" role="10Q1$1" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W4C" role="3clF46">
+        <property role="TrG5h" value="line" />
+        <node concept="3uibUv" id="2jwXzmg5W4E" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W4F" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmg5W4H" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmg5W4J" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmg5W4K" role="3clF47">
+        <node concept="3clFbF" id="5lAb6HLgy3c" role="3cqZAp">
+          <node concept="1rXfSq" id="5lAb6HLgy3e" role="3clFbG">
+            <ref role="37wK5l" node="5lAb6HLajaz" resolve="getWordEnds" />
+            <node concept="2OqwBi" id="5lAb6HLgy3f" role="37wK5m">
+              <node concept="37vLTw" id="5lAb6HLgy3i" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmg5W4C" resolve="line" />
+              </node>
+              <node concept="liA8E" id="5lAb6HLgy3j" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="5lAb6HLgy3k" role="37wK5m">
+              <ref role="3cqZAo" node="2jwXzmg5W4F" resolve="words" />
+            </node>
+            <node concept="3clFbT" id="5lAb6HLgy3l" role="37wK5m">
+              <property role="3clFbU" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOZZtIg" role="jymVt" />
+    <node concept="3clFb_" id="5lAb6HLajaz" role="jymVt">
+      <property role="TrG5h" value="getWordEnds" />
+      <node concept="P$JXv" id="5lAb6HLajaB" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HLajaC" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLajaD" role="1dT_Ay">
+            <property role="1dT_AB" value="Where each word ends if the words are on one line that starts at &lt;code&gt;lineStart&lt;/code&gt;, with their align padding if" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HLajaE" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLajaF" role="1dT_Ay">
+            <property role="1dT_AB" value="&lt;code&gt;withPadding&lt;/code&gt;. The rows of a flattened vertical collection are on lines of their own (see {@link #fitRows})," />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HLajaG" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLajaH" role="1dT_Ay">
+            <property role="1dT_AB" value="so a word that starts a row starts at the column where the collection starts, or at the line start if the" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HLajaI" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HLajaJ" role="1dT_Ay">
+            <property role="1dT_AB" value="collection starts before the words." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="5lAb6HLajaK" role="1B3o_S" />
+      <node concept="10Q1$e" id="5lAb6HLajaL" role="3clF45">
+        <node concept="10Oyi0" id="5lAb6HLajaN" role="10Q1$1" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HLajaO" role="3clF46">
+        <property role="TrG5h" value="lineStart" />
+        <node concept="10Oyi0" id="5lAb6HLajaQ" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="5lAb6HLajaR" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="5lAb6HLajaT" role="1tU5fm">
+          <node concept="3uibUv" id="5lAb6HLajaV" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HLajaW" role="3clF46">
+        <property role="TrG5h" value="withPadding" />
+        <node concept="10P_77" id="5lAb6HLajaY" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="5lAb6HLajaZ" role="3clF47">
+        <node concept="3cpWs8" id="5lAb6HLajb0" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLajb3" role="3cpWs9">
+            <property role="TrG5h" value="wordEnds" />
+            <node concept="10Q1$e" id="5lAb6HLajb5" role="1tU5fm">
+              <node concept="10Oyi0" id="5lAb6HLajb7" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="5lAb6HLajb8" role="33vP2m">
+              <node concept="3$_iS1" id="5lAb6HLajba" role="2ShVmc">
+                <node concept="10Oyi0" id="5lAb6HLajbd" role="3$_nBY" />
+                <node concept="3$GHV9" id="5lAb6HLajbe" role="3$GQph">
+                  <node concept="2OqwBi" id="5lAb6HLajbf" role="3$I4v7">
+                    <node concept="37vLTw" id="5lAb6HLajbi" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+                    </node>
+                    <node concept="34oBXx" id="5lAb6HLajbj" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HLajbk" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLajbn" role="3cpWs9">
+            <property role="TrG5h" value="rowShifts" />
+            <node concept="3rvAFt" id="5lAb6HLajbp" role="1tU5fm">
+              <node concept="3uibUv" id="5lAb6HLajbs" role="3rvQeY">
+                <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+              </node>
+              <node concept="3uibUv" id="5lAb6HLajbt" role="3rvSg0">
+                <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="5lAb6HLajbu" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5lAb6HLajbv" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLajby" role="3cpWs9">
+            <property role="TrG5h" value="x" />
+            <node concept="10Oyi0" id="5lAb6HLajb$" role="1tU5fm" />
+            <node concept="37vLTw" id="5lAb6HLajb_" role="33vP2m">
+              <ref role="3cqZAo" node="5lAb6HLajaO" resolve="lineStart" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5lAb6HLajbA" role="3cqZAp">
+          <node concept="3cpWsn" id="5lAb6HLajbD" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="5lAb6HLajbF" role="1tU5fm" />
+            <node concept="3cmrfG" id="5lAb6HLajbG" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="5lAb6HLajbH" role="1Dwp0S">
+            <node concept="37vLTw" id="5lAb6HLajbK" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="5lAb6HLajbL" role="3uHU7w">
+              <node concept="37vLTw" id="5lAb6HLajbO" role="2Oq$k0">
+                <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="5lAb6HLajbP" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5lAb6HLajbQ" role="1Dwrff">
+            <node concept="37vLTw" id="5lAb6HLajbS" role="2$L3a6">
+              <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5lAb6HLajbT" role="2LFqv$">
+            <node concept="3cpWs8" id="5lAb6HLajbU" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HLajbX" role="3cpWs9">
+                <property role="TrG5h" value="word" />
+                <node concept="3uibUv" id="5lAb6HLajbZ" role="1tU5fm">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+                <node concept="1y4W85" id="5lAb6HLajc0" role="33vP2m">
+                  <node concept="37vLTw" id="5lAb6HLajc3" role="1y566C">
+                    <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HLajc4" role="1y58nS">
+                    <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="5lAb6HLajc5" role="3cqZAp">
+              <node concept="3cpWsn" id="5lAb6HLajc8" role="3cpWs9">
+                <property role="TrG5h" value="rows" />
+                <node concept="3uibUv" id="5lAb6HLajca" role="1tU5fm">
+                  <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                </node>
+                <node concept="2OqwBi" id="5lAb6HLajcb" role="33vP2m">
+                  <node concept="37vLTw" id="5lAb6HLajce" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                  </node>
+                  <node concept="liA8E" id="5lAb6HLajcf" role="2OqNvi">
+                    <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="5lAb6HLajcg" role="3cqZAp">
+              <node concept="1Wc70l" id="5lAb6HLajcj" role="3clFbw">
+                <node concept="3eOSWO" id="5lAb6HLajcm" role="3uHU7B">
+                  <node concept="37vLTw" id="5lAb6HLajcp" role="3uHU7B">
+                    <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HLajcq" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+                <node concept="3y3z36" id="5lAb6HLajcr" role="3uHU7w">
+                  <node concept="37vLTw" id="5lAb6HLajcu" role="3uHU7B">
+                    <ref role="3cqZAo" node="5lAb6HLajc8" resolve="rows" />
+                  </node>
+                  <node concept="10Nm6u" id="5lAb6HLajcv" role="3uHU7w" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5lAb6HLajcw" role="3clFbx">
+                <node concept="3cpWs8" id="5lAb6HLajcx" role="3cqZAp">
+                  <node concept="3cpWsn" id="5lAb6HLajc$" role="3cpWs9">
+                    <property role="TrG5h" value="shift" />
+                    <node concept="10Oyi0" id="5lAb6HLajcA" role="1tU5fm" />
+                    <node concept="1eOMI4" id="5lAb6HLajcB" role="33vP2m">
+                      <node concept="3K4zz7" id="5lAb6HLajcD" role="1eOMHV">
+                        <node concept="1Wc70l" id="5lAb6HLajcH" role="3K4Cdx">
+                          <node concept="3y3z36" id="5lAb6HLajcK" role="3uHU7B">
+                            <node concept="37vLTw" id="5lAb6HLajcN" role="3uHU7B">
+                              <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                            </node>
+                            <node concept="10Nm6u" id="5lAb6HLajcO" role="3uHU7w" />
+                          </node>
+                          <node concept="2OqwBi" id="5lAb6HLajcP" role="3uHU7w">
+                            <node concept="37vLTw" id="5lAb6HLajcS" role="2Oq$k0">
+                              <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                            </node>
+                            <node concept="2Nt0df" id="5lAb6HLajcT" role="2OqNvi">
+                              <node concept="37vLTw" id="5lAb6HLajcV" role="38cxEo">
+                                <ref role="3cqZAo" node="5lAb6HLajc8" resolve="rows" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3EllGN" id="5lAb6HLajcW" role="3K4E3e">
+                          <node concept="37vLTw" id="5lAb6HLajcZ" role="3ElQJh">
+                            <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                          </node>
+                          <node concept="37vLTw" id="5lAb6HLajd0" role="3ElVtu">
+                            <ref role="3cqZAo" node="5lAb6HLajc8" resolve="rows" />
+                          </node>
+                        </node>
+                        <node concept="3cpWsd" id="5lAb6HLajd1" role="3K4GZi">
+                          <node concept="37vLTw" id="5lAb6HLajd4" role="3uHU7B">
+                            <ref role="3cqZAo" node="5lAb6HLajaO" resolve="lineStart" />
+                          </node>
+                          <node concept="1rXfSq" id="5lAb6HLajd5" role="3uHU7w">
+                            <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                            <node concept="2OqwBi" id="5lAb6HLajd6" role="37wK5m">
+                              <node concept="2OqwBi" id="5lAb6HLajd9" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HLajdc" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+                                </node>
+                                <node concept="1uHKPH" id="5lAb6HLajdd" role="2OqNvi" />
+                              </node>
+                              <node concept="liA8E" id="5lAb6HLajde" role="2OqNvi">
+                                <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="5lAb6HLajdf" role="3cqZAp">
+                  <node concept="37vLTI" id="5lAb6HLajdh" role="3clFbG">
+                    <node concept="37vLTw" id="5lAb6HLajdk" role="37vLTJ">
+                      <ref role="3cqZAo" node="5lAb6HLajby" resolve="x" />
+                    </node>
+                    <node concept="3cpWs3" id="5lAb6HLajdl" role="37vLTx">
+                      <node concept="37vLTw" id="5lAb6HLajdo" role="3uHU7B">
+                        <ref role="3cqZAo" node="5lAb6HLajc$" resolve="shift" />
+                      </node>
+                      <node concept="1rXfSq" id="5lAb6HLajdp" role="3uHU7w">
+                        <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                        <node concept="2OqwBi" id="5lAb6HLajdq" role="37wK5m">
+                          <node concept="37vLTw" id="5lAb6HLajdt" role="2Oq$k0">
+                            <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                          </node>
+                          <node concept="liA8E" id="5lAb6HLajdu" role="2OqNvi">
+                            <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3eNFk2" id="5lAb6HLajdv" role="3eNLev">
+                <node concept="3eOSWO" id="5lAb6HLajdy" role="3eO9$A">
+                  <node concept="37vLTw" id="5lAb6HLajd_" role="3uHU7B">
+                    <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HLajdA" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+                <node concept="3clFbS" id="5lAb6HLajdB" role="3eOfB_">
+                  <node concept="3clFbF" id="5lAb6HLajdC" role="3cqZAp">
+                    <node concept="d57v9" id="5lAb6HLajdE" role="3clFbG">
+                      <node concept="37vLTw" id="5lAb6HLajdH" role="37vLTJ">
+                        <ref role="3cqZAo" node="5lAb6HLajby" resolve="x" />
+                      </node>
+                      <node concept="1eOMI4" id="5lAb6HLajdI" role="37vLTx">
+                        <node concept="3K4zz7" id="5lAb6HLajdK" role="1eOMHV">
+                          <node concept="37vLTw" id="5lAb6HLajdO" role="3K4Cdx">
+                            <ref role="3cqZAo" node="5lAb6HLajaW" resolve="withPadding" />
+                          </node>
+                          <node concept="1rXfSq" id="5lAb6HLajdP" role="3K4E3e">
+                            <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                            <node concept="1y4W85" id="5lAb6HLajdQ" role="37wK5m">
+                              <node concept="37vLTw" id="5lAb6HLajdT" role="1y566C">
+                                <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+                              </node>
+                              <node concept="3cpWsd" id="5lAb6HLajdU" role="1y58nS">
+                                <node concept="37vLTw" id="5lAb6HLajdX" role="3uHU7B">
+                                  <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                                </node>
+                                <node concept="3cmrfG" id="5lAb6HLajdY" role="3uHU7w">
+                                  <property role="3cmrfH" value="1" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="5lAb6HLajdZ" role="37wK5m">
+                              <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                            </node>
+                          </node>
+                          <node concept="1rXfSq" id="5lAb6HLaje0" role="3K4GZi">
+                            <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
+                            <node concept="2OqwBi" id="5lAb6HLaje1" role="37wK5m">
+                              <node concept="1y4W85" id="5lAb6HLaje4" role="2Oq$k0">
+                                <node concept="37vLTw" id="5lAb6HLaje7" role="1y566C">
+                                  <ref role="3cqZAo" node="5lAb6HLajaR" resolve="words" />
+                                </node>
+                                <node concept="3cpWsd" id="5lAb6HLaje8" role="1y58nS">
+                                  <node concept="37vLTw" id="5lAb6HLajeb" role="3uHU7B">
+                                    <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                                  </node>
+                                  <node concept="3cmrfG" id="5lAb6HLajec" role="3uHU7w">
+                                    <property role="3cmrfH" value="1" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="liA8E" id="5lAb6HLajed" role="2OqNvi">
+                                <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                              </node>
+                            </node>
+                            <node concept="2OqwBi" id="5lAb6HLajee" role="37wK5m">
+                              <node concept="37vLTw" id="5lAb6HLajeh" role="2Oq$k0">
+                                <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                              </node>
+                              <node concept="liA8E" id="5lAb6HLajei" role="2OqNvi">
+                                <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="5lAb6HLajej" role="3cqZAp">
+              <node concept="2OqwBi" id="5lAb6HLajem" role="3clFbw">
+                <node concept="37vLTw" id="5lAb6HLajep" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                </node>
+                <node concept="liA8E" id="5lAb6HLajeq" role="2OqNvi">
+                  <ref role="37wK5l" node="zmSkOZS$b2" resolve="hasStartedRowCollections" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5lAb6HLajer" role="3clFbx">
+                <node concept="3clFbJ" id="5lAb6HLajes" role="3cqZAp">
+                  <node concept="3clFbC" id="5lAb6HLajev" role="3clFbw">
+                    <node concept="37vLTw" id="5lAb6HLajey" role="3uHU7B">
+                      <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HLajez" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HLaje$" role="3clFbx">
+                    <node concept="3clFbF" id="5lAb6HLaje_" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HLajeB" role="3clFbG">
+                        <node concept="37vLTw" id="5lAb6HLajeE" role="37vLTJ">
+                          <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                        </node>
+                        <node concept="2ShNRf" id="5lAb6HLajeF" role="37vLTx">
+                          <node concept="3rGOSV" id="5lAb6HLajeH" role="2ShVmc">
+                            <node concept="3uibUv" id="5lAb6HLajeI" role="3rHrn6">
+                              <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                            </node>
+                            <node concept="3uibUv" id="5lAb6HLajeJ" role="3rHtpV">
+                              <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2Gpval" id="5lAb6HLajeK" role="3cqZAp">
+                  <node concept="2GrKxI" id="5lAb6HLajeO" role="2Gsz3X">
+                    <property role="TrG5h" value="started" />
+                  </node>
+                  <node concept="2OqwBi" id="5lAb6HLajeP" role="2GsD0m">
+                    <node concept="37vLTw" id="5lAb6HLajeS" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="5lAb6HLajeT" role="2OqNvi">
+                      <ref role="37wK5l" node="zmSkOZS$bh" resolve="getStartedRowCollections" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5lAb6HLajeU" role="2LFqv$">
+                    <node concept="3clFbF" id="5lAb6HLajeV" role="3cqZAp">
+                      <node concept="37vLTI" id="5lAb6HLajeX" role="3clFbG">
+                        <node concept="3EllGN" id="5lAb6HLajf0" role="37vLTJ">
+                          <node concept="37vLTw" id="5lAb6HLajf3" role="3ElQJh">
+                            <ref role="3cqZAo" node="5lAb6HLajbn" resolve="rowShifts" />
+                          </node>
+                          <node concept="2GrUjf" id="5lAb6HLajf4" role="3ElVtu">
+                            <ref role="2Gs0qQ" node="5lAb6HLajeO" resolve="started" />
+                          </node>
+                        </node>
+                        <node concept="3cpWsd" id="5lAb6HLajf5" role="37vLTx">
+                          <node concept="37vLTw" id="5lAb6HLajf8" role="3uHU7B">
+                            <ref role="3cqZAo" node="5lAb6HLajby" resolve="x" />
+                          </node>
+                          <node concept="1rXfSq" id="5lAb6HLajf9" role="3uHU7w">
+                            <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                            <node concept="2OqwBi" id="5lAb6HLajfa" role="37wK5m">
+                              <node concept="37vLTw" id="5lAb6HLajfd" role="2Oq$k0">
+                                <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                              </node>
+                              <node concept="liA8E" id="5lAb6HLajfe" role="2OqNvi">
+                                <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HLajff" role="3cqZAp">
+              <node concept="d57v9" id="5lAb6HLajfh" role="3clFbG">
+                <node concept="37vLTw" id="5lAb6HLajfk" role="37vLTJ">
+                  <ref role="3cqZAo" node="5lAb6HLajby" resolve="x" />
+                </node>
+                <node concept="2OqwBi" id="5lAb6HLajfl" role="37vLTx">
+                  <node concept="37vLTw" id="5lAb6HLajfo" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5lAb6HLajbX" resolve="word" />
+                  </node>
+                  <node concept="liA8E" id="5lAb6HLajfp" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5lAb6HLajfq" role="3cqZAp">
+              <node concept="37vLTI" id="5lAb6HLajfs" role="3clFbG">
+                <node concept="AH0OO" id="5lAb6HLajfv" role="37vLTJ">
+                  <node concept="37vLTw" id="5lAb6HLajfy" role="AHHXb">
+                    <ref role="3cqZAo" node="5lAb6HLajb3" resolve="wordEnds" />
+                  </node>
+                  <node concept="37vLTw" id="5lAb6HLajfz" role="AHEQo">
+                    <ref role="3cqZAo" node="5lAb6HLajbD" resolve="i" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="5lAb6HLajf$" role="37vLTx">
+                  <ref role="3cqZAo" node="5lAb6HLajby" resolve="x" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HLajf_" role="3cqZAp">
+          <node concept="37vLTw" id="5lAb6HLajfB" role="3clFbG">
+            <ref role="3cqZAo" node="5lAb6HLajb3" resolve="wordEnds" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmg5W6B" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmg5W6C" role="jymVt">
+      <property role="TrG5h" value="findBlockStart" />
+      <node concept="P$JXv" id="2jwXzmg5W6G" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmg5W6H" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W6I" role="1dT_Ay">
+            <property role="1dT_AB" value="The index of the word that starts the block of the group, or -1 if the group has no block that starts before its" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmg5W6J" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W6K" role="1dT_Ay">
+            <property role="1dT_AB" value="first break." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmg5W6L" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmg5W6M" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmg5W6N" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmg5W6P" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmg5W6R" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W6S" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="2jwXzmg5W6U" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmg5W6V" role="3clF47">
+        <node concept="1Dw8fO" id="2jwXzmg5W6W" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmg5W6Z" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmg5W71" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmg5W72" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmg5W73" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmg5W76" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmg5W77" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmg5W7a" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmg5W6N" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmg5W7b" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmg5W7c" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmg5W7e" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmg5W7f" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmg5W7g" role="3cqZAp">
+              <node concept="2OqwBi" id="2jwXzmg5W7j" role="3clFbw">
+                <node concept="1y4W85" id="2jwXzmg5W7m" role="2Oq$k0">
+                  <node concept="37vLTw" id="2jwXzmg5W7p" role="1y566C">
+                    <ref role="3cqZAo" node="2jwXzmg5W6N" resolve="words" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmg5W7q" role="1y58nS">
+                    <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="2jwXzmg5W7r" role="2OqNvi">
+                  <ref role="37wK5l" node="2jwXzmg5WbK" resolve="startsBlock" />
+                  <node concept="37vLTw" id="2jwXzmg5W7s" role="37wK5m">
+                    <ref role="3cqZAo" node="2jwXzmg5W6S" resolve="group" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmg5W7t" role="3clFbx">
+                <node concept="3cpWs6" id="2jwXzmg5W7u" role="3cqZAp">
+                  <node concept="37vLTw" id="2jwXzmg5W7v" role="3cqZAk">
+                    <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmg5W7w" role="3cqZAp">
+              <node concept="1Wc70l" id="2jwXzmg5W7z" role="3clFbw">
+                <node concept="3eOSWO" id="2jwXzmg5W7A" role="3uHU7B">
+                  <node concept="37vLTw" id="2jwXzmg5W7D" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+                  </node>
+                  <node concept="3cmrfG" id="2jwXzmg5W7E" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="2jwXzmg5W7F" role="3uHU7w">
+                  <node concept="1y4W85" id="2jwXzmg5W7I" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmg5W7L" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmg5W6N" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmg5W7M" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmg5W6Z" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmg5W7N" role="2OqNvi">
+                    <ref role="37wK5l" node="2Z1i4czd0xW" resolve="breaksBefore" />
+                    <node concept="37vLTw" id="2jwXzmg5W7O" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmg5W6S" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmg5W7P" role="3clFbx">
+                <node concept="3cpWs6" id="2jwXzmg5W7Q" role="3cqZAp">
+                  <node concept="3cmrfG" id="2jwXzmg5W7R" role="3cqZAk">
+                    <property role="3cmrfH" value="-1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmg5W7S" role="3cqZAp">
+          <node concept="3cmrfG" id="2jwXzmg5W7U" role="3clFbG">
+            <property role="3cmrfH" value="-1" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmg5W7V" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmg5W7W" role="jymVt">
+      <property role="TrG5h" value="fitsAligned" />
+      <node concept="P$JXv" id="2jwXzmg5W80" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmg5W81" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W82" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether every part of the line, broken at the group, fits into the width when the parts after the first are aligned" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmg5W83" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmg5W84" role="1dT_Ay">
+            <property role="1dT_AB" value="at &lt;code&gt;blockX&lt;/code&gt;, and those starting at a closing break at &lt;code&gt;groupIndent&lt;/code&gt;." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2jwXzmg5W85" role="1B3o_S" />
+      <node concept="10P_77" id="2jwXzmg5W86" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmg5W87" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2jwXzmg5W89" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmg5W8b" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W8c" role="3clF46">
+        <property role="TrG5h" value="wordEnds" />
+        <node concept="10Q1$e" id="2jwXzmg5W8e" role="1tU5fm">
+          <node concept="10Oyi0" id="2jwXzmg5W8g" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W8h" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="2jwXzmg5W8j" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W8k" role="3clF46">
+        <property role="TrG5h" value="blockX" />
+        <node concept="10Oyi0" id="2jwXzmg5W8m" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W8n" role="3clF46">
+        <property role="TrG5h" value="groupIndent" />
+        <node concept="10Oyi0" id="2jwXzmg5W8p" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmg5W8q" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2jwXzmg5W8s" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmg5W8t" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmg5W8u" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmg5W8x" role="3cpWs9">
+            <property role="TrG5h" value="start" />
+            <node concept="10Oyi0" id="2jwXzmg5W8z" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmg5W8$" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmg5W8_" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmg5W8C" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmg5W8E" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmg5W8F" role="33vP2m">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="2dkUwp" id="2jwXzmg5W8G" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmg5W8J" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmg5W8K" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmg5W8N" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmg5W87" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmg5W8O" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmg5W8P" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmg5W8R" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmg5W8S" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmg5W8T" role="3cqZAp">
+              <node concept="22lmx$" id="2jwXzmg5W8W" role="3clFbw">
+                <node concept="3clFbC" id="2jwXzmg5W8Z" role="3uHU7B">
+                  <node concept="37vLTw" id="2jwXzmg5W92" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+                  </node>
+                  <node concept="2OqwBi" id="2jwXzmg5W93" role="3uHU7w">
+                    <node concept="37vLTw" id="2jwXzmg5W96" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmg5W87" resolve="words" />
+                    </node>
+                    <node concept="34oBXx" id="2jwXzmg5W97" role="2OqNvi" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="2jwXzmg5W98" role="3uHU7w">
+                  <node concept="1y4W85" id="2jwXzmg5W9b" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmg5W9e" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmg5W87" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmg5W9f" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmg5W9g" role="2OqNvi">
+                    <ref role="37wK5l" node="2Z1i4czd0xW" resolve="breaksBefore" />
+                    <node concept="37vLTw" id="2jwXzmg5W9h" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmg5W8h" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmg5W9i" role="3clFbx">
+                <node concept="3cpWs8" id="2jwXzmg5W9j" role="3cqZAp">
+                  <node concept="3cpWsn" id="2jwXzmg5W9m" role="3cpWs9">
+                    <property role="TrG5h" value="end" />
+                    <node concept="10Oyi0" id="2jwXzmg5W9o" role="1tU5fm" />
+                    <node concept="AH0OO" id="2jwXzmg5W9p" role="33vP2m">
+                      <node concept="37vLTw" id="2jwXzmg5W9s" role="AHHXb">
+                        <ref role="3cqZAo" node="2jwXzmg5W8c" resolve="wordEnds" />
+                      </node>
+                      <node concept="3cpWsd" id="2jwXzmg5W9t" role="AHEQo">
+                        <node concept="37vLTw" id="2jwXzmg5W9w" role="3uHU7B">
+                          <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmg5W9x" role="3uHU7w">
+                          <property role="3cmrfH" value="1" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2jwXzmg5W9y" role="3cqZAp">
+                  <node concept="3eOSWO" id="2jwXzmg5W9_" role="3clFbw">
+                    <node concept="37vLTw" id="2jwXzmg5W9C" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmg5W8x" resolve="start" />
+                    </node>
+                    <node concept="3cmrfG" id="2jwXzmg5W9D" role="3uHU7w">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmg5W9E" role="3clFbx">
+                    <node concept="3cpWs8" id="2jwXzmg5W9F" role="3cqZAp">
+                      <node concept="3cpWsn" id="2jwXzmg5W9I" role="3cpWs9">
+                        <property role="TrG5h" value="partX" />
+                        <node concept="10Oyi0" id="2jwXzmg5W9K" role="1tU5fm" />
+                        <node concept="1eOMI4" id="2jwXzmg5W9L" role="33vP2m">
+                          <node concept="3K4zz7" id="2jwXzmg5W9N" role="1eOMHV">
+                            <node concept="2OqwBi" id="2jwXzmg5W9R" role="3K4Cdx">
+                              <node concept="1y4W85" id="2jwXzmg5W9U" role="2Oq$k0">
+                                <node concept="37vLTw" id="2jwXzmg5W9X" role="1y566C">
+                                  <ref role="3cqZAo" node="2jwXzmg5W87" resolve="words" />
+                                </node>
+                                <node concept="37vLTw" id="2jwXzmg5W9Y" role="1y58nS">
+                                  <ref role="3cqZAo" node="2jwXzmg5W8x" resolve="start" />
+                                </node>
+                              </node>
+                              <node concept="liA8E" id="2jwXzmg5W9Z" role="2OqNvi">
+                                <ref role="37wK5l" node="2Z1i4c$SY3m" resolve="isClosingBreak" />
+                                <node concept="37vLTw" id="2jwXzmg5Wa0" role="37wK5m">
+                                  <ref role="3cqZAo" node="2jwXzmg5W8h" resolve="group" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmg5Wa1" role="3K4E3e">
+                              <ref role="3cqZAo" node="2jwXzmg5W8n" resolve="groupIndent" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmg5Wa2" role="3K4GZi">
+                              <ref role="3cqZAo" node="2jwXzmg5W8k" resolve="blockX" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="2jwXzmg5Wa3" role="3cqZAp">
+                      <node concept="37vLTI" id="2jwXzmg5Wa5" role="3clFbG">
+                        <node concept="37vLTw" id="2jwXzmg5Wa8" role="37vLTJ">
+                          <ref role="3cqZAo" node="2jwXzmg5W9m" resolve="end" />
+                        </node>
+                        <node concept="3cpWs3" id="2jwXzmg5Wa9" role="37vLTx">
+                          <node concept="3cpWsd" id="2jwXzmg5Wac" role="3uHU7B">
+                            <node concept="37vLTw" id="2jwXzmg5Waf" role="3uHU7B">
+                              <ref role="3cqZAo" node="2jwXzmg5W9m" resolve="end" />
+                            </node>
+                            <node concept="1eOMI4" id="2jwXzmg5Wag" role="3uHU7w">
+                              <node concept="3cpWsd" id="2jwXzmg5Wai" role="1eOMHV">
+                                <node concept="AH0OO" id="2jwXzmg5Wal" role="3uHU7B">
+                                  <node concept="37vLTw" id="2jwXzmg5Wao" role="AHHXb">
+                                    <ref role="3cqZAo" node="2jwXzmg5W8c" resolve="wordEnds" />
+                                  </node>
+                                  <node concept="37vLTw" id="2jwXzmg5Wap" role="AHEQo">
+                                    <ref role="3cqZAo" node="2jwXzmg5W8x" resolve="start" />
+                                  </node>
+                                </node>
+                                <node concept="2OqwBi" id="2jwXzmg5Waq" role="3uHU7w">
+                                  <node concept="1y4W85" id="2jwXzmg5Wat" role="2Oq$k0">
+                                    <node concept="37vLTw" id="2jwXzmg5Waw" role="1y566C">
+                                      <ref role="3cqZAo" node="2jwXzmg5W87" resolve="words" />
+                                    </node>
+                                    <node concept="37vLTw" id="2jwXzmg5Wax" role="1y58nS">
+                                      <ref role="3cqZAo" node="2jwXzmg5W8x" resolve="start" />
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="2jwXzmg5Way" role="2OqNvi">
+                                    <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="37vLTw" id="2jwXzmg5Waz" role="3uHU7w">
+                            <ref role="3cqZAo" node="2jwXzmg5W9I" resolve="partX" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2jwXzmg5Wa$" role="3cqZAp">
+                  <node concept="3eOSWO" id="2jwXzmg5WaB" role="3clFbw">
+                    <node concept="37vLTw" id="2jwXzmg5WaE" role="3uHU7B">
+                      <ref role="3cqZAo" node="2jwXzmg5W9m" resolve="end" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmg5WaF" role="3uHU7w">
+                      <ref role="3cqZAo" node="2jwXzmg5W8q" resolve="width" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmg5WaG" role="3clFbx">
+                    <node concept="3cpWs6" id="2jwXzmg5WaH" role="3cqZAp">
+                      <node concept="3clFbT" id="2jwXzmg5WaI" role="3cqZAk">
+                        <property role="3clFbU" value="false" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmg5WaJ" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmg5WaL" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmg5WaO" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmg5W8x" resolve="start" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmg5WaP" role="37vLTx">
+                      <ref role="3cqZAo" node="2jwXzmg5W8C" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmg5WaQ" role="3cqZAp">
+          <node concept="3clFbT" id="2jwXzmg5WaS" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmg5WaT" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czQPyg" role="jymVt">
+      <property role="TrG5h" value="getGroupEnd" />
+      <node concept="P$JXv" id="2Z1i4czQPyk" role="lGtFl">
+        <node concept="TZ5HA" id="2Z1i4czQPyl" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czQPym" role="1dT_Ay">
+            <property role="1dT_AB" value="Where the last word of the group ends, together with the words that follow it without a gap, such as closing" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2Z1i4czQPyn" role="TZ5H$">
+          <node concept="1dT_AC" id="2Z1i4czQPyo" role="1dT_Ay">
+            <property role="1dT_AB" value="brackets: they move to the next line with the last part of the group. The group spans the cells below the closest" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOYZTeZ" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOYZTf0" role="1dT_Ay">
+            <property role="1dT_AB" value="common ancestor of the cells that carry it." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="2Z1i4czQPyp" role="1B3o_S" />
+      <node concept="10Oyi0" id="2Z1i4czQPyq" role="3clF45" />
+      <node concept="37vLTG" id="2Z1i4czQPyr" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2Z1i4czQPyt" role="1tU5fm">
+          <node concept="3uibUv" id="2Z1i4czQPyv" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQPyw" role="3clF46">
+        <property role="TrG5h" value="wordEnds" />
+        <node concept="10Q1$e" id="2Z1i4czQPyy" role="1tU5fm">
+          <node concept="10Oyi0" id="2Z1i4czQPy$" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQPy_" role="3clF46">
+        <property role="TrG5h" value="group" />
+        <node concept="3uibUv" id="2Z1i4czQPyB" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czQPyC" role="3clF47">
+        <node concept="3cpWs8" id="2Z1i4czQPyD" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQPyG" role="3cpWs9">
+            <property role="TrG5h" value="scope" />
+            <node concept="3uibUv" id="2Z1i4czQPyI" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="10Nm6u" id="2Z1i4czQPyJ" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="2Gpval" id="2Z1i4czQPyK" role="3cqZAp">
+          <node concept="2GrKxI" id="2Z1i4czQPyO" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="2Z1i4czQPyP" role="2GsD0m">
+            <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="2Z1i4czQPyQ" role="2LFqv$">
+            <node concept="3cpWs8" id="2Z1i4czQPyR" role="3cqZAp">
+              <node concept="3cpWsn" id="2Z1i4czQPyU" role="3cpWs9">
+                <property role="TrG5h" value="point" />
+                <node concept="3uibUv" id="2bkPmS0PzyS" role="1tU5fm">
+                  <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+                </node>
+                <node concept="2OqwBi" id="2Z1i4czQPyX" role="33vP2m">
+                  <node concept="2GrUjf" id="zmSkOQKsvr" role="2Oq$k0">
+                    <ref role="2Gs0qQ" node="2Z1i4czQPyO" resolve="word" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOQKsvs" role="2OqNvi">
+                    <ref role="37wK5l" node="2bkPmS09Onh" resolve="getBreakPoint" />
+                    <node concept="37vLTw" id="zmSkOQKsvt" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czQPy_" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2Z1i4czQPz8" role="3cqZAp">
+              <node concept="3y3z36" id="2Z1i4czQPzb" role="3clFbw">
+                <node concept="37vLTw" id="2Z1i4czQPze" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czQPyU" resolve="point" />
+                </node>
+                <node concept="10Nm6u" id="2bkPmS0PzyT" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2Z1i4czQPzg" role="3clFbx">
+                <node concept="3cpWs8" id="2Z1i4czQPzh" role="3cqZAp">
+                  <node concept="3cpWsn" id="2Z1i4czQPzk" role="3cpWs9">
+                    <property role="TrG5h" value="carrierParent" />
+                    <node concept="3uibUv" id="2Z1i4czQPzm" role="1tU5fm">
+                      <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+                    </node>
+                    <node concept="2OqwBi" id="2Z1i4czQPzn" role="33vP2m">
+                      <node concept="2OqwBi" id="2Z1i4czQPzq" role="2Oq$k0">
+                        <node concept="37vLTw" id="2bkPmS0PzyU" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2Z1i4czQPyU" resolve="point" />
+                        </node>
+                        <node concept="liA8E" id="2Z1i4czQPzu" role="2OqNvi">
+                          <ref role="37wK5l" node="2bkPmRZTA8V" resolve="getCarrier" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="2Z1i4czQPzw" role="2OqNvi">
+                        <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2Z1i4czQPzx" role="3cqZAp">
+                  <node concept="37vLTI" id="2Z1i4czQPzz" role="3clFbG">
+                    <node concept="37vLTw" id="2Z1i4czQPzA" role="37vLTJ">
+                      <ref role="3cqZAo" node="2Z1i4czQPyG" resolve="scope" />
+                    </node>
+                    <node concept="1eOMI4" id="2Z1i4czQPzB" role="37vLTx">
+                      <node concept="3K4zz7" id="2Z1i4czQPzD" role="1eOMHV">
+                        <node concept="3clFbC" id="2Z1i4czQPzH" role="3K4Cdx">
+                          <node concept="37vLTw" id="2Z1i4czQPzK" role="3uHU7B">
+                            <ref role="3cqZAo" node="2Z1i4czQPyG" resolve="scope" />
+                          </node>
+                          <node concept="10Nm6u" id="2Z1i4czQPzL" role="3uHU7w" />
+                        </node>
+                        <node concept="37vLTw" id="2Z1i4czQPzM" role="3K4E3e">
+                          <ref role="3cqZAo" node="2Z1i4czQPzk" resolve="carrierParent" />
+                        </node>
+                        <node concept="1rXfSq" id="2Z1i4czQPzN" role="3K4GZi">
+                          <ref role="37wK5l" node="2Z1i4czQP$R" resolve="getCommonAncestor" />
+                          <node concept="37vLTw" id="2Z1i4czQPzO" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czQPyG" resolve="scope" />
+                          </node>
+                          <node concept="37vLTw" id="2Z1i4czQPzP" role="37wK5m">
+                            <ref role="3cqZAo" node="2Z1i4czQPzk" resolve="carrierParent" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2Z1i4czQPzQ" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQPzT" role="3cpWs9">
+            <property role="TrG5h" value="last" />
+            <node concept="10Oyi0" id="2Z1i4czQPzV" role="1tU5fm" />
+            <node concept="3cmrfG" id="2Z1i4czQPzW" role="33vP2m">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2Z1i4czQPzX" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQP$0" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2Z1i4czQP$2" role="1tU5fm" />
+            <node concept="3cmrfG" id="2Z1i4czQP$3" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2Z1i4czQP$4" role="1Dwp0S">
+            <node concept="37vLTw" id="2Z1i4czQP$7" role="3uHU7B">
+              <ref role="3cqZAo" node="2Z1i4czQP$0" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2Z1i4czQP$8" role="3uHU7w">
+              <node concept="37vLTw" id="2Z1i4czQP$b" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+              </node>
+              <node concept="34oBXx" id="2Z1i4czQP$c" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2Z1i4czQP$d" role="1Dwrff">
+            <node concept="37vLTw" id="2Z1i4czQP$f" role="2$L3a6">
+              <ref role="3cqZAo" node="2Z1i4czQP$0" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czQP$g" role="2LFqv$">
+            <node concept="3clFbJ" id="2Z1i4czQP$h" role="3cqZAp">
+              <node concept="22lmx$" id="2Z1i4czQP$k" role="3clFbw">
+                <node concept="3clFbC" id="2Z1i4czQP$n" role="3uHU7B">
+                  <node concept="37vLTw" id="2Z1i4czQP$q" role="3uHU7B">
+                    <ref role="3cqZAo" node="2Z1i4czQPyG" resolve="scope" />
+                  </node>
+                  <node concept="10Nm6u" id="2Z1i4czQP$r" role="3uHU7w" />
+                </node>
+                <node concept="1rXfSq" id="2Z1i4czQP$s" role="3uHU7w">
+                  <ref role="37wK5l" node="2Z1i4czQP_A" resolve="isAncestorOrSelf" />
+                  <node concept="37vLTw" id="2Z1i4czQP$t" role="37wK5m">
+                    <ref role="3cqZAo" node="2Z1i4czQPyG" resolve="scope" />
+                  </node>
+                  <node concept="2OqwBi" id="2Z1i4czQP$u" role="37wK5m">
+                    <node concept="1y4W85" id="2Z1i4czQP$x" role="2Oq$k0">
+                      <node concept="37vLTw" id="2Z1i4czQP$$" role="1y566C">
+                        <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+                      </node>
+                      <node concept="37vLTw" id="2Z1i4czQP$_" role="1y58nS">
+                        <ref role="3cqZAo" node="2Z1i4czQP$0" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czQP$A" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czQP$B" role="3clFbx">
+                <node concept="3clFbF" id="2Z1i4czQP$C" role="3cqZAp">
+                  <node concept="37vLTI" id="2Z1i4czQP$E" role="3clFbG">
+                    <node concept="37vLTw" id="2Z1i4czQP$H" role="37vLTJ">
+                      <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOYZTf1" role="37vLTx">
+                      <ref role="3cqZAo" node="2Z1i4czQP$0" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOYZTf2" role="3cqZAp">
+          <node concept="3clFbC" id="zmSkOYZTf5" role="3clFbw">
+            <node concept="37vLTw" id="zmSkOYZTf8" role="3uHU7B">
+              <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+            </node>
+            <node concept="3cmrfG" id="zmSkOYZTf9" role="3uHU7w">
+              <property role="3cmrfH" value="-1" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOYZTfa" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOYZTfb" role="3cqZAp">
+              <node concept="3cmrfG" id="zmSkOYZTfc" role="3cqZAk">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="zmSkOZr7vz" role="3cqZAp">
+          <node concept="1Wc70l" id="zmSkOZr7vA" role="2$JKZa">
+            <node concept="3eOVzh" id="zmSkOZr7vD" role="3uHU7B">
+              <node concept="3cpWs3" id="zmSkOZr7vG" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOZr7vJ" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+                </node>
+                <node concept="3cmrfG" id="zmSkOZr7vK" role="3uHU7w">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="zmSkOZr7vL" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOZr7vO" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+                </node>
+                <node concept="34oBXx" id="zmSkOZr7vP" role="2OqNvi" />
+              </node>
+            </node>
+            <node concept="3clFbC" id="zmSkOZr7vQ" role="3uHU7w">
+              <node concept="1rXfSq" id="zmSkOZr7vT" role="3uHU7B">
+                <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
+                <node concept="2OqwBi" id="zmSkOZr7vU" role="37wK5m">
+                  <node concept="1y4W85" id="zmSkOZr7vX" role="2Oq$k0">
+                    <node concept="37vLTw" id="zmSkOZr7w0" role="1y566C">
+                      <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+                    </node>
+                    <node concept="37vLTw" id="zmSkOZr7w1" role="1y58nS">
+                      <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="zmSkOZr7w2" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="zmSkOZr7w3" role="37wK5m">
+                  <node concept="1y4W85" id="zmSkOZr7w6" role="2Oq$k0">
+                    <node concept="37vLTw" id="zmSkOZr7w9" role="1y566C">
+                      <ref role="3cqZAo" node="2Z1i4czQPyr" resolve="words" />
+                    </node>
+                    <node concept="3cpWs3" id="zmSkOZr7wa" role="1y58nS">
+                      <node concept="37vLTw" id="zmSkOZr7wd" role="3uHU7B">
+                        <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+                      </node>
+                      <node concept="3cmrfG" id="zmSkOZr7we" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="zmSkOZr7wf" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cmrfG" id="zmSkOZr7wg" role="3uHU7w">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOZr7wh" role="2LFqv$">
+            <node concept="3clFbF" id="zmSkOZr7wi" role="3cqZAp">
+              <node concept="3uNrnE" id="zmSkOZr7wk" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOZr7wm" role="2$L3a6">
+                  <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOYZTg1" role="3cqZAp">
+          <node concept="AH0OO" id="zmSkOYZTg3" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOYZTg6" role="AHHXb">
+              <ref role="3cqZAo" node="2Z1i4czQPyw" resolve="wordEnds" />
+            </node>
+            <node concept="37vLTw" id="zmSkOYZTg7" role="AHEQo">
+              <ref role="3cqZAo" node="2Z1i4czQPzT" resolve="last" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czQP$Q" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czQP$R" role="jymVt">
+      <property role="TrG5h" value="getCommonAncestor" />
+      <node concept="3Tmbuc" id="2Z1i4czQP$V" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4czQP$W" role="3clF45">
+        <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQP$X" role="3clF46">
+        <property role="TrG5h" value="a" />
+        <node concept="3uibUv" id="2Z1i4czQP$Z" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQP_0" role="3clF46">
+        <property role="TrG5h" value="b" />
+        <node concept="3uibUv" id="2Z1i4czQP_2" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czQP_3" role="3clF47">
+        <node concept="1Dw8fO" id="2Z1i4czQP_4" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQP_7" role="1Duv9x">
+            <property role="TrG5h" value="candidate" />
+            <node concept="3uibUv" id="2Z1i4czQP_9" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="37vLTw" id="2Z1i4czQP_a" role="33vP2m">
+              <ref role="3cqZAo" node="2Z1i4czQP$X" resolve="a" />
+            </node>
+          </node>
+          <node concept="3y3z36" id="2Z1i4czQP_b" role="1Dwp0S">
+            <node concept="37vLTw" id="2Z1i4czQP_e" role="3uHU7B">
+              <ref role="3cqZAo" node="2Z1i4czQP_7" resolve="candidate" />
+            </node>
+            <node concept="10Nm6u" id="2Z1i4czQP_f" role="3uHU7w" />
+          </node>
+          <node concept="37vLTI" id="2Z1i4czQP_g" role="1Dwrff">
+            <node concept="37vLTw" id="2Z1i4czQP_j" role="37vLTJ">
+              <ref role="3cqZAo" node="2Z1i4czQP_7" resolve="candidate" />
+            </node>
+            <node concept="2OqwBi" id="2Z1i4czQP_k" role="37vLTx">
+              <node concept="37vLTw" id="2Z1i4czQP_n" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czQP_7" resolve="candidate" />
+              </node>
+              <node concept="liA8E" id="2Z1i4czQP_o" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czQP_p" role="2LFqv$">
+            <node concept="3clFbJ" id="2Z1i4czQP_q" role="3cqZAp">
+              <node concept="1rXfSq" id="2Z1i4czQP_t" role="3clFbw">
+                <ref role="37wK5l" node="2Z1i4czQP_A" resolve="isAncestorOrSelf" />
+                <node concept="37vLTw" id="2Z1i4czQP_u" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czQP_7" resolve="candidate" />
+                </node>
+                <node concept="37vLTw" id="2Z1i4czQP_v" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czQP_0" resolve="b" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czQP_w" role="3clFbx">
+                <node concept="3cpWs6" id="2Z1i4czQP_x" role="3cqZAp">
+                  <node concept="37vLTw" id="2Z1i4czQP_y" role="3cqZAk">
+                    <ref role="3cqZAo" node="2Z1i4czQP_7" resolve="candidate" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2Z1i4czQP_z" role="3cqZAp">
+          <node concept="10Nm6u" id="2Z1i4czQP_$" role="3cqZAk" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czQP__" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czQP_A" role="jymVt">
+      <property role="TrG5h" value="isAncestorOrSelf" />
+      <node concept="3Tmbuc" id="2Z1i4czQP_E" role="1B3o_S" />
+      <node concept="10P_77" id="2Z1i4czQP_F" role="3clF45" />
+      <node concept="37vLTG" id="2Z1i4czQP_G" role="3clF46">
+        <property role="TrG5h" value="ancestor" />
+        <node concept="3uibUv" id="2Z1i4czQP_I" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czQP_J" role="3clF46">
+        <property role="TrG5h" value="layoutable" />
+        <node concept="3uibUv" id="2Z1i4czQP_L" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czQP_M" role="3clF47">
+        <node concept="1Dw8fO" id="2Z1i4czQP_N" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czQP_Q" role="1Duv9x">
+            <property role="TrG5h" value="current" />
+            <node concept="3uibUv" id="2Z1i4czQP_S" role="1tU5fm">
+              <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+            </node>
+            <node concept="37vLTw" id="2Z1i4czQP_T" role="33vP2m">
+              <ref role="3cqZAo" node="2Z1i4czQP_J" resolve="layoutable" />
+            </node>
+          </node>
+          <node concept="3y3z36" id="2Z1i4czQP_U" role="1Dwp0S">
+            <node concept="37vLTw" id="2Z1i4czQP_X" role="3uHU7B">
+              <ref role="3cqZAo" node="2Z1i4czQP_Q" resolve="current" />
+            </node>
+            <node concept="10Nm6u" id="2Z1i4czQP_Y" role="3uHU7w" />
+          </node>
+          <node concept="37vLTI" id="2Z1i4czQP_Z" role="1Dwrff">
+            <node concept="37vLTw" id="2Z1i4czQPA2" role="37vLTJ">
+              <ref role="3cqZAo" node="2Z1i4czQP_Q" resolve="current" />
+            </node>
+            <node concept="2OqwBi" id="2Z1i4czQPA3" role="37vLTx">
+              <node concept="37vLTw" id="2Z1i4czQPA6" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czQP_Q" resolve="current" />
+              </node>
+              <node concept="liA8E" id="2Z1i4czQPA7" role="2OqNvi">
+                <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czQPA8" role="2LFqv$">
+            <node concept="3clFbJ" id="2Z1i4czQPA9" role="3cqZAp">
+              <node concept="3clFbC" id="2Z1i4czQPAc" role="3clFbw">
+                <node concept="37vLTw" id="2Z1i4czQPAf" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czQP_Q" resolve="current" />
+                </node>
+                <node concept="37vLTw" id="2Z1i4czQPAg" role="3uHU7w">
+                  <ref role="3cqZAo" node="2Z1i4czQP_G" resolve="ancestor" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czQPAh" role="3clFbx">
+                <node concept="3cpWs6" id="2Z1i4czQPAi" role="3cqZAp">
+                  <node concept="3clFbT" id="2Z1i4czQPAj" role="3cqZAk">
+                    <property role="3clFbU" value="true" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2Z1i4czQPAk" role="3cqZAp">
+          <node concept="3clFbT" id="2Z1i4czQPAl" role="3cqZAk">
+            <property role="3clFbU" value="false" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czQPAm" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0pP" role="jymVt">
+      <property role="TrG5h" value="getContinuationIndent" />
+      <node concept="3Tmbuc" id="2Z1i4czd0pT" role="1B3o_S" />
+      <node concept="10Oyi0" id="2Z1i4czd0pU" role="3clF45" />
+      <node concept="3clFbS" id="2Z1i4czd0pV" role="3clF47">
+        <node concept="3clFbF" id="2Z1i4czd0pW" role="3cqZAp">
+          <node concept="1rXfSq" id="2Z1i4c$SY1X" role="3clFbG">
+            <ref role="37wK5l" node="3Osd_yx9zUY" resolve="getIndentSize" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0q5" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0q6" role="jymVt">
+      <property role="TrG5h" value="shrinkLastWordIfTooWide" />
+      <node concept="3Tmbuc" id="2Z1i4czd0qa" role="1B3o_S" />
+      <node concept="3cqZAl" id="2Z1i4czd0qb" role="3clF45" />
+      <node concept="37vLTG" id="2Z1i4czd0qc" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="2Z1i4czd0qe" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0qf" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2Z1i4czd0qh" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4czd0qi" role="3clF47">
+        <node concept="3clFbJ" id="2Z1i4czd0qj" role="3cqZAp">
+          <node concept="3eOSWO" id="2Z1i4czd0qm" role="3clFbw">
+            <node concept="2OqwBi" id="2Z1i4czd0qp" role="3uHU7B">
+              <node concept="2OqwBi" id="2Z1i4czd0qs" role="2Oq$k0">
+                <node concept="37vLTw" id="2Z1i4czd0qv" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0qc" resolve="text" />
+                </node>
+                <node concept="liA8E" id="2Z1i4czd0qw" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                </node>
+              </node>
+              <node concept="liA8E" id="2Z1i4czd0qx" role="2OqNvi">
+                <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="2Z1i4czd0qy" role="3uHU7w">
+              <ref role="3cqZAo" node="2Z1i4czd0qf" resolve="width" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Z1i4czd0qz" role="3clFbx">
+            <node concept="3clFbF" id="2Z1i4czd0q$" role="3cqZAp">
+              <node concept="2OqwBi" id="2Z1i4czd0qA" role="3clFbG">
+                <node concept="2OqwBi" id="2Z1i4czd0qD" role="2Oq$k0">
+                  <node concept="2OqwBi" id="2Z1i4czd0qG" role="2Oq$k0">
+                    <node concept="2OqwBi" id="2Z1i4czd0qJ" role="2Oq$k0">
+                      <node concept="37vLTw" id="2Z1i4czd0qM" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Z1i4czd0qc" resolve="text" />
+                      </node>
+                      <node concept="liA8E" id="2Z1i4czd0qN" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czd0qO" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx02Zh" resolve="getWords" />
+                    </node>
+                  </node>
+                  <node concept="1yVyf7" id="2Z1i4czd0qP" role="2OqNvi" />
+                </node>
+                <node concept="liA8E" id="2Z1i4czd0qQ" role="2OqNvi">
+                  <ref role="37wK5l" node="vtaHb5Y_ha" resolve="update" />
+                  <node concept="3cpWsd" id="2Z1i4czd0qR" role="37wK5m">
+                    <node concept="37vLTw" id="2Z1i4czd0qU" role="3uHU7B">
+                      <ref role="3cqZAo" node="2Z1i4czd0qf" resolve="width" />
+                    </node>
+                    <node concept="2OqwBi" id="2Z1i4czd0qV" role="3uHU7w">
+                      <node concept="2OqwBi" id="2Z1i4czd0qY" role="2Oq$k0">
+                        <node concept="37vLTw" id="2Z1i4czd0r1" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2Z1i4czd0qc" resolve="text" />
+                        </node>
+                        <node concept="liA8E" id="2Z1i4czd0r2" role="2OqNvi">
+                          <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="2Z1i4czd0r3" role="2OqNvi">
+                        <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2Z1i4czd0r4" role="3cqZAp">
+              <node concept="2OqwBi" id="2Z1i4czd0r6" role="3clFbG">
+                <node concept="2OqwBi" id="2Z1i4czd0r9" role="2Oq$k0">
+                  <node concept="37vLTw" id="2Z1i4czd0rc" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2Z1i4czd0qc" resolve="text" />
+                  </node>
+                  <node concept="liA8E" id="2Z1i4czd0rd" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="2Z1i4czd0re" role="2OqNvi">
+                  <ref role="37wK5l" node="6MTGs0o0OOb" resolve="recalucateWidth" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="zmSkOVbw9$" role="jymVt">
+      <property role="TrG5h" value="fitLastWordIntoLine" />
+      <node concept="P$JXv" id="zmSkOVbw9C" role="lGtFl">
+        <node concept="TZ5HA" id="zmSkOVbw9D" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOVbw9E" role="1dT_Ay">
+            <property role="1dT_AB" value="Lays out the last word of the current line with the width that is left on the line, if that is all it needs to fit." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOVbw9F" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOVbw9G" role="1dT_Ay">
+            <property role="1dT_AB" value="A word that fills the width it is given, such as a grid whose cells wrap their text, is too wide for the rest of a" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOVbw9H" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOVbw9I" role="1dT_Ay">
+            <property role="1dT_AB" value="line when measured with the width of a whole line. It stays on the line if it fits there and a line break before it" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOVbw9J" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOVbw9K" role="1dT_Ay">
+            <property role="1dT_AB" value="would not make it any shorter, because it doesn't get more width on the wrapped line or wraps its content just as" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="zmSkOVJvex" role="TZ5H$">
+          <node concept="1dT_AC" id="zmSkOVJvey" role="1dT_Ay">
+            <property role="1dT_AB" value="much there." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tmbuc" id="zmSkOVbw9L" role="1B3o_S" />
+      <node concept="3cqZAl" id="zmSkOVbw9M" role="3clF45" />
+      <node concept="37vLTG" id="zmSkOVbw9N" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="3uibUv" id="zmSkOVbw9P" role="1tU5fm">
+          <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="zmSkOVbw9Q" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="zmSkOVbw9S" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="zmSkOVbw9T" role="3clF47">
+        <node concept="3cpWs8" id="zmSkOVbw9U" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOVbw9X" role="3cpWs9">
+            <property role="TrG5h" value="line" />
+            <node concept="3uibUv" id="zmSkOVbw9Z" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOVbwa0" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOVbwa3" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOVbw9N" resolve="text" />
+              </node>
+              <node concept="liA8E" id="zmSkOVbwa4" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOVbwa5" role="3cqZAp">
+          <node concept="22lmx$" id="zmSkOVbwa8" role="3clFbw">
+            <node concept="3eOVzh" id="zmSkOVbwab" role="3uHU7B">
+              <node concept="2OqwBi" id="zmSkOVbwae" role="3uHU7B">
+                <node concept="2OqwBi" id="zmSkOVbwah" role="2Oq$k0">
+                  <node concept="37vLTw" id="zmSkOVbwak" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOVbwal" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx02Zh" resolve="getWords" />
+                  </node>
+                </node>
+                <node concept="34oBXx" id="zmSkOVbwam" role="2OqNvi" />
+              </node>
+              <node concept="3cmrfG" id="zmSkOVbwan" role="3uHU7w">
+                <property role="3cmrfH" value="2" />
+              </node>
+            </node>
+            <node concept="2dkUwp" id="zmSkOVbwao" role="3uHU7w">
+              <node concept="2OqwBi" id="zmSkOVbwar" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOVbwau" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+                </node>
+                <node concept="liA8E" id="zmSkOVbwav" role="2OqNvi">
+                  <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="zmSkOVbwaw" role="3uHU7w">
+                <ref role="3cqZAo" node="zmSkOVbw9Q" resolve="width" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOVbwax" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOVbway" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOVbwaz" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOVbwaA" role="3cpWs9">
+            <property role="TrG5h" value="last" />
+            <node concept="3uibUv" id="zmSkOVbwaC" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+            </node>
+            <node concept="2OqwBi" id="zmSkOVbwaD" role="33vP2m">
+              <node concept="2OqwBi" id="zmSkOVbwaG" role="2Oq$k0">
+                <node concept="37vLTw" id="zmSkOVbwaJ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+                </node>
+                <node concept="liA8E" id="zmSkOVbwaK" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yx02Zh" resolve="getWords" />
+                </node>
+              </node>
+              <node concept="1yVyf7" id="zmSkOVbwaL" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOVbwaM" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOVbwaP" role="3cpWs9">
+            <property role="TrG5h" value="available" />
+            <node concept="10Oyi0" id="zmSkOVbwaR" role="1tU5fm" />
+            <node concept="3cpWsd" id="zmSkOVbwaS" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOVbwaV" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOVbw9Q" resolve="width" />
+              </node>
+              <node concept="1eOMI4" id="zmSkOVbwaW" role="3uHU7w">
+                <node concept="3cpWsd" id="zmSkOVbwaY" role="1eOMHV">
+                  <node concept="2OqwBi" id="zmSkOVbwb1" role="3uHU7B">
+                    <node concept="37vLTw" id="zmSkOVbwb4" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOVbwb5" role="2OqNvi">
+                      <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="zmSkOVbwb6" role="3uHU7w">
+                    <node concept="37vLTw" id="zmSkOVbwb9" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOVbwba" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOVbwbb" role="3cqZAp">
+          <node concept="22lmx$" id="zmSkOVJvez" role="3clFbw">
+            <node concept="2dkUwp" id="zmSkOVJveA" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkOVJveD" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+              </node>
+              <node concept="3cmrfG" id="zmSkOVJveE" role="3uHU7w">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+            <node concept="2d3UOw" id="zmSkOVJveF" role="3uHU7w">
+              <node concept="37vLTw" id="zmSkOVJveI" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOVJveJ" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOVJveM" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+                </node>
+                <node concept="liA8E" id="zmSkOVJveN" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOVbwbj" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOVbwbk" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOVbwbl" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOVbwbo" role="3cpWs9">
+            <property role="TrG5h" value="trial" />
+            <node concept="3uibUv" id="zmSkOVbwbq" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+            </node>
+            <node concept="2ShNRf" id="zmSkOVbwbr" role="33vP2m">
+              <node concept="1pGfFk" id="zmSkOVbwbt" role="2ShVmc">
+                <ref role="37wK5l" node="2jwXzmlQn_1" resolve="IndentLayout.Word" />
+                <node concept="37vLTw" id="zmSkOVbwbu" role="37wK5m">
+                  <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOVbwbv" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOVbwbx" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOVbwb$" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOVbwbo" resolve="trial" />
+            </node>
+            <node concept="liA8E" id="zmSkOVbwb_" role="2OqNvi">
+              <ref role="37wK5l" node="vtaHb5Y_ha" resolve="update" />
+              <node concept="37vLTw" id="zmSkOVbwbA" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOVbwbB" role="3cqZAp">
+          <node concept="3eOSWO" id="zmSkOVJveO" role="3clFbw">
+            <node concept="2OqwBi" id="zmSkOVJveR" role="3uHU7B">
+              <node concept="37vLTw" id="zmSkOVJveU" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOVbwbo" resolve="trial" />
+              </node>
+              <node concept="liA8E" id="zmSkOVJveV" role="2OqNvi">
+                <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="zmSkOVJveW" role="3uHU7w">
+              <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOVbwc3" role="3clFbx">
+            <node concept="3cpWs6" id="zmSkOVJveX" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="zmSkOVJveY" role="3cqZAp">
+          <node concept="3cpWsn" id="zmSkOVJvf1" role="3cpWs9">
+            <property role="TrG5h" value="wrappedWidth" />
+            <node concept="10Oyi0" id="zmSkOVJvf3" role="1tU5fm" />
+            <node concept="3cpWsd" id="zmSkOVJvf4" role="33vP2m">
+              <node concept="37vLTw" id="zmSkOVJvf7" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOVbw9Q" resolve="width" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOVJvf8" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOVJvfb" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+                </node>
+                <node concept="liA8E" id="zmSkOVJvfc" role="2OqNvi">
+                  <ref role="37wK5l" node="zmSkOVBDCZ" resolve="getWrapIndent" />
+                  <node concept="37vLTw" id="zmSkOVJvfd" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="zmSkOVJvfe" role="3cqZAp">
+          <node concept="3eOSWO" id="zmSkOVJvfh" role="3clFbw">
+            <node concept="37vLTw" id="zmSkOVJvfk" role="3uHU7B">
+              <ref role="3cqZAo" node="zmSkOVJvf1" resolve="wrappedWidth" />
+            </node>
+            <node concept="37vLTw" id="zmSkOVJvfl" role="3uHU7w">
+              <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="zmSkOVJvfm" role="3clFbx">
+            <node concept="3cpWs8" id="zmSkOVJvfn" role="3cqZAp">
+              <node concept="3cpWsn" id="zmSkOVJvfq" role="3cpWs9">
+                <property role="TrG5h" value="wrapped" />
+                <node concept="3uibUv" id="zmSkOVJvfs" role="1tU5fm">
+                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+                </node>
+                <node concept="2ShNRf" id="zmSkOVJvft" role="33vP2m">
+                  <node concept="1pGfFk" id="zmSkOVJvfv" role="2ShVmc">
+                    <ref role="37wK5l" node="2jwXzmlQn_1" resolve="IndentLayout.Word" />
+                    <node concept="37vLTw" id="zmSkOVJvfw" role="37wK5m">
+                      <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="zmSkOVJvfx" role="3cqZAp">
+              <node concept="2OqwBi" id="zmSkOVJvfz" role="3clFbG">
+                <node concept="37vLTw" id="zmSkOVJvfA" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOVJvfq" resolve="wrapped" />
+                </node>
+                <node concept="liA8E" id="zmSkOVJvfB" role="2OqNvi">
+                  <ref role="37wK5l" node="vtaHb5Y_ha" resolve="update" />
+                  <node concept="37vLTw" id="zmSkOVJvfC" role="37wK5m">
+                    <ref role="3cqZAo" node="zmSkOVJvf1" resolve="wrappedWidth" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="zmSkOVJvfD" role="3cqZAp">
+              <node concept="3eOSWO" id="zmSkOVJvfG" role="3clFbw">
+                <node concept="2OqwBi" id="zmSkOVJvfJ" role="3uHU7B">
+                  <node concept="37vLTw" id="zmSkOVJvfM" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOVbwbo" resolve="trial" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOVJvfN" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npH$aQ1" resolve="getHeight" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="zmSkOVJvfO" role="3uHU7w">
+                  <node concept="37vLTw" id="zmSkOVJvfR" role="2Oq$k0">
+                    <ref role="3cqZAo" node="zmSkOVJvfq" resolve="wrapped" />
+                  </node>
+                  <node concept="liA8E" id="zmSkOVJvfS" role="2OqNvi">
+                    <ref role="37wK5l" node="40e1npH$aQ1" resolve="getHeight" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="zmSkOVJvfT" role="3clFbx">
+                <node concept="3cpWs6" id="zmSkOVJvfU" role="3cqZAp" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOVJvfV" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOVJvfX" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOVJvg0" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOVbwaA" resolve="last" />
+            </node>
+            <node concept="liA8E" id="zmSkOVJvg1" role="2OqNvi">
+              <ref role="37wK5l" node="vtaHb5Y_ha" resolve="update" />
+              <node concept="37vLTw" id="zmSkOVJvg2" role="37wK5m">
+                <ref role="3cqZAo" node="zmSkOVbwaP" resolve="available" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOVJvg3" role="3cqZAp">
+          <node concept="2OqwBi" id="zmSkOVJvg5" role="3clFbG">
+            <node concept="37vLTw" id="zmSkOVJvg8" role="2Oq$k0">
+              <ref role="3cqZAo" node="zmSkOVbw9X" resolve="line" />
+            </node>
+            <node concept="liA8E" id="zmSkOVJvg9" role="2OqNvi">
+              <ref role="37wK5l" node="6MTGs0o0OOb" resolve="recalucateWidth" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4czd0rf" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4czd0rg" role="jymVt">
+      <property role="TrG5h" value="loadTextWithoutBreakGroups" />
+      <node concept="3Tmbuc" id="2Z1i4czd0rk" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4czd0rl" role="3clF45">
+        <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0rm" role="3clF46">
+        <property role="TrG5h" value="width" />
+        <node concept="10Oyi0" id="2Z1i4czd0ro" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2Z1i4czd0rp" role="3clF46">
+        <property role="TrG5h" value="words" />
+        <node concept="_YKpA" id="2Z1i4czd0rr" role="1tU5fm">
+          <node concept="3uibUv" id="2Z1i4czd0rt" role="_ZDj9">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2Z1i4czd0ru" role="3clF47">
+        <node concept="3cpWs8" id="2Z1i4czd0rv" role="3cqZAp">
+          <node concept="3cpWsn" id="2Z1i4czd0ry" role="3cpWs9">
+            <property role="TrG5h" value="text" />
+            <node concept="3uibUv" id="2Z1i4czd0r$" role="1tU5fm">
+              <ref role="3uigEE" node="40e1npHzx6p" resolve="IndentLayout.Text" />
+            </node>
+            <node concept="2ShNRf" id="2Z1i4czd0r_" role="33vP2m">
+              <node concept="1pGfFk" id="2Z1i4czd0rB" role="2ShVmc">
+                <ref role="37wK5l" node="40e1npHzM78" resolve="IndentLayout.Text" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="2Z1i4czd0rC" role="3cqZAp" />
+        <node concept="2Gpval" id="2Z1i4czd0rD" role="3cqZAp">
+          <node concept="2GrKxI" id="2Z1i4czd0rH" role="2Gsz3X">
+            <property role="TrG5h" value="word" />
+          </node>
+          <node concept="37vLTw" id="2Z1i4czd0rI" role="2GsD0m">
+            <ref role="3cqZAo" node="2Z1i4czd0rp" resolve="words" />
+          </node>
+          <node concept="3clFbS" id="2Z1i4czd0rJ" role="2LFqv$">
+            <node concept="3clFbJ" id="2Z1i4czd0rK" role="3cqZAp">
+              <node concept="1Wc70l" id="2Z1i4czd0rN" role="3clFbw">
+                <node concept="3fqX7Q" id="2Z1i4czd0rQ" role="3uHU7B">
+                  <node concept="2OqwBi" id="2Z1i4czd0rS" role="3fr31v">
+                    <node concept="2OqwBi" id="2Z1i4czd0rV" role="2Oq$k0">
+                      <node concept="37vLTw" id="2Z1i4czd0rY" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
+                      </node>
+                      <node concept="liA8E" id="2Z1i4czd0rZ" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czd0s0" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx4ZZ9" resolve="isEmpty" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="2jwXzmlQn$3" role="3uHU7w">
+                  <ref role="37wK5l" node="2jwXzmlQnk7" resolve="hasNewLineBefore" />
+                  <node concept="2OqwBi" id="2jwXzmlQn$4" role="37wK5m">
+                    <node concept="2GrUjf" id="2jwXzmlQn$7" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="2Z1i4czd0rH" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="2jwXzmlQn$8" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czd0s8" role="3clFbx">
+                <node concept="3clFbF" id="2Z1i4czd0s9" role="3cqZAp">
+                  <node concept="2OqwBi" id="2Z1i4czd0sb" role="3clFbG">
+                    <node concept="37vLTw" id="2Z1i4czd0se" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czd0sf" role="2OqNvi">
                       <ref role="37wK5l" node="40e1npHzVfd" resolve="newLine" />
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="1Wc70l" id="3Osd_yx55Dx" role="3clFbw">
-                <node concept="3fqX7Q" id="3Osd_yx58zB" role="3uHU7B">
-                  <node concept="2OqwBi" id="3Osd_yx58zD" role="3fr31v">
-                    <node concept="2OqwBi" id="3Osd_yx58zE" role="2Oq$k0">
-                      <node concept="37vLTw" id="3Osd_yx58zF" role="2Oq$k0">
-                        <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx58zG" role="2OqNvi">
-                        <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="3Osd_yx58zH" role="2OqNvi">
-                      <ref role="37wK5l" node="3Osd_yx4ZZ9" resolve="isEmpty" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="3Osd_yx55DB" role="3uHU7w">
-                  <ref role="37wK5l" to="qxi4:3Osd_yx4QLM" resolve="hasNewLineBefore" />
-                  <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
-                  <node concept="2YIFZM" id="3Osd_yx55DC" role="37wK5m">
-                    <ref role="37wK5l" to="qxi4:3Osd_yx4VxJ" resolve="getEditorCell" />
-                    <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
-                    <node concept="2OqwBi" id="3Osd_yx55DD" role="37wK5m">
-                      <node concept="2GrUjf" id="3Osd_yx55DE" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="40e1npH$0iG" resolve="word" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx55DF" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
             </node>
-            <node concept="3clFbF" id="40e1npH$0ti" role="3cqZAp">
-              <node concept="2OqwBi" id="40e1npH$0uk" role="3clFbG">
-                <node concept="37vLTw" id="40e1npH$0th" role="2Oq$k0">
-                  <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+            <node concept="3clFbF" id="2Z1i4czd0sg" role="3cqZAp">
+              <node concept="2OqwBi" id="2Z1i4czd0si" role="3clFbG">
+                <node concept="37vLTw" id="2Z1i4czd0sl" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                 </node>
-                <node concept="liA8E" id="40e1npH$0xz" role="2OqNvi">
+                <node concept="liA8E" id="2Z1i4czd0sm" role="2OqNvi">
                   <ref role="37wK5l" node="40e1npHzLFu" resolve="addWord" />
-                  <node concept="2GrUjf" id="40e1npH$0yx" role="37wK5m">
-                    <ref role="2Gs0qQ" node="40e1npH$0iG" resolve="word" />
+                  <node concept="2GrUjf" id="2Z1i4czd0sn" role="37wK5m">
+                    <ref role="2Gs0qQ" node="2Z1i4czd0rH" resolve="word" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3clFbF" id="7ndnMNt7SKV" role="3cqZAp">
-              <node concept="1rXfSq" id="7ndnMNt7SKT" role="3clFbG">
+            <node concept="3clFbF" id="2Z1i4czd0so" role="3cqZAp">
+              <node concept="1rXfSq" id="2Z1i4czd0sq" role="3clFbG">
                 <ref role="37wK5l" node="7ndnMNt7zin" resolve="splitLastLineIfToLong" />
-                <node concept="37vLTw" id="7ndnMNt7US3" role="37wK5m">
-                  <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+                <node concept="37vLTw" id="2Z1i4czd0sr" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                 </node>
-                <node concept="37vLTw" id="7ndnMNt7UVe" role="37wK5m">
-                  <ref role="3cqZAo" node="40e1npHzAaZ" resolve="width" />
+                <node concept="37vLTw" id="2Z1i4czd0ss" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0rm" resolve="width" />
                 </node>
               </node>
             </node>
-            <node concept="3clFbJ" id="vtaHb5Z3IB" role="3cqZAp">
-              <node concept="3clFbS" id="vtaHb5Z3ID" role="3clFbx">
-                <node concept="3clFbF" id="vtaHb5Z4hu" role="3cqZAp">
-                  <node concept="2OqwBi" id="vtaHb5Z5so" role="3clFbG">
-                    <node concept="2OqwBi" id="vtaHb5Z4$A" role="2Oq$k0">
-                      <node concept="2OqwBi" id="vtaHb5Z4nR" role="2Oq$k0">
-                        <node concept="2OqwBi" id="vtaHb5Z4jq" role="2Oq$k0">
-                          <node concept="37vLTw" id="vtaHb5Z4hs" role="2Oq$k0">
-                            <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+            <node concept="3clFbJ" id="2Z1i4czd0st" role="3cqZAp">
+              <node concept="3eOSWO" id="2Z1i4czd0sw" role="3clFbw">
+                <node concept="2OqwBi" id="2Z1i4czd0sz" role="3uHU7B">
+                  <node concept="2OqwBi" id="2Z1i4czd0sA" role="2Oq$k0">
+                    <node concept="37vLTw" id="2Z1i4czd0sD" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
+                    </node>
+                    <node concept="liA8E" id="2Z1i4czd0sE" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2Z1i4czd0sF" role="2OqNvi">
+                    <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="2Z1i4czd0sG" role="3uHU7w">
+                  <ref role="3cqZAo" node="2Z1i4czd0rm" resolve="width" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2Z1i4czd0sH" role="3clFbx">
+                <node concept="3clFbF" id="2Z1i4czd0sI" role="3cqZAp">
+                  <node concept="2OqwBi" id="2Z1i4czd0sK" role="3clFbG">
+                    <node concept="2OqwBi" id="2Z1i4czd0sN" role="2Oq$k0">
+                      <node concept="2OqwBi" id="2Z1i4czd0sQ" role="2Oq$k0">
+                        <node concept="2OqwBi" id="2Z1i4czd0sT" role="2Oq$k0">
+                          <node concept="37vLTw" id="2Z1i4czd0sW" role="2Oq$k0">
+                            <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                           </node>
-                          <node concept="liA8E" id="vtaHb5Z4n7" role="2OqNvi">
+                          <node concept="liA8E" id="2Z1i4czd0sX" role="2OqNvi">
                             <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
                           </node>
                         </node>
-                        <node concept="liA8E" id="vtaHb5Z4s4" role="2OqNvi">
+                        <node concept="liA8E" id="2Z1i4czd0sY" role="2OqNvi">
                           <ref role="37wK5l" node="3Osd_yx02Zh" resolve="getWords" />
                         </node>
                       </node>
-                      <node concept="1yVyf7" id="vtaHb5Z4XF" role="2OqNvi" />
+                      <node concept="1yVyf7" id="2Z1i4czd0sZ" role="2OqNvi" />
                     </node>
-                    <node concept="liA8E" id="vtaHb5Z5xk" role="2OqNvi">
+                    <node concept="liA8E" id="2Z1i4czd0t0" role="2OqNvi">
                       <ref role="37wK5l" node="vtaHb5Y_ha" resolve="update" />
-                      <node concept="3cpWsd" id="vtaHb5Z63v" role="37wK5m">
-                        <node concept="37vLTw" id="vtaHb5Z67W" role="3uHU7B">
-                          <ref role="3cqZAo" node="40e1npHzAaZ" resolve="width" />
+                      <node concept="3cpWsd" id="2Z1i4czd0t1" role="37wK5m">
+                        <node concept="37vLTw" id="2Z1i4czd0t4" role="3uHU7B">
+                          <ref role="3cqZAo" node="2Z1i4czd0rm" resolve="width" />
                         </node>
-                        <node concept="2OqwBi" id="vtaHb5Z5Sc" role="3uHU7w">
-                          <node concept="2OqwBi" id="vtaHb5Z5M1" role="2Oq$k0">
-                            <node concept="37vLTw" id="vtaHb5Z5IK" role="2Oq$k0">
-                              <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+                        <node concept="2OqwBi" id="2Z1i4czd0t5" role="3uHU7w">
+                          <node concept="2OqwBi" id="2Z1i4czd0t8" role="2Oq$k0">
+                            <node concept="37vLTw" id="2Z1i4czd0tb" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                             </node>
-                            <node concept="liA8E" id="vtaHb5Z5Q$" role="2OqNvi">
+                            <node concept="liA8E" id="2Z1i4czd0tc" role="2OqNvi">
                               <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
                             </node>
                           </node>
-                          <node concept="liA8E" id="vtaHb5Z5Xb" role="2OqNvi">
+                          <node concept="liA8E" id="2Z1i4czd0td" role="2OqNvi">
                             <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
                           </node>
                         </node>
@@ -9119,118 +21660,92 @@
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbF" id="6MTGs0o0lyE" role="3cqZAp">
-                  <node concept="2OqwBi" id="6MTGs0o0Cih" role="3clFbG">
-                    <node concept="2OqwBi" id="6MTGs0o0q2a" role="2Oq$k0">
-                      <node concept="37vLTw" id="6MTGs0o0lyC" role="2Oq$k0">
-                        <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+                <node concept="3clFbF" id="2Z1i4czd0te" role="3cqZAp">
+                  <node concept="2OqwBi" id="2Z1i4czd0tg" role="3clFbG">
+                    <node concept="2OqwBi" id="2Z1i4czd0tj" role="2Oq$k0">
+                      <node concept="37vLTw" id="2Z1i4czd0tm" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                       </node>
-                      <node concept="liA8E" id="6MTGs0o0ywW" role="2OqNvi">
+                      <node concept="liA8E" id="2Z1i4czd0tn" role="2OqNvi">
                         <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
                       </node>
                     </node>
-                    <node concept="liA8E" id="6MTGs0o1yZp" role="2OqNvi">
+                    <node concept="liA8E" id="2Z1i4czd0to" role="2OqNvi">
                       <ref role="37wK5l" node="6MTGs0o0OOb" resolve="recalucateWidth" />
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="3eOSWO" id="vtaHb5Z4aN" role="3clFbw">
-                <node concept="37vLTw" id="vtaHb5Z4dS" role="3uHU7w">
-                  <ref role="3cqZAo" node="40e1npHzAaZ" resolve="width" />
-                </node>
-                <node concept="2OqwBi" id="vtaHb5Z3Z_" role="3uHU7B">
-                  <node concept="2OqwBi" id="vtaHb5Z3UX" role="2Oq$k0">
-                    <node concept="37vLTw" id="vtaHb5Z3SW" role="2Oq$k0">
-                      <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+            </node>
+            <node concept="3clFbJ" id="2Z1i4czd0tp" role="3cqZAp">
+              <node concept="1Wc70l" id="2Z1i4czd0ts" role="3clFbw">
+                <node concept="3fqX7Q" id="2Z1i4czd0tv" role="3uHU7B">
+                  <node concept="2OqwBi" id="2Z1i4czd0tx" role="3fr31v">
+                    <node concept="2OqwBi" id="2Z1i4czd0t$" role="2Oq$k0">
+                      <node concept="37vLTw" id="2Z1i4czd0tB" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
+                      </node>
+                      <node concept="liA8E" id="2Z1i4czd0tC" role="2OqNvi">
+                        <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                      </node>
                     </node>
-                    <node concept="liA8E" id="vtaHb5Z3YI" role="2OqNvi">
-                      <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
+                    <node concept="liA8E" id="2Z1i4czd0tD" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx4ZZ9" resolve="isEmpty" />
                     </node>
                   </node>
-                  <node concept="liA8E" id="vtaHb5Z43Q" role="2OqNvi">
-                    <ref role="37wK5l" node="6SVXTgI82yg" resolve="getWidth" />
+                </node>
+                <node concept="1rXfSq" id="2jwXzmlQn$9" role="3uHU7w">
+                  <ref role="37wK5l" node="2jwXzmlQnkn" resolve="hasNewLineAfter" />
+                  <node concept="2OqwBi" id="2jwXzmlQn$a" role="37wK5m">
+                    <node concept="2GrUjf" id="2jwXzmlQn$d" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="2Z1i4czd0rH" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="2jwXzmlQn$e" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                    </node>
                   </node>
                 </node>
               </node>
-            </node>
-            <node concept="3clFbJ" id="3Osd_yx59n6" role="3cqZAp">
-              <node concept="3clFbS" id="3Osd_yx59n7" role="3clFbx">
-                <node concept="3clFbF" id="3Osd_yx59n8" role="3cqZAp">
-                  <node concept="2OqwBi" id="3Osd_yx59n9" role="3clFbG">
-                    <node concept="37vLTw" id="3Osd_yx59na" role="2Oq$k0">
-                      <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+              <node concept="3clFbS" id="2Z1i4czd0tL" role="3clFbx">
+                <node concept="3clFbF" id="2Z1i4czd0tM" role="3cqZAp">
+                  <node concept="2OqwBi" id="2Z1i4czd0tO" role="3clFbG">
+                    <node concept="37vLTw" id="2Z1i4czd0tR" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
                     </node>
-                    <node concept="liA8E" id="3Osd_yx59nb" role="2OqNvi">
+                    <node concept="liA8E" id="2Z1i4czd0tS" role="2OqNvi">
                       <ref role="37wK5l" node="40e1npHzVfd" resolve="newLine" />
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="1Wc70l" id="3Osd_yx59nc" role="3clFbw">
-                <node concept="3fqX7Q" id="3Osd_yx59nd" role="3uHU7B">
-                  <node concept="2OqwBi" id="3Osd_yx59ne" role="3fr31v">
-                    <node concept="2OqwBi" id="3Osd_yx59nf" role="2Oq$k0">
-                      <node concept="37vLTw" id="3Osd_yx59ng" role="2Oq$k0">
-                        <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx59nh" role="2OqNvi">
-                        <ref role="37wK5l" node="40e1npH$orm" resolve="getCurrentLine" />
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="3Osd_yx59ni" role="2OqNvi">
-                      <ref role="37wK5l" node="3Osd_yx4ZZ9" resolve="isEmpty" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="3Osd_yx59xw" role="3uHU7w">
-                  <ref role="37wK5l" to="qxi4:3Osd_yx4Qux" resolve="hasNewLineAfter" />
-                  <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
-                  <node concept="2YIFZM" id="3Osd_yx59xx" role="37wK5m">
-                    <ref role="1Pybhc" to="qxi4:JPngvNsMB7" resolve="CellLayoutUtil" />
-                    <ref role="37wK5l" to="qxi4:3Osd_yx4VxJ" resolve="getEditorCell" />
-                    <node concept="2OqwBi" id="3Osd_yx59xy" role="37wK5m">
-                      <node concept="2GrUjf" id="3Osd_yx59xz" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="40e1npH$0iG" resolve="word" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx59x$" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
             </node>
           </node>
-          <node concept="37vLTw" id="40e1npH$0jZ" role="2GsD0m">
-            <ref role="3cqZAo" node="40e1npHzZTN" resolve="words" />
-          </node>
         </node>
-        <node concept="3clFbF" id="7ndnMNt7VdT" role="3cqZAp">
-          <node concept="1rXfSq" id="7ndnMNt7VdR" role="3clFbG">
+        <node concept="3clFbF" id="2Z1i4czd0tT" role="3cqZAp">
+          <node concept="1rXfSq" id="2Z1i4czd0tV" role="3clFbG">
             <ref role="37wK5l" node="7ndnMNt7zin" resolve="splitLastLineIfToLong" />
-            <node concept="37vLTw" id="7ndnMNt7Vob" role="37wK5m">
-              <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+            <node concept="37vLTw" id="2Z1i4czd0tW" role="37wK5m">
+              <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
             </node>
-            <node concept="37vLTw" id="7ndnMNt7Vrh" role="37wK5m">
-              <ref role="3cqZAo" node="40e1npHzAaZ" resolve="width" />
+            <node concept="37vLTw" id="2Z1i4czd0tX" role="37wK5m">
+              <ref role="3cqZAo" node="2Z1i4czd0rm" resolve="width" />
             </node>
           </node>
         </node>
-        <node concept="3clFbH" id="40e1npHzZS6" role="3cqZAp" />
-        <node concept="3clFbF" id="3Osd_yx5pFT" role="3cqZAp">
-          <node concept="2OqwBi" id="3Osd_yx5pQQ" role="3clFbG">
-            <node concept="37vLTw" id="3Osd_yx5pFR" role="2Oq$k0">
-              <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+        <node concept="3clFbH" id="2Z1i4czd0tY" role="3cqZAp" />
+        <node concept="3clFbF" id="2Z1i4czd0tZ" role="3cqZAp">
+          <node concept="2OqwBi" id="2Z1i4czd0u1" role="3clFbG">
+            <node concept="37vLTw" id="2Z1i4czd0u4" role="2Oq$k0">
+              <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
             </node>
-            <node concept="liA8E" id="3Osd_yx5q2c" role="2OqNvi">
+            <node concept="liA8E" id="2Z1i4czd0u5" role="2OqNvi">
               <ref role="37wK5l" node="3Osd_yx5aDK" resolve="removeLastLineIfEmpty" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="40e1npHzLF8" role="3cqZAp">
-          <node concept="37vLTw" id="40e1npHzLF6" role="3clFbG">
-            <ref role="3cqZAo" node="40e1npHzzed" resolve="text" />
+        <node concept="3clFbF" id="2Z1i4czd0u6" role="3cqZAp">
+          <node concept="37vLTw" id="2Z1i4czd0u8" role="3clFbG">
+            <ref role="3cqZAo" node="2Z1i4czd0ry" resolve="text" />
           </node>
         </node>
       </node>
@@ -9394,10 +21909,8 @@
                       <node concept="37vLTw" id="4dQfcXcYvCb" role="3uHU7B">
                         <ref role="3cqZAo" node="4dQfcXcYvC1" resolve="wrapPoint" />
                       </node>
-                      <node concept="1ZRNhn" id="4dQfcXcYvCc" role="3uHU7w">
-                        <node concept="3cmrfG" id="4dQfcXcYvCd" role="2$L3a6">
-                          <property role="3cmrfH" value="1" />
-                        </node>
+                      <node concept="3cmrfG" id="2Z1i4czd0u9" role="3uHU7w">
+                        <property role="3cmrfH" value="-1" />
                       </node>
                     </node>
                     <node concept="3eOSWO" id="4dQfcXcYvCe" role="3uHU7w">
@@ -9545,10 +22058,8 @@
                     <node concept="37vLTw" id="4dQfcXcYvCu" role="3uHU7B">
                       <ref role="3cqZAo" node="4dQfcXcYvC1" resolve="wrapPoint" />
                     </node>
-                    <node concept="1ZRNhn" id="4dQfcXcYvCv" role="3uHU7w">
-                      <node concept="3cmrfG" id="4dQfcXcYvCw" role="2$L3a6">
-                        <property role="3cmrfH" value="1" />
-                      </node>
+                    <node concept="3cmrfG" id="2Z1i4czd0ua" role="3uHU7w">
+                      <property role="3cmrfH" value="-1" />
                     </node>
                   </node>
                   <node concept="3clFbS" id="4dQfcXcYvCy" role="3clFbx">
@@ -9697,10 +22208,8 @@
           <node concept="3cpWsn" id="3Osd_ywZVxw" role="3cpWs9">
             <property role="TrG5h" value="bestIndex" />
             <node concept="10Oyi0" id="3Osd_ywZVxr" role="1tU5fm" />
-            <node concept="1ZRNhn" id="4dQfcXcYvyz" role="33vP2m">
-              <node concept="3cmrfG" id="4dQfcXcYvy$" role="2$L3a6">
-                <property role="3cmrfH" value="1" />
-              </node>
+            <node concept="3cmrfG" id="2Z1i4czd0ub" role="33vP2m">
+              <property role="3cmrfH" value="-1" />
             </node>
           </node>
         </node>
@@ -10443,21 +22952,54 @@
           </node>
         </node>
       </node>
+      <node concept="312cEg" id="2bkPmS2Qr68" role="jymVt">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="myOnlyCountsLines" />
+        <node concept="3Tm6S6" id="2bkPmS2Qr6b" role="1B3o_S" />
+        <node concept="10P_77" id="2bkPmS2Qr6c" role="1tU5fm" />
+      </node>
       <node concept="2tJIrI" id="40e1npHz$5F" role="jymVt" />
       <node concept="3clFbW" id="40e1npHzM78" role="jymVt">
         <node concept="3cqZAl" id="40e1npHzM7a" role="3clF45" />
         <node concept="3Tm1VV" id="40e1npHzM7b" role="1B3o_S" />
         <node concept="3clFbS" id="40e1npHzM7c" role="3clF47">
-          <node concept="3clFbF" id="40e1npHzMiv" role="3cqZAp">
-            <node concept="2OqwBi" id="40e1npHzMsY" role="3clFbG">
-              <node concept="37vLTw" id="40e1npHzMiu" role="2Oq$k0">
+          <node concept="1VxSAg" id="2bkPmS2Qr6d" role="3cqZAp">
+            <ref role="37wK5l" node="2bkPmS2Qr6g" resolve="IndentLayout.Text" />
+            <node concept="3clFbT" id="2bkPmS2Qr6e" role="37wK5m">
+              <property role="3clFbU" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmS2Qr6f" role="jymVt" />
+      <node concept="3clFbW" id="2bkPmS2Qr6g" role="jymVt">
+        <node concept="3cqZAl" id="2bkPmS2Qr6h" role="3clF45" />
+        <node concept="3Tm1VV" id="2bkPmS2Qr6k" role="1B3o_S" />
+        <node concept="37vLTG" id="2bkPmS2Qr6l" role="3clF46">
+          <property role="TrG5h" value="onlyCountsLines" />
+          <node concept="10P_77" id="2bkPmS2Qr6n" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2bkPmS2Qr6o" role="3clF47">
+          <node concept="3clFbF" id="2bkPmS2Qr6p" role="3cqZAp">
+            <node concept="37vLTI" id="2bkPmS2Qr6r" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmS2Qr6u" role="37vLTJ">
+                <ref role="3cqZAo" node="2bkPmS2Qr68" resolve="myOnlyCountsLines" />
+              </node>
+              <node concept="37vLTw" id="2bkPmS2Qr6v" role="37vLTx">
+                <ref role="3cqZAo" node="2bkPmS2Qr6l" resolve="onlyCountsLines" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmS2Qr6w" role="3cqZAp">
+            <node concept="2OqwBi" id="2bkPmS2Qr6y" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmS2Qr6_" role="2Oq$k0">
                 <ref role="3cqZAo" node="40e1npHzxSY" resolve="myLines" />
               </node>
-              <node concept="TSZUe" id="40e1npHzNdU" role="2OqNvi">
-                <node concept="2ShNRf" id="40e1npHzNgS" role="25WWJ7">
-                  <node concept="1pGfFk" id="40e1npHAl6e" role="2ShVmc">
+              <node concept="TSZUe" id="2bkPmS2Qr6A" role="2OqNvi">
+                <node concept="2ShNRf" id="2bkPmS2Qr6C" role="25WWJ7">
+                  <node concept="1pGfFk" id="2bkPmS2Qr6E" role="2ShVmc">
                     <ref role="37wK5l" node="40e1npHAkrY" resolve="IndentLayout.Line" />
-                    <node concept="Xjq3P" id="40e1npHAm6O" role="37wK5m" />
+                    <node concept="Xjq3P" id="2bkPmS2Qr6F" role="37wK5m" />
                   </node>
                 </node>
               </node>
@@ -10510,6 +23052,31 @@
           <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
         </node>
       </node>
+      <node concept="3clFb_" id="2bkPmS2Qr6G" role="jymVt">
+        <property role="TrG5h" value="onlyCountsLines" />
+        <node concept="P$JXv" id="2bkPmS2Qr6K" role="lGtFl">
+          <node concept="TZ5HA" id="2bkPmS2Qr6L" role="TZ5H$">
+            <node concept="1dT_AC" id="2bkPmS2Qr6M" role="1dT_Ay">
+              <property role="1dT_AB" value="Whether the text is only laid out to count its lines. The parts of a broken line are not aligned then: an" />
+            </node>
+          </node>
+          <node concept="TZ5HA" id="2bkPmS2Qr6N" role="TZ5H$">
+            <node concept="1dT_AC" id="2bkPmS2Qr6O" role="1dT_Ay">
+              <property role="1dT_AB" value="alignment never puts a part on more lines (see {@link ColumnAlignment}), so they take as many lines without it." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="2bkPmS2Qr6P" role="1B3o_S" />
+        <node concept="10P_77" id="2bkPmS2Qr6Q" role="3clF45" />
+        <node concept="3clFbS" id="2bkPmS2Qr6R" role="3clF47">
+          <node concept="3clFbF" id="2bkPmS2Qr6S" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmS2Qr6U" role="3clFbG">
+              <ref role="3cqZAo" node="2bkPmS2Qr68" resolve="myOnlyCountsLines" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmS2Qr6V" role="jymVt" />
       <node concept="3clFb_" id="40e1npHzLFu" role="jymVt">
         <property role="TrG5h" value="addWord" />
         <node concept="37vLTG" id="40e1npHzLO_" role="3clF46">
@@ -10590,6 +23157,63 @@
         </node>
       </node>
       <node concept="2tJIrI" id="40e1npHzV44" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czd0uc" role="jymVt">
+        <property role="TrG5h" value="appendLine" />
+        <node concept="3Tm1VV" id="2Z1i4czd0ug" role="1B3o_S" />
+        <node concept="3cqZAl" id="2Z1i4czd0uh" role="3clF45" />
+        <node concept="37vLTG" id="2Z1i4czd0ui" role="3clF46">
+          <property role="TrG5h" value="line" />
+          <node concept="3uibUv" id="2Z1i4czd0uk" role="1tU5fm">
+            <ref role="3uigEE" node="40e1npHzxz0" resolve="IndentLayout.Line" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2Z1i4czd0ul" role="3clF47">
+          <node concept="3clFbJ" id="2Z1i4czd0um" role="3cqZAp">
+            <node concept="1Wc70l" id="2Z1i4czd0up" role="3clFbw">
+              <node concept="2OqwBi" id="2Z1i4czd0us" role="3uHU7B">
+                <node concept="37vLTw" id="2Z1i4czd0uv" role="2Oq$k0">
+                  <ref role="3cqZAo" node="40e1npHzxSY" resolve="myLines" />
+                </node>
+                <node concept="3GX2aA" id="2Z1i4czd0uw" role="2OqNvi" />
+              </node>
+              <node concept="2OqwBi" id="2Z1i4czd0ux" role="3uHU7w">
+                <node concept="2OqwBi" id="2Z1i4czd0u$" role="2Oq$k0">
+                  <node concept="37vLTw" id="2Z1i4czd0uB" role="2Oq$k0">
+                    <ref role="3cqZAo" node="40e1npHzxSY" resolve="myLines" />
+                  </node>
+                  <node concept="1yVyf7" id="2Z1i4czd0uC" role="2OqNvi" />
+                </node>
+                <node concept="liA8E" id="2Z1i4czd0uD" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yx4ZZ9" resolve="isEmpty" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbS" id="2Z1i4czd0uE" role="3clFbx">
+              <node concept="3clFbF" id="2Z1i4czd0uF" role="3cqZAp">
+                <node concept="2OqwBi" id="2Z1i4czd0uH" role="3clFbG">
+                  <node concept="37vLTw" id="2Z1i4czd0uK" role="2Oq$k0">
+                    <ref role="3cqZAo" node="40e1npHzxSY" resolve="myLines" />
+                  </node>
+                  <node concept="2Kt5_m" id="2Z1i4czd0uL" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2Z1i4czd0uM" role="3cqZAp">
+            <node concept="2OqwBi" id="2Z1i4czd0uO" role="3clFbG">
+              <node concept="37vLTw" id="2Z1i4czd0uR" role="2Oq$k0">
+                <ref role="3cqZAo" node="40e1npHzxSY" resolve="myLines" />
+              </node>
+              <node concept="TSZUe" id="2Z1i4czd0uS" role="2OqNvi">
+                <node concept="37vLTw" id="2Z1i4czd0uU" role="25WWJ7">
+                  <ref role="3cqZAo" node="2Z1i4czd0ui" resolve="line" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4czd0uV" role="jymVt" />
       <node concept="3clFb_" id="40e1npHzRP4" role="jymVt">
         <property role="TrG5h" value="getLines" />
         <node concept="A3Dl8" id="40e1npH$ni5" role="3clF45">
@@ -11330,12 +23954,36 @@
           <property role="3clFbU" value="false" />
         </node>
       </node>
+      <node concept="312cEg" id="2Z1i4czd0uW" role="jymVt">
+        <property role="TrG5h" value="myExtraIndent" />
+        <node concept="3Tm6S6" id="2Z1i4czd0uZ" role="1B3o_S" />
+        <node concept="10Oyi0" id="2Z1i4czd0v0" role="1tU5fm" />
+        <node concept="3cmrfG" id="2Z1i4czd0v1" role="33vP2m">
+          <property role="3cmrfH" value="0" />
+        </node>
+      </node>
+      <node concept="312cEg" id="zmSkOMdSPK" role="jymVt">
+        <property role="TrG5h" value="myWrapShift" />
+        <node concept="3Tm6S6" id="zmSkOMdSPN" role="1B3o_S" />
+        <node concept="10Oyi0" id="zmSkOMdSPO" role="1tU5fm" />
+        <node concept="3cmrfG" id="zmSkOMdSPP" role="33vP2m">
+          <property role="3cmrfH" value="0" />
+        </node>
+      </node>
       <node concept="312cEg" id="6SVXTgI87gk" role="jymVt">
         <property role="TrG5h" value="myWidth" />
         <node concept="3Tm6S6" id="6SVXTgI87gl" role="1B3o_S" />
         <node concept="10Oyi0" id="6SVXTgI88sx" role="1tU5fm" />
         <node concept="3cmrfG" id="6SVXTgI88tR" role="33vP2m">
           <property role="3cmrfH" value="-1" />
+        </node>
+      </node>
+      <node concept="312cEg" id="5lAb6HMKL2W" role="jymVt">
+        <property role="TrG5h" value="myHasRows" />
+        <node concept="3Tm6S6" id="5lAb6HMKL2Z" role="1B3o_S" />
+        <node concept="10P_77" id="5lAb6HMKL30" role="1tU5fm" />
+        <node concept="3clFbT" id="5lAb6HMKL31" role="33vP2m">
+          <property role="3clFbU" value="false" />
         </node>
       </node>
       <node concept="2tJIrI" id="40e1npHzOr1" role="jymVt" />
@@ -11430,6 +24078,42 @@
               </node>
             </node>
           </node>
+          <node concept="3clFbF" id="5lAb6HMUImM" role="3cqZAp">
+            <node concept="37vLTI" id="5lAb6HMUImO" role="3clFbG">
+              <node concept="37vLTw" id="5lAb6HMUImR" role="37vLTJ">
+                <ref role="3cqZAo" node="5lAb6HMKL2W" resolve="myHasRows" />
+              </node>
+              <node concept="22lmx$" id="5lAb6HMUImS" role="37vLTx">
+                <node concept="37vLTw" id="5lAb6HMUImV" role="3uHU7B">
+                  <ref role="3cqZAo" node="5lAb6HMKL2W" resolve="myHasRows" />
+                </node>
+                <node concept="1Wc70l" id="5lAb6HMUImW" role="3uHU7w">
+                  <node concept="3eOSWO" id="5lAb6HMUImZ" role="3uHU7B">
+                    <node concept="2OqwBi" id="5lAb6HMUIn2" role="3uHU7B">
+                      <node concept="37vLTw" id="5lAb6HMUIn5" role="2Oq$k0">
+                        <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+                      </node>
+                      <node concept="34oBXx" id="5lAb6HMUIn6" role="2OqNvi" />
+                    </node>
+                    <node concept="3cmrfG" id="5lAb6HMUIn7" role="3uHU7w">
+                      <property role="3cmrfH" value="1" />
+                    </node>
+                  </node>
+                  <node concept="3y3z36" id="5lAb6HMUIn8" role="3uHU7w">
+                    <node concept="2OqwBi" id="5lAb6HMUInb" role="3uHU7B">
+                      <node concept="37vLTw" id="5lAb6HMUIne" role="2Oq$k0">
+                        <ref role="3cqZAo" node="40e1npHzOyl" resolve="word" />
+                      </node>
+                      <node concept="liA8E" id="5lAb6HMUInf" role="2OqNvi">
+                        <ref role="37wK5l" node="zmSkOZS$a1" resolve="getRowCollection" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="5lAb6HMUIng" role="3uHU7w" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
           <node concept="3clFbH" id="6SVXTgI8tZ4" role="3cqZAp" />
           <node concept="3SKdUt" id="6SVXTgI8UzM" role="3cqZAp">
             <node concept="1PaTwC" id="7WTFIQIcXtc" role="1aUNEU">
@@ -11449,29 +24133,66 @@
                 <property role="3oM_SC" value="cached" />
               </node>
               <node concept="3oM_SD" id="7WTFIQIcXti" role="1PaTwD">
-                <property role="3oM_SC" value="width" />
+                <property role="3oM_SC" value="width," />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInh" role="1PaTwD">
+                <property role="3oM_SC" value="which" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUIni" role="1PaTwD">
+                <property role="3oM_SC" value="a" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInj" role="1PaTwD">
+                <property role="3oM_SC" value="row" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInk" role="1PaTwD">
+                <property role="3oM_SC" value="of" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInl" role="1PaTwD">
+                <property role="3oM_SC" value="a" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInm" role="1PaTwD">
+                <property role="3oM_SC" value="flattened" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInn" role="1PaTwD">
+                <property role="3oM_SC" value="vertical" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUIno" role="1PaTwD">
+                <property role="3oM_SC" value="collection" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInp" role="1PaTwD">
+                <property role="3oM_SC" value="doesn't" />
+              </node>
+              <node concept="3oM_SD" id="5lAb6HMUInq" role="1PaTwD">
+                <property role="3oM_SC" value="extend" />
               </node>
             </node>
           </node>
           <node concept="3clFbJ" id="6SVXTgI8u7X" role="3cqZAp">
             <node concept="1Wc70l" id="6SVXTgI8Ljs" role="3clFbw">
-              <node concept="3eOSWO" id="6SVXTgI8MVd" role="3uHU7w">
-                <node concept="3cmrfG" id="6SVXTgI8MWl" role="3uHU7w">
-                  <property role="3cmrfH" value="1" />
-                </node>
-                <node concept="2OqwBi" id="6SVXTgI8LBW" role="3uHU7B">
-                  <node concept="37vLTw" id="6SVXTgI8Lqq" role="2Oq$k0">
-                    <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+              <node concept="1Wc70l" id="5lAb6HMUInr" role="3uHU7B">
+                <node concept="3y3z36" id="5lAb6HMUInu" role="3uHU7B">
+                  <node concept="37vLTw" id="5lAb6HMUInx" role="3uHU7B">
+                    <ref role="3cqZAo" node="6SVXTgI87gk" resolve="myWidth" />
                   </node>
-                  <node concept="34oBXx" id="6SVXTgI8Mq5" role="2OqNvi" />
+                  <node concept="3cmrfG" id="5lAb6HMUIny" role="3uHU7w">
+                    <property role="3cmrfH" value="-1" />
+                  </node>
+                </node>
+                <node concept="3eOSWO" id="5lAb6HMUInz" role="3uHU7w">
+                  <node concept="2OqwBi" id="5lAb6HMUInA" role="3uHU7B">
+                    <node concept="37vLTw" id="5lAb6HMUInD" role="2Oq$k0">
+                      <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+                    </node>
+                    <node concept="34oBXx" id="5lAb6HMUInE" role="2OqNvi" />
+                  </node>
+                  <node concept="3cmrfG" id="5lAb6HMUInF" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
                 </node>
               </node>
-              <node concept="3y3z36" id="6SVXTgI8KKr" role="3uHU7B">
-                <node concept="37vLTw" id="6SVXTgI8K$D" role="3uHU7B">
-                  <ref role="3cqZAo" node="6SVXTgI87gk" resolve="myWidth" />
-                </node>
-                <node concept="3cmrfG" id="6SVXTgI8KJi" role="3uHU7w">
-                  <property role="3cmrfH" value="-1" />
+              <node concept="3fqX7Q" id="5lAb6HMUInG" role="3uHU7w">
+                <node concept="37vLTw" id="5lAb6HMUInI" role="3fr31v">
+                  <ref role="3cqZAo" node="5lAb6HMKL2W" resolve="myHasRows" />
                 </node>
               </node>
             </node>
@@ -11482,35 +24203,25 @@
                     <ref role="3cqZAo" node="6SVXTgI87gk" resolve="myWidth" />
                   </node>
                   <node concept="1rXfSq" id="6SVXTgI8L48" role="37vLTx">
-                    <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
-                    <node concept="2OqwBi" id="6SVXTgI8L49" role="37wK5m">
-                      <node concept="1y4W85" id="6SVXTgI8OJs" role="2Oq$k0">
-                        <node concept="3cpWsd" id="6SVXTgI8Qhx" role="1y58nS">
-                          <node concept="2OqwBi" id="6SVXTgI8Phk" role="3uHU7B">
-                            <node concept="37vLTw" id="6SVXTgI8P0V" role="2Oq$k0">
-                              <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-                            </node>
-                            <node concept="34oBXx" id="6SVXTgI8PIK" role="2OqNvi" />
-                          </node>
-                          <node concept="3cmrfG" id="6SVXTgI8Qwc" role="3uHU7w">
-                            <property role="3cmrfH" value="2" />
-                          </node>
-                        </node>
-                        <node concept="37vLTw" id="6SVXTgI8Ncc" role="1y566C">
-                          <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-                        </node>
+                    <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                    <node concept="1y4W85" id="2jwXzmlQn$f" role="37wK5m">
+                      <node concept="37vLTw" id="2jwXzmlQn$i" role="1y566C">
+                        <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
                       </node>
-                      <node concept="liA8E" id="6SVXTgI8L4b" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                      <node concept="3cpWsd" id="2jwXzmlQn$j" role="1y58nS">
+                        <node concept="2OqwBi" id="2jwXzmlQn$m" role="3uHU7B">
+                          <node concept="37vLTw" id="2jwXzmlQn$p" role="2Oq$k0">
+                            <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+                          </node>
+                          <node concept="34oBXx" id="2jwXzmlQn$q" role="2OqNvi" />
+                        </node>
+                        <node concept="3cmrfG" id="2jwXzmlQn$r" role="3uHU7w">
+                          <property role="3cmrfH" value="2" />
+                        </node>
                       </node>
                     </node>
-                    <node concept="2OqwBi" id="6SVXTgI8QV9" role="37wK5m">
-                      <node concept="37vLTw" id="6SVXTgI8QMz" role="2Oq$k0">
-                        <ref role="3cqZAo" node="40e1npHzOyl" resolve="word" />
-                      </node>
-                      <node concept="liA8E" id="6SVXTgI8R5m" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                      </node>
+                    <node concept="37vLTw" id="2jwXzmlQn$s" role="37wK5m">
+                      <ref role="3cqZAo" node="40e1npHzOyl" resolve="word" />
                     </node>
                   </node>
                 </node>
@@ -11600,117 +24311,82 @@
               <node concept="1v1jN8" id="7ndnMNta1Lc" role="2OqNvi" />
             </node>
           </node>
-          <node concept="3clFbH" id="7ndnMNta2g5" role="3cqZAp" />
-          <node concept="3cpWs8" id="3Osd_yx2Jew" role="3cqZAp">
-            <node concept="3cpWsn" id="3Osd_yx2Jez" role="3cpWs9">
-              <property role="TrG5h" value="prevWord" />
-              <node concept="3uibUv" id="3Osd_yx2Kwk" role="1tU5fm">
-                <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          <node concept="3cpWs8" id="5lAb6HNdGTj" role="3cqZAp">
+            <node concept="3cpWsn" id="5lAb6HNdGTm" role="3cpWs9">
+              <property role="TrG5h" value="wordEnds" />
+              <node concept="10Q1$e" id="5lAb6HNdGTo" role="1tU5fm">
+                <node concept="10Oyi0" id="5lAb6HNdGTq" role="10Q1$1" />
               </node>
-              <node concept="2OqwBi" id="3Osd_yx2JE_" role="33vP2m">
-                <node concept="37vLTw" id="3Osd_yx2JtF" role="2Oq$k0">
+              <node concept="1rXfSq" id="5lAb6HNdGTr" role="33vP2m">
+                <ref role="37wK5l" node="2jwXzmg5W4w" resolve="getWordEnds" />
+                <node concept="Xjq3P" id="5lAb6HNdGTs" role="37wK5m" />
+                <node concept="37vLTw" id="5lAb6HNdGTt" role="37wK5m">
                   <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
                 </node>
-                <node concept="1uHKPH" id="3Osd_yx2K45" role="2OqNvi" />
               </node>
             </node>
           </node>
-          <node concept="3cpWs8" id="3Osd_yx2HcM" role="3cqZAp">
-            <node concept="3cpWsn" id="3Osd_yx2HcP" role="3cpWs9">
-              <property role="TrG5h" value="width" />
-              <node concept="10Oyi0" id="3Osd_yx2HcK" role="1tU5fm" />
-              <node concept="1rXfSq" id="2AjT0YRyKJW" role="33vP2m">
-                <ref role="37wK5l" node="3Osd_yx7twn" resolve="getLineIndent" />
+          <node concept="3cpWs8" id="3Osd_yx2Jew" role="3cqZAp">
+            <node concept="3cpWsn" id="3Osd_yx2Jez" role="3cpWs9">
+              <property role="TrG5h" value="maxEnd" />
+              <node concept="10Oyi0" id="5lAb6HNdGTu" role="1tU5fm" />
+              <node concept="3cmrfG" id="5lAb6HNdGTv" role="33vP2m">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+          <node concept="1Dw8fO" id="5lAb6HNdGTw" role="3cqZAp">
+            <node concept="3cpWsn" id="5lAb6HNdGTz" role="1Duv9x">
+              <property role="TrG5h" value="i" />
+              <node concept="10Oyi0" id="5lAb6HNdGT_" role="1tU5fm" />
+              <node concept="3cmrfG" id="5lAb6HNdGTA" role="33vP2m">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+            <node concept="3eOVzh" id="5lAb6HNdGTB" role="1Dwp0S">
+              <node concept="37vLTw" id="5lAb6HNdGTE" role="3uHU7B">
+                <ref role="3cqZAo" node="5lAb6HNdGTz" resolve="i" />
+              </node>
+              <node concept="2OqwBi" id="5lAb6HNdGTF" role="3uHU7w">
+                <node concept="37vLTw" id="5lAb6HNdGTI" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HNdGTm" resolve="wordEnds" />
+                </node>
+                <node concept="1Rwk04" id="5lAb6HNdGTJ" role="2OqNvi" />
+              </node>
+            </node>
+            <node concept="3uNrnE" id="5lAb6HNdGTK" role="1Dwrff">
+              <node concept="37vLTw" id="5lAb6HNdGTM" role="2$L3a6">
+                <ref role="3cqZAo" node="5lAb6HNdGTz" resolve="i" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="5lAb6HNdGTN" role="2LFqv$">
+              <node concept="3clFbF" id="5lAb6HNdGTO" role="3cqZAp">
+                <node concept="37vLTI" id="5lAb6HNdGTQ" role="3clFbG">
+                  <node concept="37vLTw" id="5lAb6HNdGTT" role="37vLTJ">
+                    <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="maxEnd" />
+                  </node>
+                  <node concept="2YIFZM" id="5lAb6HNdGTU" role="37vLTx">
+                    <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                    <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                    <node concept="37vLTw" id="5lAb6HNdGTV" role="37wK5m">
+                      <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="maxEnd" />
+                    </node>
+                    <node concept="AH0OO" id="5lAb6HNdGTW" role="37wK5m">
+                      <node concept="37vLTw" id="5lAb6HNdGTZ" role="AHHXb">
+                        <ref role="3cqZAo" node="5lAb6HNdGTm" resolve="wordEnds" />
+                      </node>
+                      <node concept="37vLTw" id="5lAb6HNdGU0" role="AHEQo">
+                        <ref role="3cqZAo" node="5lAb6HNdGTz" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>
           <node concept="3clFbF" id="2AjT0YRyKti" role="3cqZAp">
-            <node concept="d57v9" id="2AjT0YRyKAL" role="3clFbG">
-              <node concept="37vLTw" id="2AjT0YRyKAQ" role="37vLTJ">
-                <ref role="3cqZAo" node="3Osd_yx2HcP" resolve="width" />
-              </node>
-              <node concept="2OqwBi" id="2AjT0YRyKAN" role="37vLTx">
-                <node concept="37vLTw" id="2AjT0YRyKAO" role="2Oq$k0">
-                  <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="prevWord" />
-                </node>
-                <node concept="liA8E" id="2AjT0YRyKAP" role="2OqNvi">
-                  <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbH" id="3Osd_yx2ITn" role="3cqZAp" />
-          <node concept="2Gpval" id="3Osd_yx2IIN" role="3cqZAp">
-            <node concept="2GrKxI" id="3Osd_yx2IIP" role="2Gsz3X">
-              <property role="TrG5h" value="word" />
-            </node>
-            <node concept="3clFbS" id="3Osd_yx2IIR" role="2LFqv$">
-              <node concept="3clFbF" id="3Osd_yx2V9j" role="3cqZAp">
-                <node concept="d57v9" id="3Osd_yx2Vjh" role="3clFbG">
-                  <node concept="37vLTw" id="3Osd_yx2V9h" role="37vLTJ">
-                    <ref role="3cqZAo" node="3Osd_yx2HcP" resolve="width" />
-                  </node>
-                  <node concept="1rXfSq" id="3Osd_yx2Vl3" role="37vLTx">
-                    <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
-                    <node concept="2OqwBi" id="3Osd_yx2Vl4" role="37wK5m">
-                      <node concept="37vLTw" id="3Osd_yx2Vl5" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="prevWord" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx2Vl6" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                      </node>
-                    </node>
-                    <node concept="2OqwBi" id="3Osd_yx2Vl7" role="37wK5m">
-                      <node concept="2GrUjf" id="3Osd_yx2Vl8" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="3Osd_yx2IIP" resolve="word" />
-                      </node>
-                      <node concept="liA8E" id="3Osd_yx2Vl9" role="2OqNvi">
-                        <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbF" id="3Osd_yx2V$I" role="3cqZAp">
-                <node concept="d57v9" id="3Osd_yx2VMc" role="3clFbG">
-                  <node concept="2OqwBi" id="3Osd_yx2VRO" role="37vLTx">
-                    <node concept="2GrUjf" id="3Osd_yx2VO0" role="2Oq$k0">
-                      <ref role="2Gs0qQ" node="3Osd_yx2IIP" resolve="word" />
-                    </node>
-                    <node concept="liA8E" id="3Osd_yx2W1$" role="2OqNvi">
-                      <ref role="37wK5l" node="40e1npH$4Jv" resolve="getWidth" />
-                    </node>
-                  </node>
-                  <node concept="37vLTw" id="3Osd_yx2V$G" role="37vLTJ">
-                    <ref role="3cqZAo" node="3Osd_yx2HcP" resolve="width" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbF" id="3Osd_yx2RFn" role="3cqZAp">
-                <node concept="37vLTI" id="3Osd_yx2RJZ" role="3clFbG">
-                  <node concept="2GrUjf" id="3Osd_yx2RLn" role="37vLTx">
-                    <ref role="2Gs0qQ" node="3Osd_yx2IIP" resolve="word" />
-                  </node>
-                  <node concept="37vLTw" id="3Osd_yx2RFl" role="37vLTJ">
-                    <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="prevWord" />
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="2AjT0YR$qHQ" role="2GsD0m">
-              <node concept="37vLTw" id="3Osd_yx2MvW" role="2Oq$k0">
-                <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-              </node>
-              <node concept="7r0gD" id="2AjT0YR$rzK" role="2OqNvi">
-                <node concept="3cmrfG" id="2AjT0YR$rFN" role="7T0AP">
-                  <property role="3cmrfH" value="1" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbF" id="40e1npH$5t_" role="3cqZAp">
-            <node concept="37vLTw" id="3Osd_yx2WaJ" role="3clFbG">
-              <ref role="3cqZAo" node="3Osd_yx2HcP" resolve="width" />
+            <node concept="37vLTw" id="5lAb6HNdGU1" role="3clFbG">
+              <ref role="3cqZAo" node="3Osd_yx2Jez" resolve="maxEnd" />
             </node>
           </node>
         </node>
@@ -11811,36 +24487,26 @@
                       </node>
                     </node>
                     <node concept="1rXfSq" id="1jjIdHJerx$" role="3uHU7B">
-                      <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
-                      <node concept="2OqwBi" id="1jjIdHJerx_" role="37wK5m">
-                        <node concept="1y4W85" id="1jjIdHJerxA" role="2Oq$k0">
-                          <node concept="3cpWsd" id="1jjIdHJerxB" role="1y58nS">
-                            <node concept="3cmrfG" id="1jjIdHJerxC" role="3uHU7w">
-                              <property role="3cmrfH" value="1" />
-                            </node>
-                            <node concept="37vLTw" id="1jjIdHJerxD" role="3uHU7B">
-                              <ref role="3cqZAo" node="1jjIdHJd1YC" resolve="pos" />
-                            </node>
-                          </node>
-                          <node concept="37vLTw" id="1jjIdHJerxE" role="1y566C">
-                            <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-                          </node>
+                      <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                      <node concept="1y4W85" id="2jwXzmlQn$v" role="37wK5m">
+                        <node concept="37vLTw" id="2jwXzmlQn$y" role="1y566C">
+                          <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
                         </node>
-                        <node concept="liA8E" id="1jjIdHJerxF" role="2OqNvi">
-                          <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                        </node>
-                      </node>
-                      <node concept="2OqwBi" id="1jjIdHJerxG" role="37wK5m">
-                        <node concept="1y4W85" id="1jjIdHJerxH" role="2Oq$k0">
-                          <node concept="37vLTw" id="1jjIdHJerxI" role="1y58nS">
+                        <node concept="3cpWsd" id="2jwXzmlQn$z" role="1y58nS">
+                          <node concept="37vLTw" id="2jwXzmlQn$A" role="3uHU7B">
                             <ref role="3cqZAo" node="1jjIdHJd1YC" resolve="pos" />
                           </node>
-                          <node concept="37vLTw" id="1jjIdHJerxJ" role="1y566C">
-                            <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+                          <node concept="3cmrfG" id="2jwXzmlQn$B" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
                           </node>
                         </node>
-                        <node concept="liA8E" id="1jjIdHJerxK" role="2OqNvi">
-                          <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                      </node>
+                      <node concept="1y4W85" id="2jwXzmlQn$C" role="37wK5m">
+                        <node concept="37vLTw" id="2jwXzmlQn$F" role="1y566C">
+                          <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmlQn$G" role="1y58nS">
+                          <ref role="3cqZAo" node="1jjIdHJd1YC" resolve="pos" />
                         </node>
                       </node>
                     </node>
@@ -12391,31 +25057,21 @@
                     <node concept="d57v9" id="40e1npH_1kc" role="3clFbG">
                       <node concept="3cpWs3" id="40e1npHAx60" role="37vLTx">
                         <node concept="1rXfSq" id="3Osd_yx2WlN" role="3uHU7w">
-                          <ref role="37wK5l" node="3Osd_yx29tR" resolve="getGapBetweenCells" />
-                          <node concept="2OqwBi" id="3Osd_yx33r_" role="37wK5m">
-                            <node concept="37vLTw" id="vtaHb5T1O_" role="2Oq$k0">
-                              <ref role="3cqZAo" node="vtaHb5T1Ov" resolve="word" />
-                            </node>
-                            <node concept="liA8E" id="3Osd_yx33A9" role="2OqNvi">
-                              <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
-                            </node>
+                          <ref role="37wK5l" node="2jwXzmlQnwY" resolve="getGap" />
+                          <node concept="37vLTw" id="2jwXzmlQn$H" role="37wK5m">
+                            <ref role="3cqZAo" node="vtaHb5T1Ov" resolve="word" />
                           </node>
-                          <node concept="2OqwBi" id="3Osd_yx33H_" role="37wK5m">
-                            <node concept="1y4W85" id="3Osd_yx30PV" role="2Oq$k0">
-                              <node concept="3cpWs3" id="3Osd_yx31an" role="1y58nS">
-                                <node concept="3cmrfG" id="3Osd_yx31bv" role="3uHU7w">
-                                  <property role="3cmrfH" value="1" />
-                                </node>
-                                <node concept="37vLTw" id="3Osd_yx30Zb" role="3uHU7B">
-                                  <ref role="3cqZAo" node="3Osd_yx2WCc" resolve="i" />
-                                </node>
-                              </node>
-                              <node concept="37vLTw" id="3Osd_yx30zs" role="1y566C">
-                                <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-                              </node>
+                          <node concept="1y4W85" id="2jwXzmlQn$I" role="37wK5m">
+                            <node concept="37vLTw" id="2jwXzmlQn$L" role="1y566C">
+                              <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
                             </node>
-                            <node concept="liA8E" id="3Osd_yx33Sr" role="2OqNvi">
-                              <ref role="37wK5l" node="3Osd_yx2ThC" resolve="getLayoutable" />
+                            <node concept="3cpWs3" id="2jwXzmlQn$M" role="1y58nS">
+                              <node concept="37vLTw" id="2jwXzmlQn$P" role="3uHU7B">
+                                <ref role="3cqZAo" node="3Osd_yx2WCc" resolve="i" />
+                              </node>
+                              <node concept="3cmrfG" id="2jwXzmlQn$Q" role="3uHU7w">
+                                <property role="3cmrfH" value="1" />
+                              </node>
                             </node>
                           </node>
                         </node>
@@ -12502,6 +25158,26 @@
                   <node concept="37vLTw" id="3Osd_ywYHrJ" role="37wK5m">
                     <ref role="3cqZAo" node="40e1npHAiuo" resolve="myText" />
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2Z1i4czd0v2" role="3cqZAp">
+            <node concept="37vLTI" id="2Z1i4czd0v4" role="3clFbG">
+              <node concept="2OqwBi" id="2Z1i4czd0v7" role="37vLTJ">
+                <node concept="37vLTw" id="2Z1i4czd0va" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3Osd_ywYHrG" resolve="second" />
+                </node>
+                <node concept="2OwXpG" id="2Z1i4czd0vb" role="2OqNvi">
+                  <ref role="2Oxat5" node="2Z1i4czd0uW" resolve="myExtraIndent" />
+                </node>
+              </node>
+              <node concept="3cpWs3" id="zmSkOMdSPQ" role="37vLTx">
+                <node concept="37vLTw" id="zmSkOMdSPT" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czd0uW" resolve="myExtraIndent" />
+                </node>
+                <node concept="37vLTw" id="zmSkOMdSPU" role="3uHU7w">
+                  <ref role="3cqZAo" node="zmSkOMdSPK" resolve="myWrapShift" />
                 </node>
               </node>
             </node>
@@ -12659,6 +25335,67 @@
         </node>
       </node>
       <node concept="2tJIrI" id="3Osd_yx7suP" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czd0vd" role="jymVt">
+        <property role="TrG5h" value="setExtraIndent" />
+        <node concept="3Tm1VV" id="2Z1i4czd0vh" role="1B3o_S" />
+        <node concept="3cqZAl" id="2Z1i4czd0vi" role="3clF45" />
+        <node concept="37vLTG" id="2Z1i4czd0vj" role="3clF46">
+          <property role="TrG5h" value="extraIndent" />
+          <node concept="10Oyi0" id="2Z1i4czd0vl" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2Z1i4czd0vm" role="3clF47">
+          <node concept="3clFbF" id="2Z1i4czd0vn" role="3cqZAp">
+            <node concept="37vLTI" id="2Z1i4czd0vp" role="3clFbG">
+              <node concept="37vLTw" id="2Z1i4czd0vs" role="37vLTJ">
+                <ref role="3cqZAo" node="2Z1i4czd0uW" resolve="myExtraIndent" />
+              </node>
+              <node concept="37vLTw" id="2Z1i4czd0vt" role="37vLTx">
+                <ref role="3cqZAo" node="2Z1i4czd0vj" resolve="extraIndent" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2Z1i4czd0vu" role="3cqZAp">
+            <node concept="37vLTI" id="2Z1i4czd0vw" role="3clFbG">
+              <node concept="37vLTw" id="2Z1i4czd0vz" role="37vLTJ">
+                <ref role="3cqZAo" node="6SVXTgI87gk" resolve="myWidth" />
+              </node>
+              <node concept="3cmrfG" id="2Z1i4czd0v$" role="37vLTx">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4czd0v_" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOMdSPV" role="jymVt">
+        <property role="TrG5h" value="setWrapShift" />
+        <node concept="P$JXv" id="zmSkOMdSPZ" role="lGtFl">
+          <node concept="TZ5HA" id="zmSkOMdSQ0" role="TZ5H$">
+            <node concept="1dT_AC" id="zmSkOMdSQ1" role="1dT_Ay">
+              <property role="1dT_AB" value="How much further than this line the lines it is wrapped into are indented." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="zmSkOMdSQ2" role="1B3o_S" />
+        <node concept="3cqZAl" id="zmSkOMdSQ3" role="3clF45" />
+        <node concept="37vLTG" id="zmSkOMdSQ4" role="3clF46">
+          <property role="TrG5h" value="wrapShift" />
+          <node concept="10Oyi0" id="zmSkOMdSQ6" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="zmSkOMdSQ7" role="3clF47">
+          <node concept="3clFbF" id="zmSkOMdSQ8" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOMdSQa" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOMdSQd" role="37vLTJ">
+                <ref role="3cqZAo" node="zmSkOMdSPK" resolve="myWrapShift" />
+              </node>
+              <node concept="37vLTw" id="zmSkOMdSQe" role="37vLTx">
+                <ref role="3cqZAo" node="zmSkOMdSQ4" resolve="wrapShift" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOMdSQf" role="jymVt" />
       <node concept="3clFb_" id="3Osd_yx7twn" role="jymVt">
         <property role="TrG5h" value="getLineIndent" />
         <node concept="10Oyi0" id="3Osd_yx7u$K" role="3clF45" />
@@ -12667,10 +25404,15 @@
           <node concept="3clFbJ" id="3Osd_yx7Fve" role="3cqZAp">
             <node concept="3clFbS" id="3Osd_yx7Fvg" role="3clFbx">
               <node concept="3cpWs6" id="3Osd_yx8uCg" role="3cqZAp">
-                <node concept="1rXfSq" id="3Osd_yx8vE_" role="3cqZAk">
-                  <ref role="37wK5l" node="3Osd_yx8crH" resolve="getIndentAfterWrap" />
-                  <node concept="1rXfSq" id="3Osd_yxbFJa" role="37wK5m">
-                    <ref role="37wK5l" node="3Osd_yx8WwG" resolve="getIndentLevel" />
+                <node concept="3cpWs3" id="2Z1i4czd0vA" role="3cqZAk">
+                  <node concept="1rXfSq" id="2Z1i4czd0vD" role="3uHU7B">
+                    <ref role="37wK5l" node="3Osd_yx8crH" resolve="getIndentAfterWrap" />
+                    <node concept="1rXfSq" id="2Z1i4czd0vE" role="37wK5m">
+                      <ref role="37wK5l" node="3Osd_yx8WwG" resolve="getIndentLevel" />
+                    </node>
+                  </node>
+                  <node concept="37vLTw" id="2Z1i4czd0vF" role="3uHU7w">
+                    <ref role="3cqZAo" node="2Z1i4czd0uW" resolve="myExtraIndent" />
                   </node>
                 </node>
               </node>
@@ -12681,13 +25423,61 @@
             <node concept="9aQIb" id="3Osd_yx8KjJ" role="9aQIa">
               <node concept="3clFbS" id="3Osd_yx8KjK" role="9aQI4">
                 <node concept="3cpWs6" id="3Osd_yx8yAx" role="3cqZAp">
-                  <node concept="1rXfSq" id="3Osd_yx8zCv" role="3cqZAk">
-                    <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
-                    <node concept="1rXfSq" id="3Osd_yxbNYr" role="37wK5m">
-                      <ref role="37wK5l" node="3Osd_yx8WwG" resolve="getIndentLevel" />
+                  <node concept="3cpWs3" id="2Z1i4czd0vG" role="3cqZAk">
+                    <node concept="1rXfSq" id="2Z1i4czd0vJ" role="3uHU7B">
+                      <ref role="37wK5l" node="3Osd_yx7UOd" resolve="getIndentSize" />
+                      <node concept="1rXfSq" id="2Z1i4czd0vK" role="37wK5m">
+                        <ref role="37wK5l" node="3Osd_yx8WwG" resolve="getIndentLevel" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="2Z1i4czd0vL" role="3uHU7w">
+                      <ref role="3cqZAo" node="2Z1i4czd0uW" resolve="myExtraIndent" />
                     </node>
                   </node>
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFb_" id="zmSkOVBDCZ" role="jymVt">
+        <property role="TrG5h" value="getWrapIndent" />
+        <node concept="P$JXv" id="zmSkOVBDD3" role="lGtFl">
+          <node concept="TZ5HA" id="zmSkOVBDD4" role="TZ5H$">
+            <node concept="1dT_AC" id="zmSkOVBDD5" role="1dT_Ay">
+              <property role="1dT_AB" value="The indent of the line that this line is wrapped into when it is wrapped before the given word." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="zmSkOVBDD6" role="1B3o_S" />
+        <node concept="10Oyi0" id="zmSkOVBDD7" role="3clF45" />
+        <node concept="37vLTG" id="zmSkOVBDD8" role="3clF46">
+          <property role="TrG5h" value="word" />
+          <node concept="3uibUv" id="zmSkOVBDDa" role="1tU5fm">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="zmSkOVBDDb" role="3clF47">
+          <node concept="3clFbF" id="zmSkOVBDDc" role="3cqZAp">
+            <node concept="3cpWs3" id="zmSkOVBDDe" role="3clFbG">
+              <node concept="3cpWs3" id="zmSkOVBDDh" role="3uHU7B">
+                <node concept="1rXfSq" id="zmSkOVBDDk" role="3uHU7B">
+                  <ref role="37wK5l" node="3Osd_yx8crH" resolve="getIndentAfterWrap" />
+                  <node concept="2OqwBi" id="zmSkOVBDDl" role="37wK5m">
+                    <node concept="37vLTw" id="zmSkOVBDDo" role="2Oq$k0">
+                      <ref role="3cqZAo" node="zmSkOVBDD8" resolve="word" />
+                    </node>
+                    <node concept="liA8E" id="zmSkOVBDDp" role="2OqNvi">
+                      <ref role="37wK5l" node="3Osd_yxak63" resolve="getIndentLevel" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="37vLTw" id="zmSkOVBDDq" role="3uHU7w">
+                  <ref role="3cqZAo" node="2Z1i4czd0uW" resolve="myExtraIndent" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="zmSkOVBDDr" role="3uHU7w">
+                <ref role="3cqZAo" node="zmSkOMdSPK" resolve="myWrapShift" />
               </node>
             </node>
           </node>
@@ -12768,6 +25558,55 @@
         <property role="TrG5h" value="myMaxWidth" />
         <node concept="3Tm6S6" id="3uJMZ8xDlV2" role="1B3o_S" />
         <node concept="10Oyi0" id="3uJMZ8xDquN" role="1tU5fm" />
+      </node>
+      <node concept="312cEg" id="2Z1i4czd0vM" role="jymVt">
+        <property role="TrG5h" value="myBreakPoints" />
+        <node concept="3Tm6S6" id="2Z1i4czd0vP" role="1B3o_S" />
+        <node concept="_YKpA" id="2Z1i4czd0vQ" role="1tU5fm">
+          <node concept="3uibUv" id="2Z1i4czd0vS" role="_ZDj9">
+            <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+          </node>
+        </node>
+      </node>
+      <node concept="312cEg" id="2jwXzmg5WaU" role="jymVt">
+        <property role="TrG5h" value="myBlockGroups" />
+        <node concept="3Tm6S6" id="2jwXzmg5WaX" role="1B3o_S" />
+        <node concept="_YKpA" id="2jwXzmg5WaY" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmg5Wb0" role="_ZDj9">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+      </node>
+      <node concept="312cEg" id="2jwXzmlQn$R" role="jymVt">
+        <property role="TrG5h" value="myAlignGroup" />
+        <node concept="3Tm6S6" id="2jwXzmlQn$U" role="1B3o_S" />
+        <node concept="3uibUv" id="2jwXzmlQn$V" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="312cEg" id="2jwXzmlQn$W" role="jymVt">
+        <property role="TrG5h" value="myAlignPadding" />
+        <node concept="3Tm6S6" id="2jwXzmlQn$Z" role="1B3o_S" />
+        <node concept="10Oyi0" id="2jwXzmlQn_0" role="1tU5fm" />
+        <node concept="3cmrfG" id="zmSkOMdSQg" role="33vP2m">
+          <property role="3cmrfH" value="-1" />
+        </node>
+      </node>
+      <node concept="312cEg" id="zmSkOZS$9v" role="jymVt">
+        <property role="TrG5h" value="myRowCollection" />
+        <node concept="3Tm6S6" id="zmSkOZS$9y" role="1B3o_S" />
+        <node concept="3uibUv" id="zmSkOZS$9z" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="312cEg" id="zmSkOZS$9$" role="jymVt">
+        <property role="TrG5h" value="myStartedRowCollections" />
+        <node concept="3Tm6S6" id="zmSkOZS$9B" role="1B3o_S" />
+        <node concept="_YKpA" id="zmSkOZS$9C" role="1tU5fm">
+          <node concept="3uibUv" id="zmSkOZS$9E" role="_ZDj9">
+            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+          </node>
+        </node>
       </node>
       <node concept="2tJIrI" id="40e1npHzQCn" role="jymVt" />
       <node concept="3clFbW" id="40e1npHzQN2" role="jymVt">
@@ -12869,6 +25708,259 @@
         </node>
       </node>
       <node concept="2tJIrI" id="6MTGs0nNQPr" role="jymVt" />
+      <node concept="3clFbW" id="2jwXzmlQn_1" role="jymVt">
+        <node concept="3cqZAl" id="2jwXzmlQn_2" role="3clF45" />
+        <node concept="P$JXv" id="2jwXzmlQn_5" role="lGtFl">
+          <node concept="TZ5HA" id="2jwXzmlQn_6" role="TZ5H$">
+            <node concept="1dT_AC" id="2jwXzmlQn_7" role="1dT_Ay">
+              <property role="1dT_AB" value="A copy to lay out on trial, without changing the size of the original." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="2jwXzmlQn_8" role="1B3o_S" />
+        <node concept="37vLTG" id="2jwXzmlQn_9" role="3clF46">
+          <property role="TrG5h" value="other" />
+          <node concept="3uibUv" id="2jwXzmlQn_b" role="1tU5fm">
+            <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2jwXzmlQn_c" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmlQn_d" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQn_f" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQn_i" role="37vLTJ">
+                <ref role="3cqZAo" node="40e1npHz$LL" resolve="myLayoutable" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQn_j" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQn_m" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQn_n" role="2OqNvi">
+                  <ref role="2Oxat5" node="40e1npHz$LL" resolve="myLayoutable" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQn_o" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQn_q" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQn_t" role="37vLTJ">
+                <ref role="3cqZAo" node="40e1npH$1o$" resolve="mySize" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQn_u" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQn_x" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQn_y" role="2OqNvi">
+                  <ref role="2Oxat5" node="40e1npH$1o$" resolve="mySize" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQn_z" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQn__" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQn_C" role="37vLTJ">
+                <ref role="3cqZAo" node="40e1npH$dS4" resolve="myAscent" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQn_D" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQn_G" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQn_H" role="2OqNvi">
+                  <ref role="2Oxat5" node="40e1npH$dS4" resolve="myAscent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQn_I" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQn_K" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQn_N" role="37vLTJ">
+                <ref role="3cqZAo" node="3Osd_ywXx1F" resolve="myTreeDepth" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQn_O" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQn_R" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQn_S" role="2OqNvi">
+                  <ref role="2Oxat5" node="3Osd_ywXx1F" resolve="myTreeDepth" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQn_T" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQn_V" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQn_Y" role="37vLTJ">
+                <ref role="3cqZAo" node="3Osd_yxa3N3" resolve="myIndentLevel" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQn_Z" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQnA2" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQnA3" role="2OqNvi">
+                  <ref role="2Oxat5" node="3Osd_yxa3N3" resolve="myIndentLevel" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQnA4" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnA6" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnA9" role="37vLTJ">
+                <ref role="3cqZAo" node="3uJMZ8xDlV1" resolve="myMaxWidth" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQnAa" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQnAd" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQnAe" role="2OqNvi">
+                  <ref role="2Oxat5" node="3uJMZ8xDlV1" resolve="myMaxWidth" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="zmSkOQKsvu" role="3cqZAp">
+            <node concept="3y3z36" id="zmSkOQKsvx" role="3clFbw">
+              <node concept="2OqwBi" id="zmSkOQKsv$" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOQKsvB" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="zmSkOQKsvC" role="2OqNvi">
+                  <ref role="2Oxat5" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                </node>
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKsvD" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="zmSkOQKsvE" role="3clFbx">
+              <node concept="3clFbF" id="zmSkOQKsvF" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkOR2KTc" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOR2KTf" role="37vLTJ">
+                    <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                  </node>
+                  <node concept="2ShNRf" id="zmSkOR2KTg" role="37vLTx">
+                    <node concept="Tc6Ow" id="zmSkOR2KTi" role="2ShVmc">
+                      <node concept="3uibUv" id="zmSkOR2KTj" role="HW$YZ">
+                        <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+                      </node>
+                      <node concept="2OqwBi" id="2bkPmS09OkN" role="I$8f6">
+                        <node concept="37vLTw" id="2bkPmS09OkQ" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                        </node>
+                        <node concept="2OwXpG" id="2bkPmS09OkR" role="2OqNvi">
+                          <ref role="2Oxat5" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="zmSkOQKswy" role="3cqZAp">
+            <node concept="3y3z36" id="zmSkOQKsw_" role="3clFbw">
+              <node concept="2OqwBi" id="zmSkOQKswC" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOQKswF" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="zmSkOQKswG" role="2OqNvi">
+                  <ref role="2Oxat5" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                </node>
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKswH" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="zmSkOQKswI" role="3clFbx">
+              <node concept="3clFbF" id="zmSkOQKswJ" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkOQKswL" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOQKswO" role="37vLTJ">
+                    <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                  </node>
+                  <node concept="2ShNRf" id="zmSkOQKswP" role="37vLTx">
+                    <node concept="Tc6Ow" id="zmSkOQKswR" role="2ShVmc">
+                      <node concept="3uibUv" id="zmSkOQKswS" role="HW$YZ">
+                        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="zmSkOQKswT" role="3cqZAp">
+                <node concept="2OqwBi" id="zmSkOQKswV" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOQKswY" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                  </node>
+                  <node concept="X8dFx" id="zmSkOQKswZ" role="2OqNvi">
+                    <node concept="2OqwBi" id="zmSkOQKsx1" role="25WWJ7">
+                      <node concept="37vLTw" id="zmSkOQKsx4" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                      </node>
+                      <node concept="2OwXpG" id="zmSkOQKsx5" role="2OqNvi">
+                        <ref role="2Oxat5" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQnBg" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnBi" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnBl" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$R" resolve="myAlignGroup" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQnBm" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQnBp" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQnBq" role="2OqNvi">
+                  <ref role="2Oxat5" node="2jwXzmlQn$R" resolve="myAlignGroup" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQnBr" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnBt" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnBw" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$W" resolve="myAlignPadding" />
+              </node>
+              <node concept="2OqwBi" id="2jwXzmlQnBx" role="37vLTx">
+                <node concept="37vLTw" id="2jwXzmlQnB$" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="2jwXzmlQnB_" role="2OqNvi">
+                  <ref role="2Oxat5" node="2jwXzmlQn$W" resolve="myAlignPadding" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="zmSkOZS$9F" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOZS$9H" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOZS$9K" role="37vLTJ">
+                <ref role="3cqZAo" node="zmSkOZS$9v" resolve="myRowCollection" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOZS$9L" role="37vLTx">
+                <node concept="37vLTw" id="zmSkOZS$9O" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="zmSkOZS$9P" role="2OqNvi">
+                  <ref role="2Oxat5" node="zmSkOZS$9v" resolve="myRowCollection" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="zmSkOZS$9Q" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOZS$9S" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOZS$9V" role="37vLTJ">
+                <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOZS$9W" role="37vLTx">
+                <node concept="37vLTw" id="zmSkOZS$9Z" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmlQn_9" resolve="other" />
+                </node>
+                <node concept="2OwXpG" id="zmSkOZS$a0" role="2OqNvi">
+                  <ref role="2Oxat5" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmlQnBA" role="jymVt" />
       <node concept="3clFb_" id="6MTGs0nN$Ap" role="jymVt">
         <property role="TrG5h" value="toString" />
         <node concept="3Tm1VV" id="6MTGs0nN$Aq" role="1B3o_S" />
@@ -13411,9 +26503,999 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="40e1npHz$z0" role="1B3o_S" />
+      <node concept="2tJIrI" id="2Z1i4czd0w8" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czd0w9" role="jymVt">
+        <property role="TrG5h" value="clearBreakGroups" />
+        <node concept="3Tm1VV" id="2Z1i4czd0wd" role="1B3o_S" />
+        <node concept="3cqZAl" id="2Z1i4czd0we" role="3clF45" />
+        <node concept="3clFbS" id="2Z1i4czd0wf" role="3clF47">
+          <node concept="3clFbF" id="2Z1i4czd0wg" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOQKsx6" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOQKsx9" role="37vLTJ">
+                <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKsxa" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmg5Wb5" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOQKsxq" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOQKsxt" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKsxu" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQnBB" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnBD" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnBG" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$R" resolve="myAlignGroup" />
+              </node>
+              <node concept="10Nm6u" id="2jwXzmlQnBH" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="2jwXzmlQnBI" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnBK" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnBN" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$W" resolve="myAlignPadding" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmlQnBO" role="37vLTx">
+                <property role="3cmrfH" value="-1" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmlQnBP" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmlQnBQ" role="jymVt">
+        <property role="TrG5h" value="getAlignGroup" />
+        <node concept="3Tm1VV" id="2jwXzmlQnBU" role="1B3o_S" />
+        <node concept="3uibUv" id="2jwXzmlQnBV" role="3clF45">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+        <node concept="3clFbS" id="2jwXzmlQnBW" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmlQnBX" role="3cqZAp">
+            <node concept="37vLTw" id="2jwXzmlQnBZ" role="3clFbG">
+              <ref role="3cqZAo" node="2jwXzmlQn$R" resolve="myAlignGroup" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmlQnC0" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmlQnC1" role="jymVt">
+        <property role="TrG5h" value="setAlignGroup" />
+        <node concept="3Tm1VV" id="2jwXzmlQnC5" role="1B3o_S" />
+        <node concept="3cqZAl" id="2jwXzmlQnC6" role="3clF45" />
+        <node concept="37vLTG" id="2jwXzmlQnC7" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2jwXzmlQnC9" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2jwXzmlQnCa" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmlQnCb" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnCd" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnCg" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$R" resolve="myAlignGroup" />
+              </node>
+              <node concept="37vLTw" id="2jwXzmlQnCh" role="37vLTx">
+                <ref role="3cqZAo" node="2jwXzmlQnC7" resolve="group" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmlQnCi" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmlQnCj" role="jymVt">
+        <property role="TrG5h" value="getAlignPadding" />
+        <node concept="P$JXv" id="2jwXzmlQnCn" role="lGtFl">
+          <node concept="TZ5HA" id="2jwXzmlQnCo" role="TZ5H$">
+            <node concept="1dT_AC" id="2jwXzmlQnCp" role="1dT_Ay">
+              <property role="1dT_AB" value="The space added to the gap before this word, to move it to the column of an alignment, or -1 if it isn't aligned." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="2jwXzmlQnCq" role="1B3o_S" />
+        <node concept="10Oyi0" id="2jwXzmlQnCr" role="3clF45" />
+        <node concept="3clFbS" id="2jwXzmlQnCs" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmlQnCt" role="3cqZAp">
+            <node concept="37vLTw" id="2jwXzmlQnCv" role="3clFbG">
+              <ref role="3cqZAo" node="2jwXzmlQn$W" resolve="myAlignPadding" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmlQnCw" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmlQnCx" role="jymVt">
+        <property role="TrG5h" value="setAlignPadding" />
+        <node concept="3Tm1VV" id="2jwXzmlQnC_" role="1B3o_S" />
+        <node concept="3cqZAl" id="2jwXzmlQnCA" role="3clF45" />
+        <node concept="37vLTG" id="2jwXzmlQnCB" role="3clF46">
+          <property role="TrG5h" value="padding" />
+          <node concept="10Oyi0" id="2jwXzmlQnCD" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2jwXzmlQnCE" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmlQnCF" role="3cqZAp">
+            <node concept="37vLTI" id="2jwXzmlQnCH" role="3clFbG">
+              <node concept="37vLTw" id="2jwXzmlQnCK" role="37vLTJ">
+                <ref role="3cqZAo" node="2jwXzmlQn$W" resolve="myAlignPadding" />
+              </node>
+              <node concept="37vLTw" id="2jwXzmlQnCL" role="37vLTx">
+                <ref role="3cqZAo" node="2jwXzmlQnCB" resolve="padding" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4czd0wu" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$a1" role="jymVt">
+        <property role="TrG5h" value="getRowCollection" />
+        <node concept="P$JXv" id="zmSkOZS$a5" role="lGtFl">
+          <node concept="TZ5HA" id="zmSkOZS$a6" role="TZ5H$">
+            <node concept="1dT_AC" id="zmSkOZS$a7" role="1dT_Ay">
+              <property role="1dT_AB" value="The flattened vertical collection whose row this word starts, unless it is the first row, or null (see" />
+            </node>
+          </node>
+          <node concept="TZ5HA" id="zmSkOZS$a8" role="TZ5H$">
+            <node concept="1dT_AC" id="zmSkOZS$a9" role="1dT_Ay">
+              <property role="1dT_AB" value="{@link IndentLayout#isFlattenedVertical})." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="zmSkOZS$aa" role="1B3o_S" />
+        <node concept="3uibUv" id="zmSkOZS$ab" role="3clF45">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+        <node concept="3clFbS" id="zmSkOZS$ac" role="3clF47">
+          <node concept="3clFbF" id="zmSkOZS$ad" role="3cqZAp">
+            <node concept="37vLTw" id="zmSkOZS$af" role="3clFbG">
+              <ref role="3cqZAo" node="zmSkOZS$9v" resolve="myRowCollection" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$ag" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$ah" role="jymVt">
+        <property role="TrG5h" value="setRowCollection" />
+        <node concept="3Tm1VV" id="zmSkOZS$al" role="1B3o_S" />
+        <node concept="3cqZAl" id="zmSkOZS$am" role="3clF45" />
+        <node concept="37vLTG" id="zmSkOZS$an" role="3clF46">
+          <property role="TrG5h" value="collection" />
+          <node concept="3uibUv" id="zmSkOZS$ap" role="1tU5fm">
+            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="zmSkOZS$aq" role="3clF47">
+          <node concept="3clFbF" id="zmSkOZS$ar" role="3cqZAp">
+            <node concept="37vLTI" id="zmSkOZS$at" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOZS$aw" role="37vLTJ">
+                <ref role="3cqZAo" node="zmSkOZS$9v" resolve="myRowCollection" />
+              </node>
+              <node concept="37vLTw" id="zmSkOZS$ax" role="37vLTx">
+                <ref role="3cqZAo" node="zmSkOZS$an" resolve="collection" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$ay" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$az" role="jymVt">
+        <property role="TrG5h" value="startsRowCollection" />
+        <node concept="P$JXv" id="zmSkOZS$aB" role="lGtFl">
+          <node concept="TZ5HA" id="zmSkOZS$aC" role="TZ5H$">
+            <node concept="1dT_AC" id="zmSkOZS$aD" role="1dT_Ay">
+              <property role="1dT_AB" value="Whether this is the first word of the flattened vertical collection." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="zmSkOZS$aE" role="1B3o_S" />
+        <node concept="10P_77" id="zmSkOZS$aF" role="3clF45" />
+        <node concept="37vLTG" id="zmSkOZS$aG" role="3clF46">
+          <property role="TrG5h" value="collection" />
+          <node concept="3uibUv" id="zmSkOZS$aI" role="1tU5fm">
+            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="zmSkOZS$aJ" role="3clF47">
+          <node concept="3clFbF" id="zmSkOZS$aK" role="3cqZAp">
+            <node concept="1Wc70l" id="zmSkOZS$aM" role="3clFbG">
+              <node concept="3y3z36" id="zmSkOZS$aP" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOZS$aS" role="3uHU7B">
+                  <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+                </node>
+                <node concept="10Nm6u" id="zmSkOZS$aT" role="3uHU7w" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOZS$aU" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOZS$aX" role="2Oq$k0">
+                  <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+                </node>
+                <node concept="3JPx81" id="zmSkOZS$aY" role="2OqNvi">
+                  <node concept="37vLTw" id="zmSkOZS$b0" role="25WWJ7">
+                    <ref role="3cqZAo" node="zmSkOZS$aG" resolve="collection" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$b1" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$b2" role="jymVt">
+        <property role="TrG5h" value="hasStartedRowCollections" />
+        <node concept="3Tm1VV" id="zmSkOZS$b6" role="1B3o_S" />
+        <node concept="10P_77" id="zmSkOZS$b7" role="3clF45" />
+        <node concept="3clFbS" id="zmSkOZS$b8" role="3clF47">
+          <node concept="3clFbF" id="zmSkOZS$b9" role="3cqZAp">
+            <node concept="3y3z36" id="zmSkOZS$bb" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOZS$be" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOZS$bf" role="3uHU7w" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$bg" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$bh" role="jymVt">
+        <property role="TrG5h" value="getStartedRowCollections" />
+        <node concept="3Tm1VV" id="zmSkOZS$bl" role="1B3o_S" />
+        <node concept="_YKpA" id="zmSkOZS$bm" role="3clF45">
+          <node concept="3uibUv" id="zmSkOZS$bo" role="_ZDj9">
+            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="zmSkOZS$bp" role="3clF47">
+          <node concept="3clFbF" id="zmSkOZS$bq" role="3cqZAp">
+            <node concept="37vLTw" id="zmSkOZS$bs" role="3clFbG">
+              <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$bt" role="jymVt" />
+      <node concept="3clFb_" id="zmSkOZS$bu" role="jymVt">
+        <property role="TrG5h" value="addStartedRowCollection" />
+        <node concept="3Tm1VV" id="zmSkOZS$by" role="1B3o_S" />
+        <node concept="3cqZAl" id="zmSkOZS$bz" role="3clF45" />
+        <node concept="37vLTG" id="zmSkOZS$b$" role="3clF46">
+          <property role="TrG5h" value="collection" />
+          <node concept="3uibUv" id="zmSkOZS$bA" role="1tU5fm">
+            <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="zmSkOZS$bB" role="3clF47">
+          <node concept="3clFbJ" id="zmSkOZS$bC" role="3cqZAp">
+            <node concept="3clFbC" id="zmSkOZS$bF" role="3clFbw">
+              <node concept="37vLTw" id="zmSkOZS$bI" role="3uHU7B">
+                <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOZS$bJ" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="zmSkOZS$bK" role="3clFbx">
+              <node concept="3clFbF" id="zmSkOZS$bL" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkOZS$bN" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOZS$bQ" role="37vLTJ">
+                    <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+                  </node>
+                  <node concept="2ShNRf" id="zmSkOZS$bR" role="37vLTx">
+                    <node concept="Tc6Ow" id="zmSkOZS$bT" role="2ShVmc">
+                      <node concept="3uibUv" id="zmSkOZS$bU" role="HW$YZ">
+                        <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="zmSkOZS$bV" role="3cqZAp">
+            <node concept="2OqwBi" id="zmSkOZS$bX" role="3clFbG">
+              <node concept="37vLTw" id="zmSkOZS$c0" role="2Oq$k0">
+                <ref role="3cqZAo" node="zmSkOZS$9$" resolve="myStartedRowCollections" />
+              </node>
+              <node concept="TSZUe" id="zmSkOZS$c1" role="2OqNvi">
+                <node concept="37vLTw" id="zmSkOZS$c3" role="25WWJ7">
+                  <ref role="3cqZAo" node="zmSkOZS$b$" resolve="collection" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOZS$c4" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czd0wv" role="jymVt">
+        <property role="TrG5h" value="addBreakGroup" />
+        <node concept="3Tm1VV" id="2Z1i4czd0wz" role="1B3o_S" />
+        <node concept="3cqZAl" id="2Z1i4czd0w$" role="3clF45" />
+        <node concept="37vLTG" id="2Z1i4czd0w_" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2Z1i4czd0wB" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="37vLTG" id="2Z1i4czd0wC" role="3clF46">
+          <property role="TrG5h" value="depth" />
+          <node concept="10Oyi0" id="2Z1i4czd0wE" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2Z1i4czd0wF" role="3clF47">
+          <node concept="3clFbJ" id="zmSkOQKsyf" role="3cqZAp">
+            <node concept="3clFbC" id="zmSkOQKsyi" role="3clFbw">
+              <node concept="37vLTw" id="zmSkOQKsyl" role="3uHU7B">
+                <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKsym" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="zmSkOQKsyn" role="3clFbx">
+              <node concept="3clFbF" id="zmSkOQKsyo" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkOR2KTM" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOR2KTP" role="37vLTJ">
+                    <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                  </node>
+                  <node concept="2ShNRf" id="zmSkOR2KTQ" role="37vLTx">
+                    <node concept="Tc6Ow" id="zmSkOR2KTS" role="2ShVmc">
+                      <node concept="3uibUv" id="zmSkOR2KTT" role="HW$YZ">
+                        <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1Dw8fO" id="2bkPmS09OkX" role="3cqZAp">
+            <node concept="3cpWsn" id="2bkPmS09Ol0" role="1Duv9x">
+              <property role="TrG5h" value="i" />
+              <node concept="10Oyi0" id="2bkPmS09Ol2" role="1tU5fm" />
+              <node concept="3cmrfG" id="2bkPmS09Ol3" role="33vP2m">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+            <node concept="3eOVzh" id="2bkPmS09Ol4" role="1Dwp0S">
+              <node concept="37vLTw" id="2bkPmS09Ol7" role="3uHU7B">
+                <ref role="3cqZAo" node="2bkPmS09Ol0" resolve="i" />
+              </node>
+              <node concept="2OqwBi" id="2bkPmS09Ol8" role="3uHU7w">
+                <node concept="37vLTw" id="2bkPmS09Olb" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                </node>
+                <node concept="34oBXx" id="2bkPmS09Olc" role="2OqNvi" />
+              </node>
+            </node>
+            <node concept="3uNrnE" id="2bkPmS09Old" role="1Dwrff">
+              <node concept="37vLTw" id="2bkPmS09Olf" role="2$L3a6">
+                <ref role="3cqZAo" node="2bkPmS09Ol0" resolve="i" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="2bkPmS09Olg" role="2LFqv$">
+              <node concept="3cpWs8" id="2bkPmS09Olh" role="3cqZAp">
+                <node concept="3cpWsn" id="2bkPmS09Olk" role="3cpWs9">
+                  <property role="TrG5h" value="point" />
+                  <node concept="3uibUv" id="2bkPmS09Olm" role="1tU5fm">
+                    <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+                  </node>
+                  <node concept="1y4W85" id="2bkPmS09Oln" role="33vP2m">
+                    <node concept="37vLTw" id="2bkPmS09Olq" role="1y566C">
+                      <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS09Olr" role="1y58nS">
+                      <ref role="3cqZAo" node="2bkPmS09Ol0" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbJ" id="2bkPmS09Ols" role="3cqZAp">
+                <node concept="2OqwBi" id="2bkPmS09Olv" role="3clFbw">
+                  <node concept="2OqwBi" id="2bkPmS09Oly" role="2Oq$k0">
+                    <node concept="37vLTw" id="2bkPmS09Ol_" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmS09OlA" role="2OqNvi">
+                      <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2bkPmS09OlB" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="37vLTw" id="2bkPmS09OlC" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0w_" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="2bkPmS09OlD" role="3clFbx">
+                  <node concept="3cpWs8" id="2bkPmS09OlE" role="3cqZAp">
+                    <node concept="3cpWsn" id="2bkPmS09OlH" role="3cpWs9">
+                      <property role="TrG5h" value="shallower" />
+                      <node concept="10P_77" id="2bkPmS09OlJ" role="1tU5fm" />
+                      <node concept="3eOVzh" id="2bkPmS09OlK" role="33vP2m">
+                        <node concept="37vLTw" id="2bkPmS09OlN" role="3uHU7B">
+                          <ref role="3cqZAo" node="2Z1i4czd0wC" resolve="depth" />
+                        </node>
+                        <node concept="2OqwBi" id="2bkPmS09OlO" role="3uHU7w">
+                          <node concept="37vLTw" id="2bkPmS09OlR" role="2Oq$k0">
+                            <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                          </node>
+                          <node concept="liA8E" id="2bkPmS09OlS" role="2OqNvi">
+                            <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="2bkPmS09OlT" role="3cqZAp">
+                    <node concept="37vLTI" id="2bkPmS09OlV" role="3clFbG">
+                      <node concept="1y4W85" id="2bkPmS09OlY" role="37vLTJ">
+                        <node concept="37vLTw" id="2bkPmS09Om1" role="1y566C">
+                          <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                        </node>
+                        <node concept="37vLTw" id="2bkPmS09Om2" role="1y58nS">
+                          <ref role="3cqZAo" node="2bkPmS09Ol0" resolve="i" />
+                        </node>
+                      </node>
+                      <node concept="2ShNRf" id="2bkPmS09Om3" role="37vLTx">
+                        <node concept="1pGfFk" id="2bkPmS09Om5" role="2ShVmc">
+                          <ref role="37wK5l" node="2bkPmRZTA7Q" resolve="IndentLayout.BreakPoint" />
+                          <node concept="2OqwBi" id="2bkPmS09Om6" role="37wK5m">
+                            <node concept="37vLTw" id="2bkPmS09Om9" role="2Oq$k0">
+                              <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                            </node>
+                            <node concept="liA8E" id="2bkPmS09Oma" role="2OqNvi">
+                              <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                            </node>
+                          </node>
+                          <node concept="1eOMI4" id="2bkPmS09Omb" role="37wK5m">
+                            <node concept="3K4zz7" id="2bkPmS09Omd" role="1eOMHV">
+                              <node concept="37vLTw" id="2bkPmS09Omh" role="3K4Cdx">
+                                <ref role="3cqZAo" node="2bkPmS09OlH" resolve="shallower" />
+                              </node>
+                              <node concept="37vLTw" id="2bkPmS09Omi" role="3K4E3e">
+                                <ref role="3cqZAo" node="2Z1i4czd0wC" resolve="depth" />
+                              </node>
+                              <node concept="2OqwBi" id="2bkPmS09Omj" role="3K4GZi">
+                                <node concept="37vLTw" id="2bkPmS09Omm" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                                </node>
+                                <node concept="liA8E" id="2bkPmS09Omn" role="2OqNvi">
+                                  <ref role="37wK5l" node="2bkPmRZTA8K" resolve="getDepth" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="1eOMI4" id="2bkPmS09Omo" role="37wK5m">
+                            <node concept="3K4zz7" id="2bkPmS09Omq" role="1eOMHV">
+                              <node concept="37vLTw" id="2bkPmS09Omu" role="3K4Cdx">
+                                <ref role="3cqZAo" node="2bkPmS09OlH" resolve="shallower" />
+                              </node>
+                              <node concept="37vLTw" id="2bkPmS09Omv" role="3K4E3e">
+                                <ref role="3cqZAo" node="2Z1i4czQPAD" resolve="carrier" />
+                              </node>
+                              <node concept="2OqwBi" id="2bkPmS09Omw" role="3K4GZi">
+                                <node concept="37vLTw" id="2bkPmS09Omz" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                                </node>
+                                <node concept="liA8E" id="2bkPmS09Om$" role="2OqNvi">
+                                  <ref role="37wK5l" node="2bkPmRZTA8V" resolve="getCarrier" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="22lmx$" id="2bkPmS09Om_" role="37wK5m">
+                            <node concept="2OqwBi" id="2bkPmS09OmC" role="3uHU7B">
+                              <node concept="37vLTw" id="2bkPmS09OmF" role="2Oq$k0">
+                                <ref role="3cqZAo" node="2bkPmS09Olk" resolve="point" />
+                              </node>
+                              <node concept="liA8E" id="2bkPmS09OmG" role="2OqNvi">
+                                <ref role="37wK5l" node="2bkPmRZTA96" resolve="isClosing" />
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="2bkPmS09OmH" role="3uHU7w">
+                              <ref role="3cqZAo" node="2Z1i4c$SY2g" resolve="closing" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3cpWs6" id="2bkPmS09OmI" role="3cqZAp" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmS09OmJ" role="3cqZAp">
+            <node concept="2OqwBi" id="2bkPmS09OmL" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmS09OmO" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+              </node>
+              <node concept="TSZUe" id="2bkPmS09OmP" role="2OqNvi">
+                <node concept="2ShNRf" id="2bkPmS09OmR" role="25WWJ7">
+                  <node concept="1pGfFk" id="2bkPmS09OmT" role="2ShVmc">
+                    <ref role="37wK5l" node="2bkPmRZTA7Q" resolve="IndentLayout.BreakPoint" />
+                    <node concept="37vLTw" id="2bkPmS09OmU" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0w_" resolve="group" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS09OmV" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czd0wC" resolve="depth" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS09OmW" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4czQPAD" resolve="carrier" />
+                    </node>
+                    <node concept="37vLTw" id="2bkPmS09OmX" role="37wK5m">
+                      <ref role="3cqZAo" node="2Z1i4c$SY2g" resolve="closing" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="37vLTG" id="2Z1i4czQPAD" role="3clF46">
+          <property role="TrG5h" value="carrier" />
+          <node concept="3uibUv" id="2Z1i4czQPAF" role="1tU5fm">
+            <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+          </node>
+        </node>
+        <node concept="37vLTG" id="2Z1i4c$SY2g" role="3clF46">
+          <property role="TrG5h" value="closing" />
+          <node concept="10P_77" id="2Z1i4c$SY2i" role="1tU5fm" />
+        </node>
+        <node concept="P$JXv" id="2bkPmS09OkS" role="lGtFl">
+          <node concept="TZ5HA" id="2bkPmS09OkT" role="TZ5H$">
+            <node concept="1dT_AC" id="2bkPmS09OkU" role="1dT_Ay">
+              <property role="1dT_AB" value="Makes this word a break point of the group. If it already is one, the break point keeps the shallowest of the cells" />
+            </node>
+          </node>
+          <node concept="TZ5HA" id="2bkPmS09OkV" role="TZ5H$">
+            <node concept="1dT_AC" id="2bkPmS09OkW" role="1dT_Ay">
+              <property role="1dT_AB" value="that carry the group, and it is closing if any of them carries the group as a closing group." />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmg5Wbc" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmg5Wbd" role="jymVt">
+        <property role="TrG5h" value="addBlockGroup" />
+        <node concept="3Tm1VV" id="2jwXzmg5Wbh" role="1B3o_S" />
+        <node concept="3cqZAl" id="2jwXzmg5Wbi" role="3clF45" />
+        <node concept="37vLTG" id="2jwXzmg5Wbj" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2jwXzmg5Wbl" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2jwXzmg5Wbm" role="3clF47">
+          <node concept="3clFbJ" id="zmSkOQKsyr" role="3cqZAp">
+            <node concept="3clFbC" id="zmSkOQKsyu" role="3clFbw">
+              <node concept="37vLTw" id="zmSkOQKsyx" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+              </node>
+              <node concept="10Nm6u" id="zmSkOQKsyy" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="zmSkOQKsyz" role="3clFbx">
+              <node concept="3clFbF" id="zmSkOQKsy$" role="3cqZAp">
+                <node concept="37vLTI" id="zmSkOQKsyA" role="3clFbG">
+                  <node concept="37vLTw" id="zmSkOQKsyD" role="37vLTJ">
+                    <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                  </node>
+                  <node concept="2ShNRf" id="zmSkOQKsyE" role="37vLTx">
+                    <node concept="Tc6Ow" id="zmSkOQKsyG" role="2ShVmc">
+                      <node concept="3uibUv" id="zmSkOQKsyH" role="HW$YZ">
+                        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="2jwXzmg5Wbn" role="3cqZAp">
+            <node concept="3fqX7Q" id="2jwXzmg5Wbq" role="3clFbw">
+              <node concept="1eOMI4" id="2jwXzmg5Wbs" role="3fr31v">
+                <node concept="2OqwBi" id="2jwXzmg5Wbu" role="1eOMHV">
+                  <node concept="37vLTw" id="2jwXzmg5Wbx" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                  </node>
+                  <node concept="3JPx81" id="2jwXzmg5Wby" role="2OqNvi">
+                    <node concept="37vLTw" id="2jwXzmg5Wb$" role="25WWJ7">
+                      <ref role="3cqZAo" node="2jwXzmg5Wbj" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbS" id="2jwXzmg5Wb_" role="3clFbx">
+              <node concept="3clFbF" id="2jwXzmg5WbA" role="3cqZAp">
+                <node concept="2OqwBi" id="2jwXzmg5WbC" role="3clFbG">
+                  <node concept="37vLTw" id="2jwXzmg5WbF" role="2Oq$k0">
+                    <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                  </node>
+                  <node concept="TSZUe" id="2jwXzmg5WbG" role="2OqNvi">
+                    <node concept="37vLTw" id="2jwXzmg5WbI" role="25WWJ7">
+                      <ref role="3cqZAo" node="2jwXzmg5Wbj" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2jwXzmg5WbJ" role="jymVt" />
+      <node concept="3clFb_" id="2jwXzmg5WbK" role="jymVt">
+        <property role="TrG5h" value="startsBlock" />
+        <node concept="3Tm1VV" id="2jwXzmg5WbO" role="1B3o_S" />
+        <node concept="10P_77" id="2jwXzmg5WbP" role="3clF45" />
+        <node concept="37vLTG" id="2jwXzmg5WbQ" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2jwXzmg5WbS" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2jwXzmg5WbT" role="3clF47">
+          <node concept="3clFbF" id="2jwXzmg5WbU" role="3cqZAp">
+            <node concept="1Wc70l" id="zmSkOQKsyI" role="3clFbG">
+              <node concept="3y3z36" id="zmSkOQKsyL" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOQKsyO" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                </node>
+                <node concept="10Nm6u" id="zmSkOQKsyP" role="3uHU7w" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOQKsyQ" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOQKsyT" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmg5WaU" resolve="myBlockGroups" />
+                </node>
+                <node concept="3JPx81" id="zmSkOQKsyU" role="2OqNvi">
+                  <node concept="37vLTw" id="zmSkOQKsyW" role="25WWJ7">
+                    <ref role="3cqZAo" node="2jwXzmg5WbQ" resolve="group" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4c$SY3l" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4c$SY3m" role="jymVt">
+        <property role="TrG5h" value="isClosingBreak" />
+        <node concept="3Tm1VV" id="2Z1i4c$SY3q" role="1B3o_S" />
+        <node concept="10P_77" id="2Z1i4c$SY3r" role="3clF45" />
+        <node concept="37vLTG" id="2Z1i4c$SY3s" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2Z1i4c$SY3u" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2Z1i4c$SY3v" role="3clF47">
+          <node concept="3cpWs8" id="2Z1i4c$SY3w" role="3cqZAp">
+            <node concept="3cpWsn" id="2Z1i4c$SY3z" role="3cpWs9">
+              <property role="TrG5h" value="point" />
+              <node concept="3uibUv" id="2bkPmS09OnR" role="1tU5fm">
+                <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+              </node>
+              <node concept="1rXfSq" id="zmSkOQKsyX" role="33vP2m">
+                <ref role="37wK5l" node="2bkPmS09Onh" resolve="getBreakPoint" />
+                <node concept="37vLTw" id="zmSkOQKsyY" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4c$SY3s" resolve="group" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2Z1i4c$SY3H" role="3cqZAp">
+            <node concept="1Wc70l" id="2Z1i4c$SY3J" role="3clFbG">
+              <node concept="3y3z36" id="2Z1i4c$SY3M" role="3uHU7B">
+                <node concept="37vLTw" id="2Z1i4c$SY3P" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4c$SY3z" resolve="point" />
+                </node>
+                <node concept="10Nm6u" id="2bkPmS09OnS" role="3uHU7w" />
+              </node>
+              <node concept="2OqwBi" id="2bkPmS09OnT" role="3uHU7w">
+                <node concept="37vLTw" id="2bkPmS09OnW" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4c$SY3z" resolve="point" />
+                </node>
+                <node concept="liA8E" id="2bkPmS09OnX" role="2OqNvi">
+                  <ref role="37wK5l" node="2bkPmRZTA96" resolve="isClosing" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4czQPB0" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czQPB1" role="jymVt">
+        <property role="TrG5h" value="getBreakPoints" />
+        <node concept="3Tm1VV" id="2Z1i4czQPB5" role="1B3o_S" />
+        <node concept="A3Dl8" id="2bkPmS09OmY" role="3clF45">
+          <node concept="3uibUv" id="2Z1i4czQPB6" role="A3Ik2">
+            <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2Z1i4czQPBa" role="3clF47">
+          <node concept="3clFbJ" id="2bkPmS09On0" role="3cqZAp">
+            <node concept="3clFbC" id="2bkPmS09On3" role="3clFbw">
+              <node concept="37vLTw" id="2bkPmS09On6" role="3uHU7B">
+                <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+              </node>
+              <node concept="10Nm6u" id="2bkPmS09On7" role="3uHU7w" />
+            </node>
+            <node concept="3clFbS" id="2bkPmS09On8" role="3clFbx">
+              <node concept="3cpWs6" id="2bkPmS09On9" role="3cqZAp">
+                <node concept="2ShNRf" id="2bkPmS09Ona" role="3cqZAk">
+                  <node concept="kMnCb" id="2bkPmS09Onc" role="2ShVmc">
+                    <node concept="3uibUv" id="2bkPmS09Ond" role="kMuH3">
+                      <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmS09One" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmS09Ong" role="3clFbG">
+              <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFb_" id="2Z1i4czd0xH" role="jymVt">
+        <property role="TrG5h" value="hasBreakGroups" />
+        <node concept="3Tm1VV" id="2Z1i4czd0xL" role="1B3o_S" />
+        <node concept="10P_77" id="2Z1i4czd0xM" role="3clF45" />
+        <node concept="3clFbS" id="2Z1i4czd0xN" role="3clF47">
+          <node concept="3clFbF" id="2Z1i4czd0xO" role="3cqZAp">
+            <node concept="1Wc70l" id="zmSkOQKsyZ" role="3clFbG">
+              <node concept="3y3z36" id="zmSkOQKsz2" role="3uHU7B">
+                <node concept="37vLTw" id="zmSkOQKsz5" role="3uHU7B">
+                  <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                </node>
+                <node concept="10Nm6u" id="zmSkOQKsz6" role="3uHU7w" />
+              </node>
+              <node concept="2OqwBi" id="zmSkOQKsz7" role="3uHU7w">
+                <node concept="37vLTw" id="zmSkOQKsza" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2Z1i4czd0vM" resolve="myBreakPoints" />
+                </node>
+                <node concept="3GX2aA" id="zmSkOQKszb" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2Z1i4czd0xV" role="jymVt" />
+      <node concept="3clFb_" id="2Z1i4czd0xW" role="jymVt">
+        <property role="TrG5h" value="breaksBefore" />
+        <node concept="3Tm1VV" id="2Z1i4czd0y0" role="1B3o_S" />
+        <node concept="10P_77" id="2Z1i4czd0y1" role="3clF45" />
+        <node concept="37vLTG" id="2Z1i4czd0y2" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2Z1i4czd0y4" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2Z1i4czd0y5" role="3clF47">
+          <node concept="3clFbF" id="2Z1i4czd0y6" role="3cqZAp">
+            <node concept="3y3z36" id="zmSkOQKszc" role="3clFbG">
+              <node concept="1rXfSq" id="zmSkOQKszf" role="3uHU7B">
+                <ref role="37wK5l" node="2bkPmS09Onh" resolve="getBreakPoint" />
+                <node concept="37vLTw" id="zmSkOQKszg" role="37wK5m">
+                  <ref role="3cqZAo" node="2Z1i4czd0y2" resolve="group" />
+                </node>
+              </node>
+              <node concept="10Nm6u" id="2bkPmS09OnQ" role="3uHU7w" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFb_" id="2bkPmS09Onh" role="jymVt">
+        <property role="TrG5h" value="getBreakPoint" />
+        <node concept="2AHcQZ" id="2bkPmS09Onl" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+        </node>
+        <node concept="3Tm1VV" id="2bkPmS09Onm" role="1B3o_S" />
+        <node concept="3uibUv" id="2bkPmS09Onn" role="3clF45">
+          <ref role="3uigEE" node="2bkPmRZTA7u" resolve="IndentLayout.BreakPoint" />
+        </node>
+        <node concept="37vLTG" id="2bkPmS09Ono" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2bkPmS09Onq" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="2bkPmS09Onr" role="3clF47">
+          <node concept="2Gpval" id="2bkPmS09Ons" role="3cqZAp">
+            <node concept="2GrKxI" id="2bkPmS09Onw" role="2Gsz3X">
+              <property role="TrG5h" value="point" />
+            </node>
+            <node concept="1rXfSq" id="2bkPmS09Onx" role="2GsD0m">
+              <ref role="37wK5l" node="2Z1i4czQPB1" resolve="getBreakPoints" />
+            </node>
+            <node concept="3clFbS" id="2bkPmS09Ony" role="2LFqv$">
+              <node concept="3clFbJ" id="2bkPmS09Onz" role="3cqZAp">
+                <node concept="2OqwBi" id="2bkPmS09OnA" role="3clFbw">
+                  <node concept="2OqwBi" id="2bkPmS09OnD" role="2Oq$k0">
+                    <node concept="2GrUjf" id="2bkPmS09OnG" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="2bkPmS09Onw" resolve="point" />
+                    </node>
+                    <node concept="liA8E" id="2bkPmS09OnH" role="2OqNvi">
+                      <ref role="37wK5l" node="2bkPmRZTA8_" resolve="getGroup" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2bkPmS09OnI" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="37vLTw" id="2bkPmS09OnJ" role="37wK5m">
+                      <ref role="3cqZAo" node="2bkPmS09Ono" resolve="group" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="2bkPmS09OnK" role="3clFbx">
+                  <node concept="3cpWs6" id="2bkPmS09OnL" role="3cqZAp">
+                    <node concept="2GrUjf" id="2bkPmS09OnM" role="3cqZAk">
+                      <ref role="2Gs0qQ" node="2bkPmS09Onw" resolve="point" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmS09OnN" role="3cqZAp">
+            <node concept="10Nm6u" id="2bkPmS09OnP" role="3clFbG" />
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="zmSkOQKszQ" role="jymVt" />
+      <node concept="2tJIrI" id="2Z1i4czd0ys" role="jymVt" />
     </node>
     <node concept="3uibUv" id="3Osd_yx2Q1l" role="1zkMxy">
       <ref role="3uigEE" node="3Osd_yx1Y2u" resolve="AbstractLayout" />
+    </node>
+    <node concept="312cEu" id="2bkPmRZTA7u" role="jymVt">
+      <property role="TrG5h" value="BreakPoint" />
+      <node concept="3Tm1VV" id="2bkPmRZTA7w" role="1B3o_S" />
+      <node concept="312cEg" id="2bkPmRZTA7x" role="jymVt">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="myGroup" />
+        <node concept="3Tm6S6" id="2bkPmRZTA7$" role="1B3o_S" />
+        <node concept="3uibUv" id="2bkPmRZTA7_" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+      </node>
+      <node concept="312cEg" id="2bkPmRZTA7A" role="jymVt">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="myDepth" />
+        <node concept="3Tm6S6" id="2bkPmRZTA7D" role="1B3o_S" />
+        <node concept="10Oyi0" id="2bkPmRZTA7E" role="1tU5fm" />
+      </node>
+      <node concept="312cEg" id="2bkPmRZTA7F" role="jymVt">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="myCarrier" />
+        <node concept="3Tm6S6" id="2bkPmRZTA7I" role="1B3o_S" />
+        <node concept="3uibUv" id="2bkPmRZTA7J" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+      <node concept="312cEg" id="2bkPmRZTA7K" role="jymVt">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="myClosing" />
+        <node concept="3Tm6S6" id="2bkPmRZTA7N" role="1B3o_S" />
+        <node concept="10P_77" id="2bkPmRZTA7O" role="1tU5fm" />
+      </node>
+      <node concept="2tJIrI" id="2bkPmRZTA7P" role="jymVt" />
+      <node concept="3clFbW" id="2bkPmRZTA7Q" role="jymVt">
+        <node concept="3cqZAl" id="2bkPmRZTA7R" role="3clF45" />
+        <node concept="3Tm1VV" id="2bkPmRZTA7U" role="1B3o_S" />
+        <node concept="37vLTG" id="2bkPmRZTA7V" role="3clF46">
+          <property role="TrG5h" value="group" />
+          <node concept="3uibUv" id="2bkPmRZTA7X" role="1tU5fm">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+        </node>
+        <node concept="37vLTG" id="2bkPmRZTA7Y" role="3clF46">
+          <property role="TrG5h" value="depth" />
+          <node concept="10Oyi0" id="2bkPmRZTA80" role="1tU5fm" />
+        </node>
+        <node concept="37vLTG" id="2bkPmRZTA81" role="3clF46">
+          <property role="TrG5h" value="carrier" />
+          <node concept="3uibUv" id="2bkPmRZTA83" role="1tU5fm">
+            <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+          </node>
+        </node>
+        <node concept="37vLTG" id="2bkPmRZTA84" role="3clF46">
+          <property role="TrG5h" value="closing" />
+          <node concept="10P_77" id="2bkPmRZTA86" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2bkPmRZTA87" role="3clF47">
+          <node concept="3clFbF" id="2bkPmRZTA88" role="3cqZAp">
+            <node concept="37vLTI" id="2bkPmRZTA8a" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmRZTA8d" role="37vLTJ">
+                <ref role="3cqZAo" node="2bkPmRZTA7x" resolve="myGroup" />
+              </node>
+              <node concept="37vLTw" id="2bkPmRZTA8e" role="37vLTx">
+                <ref role="3cqZAo" node="2bkPmRZTA7V" resolve="group" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmRZTA8f" role="3cqZAp">
+            <node concept="37vLTI" id="2bkPmRZTA8h" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmRZTA8k" role="37vLTJ">
+                <ref role="3cqZAo" node="2bkPmRZTA7A" resolve="myDepth" />
+              </node>
+              <node concept="37vLTw" id="2bkPmRZTA8l" role="37vLTx">
+                <ref role="3cqZAo" node="2bkPmRZTA7Y" resolve="depth" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmRZTA8m" role="3cqZAp">
+            <node concept="37vLTI" id="2bkPmRZTA8o" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmRZTA8r" role="37vLTJ">
+                <ref role="3cqZAo" node="2bkPmRZTA7F" resolve="myCarrier" />
+              </node>
+              <node concept="37vLTw" id="2bkPmRZTA8s" role="37vLTx">
+                <ref role="3cqZAo" node="2bkPmRZTA81" resolve="carrier" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="2bkPmRZTA8t" role="3cqZAp">
+            <node concept="37vLTI" id="2bkPmRZTA8v" role="3clFbG">
+              <node concept="37vLTw" id="2bkPmRZTA8y" role="37vLTJ">
+                <ref role="3cqZAo" node="2bkPmRZTA7K" resolve="myClosing" />
+              </node>
+              <node concept="37vLTw" id="2bkPmRZTA8z" role="37vLTx">
+                <ref role="3cqZAo" node="2bkPmRZTA84" resolve="closing" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmRZTA8$" role="jymVt" />
+      <node concept="3clFb_" id="2bkPmRZTA8_" role="jymVt">
+        <property role="TrG5h" value="getGroup" />
+        <node concept="3Tm1VV" id="2bkPmRZTA8D" role="1B3o_S" />
+        <node concept="3uibUv" id="2bkPmRZTA8E" role="3clF45">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+        <node concept="3clFbS" id="2bkPmRZTA8F" role="3clF47">
+          <node concept="3clFbF" id="2bkPmRZTA8G" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmRZTA8I" role="3clFbG">
+              <ref role="3cqZAo" node="2bkPmRZTA7x" resolve="myGroup" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmRZTA8J" role="jymVt" />
+      <node concept="3clFb_" id="2bkPmRZTA8K" role="jymVt">
+        <property role="TrG5h" value="getDepth" />
+        <node concept="3Tm1VV" id="2bkPmRZTA8O" role="1B3o_S" />
+        <node concept="10Oyi0" id="2bkPmRZTA8P" role="3clF45" />
+        <node concept="3clFbS" id="2bkPmRZTA8Q" role="3clF47">
+          <node concept="3clFbF" id="2bkPmRZTA8R" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmRZTA8T" role="3clFbG">
+              <ref role="3cqZAo" node="2bkPmRZTA7A" resolve="myDepth" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmRZTA8U" role="jymVt" />
+      <node concept="3clFb_" id="2bkPmRZTA8V" role="jymVt">
+        <property role="TrG5h" value="getCarrier" />
+        <node concept="3Tm1VV" id="2bkPmRZTA8Z" role="1B3o_S" />
+        <node concept="3uibUv" id="2bkPmRZTA90" role="3clF45">
+          <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+        <node concept="3clFbS" id="2bkPmRZTA91" role="3clF47">
+          <node concept="3clFbF" id="2bkPmRZTA92" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmRZTA94" role="3clFbG">
+              <ref role="3cqZAo" node="2bkPmRZTA7F" resolve="myCarrier" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2tJIrI" id="2bkPmRZTA95" role="jymVt" />
+      <node concept="3clFb_" id="2bkPmRZTA96" role="jymVt">
+        <property role="TrG5h" value="isClosing" />
+        <node concept="3Tm1VV" id="2bkPmRZTA9a" role="1B3o_S" />
+        <node concept="10P_77" id="2bkPmRZTA9b" role="3clF45" />
+        <node concept="3clFbS" id="2bkPmRZTA9c" role="3clF47">
+          <node concept="3clFbF" id="2bkPmRZTA9d" role="3cqZAp">
+            <node concept="37vLTw" id="2bkPmRZTA9f" role="3clFbG">
+              <ref role="3cqZAo" node="2bkPmRZTA7K" resolve="myClosing" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="40e1npHtdGy">
@@ -13868,20 +27950,6 @@
         </node>
         <node concept="3clFbJ" id="4BfDHEqrdr" role="3cqZAp">
           <node concept="3clFbS" id="4BfDHEqrdt" role="3clFbx">
-            <node concept="3cpWs8" id="4BfDHEqs7Q" role="3cqZAp">
-              <node concept="3cpWsn" id="4BfDHEqs7T" role="3cpWs9">
-                <property role="TrG5h" value="singleDelta" />
-                <node concept="10Oyi0" id="4BfDHEqs7O" role="1tU5fm" />
-                <node concept="FJ1c_" id="4BfDHEqshh" role="33vP2m">
-                  <node concept="1rXfSq" id="4BfDHEqski" role="3uHU7w">
-                    <ref role="37wK5l" node="4BfDHEq63i" resolve="getColumnSpan" />
-                  </node>
-                  <node concept="37vLTw" id="4BfDHEqsbN" role="3uHU7B">
-                    <ref role="3cqZAo" node="4BfDHEqqWF" resolve="delta" />
-                  </node>
-                </node>
-              </node>
-            </node>
             <node concept="3cpWs8" id="qs_JakEukb" role="3cqZAp">
               <node concept="3cpWsn" id="qs_JakEuke" role="3cpWs9">
                 <property role="TrG5h" value="columnsToGrow" />
@@ -13975,8 +28043,44 @@
               <node concept="3clFbS" id="qs_JakFoDe" role="3clFbx">
                 <node concept="3clFbF" id="qs_JakFs3U" role="3cqZAp">
                   <node concept="37vLTI" id="qs_JakFsIo" role="3clFbG">
-                    <node concept="37vLTw" id="qs_JakFsLI" role="37vLTx">
-                      <ref role="3cqZAo" node="qs_JakEv8T" resolve="spannedColumns" />
+                    <node concept="1eOMI4" id="5lAb6HOKYEO" role="37vLTx">
+                      <node concept="3K4zz7" id="5lAb6HOKYEQ" role="1eOMHV">
+                        <node concept="1Wc70l" id="5lAb6HOKYEU" role="3K4Cdx">
+                          <node concept="3y3z36" id="5lAb6HOKYEX" role="3uHU7B">
+                            <node concept="37vLTw" id="5lAb6HOKYF0" role="3uHU7B">
+                              <ref role="3cqZAo" node="40e1npHtt51" resolve="myLayoutable" />
+                            </node>
+                            <node concept="10Nm6u" id="5lAb6HOKYF1" role="3uHU7w" />
+                          </node>
+                          <node concept="3eOVzh" id="5lAb6HOKYF2" role="3uHU7w">
+                            <node concept="2OqwBi" id="5lAb6HOKYF5" role="3uHU7B">
+                              <node concept="37vLTw" id="5lAb6HOKYF8" role="2Oq$k0">
+                                <ref role="3cqZAo" node="40e1npHtt51" resolve="myLayoutable" />
+                              </node>
+                              <node concept="liA8E" id="5lAb6HOKYF9" role="2OqNvi">
+                                <ref role="37wK5l" node="UMPeQjnkoK" resolve="getColumnSpan" />
+                              </node>
+                            </node>
+                            <node concept="3cmrfG" id="5lAb6HOKYFa" role="3uHU7w">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="2ShNRf" id="5lAb6HOKYFb" role="3K4E3e">
+                          <node concept="Tc6Ow" id="5lAb6HOKYFd" role="2ShVmc">
+                            <node concept="10Oyi0" id="5lAb6HOKYFe" role="HW$YZ" />
+                            <node concept="2OqwBi" id="5lAb6HOKYFf" role="HW$Y0">
+                              <node concept="37vLTw" id="5lAb6HOKYFi" role="2Oq$k0">
+                                <ref role="3cqZAo" node="qs_JakEv8T" resolve="spannedColumns" />
+                              </node>
+                              <node concept="1yVyf7" id="5lAb6HOKYFj" role="2OqNvi" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="5lAb6HOKYFk" role="3K4GZi">
+                          <ref role="3cqZAo" node="qs_JakEv8T" resolve="spannedColumns" />
+                        </node>
+                      </node>
                     </node>
                     <node concept="37vLTw" id="qs_JakFs3S" role="37vLTJ">
                       <ref role="3cqZAo" node="qs_JakEuke" resolve="columnsToGrow" />
@@ -14020,6 +28124,23 @@
             <node concept="37vLTw" id="4BfDHEqrgV" role="3uHU7B">
               <ref role="3cqZAo" node="4BfDHEqqWF" resolve="delta" />
             </node>
+          </node>
+        </node>
+      </node>
+      <node concept="P$JXv" id="5lAb6HOKYEH" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HOKYEI" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOKYEJ" role="1dT_Ay">
+            <property role="1dT_AB" value="The width a cell needs beyond its columns goes to those of its columns that grow, or else to all of them; if it spans" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HOKYEK" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOKYEL" role="1dT_Ay">
+            <property role="1dT_AB" value="the rest of its row, such as a comment above a row, only to the last one, so that the columns it shares with the other" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HOKYEM" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOKYEN" role="1dT_Ay">
+            <property role="1dT_AB" value="rows keep their widths." />
           </node>
         </node>
       </node>
@@ -20329,21 +34450,14 @@
             </node>
           </node>
           <node concept="1Wc70l" id="6qxMGmOd8mn" role="3clFbw">
-            <node concept="2ZW3vV" id="6qxMGmOd$qg" role="3uHU7w">
-              <node concept="3uibUv" id="6qxMGmOd$rL" role="2ZW6by">
-                <ref role="3uigEE" node="17yTjuDh0z" resolve="GridLayout" />
-              </node>
-              <node concept="2EnYce" id="6qxMGmOd8L_" role="2ZW6bz">
-                <node concept="2OqwBi" id="6qxMGmOd8pK" role="2Oq$k0">
-                  <node concept="37vLTw" id="6qxMGmOd8o_" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6qxMGmObZ72" resolve="layoutable" />
-                  </node>
-                  <node concept="liA8E" id="6qxMGmOd8tt" role="2OqNvi">
-                    <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
-                  </node>
+            <node concept="1rXfSq" id="5lAb6HOEViR" role="3uHU7w">
+              <ref role="37wK5l" node="5lAb6HODTAG" resolve="holdsRows" />
+              <node concept="2OqwBi" id="5lAb6HOEViS" role="37wK5m">
+                <node concept="37vLTw" id="5lAb6HOEViV" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6qxMGmObZ72" resolve="layoutable" />
                 </node>
-                <node concept="liA8E" id="6qxMGmOd8zz" role="2OqNvi">
-                  <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+                <node concept="liA8E" id="5lAb6HOEViW" role="2OqNvi">
+                  <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
                 </node>
               </node>
             </node>
@@ -20395,6 +34509,104 @@
         <property role="TrG5h" value="layoutable" />
         <node concept="3uibUv" id="6qxMGmObZcc" role="1tU5fm">
           <ref role="3uigEE" node="ZjQ6tpoGLj" resolve="ILayoutable" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="5lAb6HODTAG" role="jymVt">
+      <property role="TrG5h" value="holdsRows" />
+      <node concept="10P_77" id="5lAb6HODTAH" role="3clF45" />
+      <node concept="3Tmbuc" id="5lAb6HODTAI" role="1B3o_S" />
+      <node concept="3clFbS" id="5lAb6HODTAJ" role="3clF47">
+        <node concept="3clFbJ" id="5lAb6HODTAK" role="3cqZAp">
+          <node concept="3clFbS" id="5lAb6HODTAL" role="3clFbx">
+            <node concept="3cpWs6" id="5lAb6HODTAM" role="3cqZAp">
+              <node concept="3clFbT" id="5lAb6HODTAN" role="3cqZAk">
+                <property role="3clFbU" value="false" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbC" id="5lAb6HOEuj2" role="3clFbw">
+            <node concept="37vLTw" id="5lAb6HOEuj5" role="3uHU7B">
+              <ref role="3cqZAo" node="5lAb6HODTBc" resolve="container" />
+            </node>
+            <node concept="10Nm6u" id="5lAb6HOEuj6" role="3uHU7w" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="5lAb6HODTAY" role="3cqZAp">
+          <node concept="22lmx$" id="5lAb6HOEuj7" role="3clFbG">
+            <node concept="2ZW3vV" id="5lAb6HOEuja" role="3uHU7B">
+              <node concept="2OqwBi" id="5lAb6HOEujd" role="2ZW6bz">
+                <node concept="37vLTw" id="5lAb6HOEujg" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5lAb6HODTBc" resolve="container" />
+                </node>
+                <node concept="liA8E" id="5lAb6HOEujh" role="2OqNvi">
+                  <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+                </node>
+              </node>
+              <node concept="3uibUv" id="5lAb6HOEuji" role="2ZW6by">
+                <ref role="3uigEE" node="17yTjuDh0z" resolve="GridLayout" />
+              </node>
+            </node>
+            <node concept="1Wc70l" id="5lAb6HOEujj" role="3uHU7w">
+              <node concept="1Wc70l" id="5lAb6HOEujm" role="3uHU7B">
+                <node concept="2ZW3vV" id="5lAb6HOEujp" role="3uHU7B">
+                  <node concept="2OqwBi" id="5lAb6HOEujs" role="2ZW6bz">
+                    <node concept="37vLTw" id="5lAb6HOEujv" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5lAb6HODTBc" resolve="container" />
+                    </node>
+                    <node concept="liA8E" id="5lAb6HOEujw" role="2OqNvi">
+                      <ref role="37wK5l" node="40e1npHzEP9" resolve="getLayouter" />
+                    </node>
+                  </node>
+                  <node concept="3uibUv" id="5lAb6HOEujx" role="2ZW6by">
+                    <ref role="3uigEE" node="40e1npHo2go" resolve="VerticalLayout" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="5lAb6HOEujy" role="3uHU7w">
+                  <node concept="37vLTw" id="5lAb6HOEuj_" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5lAb6HODTBc" resolve="container" />
+                  </node>
+                  <node concept="liA8E" id="5lAb6HOEujA" role="2OqNvi">
+                    <ref role="37wK5l" node="7ND7w4acJwy" resolve="isFlattenInGrid" />
+                  </node>
+                </node>
+              </node>
+              <node concept="1rXfSq" id="5lAb6HOEujB" role="3uHU7w">
+                <ref role="37wK5l" node="5lAb6HODTAG" resolve="holdsRows" />
+                <node concept="2OqwBi" id="5lAb6HOEujC" role="37wK5m">
+                  <node concept="37vLTw" id="5lAb6HOEujF" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5lAb6HODTBc" resolve="container" />
+                  </node>
+                  <node concept="liA8E" id="5lAb6HOEujG" role="2OqNvi">
+                    <ref role="37wK5l" node="3Osd_yx2aIO" resolve="getParent" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="5lAb6HODTBc" role="3clF46">
+        <property role="TrG5h" value="container" />
+        <node concept="3uibUv" id="5lAb6HODTBd" role="1tU5fm">
+          <ref role="3uigEE" node="ZjQ6tpoyPn" resolve="ILayoutableContainer" />
+        </node>
+      </node>
+      <node concept="P$JXv" id="5lAb6HOEuiX" role="lGtFl">
+        <node concept="TZ5HA" id="5lAb6HOEuiY" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOEuiZ" role="1dT_Ay">
+            <property role="1dT_AB" value="Whether a horizontal child of the container is a row of the grid: the container is the grid, or a flattened vertical" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HOEuj0" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOEuj1" role="1dT_Ay">
+            <property role="1dT_AB" value="collection whose children are rows of the grid, such as the collection that shows a comment above the node it is" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="5lAb6HOFdCO" role="TZ5H$">
+          <node concept="1dT_AC" id="5lAb6HOFdCP" role="1dT_Ay">
+            <property role="1dT_AB" value="attached to." />
+          </node>
         </node>
       </node>
     </node>
@@ -22112,6 +36324,14 @@
         <property role="3clFbU" value="true" />
       </node>
     </node>
+    <node concept="312cEg" id="2jwXzmkqqkm" role="jymVt">
+      <property role="TrG5h" value="myAlignPadding" />
+      <node concept="3Tm6S6" id="2jwXzmkqqkp" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmkqqkq" role="1tU5fm" />
+      <node concept="3cmrfG" id="2jwXzmkqqkr" role="33vP2m">
+        <property role="3cmrfH" value="-1" />
+      </node>
+    </node>
     <node concept="2tJIrI" id="3IzYpDNFRGM" role="jymVt" />
     <node concept="3clFb_" id="3IzYpDNFRuQ" role="jymVt">
       <property role="1EzhhJ" value="false" />
@@ -22282,6 +36502,162 @@
       </node>
       <node concept="2AHcQZ" id="70aAUsa8Aj0" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4cz3CxM" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4cz3CxN" role="jymVt">
+      <property role="TrG5h" value="getLineBreakBeforeGroup" />
+      <node concept="2AHcQZ" id="2Z1i4cz3CxR" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4cz3CxS" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4cz3CxT" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4cz3CxU" role="3clF47">
+        <node concept="3clFbF" id="2Z1i4cz3CxV" role="3cqZAp">
+          <node concept="10Nm6u" id="2Z1i4cz3CxX" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4cz3CxY" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4cz3CxZ" role="jymVt">
+      <property role="TrG5h" value="getLineBreakAfterGroup" />
+      <node concept="2AHcQZ" id="2Z1i4cz3Cy3" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4cz3Cy4" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4cz3Cy5" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4cz3Cy6" role="3clF47">
+        <node concept="3clFbF" id="2Z1i4cz3Cy7" role="3cqZAp">
+          <node concept="10Nm6u" id="2Z1i4cz3Cy9" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2Z1i4c$PxQZ" role="jymVt" />
+    <node concept="3clFb_" id="2Z1i4c$PxR0" role="jymVt">
+      <property role="TrG5h" value="getLineBreakClosingGroup" />
+      <node concept="2AHcQZ" id="2Z1i4c$PxR4" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2Z1i4c$PxR5" role="1B3o_S" />
+      <node concept="3uibUv" id="2Z1i4c$PxR6" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2Z1i4c$PxR7" role="3clF47">
+        <node concept="3clFbF" id="2Z1i4c$PxR8" role="3cqZAp">
+          <node concept="10Nm6u" id="2Z1i4c$PxRa" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmfQLAR" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmfQLAS" role="jymVt">
+      <property role="TrG5h" value="getLineBreakBlockGroup" />
+      <node concept="2AHcQZ" id="2jwXzmfQLAW" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmfQLAX" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmfQLAY" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmfQLAZ" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmfQLB0" role="3cqZAp">
+          <node concept="10Nm6u" id="2jwXzmfQLB2" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkqqks" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmkqqkt" role="jymVt">
+      <property role="TrG5h" value="getAlignGroup" />
+      <node concept="2AHcQZ" id="2jwXzmkqqkx" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkqqky" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmkqqkz" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmkqqk$" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmkqqk_" role="3cqZAp">
+          <node concept="10Nm6u" id="2jwXzmkqqkB" role="3clFbG" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkqqkC" role="jymVt" />
+    <node concept="3clFb_" id="zmSkOQ9t7s" role="jymVt">
+      <property role="TrG5h" value="mayHaveLineBreakOrAlignGroups" />
+      <node concept="2AHcQZ" id="zmSkOQ9t7w" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="zmSkOQ9t7x" role="1B3o_S" />
+      <node concept="10P_77" id="zmSkOQ9t7y" role="3clF45" />
+      <node concept="3clFbS" id="zmSkOQ9t7z" role="3clF47">
+        <node concept="3SKdUt" id="zmSkOQ9t7$" role="3cqZAp">
+          <node concept="1PaTwC" id="zmSkOQ9t7C" role="1aUNEU">
+            <node concept="3oM_SD" id="zmSkOQ9t7E" role="1PaTwD">
+              <property role="3oM_SC" value="Unknown" />
+            </node>
+            <node concept="3oM_SD" id="zmSkOQ9t7F" role="1PaTwD">
+              <property role="3oM_SC" value="without" />
+            </node>
+            <node concept="3oM_SD" id="zmSkOQ9t7G" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="zmSkOQ9t7H" role="1PaTwD">
+              <property role="3oM_SC" value="layoutables" />
+            </node>
+            <node concept="3oM_SD" id="zmSkOQ9t7I" role="1PaTwD">
+              <property role="3oM_SC" value="below" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="zmSkOQ9t7J" role="3cqZAp">
+          <node concept="3clFbT" id="zmSkOQ9t7L" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="zmSkOQ9t7M" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmkqqkD" role="jymVt">
+      <property role="TrG5h" value="getAlignPadding" />
+      <node concept="2AHcQZ" id="2jwXzmkqqkH" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkqqkI" role="1B3o_S" />
+      <node concept="10Oyi0" id="2jwXzmkqqkJ" role="3clF45" />
+      <node concept="3clFbS" id="2jwXzmkqqkK" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmkqqkL" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmkqqkN" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmkqqkm" resolve="myAlignPadding" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkqqkO" role="jymVt" />
+    <node concept="3clFb_" id="2jwXzmkqqkP" role="jymVt">
+      <property role="TrG5h" value="setAlignPadding" />
+      <node concept="2AHcQZ" id="2jwXzmkqqkT" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkqqkU" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmkqqkV" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmkqqkW" role="3clF46">
+        <property role="TrG5h" value="padding" />
+        <node concept="10Oyi0" id="2jwXzmkqqkY" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2jwXzmkqqkZ" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmkqql0" role="3cqZAp">
+          <node concept="37vLTI" id="2jwXzmkqql2" role="3clFbG">
+            <node concept="37vLTw" id="2jwXzmkqql5" role="37vLTJ">
+              <ref role="3cqZAo" node="2jwXzmkqqkm" resolve="myAlignPadding" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmkqql6" role="37vLTx">
+              <ref role="3cqZAo" node="2jwXzmkqqkW" resolve="padding" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
   </node>
@@ -23275,6 +37651,772 @@
     <node concept="3Tm1VV" id="7C0FR5ALaCj" role="1B3o_S" />
     <node concept="16euLQ" id="7C0FR5APoZK" role="16eVyc">
       <property role="TrG5h" value="E" />
+    </node>
+  </node>
+  <node concept="312cEu" id="2jwXzmkq9t_">
+    <property role="TrG5h" value="ColumnAlignment" />
+    <node concept="3Tm1VV" id="2jwXzmkq9tB" role="1B3o_S" />
+    <node concept="2tJIrI" id="2jwXzmkq9tC" role="jymVt" />
+    <node concept="2YIFZL" id="2jwXzmkq9tD" role="jymVt">
+      <property role="TrG5h" value="align" />
+      <node concept="P$JXv" id="2jwXzmkq9tH" role="lGtFl">
+        <node concept="TZ5HA" id="2jwXzmkq9tI" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkq9tJ" role="1dT_Ay">
+            <property role="1dT_AB" value="Moves the aligned cells of consecutive rows with the same key to one column: the column of the row whose cell starts" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmkq9tK" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkq9tL" role="1dT_Ay">
+            <property role="1dT_AB" value="furthest to the right. If that would put any of the rows on more lines than before, the rows are split at that row" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmkq9tM" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkq9tN" role="1dT_Ay">
+            <property role="1dT_AB" value="instead. It keeps its column, and the rows before it and the rows after it are aligned on their own." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2jwXzmkq9tO" role="TZ5H$">
+          <node concept="1dT_AC" id="2jwXzmkq9tP" role="1dT_Ay">
+            <property role="1dT_AB" value="Returns how far the cell of each row is moved, or -1 for a row that isn't aligned with any other." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2jwXzmkq9tQ" role="1B3o_S" />
+      <node concept="10Q1$e" id="2jwXzmkq9tR" role="3clF45">
+        <node concept="10Oyi0" id="2jwXzmkq9tT" role="10Q1$1" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9tU" role="3clF46">
+        <property role="TrG5h" value="rows" />
+        <node concept="_YKpA" id="2jwXzmkq9tW" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmkq9tY" role="_ZDj9">
+            <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmkq9tZ" role="3clF47">
+        <node concept="3cpWs8" id="2jwXzmkq9u0" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9u3" role="3cpWs9">
+            <property role="TrG5h" value="paddings" />
+            <node concept="10Q1$e" id="2jwXzmkq9u5" role="1tU5fm">
+              <node concept="10Oyi0" id="2jwXzmkq9u7" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="2jwXzmkq9u8" role="33vP2m">
+              <node concept="3$_iS1" id="2jwXzmkq9ua" role="2ShVmc">
+                <node concept="10Oyi0" id="2jwXzmkq9ud" role="3$_nBY" />
+                <node concept="3$GHV9" id="2jwXzmkq9ue" role="3$GQph">
+                  <node concept="2OqwBi" id="2jwXzmkq9uf" role="3$I4v7">
+                    <node concept="37vLTw" id="2jwXzmkq9ui" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                    </node>
+                    <node concept="34oBXx" id="2jwXzmkq9uj" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmkq9uk" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9un" role="3cpWs9">
+            <property role="TrG5h" value="unpaddedLineCounts" />
+            <node concept="10Q1$e" id="2jwXzmkq9up" role="1tU5fm">
+              <node concept="10Oyi0" id="2jwXzmkq9ur" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="2jwXzmkq9us" role="33vP2m">
+              <node concept="3$_iS1" id="2jwXzmkq9uu" role="2ShVmc">
+                <node concept="10Oyi0" id="2jwXzmkq9ux" role="3$_nBY" />
+                <node concept="3$GHV9" id="2jwXzmkq9uy" role="3$GQph">
+                  <node concept="2OqwBi" id="2jwXzmkq9uz" role="3$I4v7">
+                    <node concept="37vLTw" id="2jwXzmkq9uA" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                    </node>
+                    <node concept="34oBXx" id="2jwXzmkq9uB" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmkq9uC" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9uF" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmkq9uH" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmkq9uI" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmkq9uJ" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmkq9uM" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmkq9uF" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmkq9uN" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmkq9uQ" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmkq9uR" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmkq9uS" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmkq9uU" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmkq9uF" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9uV" role="2LFqv$">
+            <node concept="3clFbF" id="2jwXzmkq9uW" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmkq9uY" role="3clFbG">
+                <node concept="AH0OO" id="2jwXzmkq9v1" role="37vLTJ">
+                  <node concept="37vLTw" id="2jwXzmkq9v4" role="AHHXb">
+                    <ref role="3cqZAo" node="2jwXzmkq9u3" resolve="paddings" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmkq9v5" role="AHEQo">
+                    <ref role="3cqZAo" node="2jwXzmkq9uF" resolve="i" />
+                  </node>
+                </node>
+                <node concept="3cmrfG" id="2jwXzmkq9v6" role="37vLTx">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmkq9v7" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmkq9v9" role="3clFbG">
+                <node concept="AH0OO" id="2jwXzmkq9vc" role="37vLTJ">
+                  <node concept="37vLTw" id="2jwXzmkq9vf" role="AHHXb">
+                    <ref role="3cqZAo" node="2jwXzmkq9un" resolve="unpaddedLineCounts" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmkq9vg" role="AHEQo">
+                    <ref role="3cqZAo" node="2jwXzmkq9uF" resolve="i" />
+                  </node>
+                </node>
+                <node concept="3cmrfG" id="2jwXzmkq9vh" role="37vLTx">
+                  <property role="3cmrfH" value="-1" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmkq9vi" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9vl" role="3cpWs9">
+            <property role="TrG5h" value="start" />
+            <node concept="10Oyi0" id="2jwXzmkq9vn" role="1tU5fm" />
+            <node concept="3cmrfG" id="2jwXzmkq9vo" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="2jwXzmkq9vp" role="3cqZAp">
+          <node concept="3eOVzh" id="2jwXzmkq9vs" role="2$JKZa">
+            <node concept="37vLTw" id="2jwXzmkq9vv" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmkq9vl" resolve="start" />
+            </node>
+            <node concept="2OqwBi" id="2jwXzmkq9vw" role="3uHU7w">
+              <node concept="37vLTw" id="2jwXzmkq9vz" role="2Oq$k0">
+                <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+              </node>
+              <node concept="34oBXx" id="2jwXzmkq9v$" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9v_" role="2LFqv$">
+            <node concept="3cpWs8" id="2jwXzmkq9vA" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmkq9vD" role="3cpWs9">
+                <property role="TrG5h" value="key" />
+                <node concept="3uibUv" id="2jwXzmkq9vF" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="1rXfSq" id="2jwXzmkq9vG" role="33vP2m">
+                  <ref role="37wK5l" node="2jwXzmkq9wT" resolve="getKey" />
+                  <node concept="1y4W85" id="2jwXzmkq9vH" role="37wK5m">
+                    <node concept="37vLTw" id="2jwXzmkq9vK" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9vL" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmkq9vl" resolve="start" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="2jwXzmkq9vM" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmkq9vP" role="3cpWs9">
+                <property role="TrG5h" value="end" />
+                <node concept="10Oyi0" id="2jwXzmkq9vR" role="1tU5fm" />
+                <node concept="3cpWs3" id="2jwXzmkq9vS" role="33vP2m">
+                  <node concept="37vLTw" id="2jwXzmkq9vV" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmkq9vl" resolve="start" />
+                  </node>
+                  <node concept="3cmrfG" id="2jwXzmkq9vW" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmkq9vX" role="3cqZAp">
+              <node concept="3y3z36" id="2jwXzmkq9w0" role="3clFbw">
+                <node concept="37vLTw" id="2jwXzmkq9w3" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmkq9vD" resolve="key" />
+                </node>
+                <node concept="10Nm6u" id="2jwXzmkq9w4" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="2jwXzmkq9w5" role="3clFbx">
+                <node concept="2$JKZl" id="2jwXzmkq9w6" role="3cqZAp">
+                  <node concept="1Wc70l" id="2jwXzmkq9w9" role="2$JKZa">
+                    <node concept="3eOVzh" id="2jwXzmkq9wc" role="3uHU7B">
+                      <node concept="37vLTw" id="2jwXzmkq9wf" role="3uHU7B">
+                        <ref role="3cqZAo" node="2jwXzmkq9vP" resolve="end" />
+                      </node>
+                      <node concept="2OqwBi" id="2jwXzmkq9wg" role="3uHU7w">
+                        <node concept="37vLTw" id="2jwXzmkq9wj" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                        </node>
+                        <node concept="34oBXx" id="2jwXzmkq9wk" role="2OqNvi" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="2jwXzmkq9wl" role="3uHU7w">
+                      <node concept="37vLTw" id="2jwXzmkq9wo" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2jwXzmkq9vD" resolve="key" />
+                      </node>
+                      <node concept="liA8E" id="2jwXzmkq9wp" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                        <node concept="1rXfSq" id="2jwXzmkq9wq" role="37wK5m">
+                          <ref role="37wK5l" node="2jwXzmkq9wT" resolve="getKey" />
+                          <node concept="1y4W85" id="2jwXzmkq9wr" role="37wK5m">
+                            <node concept="37vLTw" id="2jwXzmkq9wu" role="1y566C">
+                              <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmkq9wv" role="1y58nS">
+                              <ref role="3cqZAo" node="2jwXzmkq9vP" resolve="end" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmkq9ww" role="2LFqv$">
+                    <node concept="3clFbF" id="2jwXzmkq9wx" role="3cqZAp">
+                      <node concept="3uNrnE" id="2jwXzmkq9wz" role="3clFbG">
+                        <node concept="37vLTw" id="2jwXzmkq9w_" role="2$L3a6">
+                          <ref role="3cqZAo" node="2jwXzmkq9vP" resolve="end" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="2jwXzmkq9wA" role="3cqZAp">
+                  <node concept="1rXfSq" id="2jwXzmkq9wC" role="3clFbG">
+                    <ref role="37wK5l" node="2jwXzmkq9xn" resolve="alignRun" />
+                    <node concept="37vLTw" id="2jwXzmkq9wD" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmkq9tU" resolve="rows" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9wE" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmkq9vl" resolve="start" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9wF" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmkq9vP" resolve="end" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9wG" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmkq9u3" resolve="paddings" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9wH" role="37wK5m">
+                      <ref role="3cqZAo" node="2jwXzmkq9un" resolve="unpaddedLineCounts" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2jwXzmkq9wI" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmkq9wK" role="3clFbG">
+                <node concept="37vLTw" id="2jwXzmkq9wN" role="37vLTJ">
+                  <ref role="3cqZAo" node="2jwXzmkq9vl" resolve="start" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmkq9wO" role="37vLTx">
+                  <ref role="3cqZAo" node="2jwXzmkq9vP" resolve="end" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2jwXzmkq9wP" role="3cqZAp">
+          <node concept="37vLTw" id="2jwXzmkq9wR" role="3clFbG">
+            <ref role="3cqZAo" node="2jwXzmkq9u3" resolve="paddings" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkq9wS" role="jymVt" />
+    <node concept="2YIFZL" id="2jwXzmkq9wT" role="jymVt">
+      <property role="TrG5h" value="getKey" />
+      <node concept="3Tm6S6" id="2jwXzmkq9wX" role="1B3o_S" />
+      <node concept="3uibUv" id="2jwXzmkq9wY" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9wZ" role="3clF46">
+        <property role="TrG5h" value="row" />
+        <node concept="3uibUv" id="2jwXzmkq9x1" role="1tU5fm">
+          <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmkq9x2" role="3clF47">
+        <node concept="3clFbF" id="2jwXzmkq9x3" role="3cqZAp">
+          <node concept="1eOMI4" id="2jwXzmkq9x5" role="3clFbG">
+            <node concept="3K4zz7" id="2jwXzmkq9x7" role="1eOMHV">
+              <node concept="3clFbC" id="2jwXzmkq9xb" role="3K4Cdx">
+                <node concept="37vLTw" id="2jwXzmkq9xe" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmkq9wZ" resolve="row" />
+                </node>
+                <node concept="10Nm6u" id="2jwXzmkq9xf" role="3uHU7w" />
+              </node>
+              <node concept="10Nm6u" id="2jwXzmkq9xg" role="3K4E3e" />
+              <node concept="2OqwBi" id="2jwXzmkq9xh" role="3K4GZi">
+                <node concept="37vLTw" id="2jwXzmkq9xk" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2jwXzmkq9wZ" resolve="row" />
+                </node>
+                <node concept="liA8E" id="2jwXzmkq9xl" role="2OqNvi">
+                  <ref role="37wK5l" node="2jwXzmkq9_I" resolve="getAlignKey" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkq9xm" role="jymVt" />
+    <node concept="2YIFZL" id="2jwXzmkq9xn" role="jymVt">
+      <property role="TrG5h" value="alignRun" />
+      <node concept="3Tm6S6" id="2jwXzmkq9xr" role="1B3o_S" />
+      <node concept="3cqZAl" id="2jwXzmkq9xs" role="3clF45" />
+      <node concept="37vLTG" id="2jwXzmkq9xt" role="3clF46">
+        <property role="TrG5h" value="rows" />
+        <node concept="_YKpA" id="2jwXzmkq9xv" role="1tU5fm">
+          <node concept="3uibUv" id="2jwXzmkq9xx" role="_ZDj9">
+            <ref role="3uigEE" node="2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9xy" role="3clF46">
+        <property role="TrG5h" value="from" />
+        <node concept="10Oyi0" id="2jwXzmkq9x$" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9x_" role="3clF46">
+        <property role="TrG5h" value="to" />
+        <node concept="10Oyi0" id="2jwXzmkq9xB" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9xC" role="3clF46">
+        <property role="TrG5h" value="paddings" />
+        <node concept="10Q1$e" id="2jwXzmkq9xE" role="1tU5fm">
+          <node concept="10Oyi0" id="2jwXzmkq9xG" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="2jwXzmkq9xH" role="3clF46">
+        <property role="TrG5h" value="unpaddedLineCounts" />
+        <node concept="10Q1$e" id="2jwXzmkq9xJ" role="1tU5fm">
+          <node concept="10Oyi0" id="2jwXzmkq9xL" role="10Q1$1" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2jwXzmkq9xM" role="3clF47">
+        <node concept="3clFbJ" id="2jwXzmkq9xN" role="3cqZAp">
+          <node concept="3eOVzh" id="2jwXzmkq9xQ" role="3clFbw">
+            <node concept="3cpWsd" id="2jwXzmkq9xT" role="3uHU7B">
+              <node concept="37vLTw" id="2jwXzmkq9xW" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmkq9x_" resolve="to" />
+              </node>
+              <node concept="37vLTw" id="2jwXzmkq9xX" role="3uHU7w">
+                <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="2jwXzmkq9xY" role="3uHU7w">
+              <property role="3cmrfH" value="2" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9xZ" role="3clFbx">
+            <node concept="3cpWs6" id="2jwXzmkq9y0" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmkq9y1" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9y4" role="3cpWs9">
+            <property role="TrG5h" value="widest" />
+            <node concept="10Oyi0" id="2jwXzmkq9y6" role="1tU5fm" />
+            <node concept="37vLTw" id="2jwXzmkq9y7" role="33vP2m">
+              <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmkq9y8" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9yb" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmkq9yd" role="1tU5fm" />
+            <node concept="3cpWs3" id="2jwXzmkq9ye" role="33vP2m">
+              <node concept="37vLTw" id="2jwXzmkq9yh" role="3uHU7B">
+                <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+              </node>
+              <node concept="3cmrfG" id="2jwXzmkq9yi" role="3uHU7w">
+                <property role="3cmrfH" value="1" />
+              </node>
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmkq9yj" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmkq9ym" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmkq9yb" resolve="i" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmkq9yn" role="3uHU7w">
+              <ref role="3cqZAo" node="2jwXzmkq9x_" resolve="to" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmkq9yo" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmkq9yq" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmkq9yb" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9yr" role="2LFqv$">
+            <node concept="3clFbJ" id="2jwXzmkq9ys" role="3cqZAp">
+              <node concept="3eOSWO" id="2jwXzmkq9yv" role="3clFbw">
+                <node concept="2OqwBi" id="2jwXzmkq9yy" role="3uHU7B">
+                  <node concept="1y4W85" id="2jwXzmkq9y_" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmkq9yC" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9yD" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmkq9yb" resolve="i" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmkq9yE" role="2OqNvi">
+                    <ref role="37wK5l" node="2jwXzmkq9_T" resolve="getAlignColumn" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="2jwXzmkq9yF" role="3uHU7w">
+                  <node concept="1y4W85" id="2jwXzmkq9yI" role="2Oq$k0">
+                    <node concept="37vLTw" id="2jwXzmkq9yL" role="1y566C">
+                      <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9yM" role="1y58nS">
+                      <ref role="3cqZAo" node="2jwXzmkq9y4" resolve="widest" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="2jwXzmkq9yN" role="2OqNvi">
+                    <ref role="37wK5l" node="2jwXzmkq9_T" resolve="getAlignColumn" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmkq9yO" role="3clFbx">
+                <node concept="3clFbF" id="2jwXzmkq9yP" role="3cqZAp">
+                  <node concept="37vLTI" id="2jwXzmkq9yR" role="3clFbG">
+                    <node concept="37vLTw" id="2jwXzmkq9yU" role="37vLTJ">
+                      <ref role="3cqZAo" node="2jwXzmkq9y4" resolve="widest" />
+                    </node>
+                    <node concept="37vLTw" id="2jwXzmkq9yV" role="37vLTx">
+                      <ref role="3cqZAo" node="2jwXzmkq9yb" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2jwXzmkq9yW" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9yZ" role="3cpWs9">
+            <property role="TrG5h" value="column" />
+            <node concept="10Oyi0" id="2jwXzmkq9z1" role="1tU5fm" />
+            <node concept="2OqwBi" id="2jwXzmkq9z2" role="33vP2m">
+              <node concept="1y4W85" id="2jwXzmkq9z5" role="2Oq$k0">
+                <node concept="37vLTw" id="2jwXzmkq9z8" role="1y566C">
+                  <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                </node>
+                <node concept="37vLTw" id="2jwXzmkq9z9" role="1y58nS">
+                  <ref role="3cqZAo" node="2jwXzmkq9y4" resolve="widest" />
+                </node>
+              </node>
+              <node concept="liA8E" id="2jwXzmkq9za" role="2OqNvi">
+                <ref role="37wK5l" node="2jwXzmkq9_T" resolve="getAlignColumn" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmkq9zb" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9ze" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmkq9zg" role="1tU5fm" />
+            <node concept="37vLTw" id="2jwXzmkq9zh" role="33vP2m">
+              <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmkq9zi" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmkq9zl" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmkq9zm" role="3uHU7w">
+              <ref role="3cqZAo" node="2jwXzmkq9x_" resolve="to" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmkq9zn" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmkq9zp" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9zq" role="2LFqv$">
+            <node concept="3cpWs8" id="2jwXzmkq9zr" role="3cqZAp">
+              <node concept="3cpWsn" id="2jwXzmkq9zu" role="3cpWs9">
+                <property role="TrG5h" value="padding" />
+                <node concept="10Oyi0" id="2jwXzmkq9zw" role="1tU5fm" />
+                <node concept="3cpWsd" id="2jwXzmkq9zx" role="33vP2m">
+                  <node concept="37vLTw" id="2jwXzmkq9z$" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmkq9yZ" resolve="column" />
+                  </node>
+                  <node concept="2OqwBi" id="2jwXzmkq9z_" role="3uHU7w">
+                    <node concept="1y4W85" id="2jwXzmkq9zC" role="2Oq$k0">
+                      <node concept="37vLTw" id="2jwXzmkq9zF" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmkq9zG" role="1y58nS">
+                        <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2jwXzmkq9zH" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmkq9_T" resolve="getAlignColumn" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="2jwXzmkq9zI" role="3cqZAp">
+              <node concept="3eOSWO" id="2jwXzmkq9zL" role="3clFbw">
+                <node concept="37vLTw" id="2jwXzmkq9zO" role="3uHU7B">
+                  <ref role="3cqZAo" node="2jwXzmkq9zu" resolve="padding" />
+                </node>
+                <node concept="3cmrfG" id="2jwXzmkq9zP" role="3uHU7w">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="2jwXzmkq9zQ" role="3clFbx">
+                <node concept="3clFbJ" id="2jwXzmkq9zR" role="3cqZAp">
+                  <node concept="3clFbC" id="2jwXzmkq9zU" role="3clFbw">
+                    <node concept="AH0OO" id="2jwXzmkq9zX" role="3uHU7B">
+                      <node concept="37vLTw" id="2jwXzmkq9$0" role="AHHXb">
+                        <ref role="3cqZAo" node="2jwXzmkq9xH" resolve="unpaddedLineCounts" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmkq9$1" role="AHEQo">
+                        <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="2jwXzmkq9$2" role="3uHU7w">
+                      <property role="3cmrfH" value="-1" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmkq9$3" role="3clFbx">
+                    <node concept="3clFbF" id="2jwXzmkq9$4" role="3cqZAp">
+                      <node concept="37vLTI" id="2jwXzmkq9$6" role="3clFbG">
+                        <node concept="AH0OO" id="2jwXzmkq9$9" role="37vLTJ">
+                          <node concept="37vLTw" id="2jwXzmkq9$c" role="AHHXb">
+                            <ref role="3cqZAo" node="2jwXzmkq9xH" resolve="unpaddedLineCounts" />
+                          </node>
+                          <node concept="37vLTw" id="2jwXzmkq9$d" role="AHEQo">
+                            <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="2jwXzmkq9$e" role="37vLTx">
+                          <node concept="1y4W85" id="2jwXzmkq9$h" role="2Oq$k0">
+                            <node concept="37vLTw" id="2jwXzmkq9$k" role="1y566C">
+                              <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                            </node>
+                            <node concept="37vLTw" id="2jwXzmkq9$l" role="1y58nS">
+                              <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="2jwXzmkq9$m" role="2OqNvi">
+                            <ref role="37wK5l" node="2jwXzmkq9A3" resolve="getLineCount" />
+                            <node concept="3cmrfG" id="2jwXzmkq9$n" role="37wK5m">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="2jwXzmkq9$o" role="3cqZAp">
+                  <node concept="3eOSWO" id="zmSkONyYwN" role="3clFbw">
+                    <node concept="2OqwBi" id="zmSkONyYwQ" role="3uHU7B">
+                      <node concept="1y4W85" id="zmSkONyYwT" role="2Oq$k0">
+                        <node concept="37vLTw" id="zmSkONyYwW" role="1y566C">
+                          <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                        </node>
+                        <node concept="37vLTw" id="zmSkONyYwX" role="1y58nS">
+                          <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="zmSkONyYwY" role="2OqNvi">
+                        <ref role="37wK5l" node="2jwXzmkq9A3" resolve="getLineCount" />
+                        <node concept="37vLTw" id="zmSkONyYwZ" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9zu" resolve="padding" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="AH0OO" id="zmSkONyYx0" role="3uHU7w">
+                      <node concept="37vLTw" id="zmSkONyYx3" role="AHHXb">
+                        <ref role="3cqZAo" node="2jwXzmkq9xH" resolve="unpaddedLineCounts" />
+                      </node>
+                      <node concept="37vLTw" id="zmSkONyYx4" role="AHEQo">
+                        <ref role="3cqZAo" node="2jwXzmkq9ze" resolve="i" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="2jwXzmkq9$H" role="3clFbx">
+                    <node concept="3clFbF" id="2jwXzmkq9$I" role="3cqZAp">
+                      <node concept="1rXfSq" id="2jwXzmkq9$K" role="3clFbG">
+                        <ref role="37wK5l" node="2jwXzmkq9xn" resolve="alignRun" />
+                        <node concept="37vLTw" id="2jwXzmkq9$L" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9$M" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9$N" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9y4" resolve="widest" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9$O" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xC" resolve="paddings" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9$P" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xH" resolve="unpaddedLineCounts" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="2jwXzmkq9$Q" role="3cqZAp">
+                      <node concept="1rXfSq" id="2jwXzmkq9$S" role="3clFbG">
+                        <ref role="37wK5l" node="2jwXzmkq9xn" resolve="alignRun" />
+                        <node concept="37vLTw" id="2jwXzmkq9$T" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                        </node>
+                        <node concept="3cpWs3" id="2jwXzmkq9$U" role="37wK5m">
+                          <node concept="37vLTw" id="2jwXzmkq9$X" role="3uHU7B">
+                            <ref role="3cqZAo" node="2jwXzmkq9y4" resolve="widest" />
+                          </node>
+                          <node concept="3cmrfG" id="2jwXzmkq9$Y" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9$Z" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9x_" resolve="to" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9_0" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xC" resolve="paddings" />
+                        </node>
+                        <node concept="37vLTw" id="2jwXzmkq9_1" role="37wK5m">
+                          <ref role="3cqZAo" node="2jwXzmkq9xH" resolve="unpaddedLineCounts" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs6" id="2jwXzmkq9_2" role="3cqZAp" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="2jwXzmkq9_3" role="3cqZAp">
+          <node concept="3cpWsn" id="2jwXzmkq9_6" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="10Oyi0" id="2jwXzmkq9_8" role="1tU5fm" />
+            <node concept="37vLTw" id="2jwXzmkq9_9" role="33vP2m">
+              <ref role="3cqZAo" node="2jwXzmkq9xy" resolve="from" />
+            </node>
+          </node>
+          <node concept="3eOVzh" id="2jwXzmkq9_a" role="1Dwp0S">
+            <node concept="37vLTw" id="2jwXzmkq9_d" role="3uHU7B">
+              <ref role="3cqZAo" node="2jwXzmkq9_6" resolve="i" />
+            </node>
+            <node concept="37vLTw" id="2jwXzmkq9_e" role="3uHU7w">
+              <ref role="3cqZAo" node="2jwXzmkq9x_" resolve="to" />
+            </node>
+          </node>
+          <node concept="3uNrnE" id="2jwXzmkq9_f" role="1Dwrff">
+            <node concept="37vLTw" id="2jwXzmkq9_h" role="2$L3a6">
+              <ref role="3cqZAo" node="2jwXzmkq9_6" resolve="i" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="2jwXzmkq9_i" role="2LFqv$">
+            <node concept="3clFbF" id="2jwXzmkq9_j" role="3cqZAp">
+              <node concept="37vLTI" id="2jwXzmkq9_l" role="3clFbG">
+                <node concept="AH0OO" id="2jwXzmkq9_o" role="37vLTJ">
+                  <node concept="37vLTw" id="2jwXzmkq9_r" role="AHHXb">
+                    <ref role="3cqZAo" node="2jwXzmkq9xC" resolve="paddings" />
+                  </node>
+                  <node concept="37vLTw" id="2jwXzmkq9_s" role="AHEQo">
+                    <ref role="3cqZAo" node="2jwXzmkq9_6" resolve="i" />
+                  </node>
+                </node>
+                <node concept="3cpWsd" id="2jwXzmkq9_t" role="37vLTx">
+                  <node concept="37vLTw" id="2jwXzmkq9_w" role="3uHU7B">
+                    <ref role="3cqZAo" node="2jwXzmkq9yZ" resolve="column" />
+                  </node>
+                  <node concept="2OqwBi" id="2jwXzmkq9_x" role="3uHU7w">
+                    <node concept="1y4W85" id="2jwXzmkq9_$" role="2Oq$k0">
+                      <node concept="37vLTw" id="2jwXzmkq9_B" role="1y566C">
+                        <ref role="3cqZAo" node="2jwXzmkq9xt" resolve="rows" />
+                      </node>
+                      <node concept="37vLTw" id="2jwXzmkq9_C" role="1y58nS">
+                        <ref role="3cqZAo" node="2jwXzmkq9_6" resolve="i" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="2jwXzmkq9_D" role="2OqNvi">
+                      <ref role="37wK5l" node="2jwXzmkq9_T" resolve="getAlignColumn" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2jwXzmkq9_E" role="jymVt" />
+    <node concept="3HP615" id="2jwXzmkq9_F" role="jymVt">
+      <property role="TrG5h" value="Row" />
+      <node concept="3Tm1VV" id="2jwXzmkq9_H" role="1B3o_S" />
+      <node concept="3clFb_" id="2jwXzmkq9_I" role="jymVt">
+        <property role="TrG5h" value="getAlignKey" />
+        <node concept="P$JXv" id="2jwXzmkq9_M" role="lGtFl">
+          <node concept="TZ5HA" id="2jwXzmkq9_N" role="TZ5H$">
+            <node concept="1dT_AC" id="2jwXzmkq9_O" role="1dT_Ay">
+              <property role="1dT_AB" value="Rows with equal keys that follow each other are aligned. A row without a key is not aligned." />
+            </node>
+          </node>
+        </node>
+        <node concept="2AHcQZ" id="2jwXzmkq9_P" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+        </node>
+        <node concept="3Tm1VV" id="2jwXzmkq9_Q" role="1B3o_S" />
+        <node concept="3uibUv" id="2jwXzmkq9_R" role="3clF45">
+          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+        </node>
+        <node concept="3clFbS" id="2jwXzmkq9_S" role="3clF47" />
+      </node>
+      <node concept="3clFb_" id="2jwXzmkq9_T" role="jymVt">
+        <property role="TrG5h" value="getAlignColumn" />
+        <node concept="P$JXv" id="2jwXzmkq9_X" role="lGtFl">
+          <node concept="TZ5HA" id="2jwXzmkq9_Y" role="TZ5H$">
+            <node concept="1dT_AC" id="2jwXzmkq9_Z" role="1dT_Ay">
+              <property role="1dT_AB" value="Where the aligned cell starts when it isn't moved." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="2jwXzmkq9A0" role="1B3o_S" />
+        <node concept="10Oyi0" id="2jwXzmkq9A1" role="3clF45" />
+        <node concept="3clFbS" id="2jwXzmkq9A2" role="3clF47" />
+      </node>
+      <node concept="3clFb_" id="2jwXzmkq9A3" role="jymVt">
+        <property role="TrG5h" value="getLineCount" />
+        <node concept="P$JXv" id="2jwXzmkq9A7" role="lGtFl">
+          <node concept="TZ5HA" id="2jwXzmkq9A8" role="TZ5H$">
+            <node concept="1dT_AC" id="2jwXzmkq9A9" role="1dT_Ay">
+              <property role="1dT_AB" value="How many lines the row takes when the aligned cell is moved to the right by &lt;code&gt;padding&lt;/code&gt;." />
+            </node>
+          </node>
+        </node>
+        <node concept="3Tm1VV" id="2jwXzmkq9Aa" role="1B3o_S" />
+        <node concept="10Oyi0" id="2jwXzmkq9Ab" role="3clF45" />
+        <node concept="37vLTG" id="2jwXzmkq9Ac" role="3clF46">
+          <property role="TrG5h" value="padding" />
+          <node concept="10Oyi0" id="2jwXzmkq9Ae" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="2jwXzmkq9Af" role="3clF47" />
+      </node>
     </node>
   </node>
 </model>

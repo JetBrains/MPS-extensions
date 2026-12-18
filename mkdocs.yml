@@ -130,6 +130,7 @@ nav:
       - Model Listener: extensions/utils/model-listener.md
       - Hacks: extensions/utils/hacks.md
       - Debug: extensions/utils/debug.md
+      - Filtered Model Checker: extensions/utils/filtered-model-checker.md
       - Spell Check: extensions/utils/spellcheck.md
       - Statistics: extensions/utils/statistics.md
       - Model Merger: extensions/utils/model-merger.md

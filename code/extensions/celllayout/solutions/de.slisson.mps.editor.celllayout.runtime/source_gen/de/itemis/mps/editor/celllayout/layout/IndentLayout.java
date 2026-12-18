@@ -7,13 +7,13 @@ import de.itemis.mps.editor.celllayout.boxmodel.Size;
 import java.util.List;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
+import java.util.ArrayList;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
 import java.util.Objects;
 import jetbrains.mps.baseLanguage.closures.runtime._FunctionTypes;
 import de.itemis.mps.editor.celllayout.runtime.IEditorCellBasedLayoutable;
 import java.util.Collections;
 import de.itemis.mps.editor.celllayout.runtime.CellLayoutUtil;
-import java.util.ArrayList;
 import jetbrains.mps.internal.collections.runtime.IterableUtils;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.openapi.editor.TextBuilder;
@@ -56,7 +56,19 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   }
 
   protected Iterable<ILayoutable> getIndentLeafs(ILayoutableContainer container) {
-    return Sequence.fromIterable(loadWords(container, (ILayoutable l, Integer indentSize) -> Size.ZERO)).select((it) -> it.getLayoutable());
+    // The layoutables loadWords makes words of, without measuring them
+    List<ILayoutable> leafs = ListSequence.fromList(new ArrayList<ILayoutable>());
+    collectIndentLeafs(container, leafs);
+    return leafs;
+  }
+  private void collectIndentLeafs(ILayoutableContainer container, List<ILayoutable> leafs) {
+    for (ILayoutable child : ListSequence.fromList(container.getChildren())) {
+      if (isIntermediateCollection(child)) {
+        collectIndentLeafs((ILayoutableContainer) child, leafs);
+      } else {
+        ListSequence.fromList(leafs).addElement(child);
+      }
+    }
   }
 
   @Override
@@ -139,7 +151,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       }
     }
 
-    return check_81docr_a6a42(Sequence.fromIterable(text.getLines()).first());
+    return check_81docr_a6a52(Sequence.fromIterable(text.getLines()).first());
   }
 
   protected Iterable<Word> loadWords(ILayoutable container, _FunctionTypes._return_P2_E0<? extends Size, ? super ILayoutable, ? super Integer> sizeGetter) {
@@ -147,7 +159,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
   }
 
   protected boolean isLayoutedByParent(ILayoutableContainer container) {
-    ILayouter parentLayout = check_81docr_a0a0cb(container.getParent());
+    ILayouter parentLayout = check_81docr_a0a0db(container.getParent());
     return parentLayout instanceof IndentLayout && ((IndentLayout) parentLayout).isIntermediateCollection(container);
   }
 
@@ -669,13 +681,13 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
       return myMaxWidth;
     }
   }
-  private static int check_81docr_a6a42(Line checkedDotOperand) {
+  private static int check_81docr_a6a52(Line checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getAscent();
     }
     return 0;
   }
-  private static ILayouter check_81docr_a0a0cb(ILayoutableContainer checkedDotOperand) {
+  private static ILayouter check_81docr_a0a0db(ILayoutableContainer checkedDotOperand) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.getLayouter();
     }

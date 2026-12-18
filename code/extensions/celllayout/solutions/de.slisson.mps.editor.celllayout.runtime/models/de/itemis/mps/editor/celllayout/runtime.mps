@@ -441,6 +441,9 @@
         <child id="1562299158920737514" name="initSize" index="3lWHg$" />
       </concept>
       <concept id="1227022210526" name="jetbrains.mps.baseLanguage.collections.structure.ClearAllElementsOperation" flags="nn" index="2Kehj3" />
+      <concept id="1201306600024" name="jetbrains.mps.baseLanguage.collections.structure.ContainsKeyOperation" flags="nn" index="2Nt0df">
+        <child id="1201654602639" name="key" index="38cxEo" />
+      </concept>
       <concept id="1205679737078" name="jetbrains.mps.baseLanguage.collections.structure.SortOperation" flags="nn" index="2S7cBI">
         <child id="1205679832066" name="ascending" index="2S7zOq" />
       </concept>
@@ -10671,6 +10674,32 @@
         </node>
       </node>
     </node>
+    <node concept="312cEg" id="2bkPmS1TVmH" role="jymVt">
+      <property role="TrG5h" value="myFirstLineAlignRows" />
+      <node concept="3Tm6S6" id="2bkPmS1TVmK" role="1B3o_S" />
+      <node concept="3rvAFt" id="2bkPmS1TVmL" role="1tU5fm">
+        <node concept="3uibUv" id="2bkPmS1TVmO" role="3rvQeY">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+        <node concept="3uibUv" id="2bkPmS1TVmP" role="3rvSg0">
+          <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+        </node>
+      </node>
+      <node concept="2ShNRf" id="2bkPmS1TVmQ" role="33vP2m">
+        <node concept="1pGfFk" id="2bkPmS1TVmS" role="2ShVmc">
+          <ref role="37wK5l" to="33ny:~TreeMap.&lt;init&gt;(java.util.Comparator)" resolve="TreeMap" />
+          <node concept="3uibUv" id="2bkPmS1TVmT" role="1pMfVU">
+            <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+          </node>
+          <node concept="3uibUv" id="2bkPmS1TVmU" role="1pMfVU">
+            <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+          </node>
+          <node concept="37vLTw" id="2bkPmS1TVmV" role="37wK5m">
+            <ref role="3cqZAo" node="2niB6rbN7DH" resolve="SIZE_COMPARATOR" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="312cEg" id="6SVXTgI6Trw" role="jymVt">
       <property role="TrG5h" value="myCellGap" />
       <node concept="3Tm6S6" id="6SVXTgI6Trx" role="1B3o_S" />
@@ -10756,49 +10785,81 @@
       <node concept="3Tm1VV" id="3IzYpDNIcRF" role="1B3o_S" />
       <node concept="3clFbS" id="3IzYpDNIcRG" role="3clF47">
         <node concept="3clFbF" id="3IzYpDNIhnZ" role="3cqZAp">
-          <node concept="2OqwBi" id="3IzYpDNIjIX" role="3clFbG">
-            <node concept="37vLTw" id="3IzYpDNIhnY" role="2Oq$k0">
-              <ref role="3cqZAo" node="6IJAP0oNGDZ" resolve="myPreferredInnerSizeCache" />
-            </node>
-            <node concept="liA8E" id="A5grn6EdhQ" role="2OqNvi">
-              <ref role="37wK5l" node="A5grn6Dyhu" resolve="clear" />
-            </node>
+          <node concept="1rXfSq" id="2bkPmS21ydz" role="3clFbG">
+            <ref role="37wK5l" node="2bkPmS20L7W" resolve="clearSizeCaches" />
           </node>
         </node>
         <node concept="3clFbF" id="3IzYpDNIimT" role="3cqZAp">
           <node concept="2OqwBi" id="3IzYpDNIkDZ" role="3clFbG">
             <node concept="37vLTw" id="3IzYpDNIimR" role="2Oq$k0">
+              <ref role="3cqZAo" node="2bkPmS1TVmH" resolve="myFirstLineAlignRows" />
+            </node>
+            <node concept="1yHZxX" id="2bkPmS21yd$" role="2OqNvi" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="2bkPmS20L7W" role="jymVt">
+      <property role="TrG5h" value="clearSizeCaches" />
+      <node concept="P$JXv" id="2bkPmS20L80" role="lGtFl">
+        <node concept="TZ5HA" id="2bkPmS20L81" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS20L82" role="1dT_Ay">
+            <property role="1dT_AB" value="Clears the caches that depend on the align padding of the container. The row of its first line doesn't: it is" />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="2bkPmS20L83" role="TZ5H$">
+          <node concept="1dT_AC" id="2bkPmS20L84" role="1dT_Ay">
+            <property role="1dT_AB" value="computed for any padding." />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="2bkPmS20L85" role="1B3o_S" />
+      <node concept="3cqZAl" id="2bkPmS20L86" role="3clF45" />
+      <node concept="3clFbS" id="2bkPmS20L87" role="3clF47">
+        <node concept="3clFbF" id="2bkPmS20L88" role="3cqZAp">
+          <node concept="2OqwBi" id="2bkPmS20L8a" role="3clFbG">
+            <node concept="37vLTw" id="2bkPmS20L8d" role="2Oq$k0">
+              <ref role="3cqZAo" node="6IJAP0oNGDZ" resolve="myPreferredInnerSizeCache" />
+            </node>
+            <node concept="liA8E" id="2bkPmS20L8e" role="2OqNvi">
+              <ref role="37wK5l" node="A5grn6Dyhu" resolve="clear" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2bkPmS20L8f" role="3cqZAp">
+          <node concept="2OqwBi" id="2bkPmS20L8h" role="3clFbG">
+            <node concept="37vLTw" id="2bkPmS20L8k" role="2Oq$k0">
               <ref role="3cqZAo" node="6IJAP0oNXk8" resolve="myMinInnerSizeCache" />
             </node>
-            <node concept="liA8E" id="A5grn6DzNw" role="2OqNvi">
+            <node concept="liA8E" id="2bkPmS20L8l" role="2OqNvi">
               <ref role="37wK5l" node="A5grn6Dyhu" resolve="clear" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="3IzYpDNIloV" role="3cqZAp">
-          <node concept="2OqwBi" id="3IzYpDNIlGj" role="3clFbG">
-            <node concept="37vLTw" id="3IzYpDNIloT" role="2Oq$k0">
+        <node concept="3clFbF" id="2bkPmS20L8m" role="3cqZAp">
+          <node concept="2OqwBi" id="2bkPmS20L8o" role="3clFbG">
+            <node concept="37vLTw" id="2bkPmS20L8r" role="2Oq$k0">
               <ref role="3cqZAo" node="6IJAP0oOmBv" resolve="myMaxInnerSizeCache" />
             </node>
-            <node concept="liA8E" id="A5grn6DzZN" role="2OqNvi">
+            <node concept="liA8E" id="2bkPmS20L8s" role="2OqNvi">
               <ref role="37wK5l" node="A5grn6Dyhu" resolve="clear" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="3IzYpDNImg$" role="3cqZAp">
-          <node concept="2OqwBi" id="3IzYpDNIm_D" role="3clFbG">
-            <node concept="37vLTw" id="3IzYpDNImgy" role="2Oq$k0">
+        <node concept="3clFbF" id="2bkPmS20L8t" role="3cqZAp">
+          <node concept="2OqwBi" id="2bkPmS20L8v" role="3clFbG">
+            <node concept="37vLTw" id="2bkPmS20L8y" role="2Oq$k0">
               <ref role="3cqZAo" node="6SVXTgI3sW6" resolve="myInnerAscentCache" />
             </node>
-            <node concept="1yHZxX" id="A5grn6G1FY" role="2OqNvi" />
+            <node concept="1yHZxX" id="2bkPmS20L8z" role="2OqNvi" />
           </node>
         </node>
-        <node concept="3clFbF" id="3IzYpDNJRNb" role="3cqZAp">
-          <node concept="37vLTI" id="3IzYpDNJS85" role="3clFbG">
-            <node concept="10Nm6u" id="3IzYpDNJSaH" role="37vLTx" />
-            <node concept="37vLTw" id="3IzYpDNKjin" role="37vLTJ">
+        <node concept="3clFbF" id="2bkPmS20L8$" role="3cqZAp">
+          <node concept="37vLTI" id="2bkPmS20L8A" role="3clFbG">
+            <node concept="37vLTw" id="2bkPmS20L8D" role="37vLTJ">
               <ref role="3cqZAo" node="3IzYpDNKbU2" resolve="myLastLayoutBounds" />
             </node>
+            <node concept="10Nm6u" id="2bkPmS20L8E" role="37vLTx" />
           </node>
         </node>
       </node>
@@ -10836,9 +10897,135 @@
             </node>
             <node concept="3clFbF" id="2jwXzmlSDzQ" role="3cqZAp">
               <node concept="1rXfSq" id="2jwXzmlSDzS" role="3clFbG">
-                <ref role="37wK5l" node="3IzYpDNIcRC" resolve="clearCaches" />
+                <ref role="37wK5l" node="2bkPmS20L7W" resolve="clearSizeCaches" />
               </node>
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFb_" id="2bkPmS23sZX" role="jymVt">
+      <property role="TrG5h" value="getFirstLineAlignRow" />
+      <node concept="2AHcQZ" id="2bkPmS23t01" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
+      <node concept="2AHcQZ" id="2bkPmS23t02" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3Tm1VV" id="2bkPmS23t03" role="1B3o_S" />
+      <node concept="3uibUv" id="2bkPmS23t04" role="3clF45">
+        <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+      </node>
+      <node concept="37vLTG" id="2bkPmS23t05" role="3clF46">
+        <property role="TrG5h" value="sizeConstraint" />
+        <node concept="2AHcQZ" id="2bkPmS23t07" role="2AJF6D">
+          <ref role="2AI5Lk" to="mhfm:~NotNull" resolve="NotNull" />
+        </node>
+        <node concept="3uibUv" id="2bkPmS23t08" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2bkPmS23t09" role="3clF47">
+        <node concept="3clFbJ" id="2bkPmS23t0a" role="3cqZAp">
+          <node concept="3fqX7Q" id="2bkPmS23t0d" role="3clFbw">
+            <node concept="1eOMI4" id="2bkPmS23t0f" role="3fr31v">
+              <node concept="2ZW3vV" id="2bkPmS23t0h" role="1eOMHV">
+                <node concept="1rXfSq" id="2bkPmS23t0k" role="2ZW6bz">
+                  <ref role="37wK5l" node="40e1npHmA1J" resolve="getLayouter" />
+                </node>
+                <node concept="3uibUv" id="2bkPmS23t0l" role="2ZW6by">
+                  <ref role="3uigEE" to="xggr:40e1npHzpxe" resolve="IndentLayout" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2bkPmS23t0m" role="3clFbx">
+            <node concept="3cpWs6" id="2bkPmS23t0n" role="3cqZAp">
+              <node concept="10Nm6u" id="2bkPmS23t0o" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2bkPmS23t0p" role="3cqZAp">
+          <node concept="1Wc70l" id="2bkPmS24Rzq" role="3clFbw">
+            <node concept="37vLTw" id="2bkPmS24Rzt" role="3uHU7B">
+              <ref role="3cqZAo" node="9vHlV2yxKc" resolve="CACHE_ENABLED" />
+            </node>
+            <node concept="2OqwBi" id="2bkPmS24Rzu" role="3uHU7w">
+              <node concept="37vLTw" id="2bkPmS24Rzx" role="2Oq$k0">
+                <ref role="3cqZAo" node="2bkPmS1TVmH" resolve="myFirstLineAlignRows" />
+              </node>
+              <node concept="2Nt0df" id="2bkPmS24Rzy" role="2OqNvi">
+                <node concept="37vLTw" id="2bkPmS24Rz$" role="38cxEo">
+                  <ref role="3cqZAo" node="2bkPmS23t05" resolve="sizeConstraint" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2bkPmS23t0F" role="3clFbx">
+            <node concept="3cpWs6" id="2bkPmS24Rz_" role="3cqZAp">
+              <node concept="3EllGN" id="2bkPmS24RzA" role="3cqZAk">
+                <node concept="37vLTw" id="2bkPmS24RzD" role="3ElQJh">
+                  <ref role="3cqZAo" node="2bkPmS1TVmH" resolve="myFirstLineAlignRows" />
+                </node>
+                <node concept="37vLTw" id="2bkPmS24RzE" role="3ElVtu">
+                  <ref role="3cqZAo" node="2bkPmS23t05" resolve="sizeConstraint" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2bkPmS24RzF" role="3cqZAp">
+          <node concept="3cpWsn" id="2bkPmS24RzI" role="3cpWs9">
+            <property role="TrG5h" value="row" />
+            <node concept="3uibUv" id="2bkPmS24RzK" role="1tU5fm">
+              <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
+            </node>
+            <node concept="2OqwBi" id="2bkPmS24RzL" role="33vP2m">
+              <node concept="1eOMI4" id="2bkPmS24RzO" role="2Oq$k0">
+                <node concept="10QFUN" id="2bkPmS24RzQ" role="1eOMHV">
+                  <node concept="3uibUv" id="2bkPmS24RzT" role="10QFUM">
+                    <ref role="3uigEE" to="xggr:40e1npHzpxe" resolve="IndentLayout" />
+                  </node>
+                  <node concept="1rXfSq" id="2bkPmS24RzU" role="10QFUP">
+                    <ref role="37wK5l" node="40e1npHmA1J" resolve="getLayouter" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="2bkPmS24RzV" role="2OqNvi">
+                <ref role="37wK5l" to="xggr:2jwXzmlQnqJ" resolve="getFirstLineAlignRow" />
+                <node concept="Xjq3P" id="2bkPmS24RzW" role="37wK5m" />
+                <node concept="37vLTw" id="2bkPmS24RzX" role="37wK5m">
+                  <ref role="3cqZAo" node="2bkPmS23t05" resolve="sizeConstraint" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2bkPmS24RzY" role="3cqZAp">
+          <node concept="37vLTw" id="2bkPmS24R$1" role="3clFbw">
+            <ref role="3cqZAo" node="9vHlV2yxKc" resolve="CACHE_ENABLED" />
+          </node>
+          <node concept="3clFbS" id="2bkPmS24R$2" role="3clFbx">
+            <node concept="3clFbF" id="2bkPmS24R$3" role="3cqZAp">
+              <node concept="37vLTI" id="2bkPmS24R$5" role="3clFbG">
+                <node concept="3EllGN" id="2bkPmS24R$8" role="37vLTJ">
+                  <node concept="37vLTw" id="2bkPmS24R$b" role="3ElQJh">
+                    <ref role="3cqZAo" node="2bkPmS1TVmH" resolve="myFirstLineAlignRows" />
+                  </node>
+                  <node concept="37vLTw" id="2bkPmS24R$c" role="3ElVtu">
+                    <ref role="3cqZAo" node="2bkPmS23t05" resolve="sizeConstraint" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="2bkPmS24R$d" role="37vLTx">
+                  <ref role="3cqZAo" node="2bkPmS24RzI" resolve="row" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2bkPmS24R$e" role="3cqZAp">
+          <node concept="37vLTw" id="2bkPmS24R$g" role="3clFbG">
+            <ref role="3cqZAo" node="2bkPmS24RzI" resolve="row" />
           </node>
         </node>
       </node>

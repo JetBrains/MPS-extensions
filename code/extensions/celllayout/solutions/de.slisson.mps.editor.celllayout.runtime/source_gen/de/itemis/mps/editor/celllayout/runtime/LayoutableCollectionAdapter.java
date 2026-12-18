@@ -15,9 +15,12 @@ import org.jetbrains.annotations.NotNull;
 import de.itemis.mps.editor.celllayout.layout.ILayouter;
 import java.util.Map;
 import java.util.TreeMap;
+import de.itemis.mps.editor.celllayout.layout.ColumnAlignment;
 import jetbrains.mps.editor.runtime.style.DefaultBaseLine;
 import de.itemis.mps.editor.celllayout.boxmodel.Bounds;
 import jetbrains.mps.internal.collections.runtime.MapSequence;
+import org.jetbrains.annotations.Nullable;
+import de.itemis.mps.editor.celllayout.layout.IndentLayout;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
@@ -31,7 +34,6 @@ import de.slisson.mps.reflection.runtime.ReflectionUtil;
 import de.itemis.mps.editor.celllayout.layout.GridLayout;
 import de.itemis.mps.editor.celllayout.layout.VerticalLayout;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
-import de.itemis.mps.editor.celllayout.layout.IndentLayout;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
 import jetbrains.mps.editor.runtime.style.Padding;
 import jetbrains.mps.editor.runtime.style.Measure;
@@ -73,6 +75,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   private SizeCache myMinInnerSizeCache = new SizeCache();
   private SizeCache myMaxInnerSizeCache = new SizeCache();
   private Map<Size, Integer> myInnerAscentCache = new TreeMap<Size, Integer>();
+  private Map<Size, ColumnAlignment.Row> myFirstLineAlignRows = new TreeMap<Size, ColumnAlignment.Row>(SIZE_COMPARATOR);
   private int myCellGap = 0;
   private boolean myIsFlattenInGrid;
   private DefaultBaseLine myDefaultBaseLine = DefaultBaseLine.FIRST;
@@ -86,6 +89,14 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   }
 
   public void clearCaches() {
+    clearSizeCaches();
+    MapSequence.fromMap(myFirstLineAlignRows).clear();
+  }
+  /**
+   * Clears the caches that depend on the align padding of the container. The row of its first line doesn't: it is
+   * computed for any padding.
+   */
+  private void clearSizeCaches() {
     myPreferredInnerSizeCache.clear();
     myMinInnerSizeCache.clear();
     myMaxInnerSizeCache.clear();
@@ -97,8 +108,23 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public void setAlignPadding(int padding) {
     if (padding != getAlignPadding()) {
       super.setAlignPadding(padding);
-      clearCaches();
+      clearSizeCaches();
     }
+  }
+  @Nullable
+  @Override
+  public ColumnAlignment.Row getFirstLineAlignRow(@NotNull Size sizeConstraint) {
+    if (!(getLayouter() instanceof IndentLayout)) {
+      return null;
+    }
+    if (CACHE_ENABLED && MapSequence.fromMap(myFirstLineAlignRows).containsKey(sizeConstraint)) {
+      return MapSequence.fromMap(myFirstLineAlignRows).get(sizeConstraint);
+    }
+    ColumnAlignment.Row row = ((IndentLayout) getLayouter()).getFirstLineAlignRow(this, sizeConstraint);
+    if (CACHE_ENABLED) {
+      MapSequence.fromMap(myFirstLineAlignRows).put(sizeConstraint, row);
+    }
+    return row;
   }
 
   @Override
@@ -455,7 +481,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     }
     if (ListSequence.fromList(getChildren()).count() > 0) {
       ILayoutable child = (left ? ListSequence.fromList(getChildren()).first() : ListSequence.fromList(getChildren()).last());
-      if (check_z1h9za_a1a1a69(as_z1h9za_a0a1a1a79(child, AbstractLayoutableAdapter.class), left)) {
+      if (check_z1h9za_a1a1a99(as_z1h9za_a0a1a1a001(child, AbstractLayoutableAdapter.class), left)) {
         return true;
       }
     }
@@ -521,13 +547,13 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public TextBuilder toText() {
     return myLayouter.toText(this);
   }
-  private static boolean check_z1h9za_a1a1a69(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
+  private static boolean check_z1h9za_a1a1a99(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.hasBorder(left);
     }
     return false;
   }
-  private static <T> T as_z1h9za_a0a1a1a79(Object o, Class<T> type) {
+  private static <T> T as_z1h9za_a0a1a1a001(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

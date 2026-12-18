@@ -7,8 +7,10 @@ import java.util.List;
 import de.itemis.mps.editor.celllayout.layout.ILayoutable;
 import java.util.ArrayList;
 import de.itemis.mps.editor.celllayout.layout.ILayouter;
-import org.jetbrains.annotations.NotNull;
+import de.itemis.mps.editor.celllayout.layout.ColumnAlignment;
 import de.itemis.mps.editor.celllayout.boxmodel.Size;
+import de.itemis.mps.editor.celllayout.layout.IndentLayout;
+import org.jetbrains.annotations.NotNull;
 
 /*package*/ class LayoutProbeContainer extends LayoutProbeLeaf implements ILayoutableContainer {
   public List<ILayoutable> children = new ArrayList<ILayoutable>(0);
@@ -48,6 +50,9 @@ import de.itemis.mps.editor.celllayout.boxmodel.Size;
   }
   public ILayoutable getBaselineChild() {
     return (children.isEmpty() ? null : children.get(0));
+  }
+  public ColumnAlignment.Row getFirstLineAlignRow(Size limit) {
+    return (layouter instanceof IndentLayout ? ((IndentLayout) layouter).getFirstLineAlignRow(this, limit) : null);
   }
   @NotNull
   public Size getPreferredSize(Size limit) {

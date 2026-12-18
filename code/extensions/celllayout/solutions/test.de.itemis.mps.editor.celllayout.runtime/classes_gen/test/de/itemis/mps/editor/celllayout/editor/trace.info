@@ -1275,83 +1275,89 @@
   </root>
   <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/2761584144437325734">
     <file name="LayoutProbeContainer.java">
-      <node id="2761584144437325737" at="14,0,15,0" concept="4" trace="children" />
-      <node id="2761584144437325744" at="15,0,16,0" concept="4" trace="layouter" />
-      <node id="6153654780867056223" at="16,0,17,0" concept="4" trace="flatten" />
-      <node id="2761584144437350781" at="17,48,18,16" concept="15" />
-      <node id="2761584144437325753" at="18,16,19,21" concept="3" />
-      <node id="2761584144437325765" at="21,42,22,24" concept="3" />
-      <node id="2761584144437325768" at="22,24,23,26" concept="3" />
-      <node id="2761584144437325775" at="25,42,26,20" concept="10" />
-      <node id="2761584144437325782" at="28,26,29,13" concept="10" />
-      <node id="2761584144437325788" at="31,26,32,13" concept="10" />
-      <node id="2761584144437325794" at="34,30,35,17" concept="10" />
-      <node id="2761584144437325800" at="37,31,38,18" concept="10" />
-      <node id="2761584144437325806" at="40,34,41,20" concept="10" />
-      <node id="2761584144437325812" at="43,36,44,19" concept="10" />
-      <node id="2761584144437325826" at="46,79,47,47" concept="3" />
-      <node id="2761584144437325836" at="49,41,50,57" concept="10" />
-      <node id="2761584144437325848" at="53,44,54,55" concept="10" />
-      <node id="2761584144437325858" at="57,38,58,49" concept="10" />
-      <node id="2761584144437325868" at="60,36,61,33" concept="3" />
-      <node id="2761584144437325773" at="25,0,28,0" concept="8" trace="getChildren#()Ljava/util/List;" />
-      <node id="2761584144437325780" at="28,0,31,0" concept="8" trace="getInnerX#()I" />
-      <node id="2761584144437325786" at="31,0,34,0" concept="8" trace="getInnerY#()I" />
-      <node id="2761584144437325792" at="34,0,37,0" concept="8" trace="getInnerWidth#()I" />
-      <node id="2761584144437325798" at="37,0,40,0" concept="8" trace="getInnerHeight#()I" />
-      <node id="2761584144437325804" at="40,0,43,0" concept="8" trace="getLayouter#()Lde/itemis/mps/editor/celllayout/layout/ILayouter;" />
-      <node id="2761584144437325810" at="43,0,46,0" concept="8" trace="isFlattenInGrid#()Z" />
-      <node id="2761584144437325816" at="46,0,49,0" concept="8" trace="setInnerBounds#(IIII)V" />
-      <node id="2761584144437325834" at="49,0,52,0" concept="8" trace="getBaselineChild#()Lde/itemis/mps/editor/celllayout/layout/ILayoutable;" />
-      <node id="2761584144437325864" at="60,0,63,0" concept="8" trace="relayout#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)V" />
-      <node id="2761584144437325748" at="17,0,21,0" concept="1" trace="LayoutProbeContainer#(Lde/itemis/mps/editor/celllayout/layout/ILayouter;)V" />
-      <node id="2761584144437325761" at="21,0,25,0" concept="8" trace="add#(Ltest/de/itemis/mps/editor/celllayout/editor/LayoutProbeLeaf;)V" />
-      <node id="2761584144437325844" at="52,0,56,0" concept="8" trace="getPreferredSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
-      <node id="2761584144437325854" at="56,0,60,0" concept="8" trace="getMinSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
-      <scope id="2761584144437325774" at="25,42,26,20" />
-      <scope id="2761584144437325781" at="28,26,29,13" />
-      <scope id="2761584144437325787" at="31,26,32,13" />
-      <scope id="2761584144437325793" at="34,30,35,17" />
-      <scope id="2761584144437325799" at="37,31,38,18" />
-      <scope id="2761584144437325805" at="40,34,41,20" />
-      <scope id="2761584144437325811" at="43,36,44,19" />
-      <scope id="2761584144437325825" at="46,79,47,47" />
-      <scope id="2761584144437325835" at="49,41,50,57" />
-      <scope id="2761584144437325847" at="53,44,54,55" />
-      <scope id="2761584144437325857" at="57,38,58,49" />
-      <scope id="2761584144437325867" at="60,36,61,33" />
-      <scope id="2761584144437325752" at="17,48,19,21" />
-      <scope id="2761584144437325764" at="21,42,23,26" />
-      <scope id="2761584144437325773" at="25,0,28,0" />
-      <scope id="2761584144437325780" at="28,0,31,0" />
-      <scope id="2761584144437325786" at="31,0,34,0" />
-      <scope id="2761584144437325792" at="34,0,37,0" />
-      <scope id="2761584144437325798" at="37,0,40,0" />
-      <scope id="2761584144437325804" at="40,0,43,0" />
-      <scope id="2761584144437325810" at="43,0,46,0" />
-      <scope id="2761584144437325816" at="46,0,49,0">
+      <node id="2761584144437325737" at="16,0,17,0" concept="4" trace="children" />
+      <node id="2761584144437325744" at="17,0,18,0" concept="4" trace="layouter" />
+      <node id="6153654780867056223" at="18,0,19,0" concept="4" trace="flatten" />
+      <node id="2761584144437350781" at="19,48,20,16" concept="15" />
+      <node id="2761584144437325753" at="20,16,21,21" concept="3" />
+      <node id="2761584144437325765" at="23,42,24,24" concept="3" />
+      <node id="2761584144437325768" at="24,24,25,26" concept="3" />
+      <node id="2761584144437325775" at="27,42,28,20" concept="10" />
+      <node id="2761584144437325782" at="30,26,31,13" concept="10" />
+      <node id="2761584144437325788" at="33,26,34,13" concept="10" />
+      <node id="2761584144437325794" at="36,30,37,17" concept="10" />
+      <node id="2761584144437325800" at="39,31,40,18" concept="10" />
+      <node id="2761584144437325806" at="42,34,43,20" concept="10" />
+      <node id="2761584144437325812" at="45,36,46,19" concept="10" />
+      <node id="2761584144437325826" at="48,79,49,47" concept="3" />
+      <node id="2761584144437325836" at="51,41,52,57" concept="10" />
+      <node id="2509865560810267496" at="54,63,55,115" concept="10" />
+      <node id="2761584144437325848" at="58,44,59,55" concept="10" />
+      <node id="2761584144437325858" at="62,38,63,49" concept="10" />
+      <node id="2761584144437325868" at="65,36,66,33" concept="3" />
+      <node id="2761584144437325773" at="27,0,30,0" concept="8" trace="getChildren#()Ljava/util/List;" />
+      <node id="2761584144437325780" at="30,0,33,0" concept="8" trace="getInnerX#()I" />
+      <node id="2761584144437325786" at="33,0,36,0" concept="8" trace="getInnerY#()I" />
+      <node id="2761584144437325792" at="36,0,39,0" concept="8" trace="getInnerWidth#()I" />
+      <node id="2761584144437325798" at="39,0,42,0" concept="8" trace="getInnerHeight#()I" />
+      <node id="2761584144437325804" at="42,0,45,0" concept="8" trace="getLayouter#()Lde/itemis/mps/editor/celllayout/layout/ILayouter;" />
+      <node id="2761584144437325810" at="45,0,48,0" concept="8" trace="isFlattenInGrid#()Z" />
+      <node id="2761584144437325816" at="48,0,51,0" concept="8" trace="setInnerBounds#(IIII)V" />
+      <node id="2761584144437325834" at="51,0,54,0" concept="8" trace="getBaselineChild#()Lde/itemis/mps/editor/celllayout/layout/ILayoutable;" />
+      <node id="2509865560810267486" at="54,0,57,0" concept="8" trace="getFirstLineAlignRow#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/layout/ColumnAlignment/Row;" />
+      <node id="2761584144437325864" at="65,0,68,0" concept="8" trace="relayout#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)V" />
+      <node id="2761584144437325748" at="19,0,23,0" concept="1" trace="LayoutProbeContainer#(Lde/itemis/mps/editor/celllayout/layout/ILayouter;)V" />
+      <node id="2761584144437325761" at="23,0,27,0" concept="8" trace="add#(Ltest/de/itemis/mps/editor/celllayout/editor/LayoutProbeLeaf;)V" />
+      <node id="2761584144437325844" at="57,0,61,0" concept="8" trace="getPreferredSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
+      <node id="2761584144437325854" at="61,0,65,0" concept="8" trace="getMinSize#(Lde/itemis/mps/editor/celllayout/boxmodel/Size;)Lde/itemis/mps/editor/celllayout/boxmodel/Size;" />
+      <scope id="2761584144437325774" at="27,42,28,20" />
+      <scope id="2761584144437325781" at="30,26,31,13" />
+      <scope id="2761584144437325787" at="33,26,34,13" />
+      <scope id="2761584144437325793" at="36,30,37,17" />
+      <scope id="2761584144437325799" at="39,31,40,18" />
+      <scope id="2761584144437325805" at="42,34,43,20" />
+      <scope id="2761584144437325811" at="45,36,46,19" />
+      <scope id="2761584144437325825" at="48,79,49,47" />
+      <scope id="2761584144437325835" at="51,41,52,57" />
+      <scope id="2509865560810267495" at="54,63,55,115" />
+      <scope id="2761584144437325847" at="58,44,59,55" />
+      <scope id="2761584144437325857" at="62,38,63,49" />
+      <scope id="2761584144437325867" at="65,36,66,33" />
+      <scope id="2761584144437325752" at="19,48,21,21" />
+      <scope id="2761584144437325764" at="23,42,25,26" />
+      <scope id="2761584144437325773" at="27,0,30,0" />
+      <scope id="2761584144437325780" at="30,0,33,0" />
+      <scope id="2761584144437325786" at="33,0,36,0" />
+      <scope id="2761584144437325792" at="36,0,39,0" />
+      <scope id="2761584144437325798" at="39,0,42,0" />
+      <scope id="2761584144437325804" at="42,0,45,0" />
+      <scope id="2761584144437325810" at="45,0,48,0" />
+      <scope id="2761584144437325816" at="48,0,51,0">
         <var name="newHeight" id="2761584144437325823" />
         <var name="newWidth" id="2761584144437325821" />
         <var name="newX" id="2761584144437325817" />
         <var name="newY" id="2761584144437325819" />
       </scope>
-      <scope id="2761584144437325834" at="49,0,52,0" />
-      <scope id="2761584144437325864" at="60,0,63,0">
+      <scope id="2761584144437325834" at="51,0,54,0" />
+      <scope id="2509865560810267486" at="54,0,57,0">
+        <var name="limit" id="2509865560810267492" />
+      </scope>
+      <scope id="2761584144437325864" at="65,0,68,0">
         <var name="limit" id="2761584144437325865" />
       </scope>
-      <scope id="2761584144437325748" at="17,0,21,0">
+      <scope id="2761584144437325748" at="19,0,23,0">
         <var name="value" id="2761584144437325750" />
       </scope>
-      <scope id="2761584144437325761" at="21,0,25,0">
+      <scope id="2761584144437325761" at="23,0,27,0">
         <var name="child" id="2761584144437325762" />
       </scope>
-      <scope id="2761584144437325844" at="52,0,56,0">
+      <scope id="2761584144437325844" at="57,0,61,0">
         <var name="limit" id="2761584144437325845" />
       </scope>
-      <scope id="2761584144437325854" at="56,0,60,0">
+      <scope id="2761584144437325854" at="61,0,65,0">
         <var name="limit" id="2761584144437325855" />
       </scope>
-      <unit id="2761584144437325734" at="13,0,64,0" name="test.de.itemis.mps.editor.celllayout.editor.LayoutProbeContainer" />
+      <unit id="2761584144437325734" at="15,0,69,0" name="test.de.itemis.mps.editor.celllayout.editor.LayoutProbeContainer" />
     </file>
   </root>
   <root nodeRef="r:ee6cf12e-fe83-4365-8111-77ef29f91ab7(test.de.itemis.mps.editor.celllayout.editor@tests)/3441111043349931028">

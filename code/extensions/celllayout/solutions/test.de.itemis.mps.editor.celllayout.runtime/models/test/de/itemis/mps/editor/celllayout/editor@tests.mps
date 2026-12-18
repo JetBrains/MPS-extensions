@@ -8864,6 +8864,53 @@
         <ref role="3uigEE" to="xggr:ZjQ6tpoGLj" resolve="ILayoutable" />
       </node>
     </node>
+    <node concept="3clFb_" id="2bkPmS25idu" role="jymVt">
+      <property role="TrG5h" value="getFirstLineAlignRow" />
+      <node concept="3Tm1VV" id="2bkPmS25idy" role="1B3o_S" />
+      <node concept="3uibUv" id="2bkPmS25idz" role="3clF45">
+        <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="Row" />
+      </node>
+      <node concept="37vLTG" id="2bkPmS25id$" role="3clF46">
+        <property role="TrG5h" value="limit" />
+        <node concept="3uibUv" id="2bkPmS25idA" role="1tU5fm">
+          <ref role="3uigEE" to="rtot:ZjQ6tpoDFn" resolve="Size" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="2bkPmS25idB" role="3clF47">
+        <node concept="3cpWs6" id="2bkPmS25idC" role="3cqZAp">
+          <node concept="3K4zz7" id="2bkPmS25idD" role="3cqZAk">
+            <node concept="2ZW3vV" id="2bkPmS25idH" role="3K4Cdx">
+              <node concept="37vLTw" id="2bkPmS25idK" role="2ZW6bz">
+                <ref role="3cqZAo" node="2pj7ynqyqYK" resolve="layouter" />
+              </node>
+              <node concept="3uibUv" id="2bkPmS25idL" role="2ZW6by">
+                <ref role="3uigEE" to="xggr:40e1npHzpxe" resolve="IndentLayout" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2bkPmS25idM" role="3K4E3e">
+              <node concept="1eOMI4" id="2bkPmS25idP" role="2Oq$k0">
+                <node concept="10QFUN" id="2bkPmS25idR" role="1eOMHV">
+                  <node concept="3uibUv" id="2bkPmS25idU" role="10QFUM">
+                    <ref role="3uigEE" to="xggr:40e1npHzpxe" resolve="IndentLayout" />
+                  </node>
+                  <node concept="37vLTw" id="2bkPmS25idV" role="10QFUP">
+                    <ref role="3cqZAo" node="2pj7ynqyqYK" resolve="layouter" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="2bkPmS25idW" role="2OqNvi">
+                <ref role="37wK5l" to="xggr:2jwXzmlQnqJ" resolve="getFirstLineAlignRow" />
+                <node concept="Xjq3P" id="2bkPmS25idX" role="37wK5m" />
+                <node concept="37vLTw" id="2bkPmS25idY" role="37wK5m">
+                  <ref role="3cqZAo" node="2bkPmS25id$" resolve="limit" />
+                </node>
+              </node>
+            </node>
+            <node concept="10Nm6u" id="2bkPmS25idZ" role="3K4GZi" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="3clFb_" id="2pj7ynqyr0k" role="jymVt">
       <property role="TrG5h" value="getPreferredSize" />
       <node concept="37vLTG" id="2pj7ynqyr0l" role="3clF46">

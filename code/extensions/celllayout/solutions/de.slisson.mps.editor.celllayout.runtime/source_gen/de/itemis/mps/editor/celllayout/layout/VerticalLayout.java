@@ -89,20 +89,14 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
 
   /**
    * Aligns the cells with an align group on the first lines of the children laid out by an {@link IndentLayout} (see
-   * {@link ColumnAlignment}). Only cells that are children of these containers are aligned.
+   * {@link ColumnAlignment} and {@link ILayoutableContainer#getFirstLineAlignRow}).
    */
   protected void alignFirstLines(ILayoutableContainer container, Size sizeConstraint) {
     List<ILayoutable> children = container.getChildren();
     List<ColumnAlignment.Row> rows = ListSequence.fromList(new ArrayList<ColumnAlignment.Row>());
     boolean hasRows = false;
     for (ILayoutable child : ListSequence.fromList(children)) {
-      ColumnAlignment.Row row = null;
-      if (child instanceof ILayoutableContainer && ((ILayoutableContainer) child).getLayouter() instanceof IndentLayout) {
-        ILayoutableContainer childContainer = (ILayoutableContainer) child;
-        if (childContainer.mayHaveLineBreakOrAlignGroups() && ListSequence.fromList(childContainer.getChildren()).any((it) -> it.getAlignGroup() != null)) {
-          row = ((IndentLayout) childContainer.getLayouter()).getFirstLineAlignRow(childContainer, sizeConstraint);
-        }
-      }
+      ColumnAlignment.Row row = ((child instanceof ILayoutableContainer ? ((ILayoutableContainer) child).getFirstLineAlignRow(sizeConstraint) : null));
       hasRows = hasRows || row != null;
       ListSequence.fromList(rows).addElement(row);
     }

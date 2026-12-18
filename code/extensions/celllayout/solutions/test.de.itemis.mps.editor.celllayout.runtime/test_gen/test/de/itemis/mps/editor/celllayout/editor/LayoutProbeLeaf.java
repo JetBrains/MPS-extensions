@@ -23,6 +23,12 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
   public boolean overflowX;
   public boolean overflowY;
   public boolean noWrap;
+  public Object lineBreakBeforeGroup;
+  public Object lineBreakAfterGroup;
+  public Object lineBreakClosingGroup;
+  public Object lineBreakBlockGroup;
+  public Object alignGroup;
+  public int fillMinWidth = -1;
   public BoxModel box = new DefaultBoxModel();
   public Size lastLimit;
   public LayoutProbeLeaf(int w, int h) {
@@ -85,10 +91,16 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
   @NotNull
   public Size getPreferredSize(Size limit) {
     lastLimit = limit;
+    if (fillMinWidth != -1 && limit.isWidthLimited()) {
+      return new Size(Math.max(fillMinWidth, Math.min(preferredWidth, limit.getWidth())), preferredHeight);
+    }
     return new Size(preferredWidth, preferredHeight);
   }
   @NotNull
   public Size getMinSize(Size limit) {
+    if (fillMinWidth != -1) {
+      return new Size(fillMinWidth, preferredHeight);
+    }
     return getPreferredSize(limit);
   }
   @NotNull
@@ -105,6 +117,21 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
   }
   public boolean isNoWrap() {
     return noWrap;
+  }
+  public Object getLineBreakBeforeGroup() {
+    return lineBreakBeforeGroup;
+  }
+  public Object getLineBreakAfterGroup() {
+    return lineBreakAfterGroup;
+  }
+  public Object getLineBreakClosingGroup() {
+    return lineBreakClosingGroup;
+  }
+  public Object getLineBreakBlockGroup() {
+    return lineBreakBlockGroup;
+  }
+  public Object getAlignGroup() {
+    return alignGroup;
   }
   public int getMaxWidth() {
     return Integer.MAX_VALUE;

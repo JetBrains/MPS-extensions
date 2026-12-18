@@ -383,6 +383,7 @@ public class LayoutInterceptor implements CellLayout, ICellLayoutWrapper {
     private static final Set<StyleAttribute> PUSH_ATTRIBUTES = SetSequence.fromSetAndArray(new HashSet<StyleAttribute>(), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-x"), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_push-y"));
     private static final Set<StyleAttribute> OVERFLOW_ATTRIBUTES = SetSequence.fromSetAndArray(new HashSet<StyleAttribute>(), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_overflow-x"), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_overflow-y"));
 
+    private static final Set<StyleAttribute<?>> LINE_BREAK_ATTRIBUTES = SetSequence.fromSetAndArray(new HashSet<StyleAttribute<?>>(), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before"), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after"), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing"), StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-block"), StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group"), StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"));
     private static final Set<StyleAttribute> REQUIRES_THIS_CELL = SetSequence.fromSet(new HashSet<StyleAttribute>());
     private static final Set<StyleAttribute> REQUIRES_PARENT_CELL = SetSequence.fromSet(new HashSet<StyleAttribute>());
     private static final Set<StyleAttribute> REQUIRES_ANCESTOR_CELLS = SetSequence.fromSet(new HashSet<StyleAttribute>());
@@ -396,12 +397,14 @@ public class LayoutInterceptor implements CellLayout, ICellLayoutWrapper {
       SetSequence.fromSet(REQUIRES_PARENT_CELL).addSequence(SetSequence.fromSet(GROW_ATTRIBUTES));
       SetSequence.fromSet(REQUIRES_ANCESTOR_CELLS).addSequence(SetSequence.fromSet(PUSH_ATTRIBUTES));
       SetSequence.fromSet(REQUIRES_ANCESTOR_CELLS).addSequence(SetSequence.fromSet(OVERFLOW_ATTRIBUTES));
+      SetSequence.fromSet(REQUIRES_ANCESTOR_CELLS).addSequence(SetSequence.fromSet(LINE_BREAK_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(BORDER_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(MARGIN_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(GRID_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(GROW_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(PUSH_ATTRIBUTES));
       SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(OVERFLOW_ATTRIBUTES));
+      SetSequence.fromSet(ALL_STYLES).addSequence(SetSequence.fromSet(LINE_BREAK_ATTRIBUTES));
     }
 
     public static boolean usesLayoutStyles(EditorCell cell) {
@@ -438,7 +441,7 @@ public class LayoutInterceptor implements CellLayout, ICellLayoutWrapper {
         if (SetSequence.fromSet(GRID_ATTRIBUTES).contains(attribute)) {
           for (EditorCell ancestor = cell.getParent(); ancestor != null; ancestor = ancestor.getParent()) {
             SetSequence.fromSet(acc).addElement(ancestor);
-            if (check_58rwot_a1a0a3a0a91tb(as_58rwot_a0a1a0a3a0a91tb(as_58rwot_a0a0a0b0a0d0a0t54(ancestor, jetbrains.mps.nodeEditor.cells.EditorCell_Collection.class).getCellLayout(), CellLayout_Vertical.class))) {
+            if (check_58rwot_a1a0a3a0a02tb(as_58rwot_a0a1a0a3a0a02tb(as_58rwot_a0a0a0b0a0d0a0u54(ancestor, jetbrains.mps.nodeEditor.cells.EditorCell_Collection.class).getCellLayout(), CellLayout_Vertical.class))) {
               break;
             }
           }
@@ -452,16 +455,16 @@ public class LayoutInterceptor implements CellLayout, ICellLayoutWrapper {
       }
     }
 
-    private static boolean check_58rwot_a1a0a3a0a91tb(CellLayout_Vertical checkedDotOperand) {
+    private static boolean check_58rwot_a1a0a3a0a02tb(CellLayout_Vertical checkedDotOperand) {
       if (null != checkedDotOperand) {
         return ((Boolean) ReflectionUtil.callMethod(CellLayout_Vertical.class, checkedDotOperand, "isGridLayout", new Class[]{}, new Object[]{}));
       }
       return false;
     }
-    private static <T> T as_58rwot_a0a1a0a3a0a91tb(Object o, Class<T> type) {
+    private static <T> T as_58rwot_a0a1a0a3a0a02tb(Object o, Class<T> type) {
       return (type.isInstance(o) ? (T) o : null);
     }
-    private static <T> T as_58rwot_a0a0a0b0a0d0a0t54(Object o, Class<T> type) {
+    private static <T> T as_58rwot_a0a0a0b0a0d0a0u54(Object o, Class<T> type) {
       return (type.isInstance(o) ? (T) o : null);
     }
   }

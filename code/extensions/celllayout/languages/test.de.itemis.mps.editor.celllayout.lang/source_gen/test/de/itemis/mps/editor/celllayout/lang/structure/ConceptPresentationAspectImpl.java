@@ -13,6 +13,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_TestCase_BordersInGrid;
   private ConceptPresentation props_TestCase_DoNotGrow_orizontalInGrid;
   private ConceptPresentation props_TestCase_GridLayoutFlatten;
+  private ConceptPresentation props_TestCase_LineBreakGroups;
   private ConceptPresentation props_TestCase_MixedVerticalAndIndent;
   private ConceptPresentation props_TestCase_ShrinkHorizontalLine;
 
@@ -49,6 +50,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_TestCase_GridLayoutFlatten = cpb.create();
         }
         return props_TestCase_GridLayoutFlatten;
+      case LanguageConceptSwitch.TestCase_LineBreakGroups:
+        if (props_TestCase_LineBreakGroups == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("TestCase_LineBreakGroups");
+          props_TestCase_LineBreakGroups = cpb.create();
+        }
+        return props_TestCase_LineBreakGroups;
       case LanguageConceptSwitch.TestCase_MixedVerticalAndIndent:
         if (props_TestCase_MixedVerticalAndIndent == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

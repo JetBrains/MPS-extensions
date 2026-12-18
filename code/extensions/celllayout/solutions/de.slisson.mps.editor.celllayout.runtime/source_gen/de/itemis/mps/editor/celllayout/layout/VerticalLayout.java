@@ -4,6 +4,9 @@ package de.itemis.mps.editor.celllayout.layout;
 
 import java.util.List;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
+import org.jetbrains.annotations.NotNull;
+import de.itemis.mps.editor.celllayout.boxmodel.Size;
+import java.util.ArrayList;
 
 public class VerticalLayout extends AbstractGridLayout implements ILayouter {
   @Override
@@ -27,5 +30,79 @@ public class VerticalLayout extends AbstractGridLayout implements ILayouter {
   @Override
   public boolean usesPunctuation() {
     return false;
+  }
+
+  @Override
+  public void layout(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return;
+    }
+    alignFirstLines(container, sizeConstraint);
+    super.layout(container, sizeConstraint);
+  }
+
+  @NotNull
+  @Override
+  public Size getPreferredInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.ZERO;
+    }
+    alignFirstLines(container, sizeConstraint);
+    return super.getPreferredInnerSize(container, sizeConstraint);
+  }
+
+  @NotNull
+  @Override
+  public Size getMinInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.ZERO;
+    }
+    return super.getMinInnerSize(container, sizeConstraint);
+  }
+
+  @NotNull
+  @Override
+  public Size getMaxInnerSize(ILayoutableContainer container, @NotNull Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return Size.UNLIMITED_SIZE;
+    }
+    return super.getMaxInnerSize(container, sizeConstraint);
+  }
+
+  @Override
+  public int getAscent(ILayoutableContainer container, Size sizeConstraint) {
+    if (IndentLayout.getEnclosingLayout(container) != null) {
+      return 0;
+    }
+    alignFirstLines(container, sizeConstraint);
+    return super.getAscent(container, sizeConstraint);
+  }
+
+  @Override
+  public Iterable<ILayoutable> getCellsForSelectionPainting(ILayoutableContainer container) {
+    IndentLayout enclosingLayout = IndentLayout.getEnclosingLayout(container);
+    if (enclosingLayout != null) {
+      return enclosingLayout.getCellsForSelectionPainting(container);
+    }
+    return super.getCellsForSelectionPainting(container);
+  }
+
+  /**
+   * Aligns the cells with an align group on the first lines of the children laid out by an {@link IndentLayout} (see
+   * {@link ColumnAlignment} and {@link ILayoutableContainer#getFirstLineAlignRow}).
+   */
+  protected void alignFirstLines(ILayoutableContainer container, Size sizeConstraint) {
+    List<ILayoutable> children = container.getChildren();
+    List<ColumnAlignment.Row> rows = ListSequence.fromList(new ArrayList<ColumnAlignment.Row>());
+    boolean hasRows = false;
+    for (ILayoutable child : ListSequence.fromList(children)) {
+      ColumnAlignment.Row row = ((child instanceof ILayoutableContainer ? ((ILayoutableContainer) child).getFirstLineAlignRow(sizeConstraint) : null));
+      hasRows = hasRows || row != null;
+      ListSequence.fromList(rows).addElement(row);
+    }
+    int[] paddings = ((hasRows ? ColumnAlignment.align(rows) : null));
+    for (int i = 0; i < ListSequence.fromList(children).count(); i++) {
+      ListSequence.fromList(children).getElement(i).setAlignPadding((paddings == null ? -1 : paddings[i]));
+    }
   }
 }

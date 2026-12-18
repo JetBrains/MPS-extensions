@@ -55,6 +55,49 @@ public interface ILayoutable {
   int getRowSpan();
 
   boolean isNoWrap();
+  /**
+   * Cells with an equal line break group form one group. When a line of an indent layout is too long, the outermost
+   * group on it is broken: every cell of that group that has it as its before-group starts a new line.
+   */
+  @Nullable
+  Object getLineBreakBeforeGroup();
+  /**
+   * Like {@link #getLineBreakBeforeGroup()}, but a broken group starts a new line after this cell.
+   */
+  @Nullable
+  Object getLineBreakAfterGroup();
+  /**
+   * Like {@link #getLineBreakBeforeGroup()}, but the line this cell starts is indented like the line the group starts on,
+   * as for a closing bracket.
+   */
+  @Nullable
+  Object getLineBreakClosingGroup();
+  /**
+   * Makes this cell the block of a line break group. When the group is broken, the lines it starts are aligned with the
+   * first column of this cell. If they don't fit there, the line breaks before this cell instead, and the block starts a
+   * line of its own.
+   */
+  @Nullable
+  Object getLineBreakBlockGroup();
+  /**
+   * Cells with the same align group on consecutive lines of an indent layout, or on the first lines of containers next
+   * to each other in a vertical layout, are moved to the same column (see {@link ColumnAlignment}). If the rest of the
+   * line after an aligned cell is broken into several lines, they are indented relative to the column the rest starts
+   * at, so that they stay right of the aligned cell.
+   */
+  @Nullable
+  Object getAlignGroup();
+  /**
+   * Whether this cell or a cell below it may have a line break group, a block group or an align group. An indent layout
+   * looks for the groups only in a container that may have them.
+   */
+  boolean mayHaveLineBreakOrAlignGroups();
+  /**
+   * The space the parent layout puts before the first cell with an align group on the first line of this container, to
+   * align it with the cells of the containers next to it, or -1 if it isn't aligned with them.
+   */
+  int getAlignPadding();
+  void setAlignPadding(int padding);
   int getMaxWidth();
   boolean isBaseLineCell();
 

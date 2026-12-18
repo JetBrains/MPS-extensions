@@ -9,12 +9,12 @@ import jetbrains.mps.openapi.editor.EditorContext;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Vertical;
-import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.openapi.editor.style.Style;
 import jetbrains.mps.editor.runtime.style.StyleImpl;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import com.mbeddr.core.base.behavior.TextBlock__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
 import com.mbeddr.core.base.editor.mbeddrBaseStyles_StyleSheet.TextCommentStyleClass;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;
@@ -58,20 +58,34 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     return editorCell;
   }
   private EditorCell createCollection_1() {
-    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
     editorCell.setCellId("Collection_h3erny_a0");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, true);
     editorCell.getStyle().putAll(style);
     deleteElementDocumentation.setCellActions(editorCell, myNode, getEditorContext());
-    editorCell.addEditorCell(createAlternation_0());
     editorCell.addEditorCell(createCollection_2());
+    if (nodeCondition_h3erny_a1a0()) {
+      editorCell.addEditorCell(createConstant_2());
+    }
+    return editorCell;
+  }
+  private boolean nodeCondition_h3erny_a1a0() {
+    return (boolean) TextBlock__BehaviorDescriptor.containsText_idjpyKDg1A7A.invoke(SLinkOperations.getTarget(myNode, LINKS.text$RYxn), "\n");
+  }
+  private EditorCell createCollection_2() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    editorCell.setCellId("Collection_h3erny_a0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createAlternation_0());
     editorCell.addEditorCell(createCollection_3());
     return editorCell;
   }
   private EditorCell createAlternation_0() {
     boolean alternationCondition = true;
-    alternationCondition = nodeCondition_h3erny_a0a0();
+    alternationCondition = nodeCondition_h3erny_a0a0a();
     EditorCell editorCell = null;
     if (alternationCondition) {
       editorCell = createConstant_0();
@@ -80,12 +94,12 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     }
     return editorCell;
   }
-  private boolean nodeCondition_h3erny_a0a0() {
+  private boolean nodeCondition_h3erny_a0a0a() {
     return (boolean) TextBlock__BehaviorDescriptor.containsText_idjpyKDg1A7A.invoke(SLinkOperations.getTarget(myNode, LINKS.text$RYxn), "\n");
   }
   private EditorCell createConstant_0() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "/*");
-    editorCell.setCellId("Constant_h3erny_a0a0");
+    editorCell.setCellId("Constant_h3erny_a0a0a");
     Style style = new StyleImpl();
     new TextCommentStyleClass(this).apply(style, editorCell);
     editorCell.getStyle().putAll(style);
@@ -95,7 +109,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
   }
   private EditorCell createConstant_1() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "//");
-    editorCell.setCellId("Constant_h3erny_a0a0_0");
+    editorCell.setCellId("Constant_h3erny_a0a0a_0");
     Style style = new StyleImpl();
     new TextCommentStyleClass(this).apply(style, editorCell);
     editorCell.getStyle().putAll(style);
@@ -103,22 +117,22 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_2() {
+  private EditorCell createCollection_3() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
-    editorCell.setCellId("Collection_h3erny_b0a");
+    editorCell.setCellId("Collection_h3erny_b0a0");
     editorCell.setFoldable(true);
     editorCell.addEditorCell(createRefNode_0());
     return editorCell;
   }
   private EditorCell createRefNode_0() {
-    SingleRoleCellProvider provider = new textSingleRoleHandler_h3erny_a1a0(myNode, LINKS.text$RYxn, getEditorContext());
+    SingleRoleCellProvider provider = new textSingleRoleHandler_h3erny_a1a0a(myNode, LINKS.text$RYxn, getEditorContext());
     return provider.createCell();
   }
-  private static class textSingleRoleHandler_h3erny_a1a0 extends SingleRoleCellProvider {
+  private static class textSingleRoleHandler_h3erny_a1a0a extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public textSingleRoleHandler_h3erny_a1a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public textSingleRoleHandler_h3erny_a1a0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -169,27 +183,9 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
       return "<no text>";
     }
   }
-  private EditorCell createCollection_3() {
-    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
-    editorCell.setCellId("Collection_h3erny_c0a");
-    editorCell.addEditorCell(createConstant_2());
-    if (nodeCondition_h3erny_a1c0a()) {
-      editorCell.addEditorCell(createConstant_3());
-    }
-    return editorCell;
-  }
-  private boolean nodeCondition_h3erny_a1c0a() {
-    return (boolean) TextBlock__BehaviorDescriptor.containsText_idjpyKDg1A7A.invoke(SLinkOperations.getTarget(myNode, LINKS.text$RYxn), "\n");
-  }
   private EditorCell createConstant_2() {
-    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_h3erny_a2a0");
-    editorCell.setDefaultText("");
-    return editorCell;
-  }
-  private EditorCell createConstant_3() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "*/");
-    editorCell.setCellId("Constant_h3erny_b2a0");
+    editorCell.setCellId("Constant_h3erny_b0a");
     Style style = new StyleImpl();
     new TextCommentStyleClass(this).apply(style, editorCell);
     editorCell.getStyle().putAll(style);

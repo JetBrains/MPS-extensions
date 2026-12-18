@@ -226,14 +226,17 @@ public abstract class AbstractGridLayout extends AbstractLayout implements ILayo
 
     // width constraint
     int[] columnMinWidths = null;
+    int[] wantedWidths = null;
     int timeout = 20;
     List<Integer> widths = ListSequence.fromList(new ArrayList<Integer>());
     ListSequence.fromList(widths).addElement(grid.getWidth());
     while (grid.getWidth() > sizeConstraint.getWidth() && --timeout > 0) {
       if (columnMinWidths == null) {
         columnMinWidths = new int[grid.getSizeX()];
+        wantedWidths = new int[grid.getSizeX()];
         for (int x = 0; x < grid.getSizeX(); x++) {
           columnMinWidths[x] = getColumnMinWidth(grid, x);
+          wantedWidths[x] = grid.getColumnWidth(x);
         }
       }
 
@@ -250,13 +253,7 @@ public abstract class AbstractGridLayout extends AbstractLayout implements ILayo
         element.extendWidth(SizeExtensions.zeroIfOverflow(layoutable.getMinSize(element.getSize()), layoutable).getWidth());
       }
 
-      // update heights
-      for (GridElement element : Sequence.fromIterable(grid.getValidElements()).sort((it) -> it.getRowSpan(), true)) {
-        Size childSizeConstraint = Size.limitedWidth(element.getWidth());
-        Size preferredSize = element.getLayoutable().getPreferredSize(childSizeConstraint);
-        int ascent = element.getLayoutable().getAscent(preferredSize);
-        element.extendHeight(ascent, preferredSize.getHeight() - ascent);
-      }
+      extendHeights(grid);
 
       ListSequence.fromList(widths).addElement(grid.getWidth());
 
@@ -268,6 +265,9 @@ public abstract class AbstractGridLayout extends AbstractLayout implements ILayo
       if (LOG.isDebugLevel()) {
         LOG.debug("Grid layouting timed out. Widths: " + widths + ", target: " + sizeConstraint.getWidth());
       }
+    }
+    if (wantedWidths != null) {
+      fitColumnsToCells(grid, wantedWidths);
     }
 
     // grow the grid
@@ -286,6 +286,121 @@ public abstract class AbstractGridLayout extends AbstractLayout implements ILayo
           }
         }
       }
+    }
+  }
+  /**
+   * Once the columns are scaled down, the cells of a column may break into lines narrower than the column. Such a column
+   * becomes as wide as its cells, so that no space is left between them and the next column. The width this frees goes to
+   * the columns that are narrower than <code>wantedWidths</code>: first to those it makes as wide as they want, the one that
+   * misses the least first, then to the others in proportion to what they miss. The rest goes to the last column, because
+   * the grid has to keep its width: its parent lays it out again within the width it took.
+   */
+  protected void fitColumnsToCells(final Grid grid, final int[] wantedWidths) {
+    int gridWidth = grid.getWidth();
+    shrinkColumnsToCells(grid);
+
+    int freeWidth = gridWidth - grid.getWidth();
+    if (freeWidth > 0) {
+      List<Integer> columns = ListSequence.fromList(new ArrayList<Integer>());
+      for (int x = 0; x < grid.getSizeX(); x++) {
+        if (grid.getColumnWidth(x) < wantedWidths[x]) {
+          ListSequence.fromList(columns).addElement(x);
+        }
+      }
+      float[] weights = new float[grid.getSizeX()];
+      boolean anyStillNarrow = false;
+      for (int x : ListSequence.fromList(columns).sort((it) -> wantedWidths[it] - grid.getColumnWidth(it), true).toList()) {
+        int missing = wantedWidths[x] - grid.getColumnWidth(x);
+        if (missing <= freeWidth) {
+          grid.setColumnWidth(x, wantedWidths[x]);
+          freeWidth -= missing;
+        } else {
+          weights[x] = missing;
+          anyStillNarrow = true;
+        }
+      }
+      if (anyStillNarrow && freeWidth > 0) {
+        grid.scaleWidth(grid.getWidth() + freeWidth, weights);
+      }
+      shrinkColumnsToCells(grid);
+
+      int lastColumn = grid.getSizeX() - 1;
+      grid.setColumnWidth(lastColumn, grid.getColumnWidth(lastColumn) + gridWidth - grid.getWidth());
+    }
+    grid.resetHeights();
+    extendHeights(grid);
+  }
+  /**
+   * Narrows each column to the width its cells take within it, unless one of them pushes it wider or would break into more
+   * lines. A cell that spans several columns keeps the width it takes within them.
+   */
+  protected void shrinkColumnsToCells(Grid grid) {
+    List<GridElement> spanningElements = Sequence.fromIterable(grid.getValidElements()).where((it) -> it.getColumnSpan() > 1).toList();
+    int[] spanningWidths = new int[ListSequence.fromList(spanningElements).count()];
+    for (int i = 0; i < ListSequence.fromList(spanningElements).count(); i++) {
+      spanningWidths[i] = getUsedWidth(ListSequence.fromList(spanningElements).getElement(i));
+    }
+
+    for (int x = 0; x < grid.getSizeX(); x++) {
+      List<GridElement> elements = ListSequence.fromList(new ArrayList<GridElement>());
+      boolean pushed = false;
+      for (int y = 0; y < grid.getSizeY(); y++) {
+        GridElement element = grid.getElement(x, y);
+        if (element.getLayoutable() == null || element.getColumnSpan() != 1) {
+          continue;
+        }
+        if (isChildPushX(element.getLayoutable())) {
+          pushed = true;
+          break;
+        }
+        ListSequence.fromList(elements).addElement(element);
+      }
+      if (pushed || ListSequence.fromList(elements).isEmpty()) {
+        continue;
+      }
+      int usedWidth = 0;
+      for (GridElement element : ListSequence.fromList(elements)) {
+        usedWidth = Math.max(usedWidth, getUsedWidth(element));
+      }
+      final int width = usedWidth;
+      if (width < grid.getColumnWidth(x) && ListSequence.fromList(elements).all((it) -> keepsItsLines(it, width))) {
+        grid.setColumnWidth(x, width);
+      }
+    }
+
+    for (int i = 0; i < ListSequence.fromList(spanningElements).count(); i++) {
+      ListSequence.fromList(spanningElements).getElement(i).extendWidth(spanningWidths[i]);
+    }
+  }
+  /**
+   * The width the cell of <code>element</code> takes within the columns of <code>element</code>.
+   */
+  protected int getUsedWidth(GridElement element) {
+    ILayoutable layoutable = element.getLayoutable();
+    Size constraint = Size.limitedWidth(element.getWidth());
+    int preferredWidth = SizeExtensions.zeroIfOverflow(layoutable.getPreferredSize(constraint), layoutable).getWidth();
+    int minWidth = SizeExtensions.zeroIfOverflow(layoutable.getMinSize(constraint), layoutable).getWidth();
+    return Math.max(preferredWidth, minWidth);
+  }
+  /**
+   * Whether the cell of <code>element</code> fits into <code>width</code> with no more lines than it takes within the columns of
+   * <code>element</code>. A cell can break differently within the width it takes than within a wider one.
+   */
+  protected boolean keepsItsLines(GridElement element, int width) {
+    ILayoutable layoutable = element.getLayoutable();
+    Size within = SizeExtensions.zeroIfOverflow(layoutable.getPreferredSize(Size.limitedWidth(width)), layoutable);
+    Size before = SizeExtensions.zeroIfOverflow(layoutable.getPreferredSize(Size.limitedWidth(element.getWidth())), layoutable);
+    return within.getWidth() <= width && within.getHeight() <= before.getHeight();
+  }
+  /**
+   * Extends the rows to the heights the cells take within the widths of their columns.
+   */
+  protected void extendHeights(Grid grid) {
+    for (GridElement element : Sequence.fromIterable(grid.getValidElements()).sort((it) -> it.getRowSpan(), true)) {
+      Size childSizeConstraint = Size.limitedWidth(element.getWidth());
+      Size preferredSize = element.getLayoutable().getPreferredSize(childSizeConstraint);
+      int ascent = element.getLayoutable().getAscent(preferredSize);
+      element.extendHeight(ascent, preferredSize.getHeight() - ascent);
     }
   }
 

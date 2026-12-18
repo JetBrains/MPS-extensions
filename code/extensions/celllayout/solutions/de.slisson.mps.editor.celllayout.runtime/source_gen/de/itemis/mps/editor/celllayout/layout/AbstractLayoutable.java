@@ -6,6 +6,7 @@ package de.itemis.mps.editor.celllayout.layout;
 public abstract class AbstractLayoutable implements ILayoutable {
 
   private boolean myIsChanged = true;
+  private int myAlignPadding = -1;
 
   @Override
   public boolean isChanged() {
@@ -55,5 +56,46 @@ public abstract class AbstractLayoutable implements ILayoutable {
   @Override
   public boolean isBaseLineCell() {
     return false;
+  }
+
+  @Override
+  public Object getLineBreakBeforeGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakAfterGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakClosingGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getLineBreakBlockGroup() {
+    return null;
+  }
+
+  @Override
+  public Object getAlignGroup() {
+    return null;
+  }
+
+  @Override
+  public boolean mayHaveLineBreakOrAlignGroups() {
+    // Unknown without the layoutables below
+    return true;
+  }
+
+  @Override
+  public int getAlignPadding() {
+    return myAlignPadding;
+  }
+
+  @Override
+  public void setAlignPadding(int padding) {
+    myAlignPadding = padding;
   }
 }

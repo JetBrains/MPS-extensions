@@ -213,343 +213,403 @@
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_BooleanStyle" />
-      <node concept="3uibUv" id="$" role="1tU5fm">
-        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
-      </node>
-      <node concept="3Tm6S6" id="_" role="1B3o_S" />
-    </node>
-    <node concept="312cEg" id="3" role="jymVt">
-      <property role="eg7rD" value="false" />
-      <property role="34CwA1" value="false" />
-      <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_BorderColorStyle" />
-      <node concept="3uibUv" id="A" role="1tU5fm">
-        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
-      </node>
-      <node concept="3Tm6S6" id="B" role="1B3o_S" />
-    </node>
-    <node concept="312cEg" id="4" role="jymVt">
-      <property role="eg7rD" value="false" />
-      <property role="34CwA1" value="false" />
-      <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_BorderSizeStyle" />
-      <node concept="3uibUv" id="C" role="1tU5fm">
-        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
-      </node>
-      <node concept="3Tm6S6" id="D" role="1B3o_S" />
-    </node>
-    <node concept="312cEg" id="5" role="jymVt">
-      <property role="eg7rD" value="false" />
-      <property role="34CwA1" value="false" />
-      <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_ColorStyle" />
+      <property role="TrG5h" value="props_AlignGroupStyle" />
       <node concept="3uibUv" id="E" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="F" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="6" role="jymVt">
+    <node concept="312cEg" id="3" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_FontFamilyStyle" />
+      <property role="TrG5h" value="props_BooleanStyle" />
       <node concept="3uibUv" id="G" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="H" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="7" role="jymVt">
+    <node concept="312cEg" id="4" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_FullWidthRootStyle" />
+      <property role="TrG5h" value="props_BorderColorStyle" />
       <node concept="3uibUv" id="I" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="J" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="8" role="jymVt">
+    <node concept="312cEg" id="5" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GridLayoutColumnSpanStyle" />
+      <property role="TrG5h" value="props_BorderSizeStyle" />
       <node concept="3uibUv" id="K" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="L" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="9" role="jymVt">
+    <node concept="312cEg" id="6" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GridLayoutFlattenStyle" />
+      <property role="TrG5h" value="props_ColorStyle" />
       <node concept="3uibUv" id="M" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="N" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="a" role="jymVt">
+    <node concept="312cEg" id="7" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GridLayoutRowSpanStyle" />
+      <property role="TrG5h" value="props_FontFamilyStyle" />
       <node concept="3uibUv" id="O" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="P" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="b" role="jymVt">
+    <node concept="312cEg" id="8" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GridLayoutWithFlattenSupport" />
+      <property role="TrG5h" value="props_FullWidthRootStyle" />
       <node concept="3uibUv" id="Q" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="R" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="c" role="jymVt">
+    <node concept="312cEg" id="9" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GrowXStyle" />
+      <property role="TrG5h" value="props_GridLayoutColumnSpanStyle" />
       <node concept="3uibUv" id="S" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="T" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="d" role="jymVt">
+    <node concept="312cEg" id="a" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_GrowYStyle" />
+      <property role="TrG5h" value="props_GridLayoutFlattenStyle" />
       <node concept="3uibUv" id="U" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="V" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="e" role="jymVt">
+    <node concept="312cEg" id="b" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_HorizontalLineCell" />
+      <property role="TrG5h" value="props_GridLayoutRowSpanStyle" />
       <node concept="3uibUv" id="W" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="X" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="f" role="jymVt">
+    <node concept="312cEg" id="c" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_HorizontalLineColorStyle" />
+      <property role="TrG5h" value="props_GridLayoutWithFlattenSupport" />
       <node concept="3uibUv" id="Y" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="Z" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="g" role="jymVt">
+    <node concept="312cEg" id="d" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_HorzontalLineWidthStyle" />
+      <property role="TrG5h" value="props_GrowXStyle" />
       <node concept="3uibUv" id="10" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="11" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="h" role="jymVt">
+    <node concept="312cEg" id="e" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_IUserDefinedStyle" />
+      <property role="TrG5h" value="props_GrowYStyle" />
       <node concept="3uibUv" id="12" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="13" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="i" role="jymVt">
+    <node concept="312cEg" id="f" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_IntegerStyle" />
+      <property role="TrG5h" value="props_HorizontalLineCell" />
       <node concept="3uibUv" id="14" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="15" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="j" role="jymVt">
+    <node concept="312cEg" id="g" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_MarginBottomStyle" />
+      <property role="TrG5h" value="props_HorizontalLineColorStyle" />
       <node concept="3uibUv" id="16" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="17" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="k" role="jymVt">
+    <node concept="312cEg" id="h" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_MarginLeftStyle" />
+      <property role="TrG5h" value="props_HorzontalLineWidthStyle" />
       <node concept="3uibUv" id="18" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="19" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="l" role="jymVt">
+    <node concept="312cEg" id="i" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_MarginRightStyle" />
+      <property role="TrG5h" value="props_IUserDefinedStyle" />
       <node concept="3uibUv" id="1a" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1b" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="m" role="jymVt">
+    <node concept="312cEg" id="j" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_MarginStyle" />
+      <property role="TrG5h" value="props_IntegerStyle" />
       <node concept="3uibUv" id="1c" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1d" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="n" role="jymVt">
+    <node concept="312cEg" id="k" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_MarginTopStyle" />
+      <property role="TrG5h" value="props_LineBreakAfterStyle" />
       <node concept="3uibUv" id="1e" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1f" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="o" role="jymVt">
+    <node concept="312cEg" id="l" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_OverflowXStyle" />
+      <property role="TrG5h" value="props_LineBreakBeforeStyle" />
       <node concept="3uibUv" id="1g" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1h" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="p" role="jymVt">
+    <node concept="312cEg" id="m" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_OverflowYStyle" />
+      <property role="TrG5h" value="props_LineBreakBlockStyle" />
       <node concept="3uibUv" id="1i" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1j" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="q" role="jymVt">
+    <node concept="312cEg" id="n" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_PushXStyle" />
+      <property role="TrG5h" value="props_LineBreakClosingStyle" />
       <node concept="3uibUv" id="1k" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1l" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="r" role="jymVt">
+    <node concept="312cEg" id="o" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_PushYStyle" />
+      <property role="TrG5h" value="props_LineBreakGroupStyle" />
       <node concept="3uibUv" id="1m" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1n" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="s" role="jymVt">
+    <node concept="312cEg" id="p" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_StringStyle" />
+      <property role="TrG5h" value="props_MarginBottomStyle" />
       <node concept="3uibUv" id="1o" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1p" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="t" role="jymVt">
+    <node concept="312cEg" id="q" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_TopDownLayoutCell" />
+      <property role="TrG5h" value="props_MarginLeftStyle" />
       <node concept="3uibUv" id="1q" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1r" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="u" role="jymVt">
+    <node concept="312cEg" id="r" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_VerticalLineCell" />
+      <property role="TrG5h" value="props_MarginRightStyle" />
       <node concept="3uibUv" id="1s" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1t" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="v" role="jymVt">
+    <node concept="312cEg" id="s" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_VerticalLineColorStyle" />
+      <property role="TrG5h" value="props_MarginStyle" />
       <node concept="3uibUv" id="1u" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1v" role="1B3o_S" />
     </node>
-    <node concept="312cEg" id="w" role="jymVt">
+    <node concept="312cEg" id="t" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="false" />
-      <property role="TrG5h" value="props_VerticalLineWidthStyle" />
+      <property role="TrG5h" value="props_MarginTopStyle" />
       <node concept="3uibUv" id="1w" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
       <node concept="3Tm6S6" id="1x" role="1B3o_S" />
     </node>
-    <node concept="3Tm1VV" id="x" role="1B3o_S" />
-    <node concept="2tJIrI" id="y" role="jymVt" />
-    <node concept="3clFb_" id="z" role="jymVt">
+    <node concept="312cEg" id="u" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_OverflowXStyle" />
+      <node concept="3uibUv" id="1y" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1z" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="v" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_OverflowYStyle" />
+      <node concept="3uibUv" id="1$" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1_" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="w" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_PushXStyle" />
+      <node concept="3uibUv" id="1A" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1B" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="x" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_PushYStyle" />
+      <node concept="3uibUv" id="1C" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1D" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="y" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_StringStyle" />
+      <node concept="3uibUv" id="1E" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1F" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="z" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_TopDownLayoutCell" />
+      <node concept="3uibUv" id="1G" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1H" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="$" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_VerticalLineCell" />
+      <node concept="3uibUv" id="1I" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1J" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="_" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_VerticalLineColorStyle" />
+      <node concept="3uibUv" id="1K" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1L" role="1B3o_S" />
+    </node>
+    <node concept="312cEg" id="A" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="false" />
+      <property role="TrG5h" value="props_VerticalLineWidthStyle" />
+      <node concept="3uibUv" id="1M" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
+      </node>
+      <node concept="3Tm6S6" id="1N" role="1B3o_S" />
+    </node>
+    <node concept="3Tm1VV" id="B" role="1B3o_S" />
+    <node concept="2tJIrI" id="C" role="jymVt" />
+    <node concept="3clFb_" id="D" role="jymVt">
       <property role="1EzhhJ" value="false" />
       <property role="TrG5h" value="getDescriptor" />
       <property role="DiZV1" value="false" />
-      <node concept="3Tm1VV" id="1y" role="1B3o_S" />
-      <node concept="37vLTG" id="1z" role="3clF46">
+      <node concept="3Tm1VV" id="1O" role="1B3o_S" />
+      <node concept="37vLTG" id="1P" role="3clF46">
         <property role="TrG5h" value="c" />
-        <node concept="3uibUv" id="1C" role="1tU5fm">
+        <node concept="3uibUv" id="1U" role="1tU5fm">
           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
         </node>
       </node>
-      <node concept="3clFbS" id="1$" role="3clF47">
-        <node concept="3cpWs8" id="1D" role="3cqZAp">
-          <node concept="3cpWsn" id="1G" role="3cpWs9">
+      <node concept="3clFbS" id="1Q" role="3clF47">
+        <node concept="3cpWs8" id="1V" role="3cqZAp">
+          <node concept="3cpWsn" id="1Y" role="3cpWs9">
             <property role="TrG5h" value="structureDescriptor" />
-            <node concept="3uibUv" id="1H" role="1tU5fm">
-              <ref role="3uigEE" node="jR" resolve="StructureAspectDescriptor" />
+            <node concept="3uibUv" id="1Z" role="1tU5fm">
+              <ref role="3uigEE" node="nx" resolve="StructureAspectDescriptor" />
             </node>
-            <node concept="10QFUN" id="1I" role="33vP2m">
-              <node concept="3uibUv" id="1J" role="10QFUM">
-                <ref role="3uigEE" node="jR" resolve="StructureAspectDescriptor" />
+            <node concept="10QFUN" id="20" role="33vP2m">
+              <node concept="3uibUv" id="21" role="10QFUM">
+                <ref role="3uigEE" node="nx" resolve="StructureAspectDescriptor" />
               </node>
-              <node concept="2OqwBi" id="1K" role="10QFUP">
-                <node concept="37vLTw" id="1L" role="2Oq$k0">
+              <node concept="2OqwBi" id="22" role="10QFUP">
+                <node concept="37vLTw" id="23" role="2Oq$k0">
                   <ref role="3cqZAo" to="ze1i:~ConceptPresentationAspectBase.myLanguageRuntime" resolve="myLanguageRuntime" />
                 </node>
-                <node concept="liA8E" id="1M" role="2OqNvi">
+                <node concept="liA8E" id="24" role="2OqNvi">
                   <ref role="37wK5l" to="vndm:~LanguageRuntime.getAspect(java.lang.Class)" resolve="getAspect" />
-                  <node concept="3VsKOn" id="1N" role="37wK5m">
+                  <node concept="3VsKOn" id="25" role="37wK5m">
                     <ref role="3VsUkX" to="ze1i:~StructureAspectDescriptor" resolve="StructureAspectDescriptor" />
                   </node>
                 </node>
@@ -557,206 +617,140 @@
             </node>
           </node>
         </node>
-        <node concept="3KaCP$" id="1E" role="3cqZAp">
-          <node concept="2OqwBi" id="1O" role="3KbGdf">
-            <node concept="37vLTw" id="2k" role="2Oq$k0">
-              <ref role="3cqZAo" node="1G" resolve="structureDescriptor" />
+        <node concept="3KaCP$" id="1W" role="3cqZAp">
+          <node concept="2OqwBi" id="26" role="3KbGdf">
+            <node concept="37vLTw" id="2G" role="2Oq$k0">
+              <ref role="3cqZAo" node="1Y" resolve="structureDescriptor" />
             </node>
-            <node concept="liA8E" id="2l" role="2OqNvi">
-              <ref role="37wK5l" node="k_" resolve="internalIndex" />
-              <node concept="37vLTw" id="2m" role="37wK5m">
-                <ref role="3cqZAo" node="1z" resolve="c" />
+            <node concept="liA8E" id="2H" role="2OqNvi">
+              <ref role="37wK5l" node="ol" resolve="internalIndex" />
+              <node concept="37vLTw" id="2I" role="37wK5m">
+                <ref role="3cqZAo" node="1P" resolve="c" />
               </node>
             </node>
           </node>
-          <node concept="3KbdKl" id="1P" role="3KbHQx">
-            <node concept="3clFbS" id="2n" role="3Kbo56">
-              <node concept="3clFbJ" id="2p" role="3cqZAp">
-                <node concept="3clFbS" id="2r" role="3clFbx">
-                  <node concept="3cpWs8" id="2t" role="3cqZAp">
-                    <node concept="3cpWsn" id="2v" role="3cpWs9">
+          <node concept="3KbdKl" id="27" role="3KbHQx">
+            <node concept="3clFbS" id="2J" role="3Kbo56">
+              <node concept="3clFbJ" id="2L" role="3cqZAp">
+                <node concept="3clFbS" id="2N" role="3clFbx">
+                  <node concept="3cpWs8" id="2P" role="3cqZAp">
+                    <node concept="3cpWsn" id="2S" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="2w" role="1tU5fm">
+                      <node concept="3uibUv" id="2T" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="2x" role="33vP2m">
-                        <node concept="1pGfFk" id="2y" role="2ShVmc">
+                      <node concept="2ShNRf" id="2U" role="33vP2m">
+                        <node concept="1pGfFk" id="2V" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="2u" role="3cqZAp">
-                    <node concept="37vLTI" id="2z" role="3clFbG">
-                      <node concept="2OqwBi" id="2$" role="37vLTx">
-                        <node concept="37vLTw" id="2A" role="2Oq$k0">
-                          <ref role="3cqZAo" node="2v" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="2B" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
+                  <node concept="3clFbF" id="2Q" role="3cqZAp">
+                    <node concept="2OqwBi" id="2W" role="3clFbG">
+                      <node concept="37vLTw" id="2X" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2S" resolve="cpb" />
                       </node>
-                      <node concept="37vLTw" id="2_" role="37vLTJ">
-                        <ref role="3cqZAo" node="2" resolve="props_BooleanStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="2s" role="3clFbw">
-                  <node concept="10Nm6u" id="2C" role="3uHU7w" />
-                  <node concept="37vLTw" id="2D" role="3uHU7B">
-                    <ref role="3cqZAo" node="2" resolve="props_BooleanStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="2q" role="3cqZAp">
-                <node concept="37vLTw" id="2E" role="3cqZAk">
-                  <ref role="3cqZAo" node="2" resolve="props_BooleanStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="2o" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="el" resolve="BooleanStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="1Q" role="3KbHQx">
-            <node concept="3clFbS" id="2F" role="3Kbo56">
-              <node concept="3clFbJ" id="2H" role="3cqZAp">
-                <node concept="3clFbS" id="2J" role="3clFbx">
-                  <node concept="3cpWs8" id="2L" role="3cqZAp">
-                    <node concept="3cpWsn" id="2O" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="2P" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="2Q" role="33vP2m">
-                        <node concept="1pGfFk" id="2R" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="2M" role="3cqZAp">
-                    <node concept="2OqwBi" id="2S" role="3clFbG">
-                      <node concept="37vLTw" id="2T" role="2Oq$k0">
-                        <ref role="3cqZAo" node="2O" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="2U" role="2OqNvi">
+                      <node concept="liA8E" id="2Y" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294736650" />
-                        <node concept="Xl_RD" id="2V" role="37wK5m">
-                          <property role="Xl_RC" value="border-color" />
-                          <uo k="s:originTrace" v="n:2728748097294736650" />
+                        <uo k="s:originTrace" v="n:6153654780887696563" />
+                        <node concept="Xl_RD" id="2Z" role="37wK5m">
+                          <property role="Xl_RC" value="align-group" />
+                          <uo k="s:originTrace" v="n:6153654780887696563" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="2N" role="3cqZAp">
-                    <node concept="37vLTI" id="2W" role="3clFbG">
-                      <node concept="2OqwBi" id="2X" role="37vLTx">
-                        <node concept="37vLTw" id="2Z" role="2Oq$k0">
-                          <ref role="3cqZAo" node="2O" resolve="cpb" />
+                  <node concept="3clFbF" id="2R" role="3cqZAp">
+                    <node concept="37vLTI" id="30" role="3clFbG">
+                      <node concept="2OqwBi" id="31" role="37vLTx">
+                        <node concept="37vLTw" id="33" role="2Oq$k0">
+                          <ref role="3cqZAo" node="2S" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="30" role="2OqNvi">
+                        <node concept="liA8E" id="34" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="2Y" role="37vLTJ">
-                        <ref role="3cqZAo" node="3" resolve="props_BorderColorStyle" />
+                      <node concept="37vLTw" id="32" role="37vLTJ">
+                        <ref role="3cqZAo" node="2" resolve="props_AlignGroupStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="2K" role="3clFbw">
-                  <node concept="10Nm6u" id="31" role="3uHU7w" />
-                  <node concept="37vLTw" id="32" role="3uHU7B">
-                    <ref role="3cqZAo" node="3" resolve="props_BorderColorStyle" />
+                <node concept="3clFbC" id="2O" role="3clFbw">
+                  <node concept="10Nm6u" id="35" role="3uHU7w" />
+                  <node concept="37vLTw" id="36" role="3uHU7B">
+                    <ref role="3cqZAo" node="2" resolve="props_AlignGroupStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="2I" role="3cqZAp">
-                <node concept="37vLTw" id="33" role="3cqZAk">
-                  <ref role="3cqZAo" node="3" resolve="props_BorderColorStyle" />
+              <node concept="3cpWs6" id="2M" role="3cqZAp">
+                <node concept="37vLTw" id="37" role="3cqZAk">
+                  <ref role="3cqZAo" node="2" resolve="props_AlignGroupStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="2G" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="em" resolve="BorderColorStyle" />
+            <node concept="10M0yZ" id="2K" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h3" resolve="AlignGroupStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1R" role="3KbHQx">
-            <node concept="3clFbS" id="34" role="3Kbo56">
-              <node concept="3clFbJ" id="36" role="3cqZAp">
-                <node concept="3clFbS" id="38" role="3clFbx">
-                  <node concept="3cpWs8" id="3a" role="3cqZAp">
-                    <node concept="3cpWsn" id="3d" role="3cpWs9">
+          <node concept="3KbdKl" id="28" role="3KbHQx">
+            <node concept="3clFbS" id="38" role="3Kbo56">
+              <node concept="3clFbJ" id="3a" role="3cqZAp">
+                <node concept="3clFbS" id="3c" role="3clFbx">
+                  <node concept="3cpWs8" id="3e" role="3cqZAp">
+                    <node concept="3cpWsn" id="3g" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="3e" role="1tU5fm">
+                      <node concept="3uibUv" id="3h" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="3f" role="33vP2m">
-                        <node concept="1pGfFk" id="3g" role="2ShVmc">
+                      <node concept="2ShNRf" id="3i" role="33vP2m">
+                        <node concept="1pGfFk" id="3j" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="3b" role="3cqZAp">
-                    <node concept="2OqwBi" id="3h" role="3clFbG">
-                      <node concept="37vLTw" id="3i" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3d" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="3j" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294695721" />
-                        <node concept="Xl_RD" id="3k" role="37wK5m">
-                          <property role="Xl_RC" value="border-size" />
-                          <uo k="s:originTrace" v="n:2728748097294695721" />
+                  <node concept="3clFbF" id="3f" role="3cqZAp">
+                    <node concept="37vLTI" id="3k" role="3clFbG">
+                      <node concept="2OqwBi" id="3l" role="37vLTx">
+                        <node concept="37vLTw" id="3n" role="2Oq$k0">
+                          <ref role="3cqZAo" node="3g" resolve="cpb" />
                         </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="3c" role="3cqZAp">
-                    <node concept="37vLTI" id="3l" role="3clFbG">
-                      <node concept="2OqwBi" id="3m" role="37vLTx">
-                        <node concept="37vLTw" id="3o" role="2Oq$k0">
-                          <ref role="3cqZAo" node="3d" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="3p" role="2OqNvi">
+                        <node concept="liA8E" id="3o" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="3n" role="37vLTJ">
-                        <ref role="3cqZAo" node="4" resolve="props_BorderSizeStyle" />
+                      <node concept="37vLTw" id="3m" role="37vLTJ">
+                        <ref role="3cqZAo" node="3" resolve="props_BooleanStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="39" role="3clFbw">
-                  <node concept="10Nm6u" id="3q" role="3uHU7w" />
-                  <node concept="37vLTw" id="3r" role="3uHU7B">
-                    <ref role="3cqZAo" node="4" resolve="props_BorderSizeStyle" />
+                <node concept="3clFbC" id="3d" role="3clFbw">
+                  <node concept="10Nm6u" id="3p" role="3uHU7w" />
+                  <node concept="37vLTw" id="3q" role="3uHU7B">
+                    <ref role="3cqZAo" node="3" resolve="props_BooleanStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="37" role="3cqZAp">
-                <node concept="37vLTw" id="3s" role="3cqZAk">
-                  <ref role="3cqZAo" node="4" resolve="props_BorderSizeStyle" />
+              <node concept="3cpWs6" id="3b" role="3cqZAp">
+                <node concept="37vLTw" id="3r" role="3cqZAk">
+                  <ref role="3cqZAo" node="3" resolve="props_BooleanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="35" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="en" resolve="BorderSizeStyle" />
+            <node concept="10M0yZ" id="39" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h4" resolve="BooleanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1S" role="3KbHQx">
-            <node concept="3clFbS" id="3t" role="3Kbo56">
-              <node concept="3clFbJ" id="3v" role="3cqZAp">
-                <node concept="3clFbS" id="3x" role="3clFbx">
-                  <node concept="3cpWs8" id="3z" role="3cqZAp">
+          <node concept="3KbdKl" id="29" role="3KbHQx">
+            <node concept="3clFbS" id="3s" role="3Kbo56">
+              <node concept="3clFbJ" id="3u" role="3cqZAp">
+                <node concept="3clFbS" id="3w" role="3clFbx">
+                  <node concept="3cpWs8" id="3y" role="3cqZAp">
                     <node concept="3cpWsn" id="3_" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
                       <node concept="3uibUv" id="3A" role="1tU5fm">
@@ -769,788 +763,788 @@
                       </node>
                     </node>
                   </node>
+                  <node concept="3clFbF" id="3z" role="3cqZAp">
+                    <node concept="2OqwBi" id="3D" role="3clFbG">
+                      <node concept="37vLTw" id="3E" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3_" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="3F" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294736650" />
+                        <node concept="Xl_RD" id="3G" role="37wK5m">
+                          <property role="Xl_RC" value="border-color" />
+                          <uo k="s:originTrace" v="n:2728748097294736650" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                   <node concept="3clFbF" id="3$" role="3cqZAp">
-                    <node concept="37vLTI" id="3D" role="3clFbG">
-                      <node concept="2OqwBi" id="3E" role="37vLTx">
-                        <node concept="37vLTw" id="3G" role="2Oq$k0">
+                    <node concept="37vLTI" id="3H" role="3clFbG">
+                      <node concept="2OqwBi" id="3I" role="37vLTx">
+                        <node concept="37vLTw" id="3K" role="2Oq$k0">
                           <ref role="3cqZAo" node="3_" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="3H" role="2OqNvi">
+                        <node concept="liA8E" id="3L" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="3F" role="37vLTJ">
-                        <ref role="3cqZAo" node="5" resolve="props_ColorStyle" />
+                      <node concept="37vLTw" id="3J" role="37vLTJ">
+                        <ref role="3cqZAo" node="4" resolve="props_BorderColorStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="3y" role="3clFbw">
-                  <node concept="10Nm6u" id="3I" role="3uHU7w" />
-                  <node concept="37vLTw" id="3J" role="3uHU7B">
-                    <ref role="3cqZAo" node="5" resolve="props_ColorStyle" />
+                <node concept="3clFbC" id="3x" role="3clFbw">
+                  <node concept="10Nm6u" id="3M" role="3uHU7w" />
+                  <node concept="37vLTw" id="3N" role="3uHU7B">
+                    <ref role="3cqZAo" node="4" resolve="props_BorderColorStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="3w" role="3cqZAp">
-                <node concept="37vLTw" id="3K" role="3cqZAk">
-                  <ref role="3cqZAo" node="5" resolve="props_ColorStyle" />
+              <node concept="3cpWs6" id="3v" role="3cqZAp">
+                <node concept="37vLTw" id="3O" role="3cqZAk">
+                  <ref role="3cqZAo" node="4" resolve="props_BorderColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="3u" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eo" resolve="ColorStyle" />
+            <node concept="10M0yZ" id="3t" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h5" resolve="BorderColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1T" role="3KbHQx">
-            <node concept="3clFbS" id="3L" role="3Kbo56">
-              <node concept="3clFbJ" id="3N" role="3cqZAp">
-                <node concept="3clFbS" id="3P" role="3clFbx">
-                  <node concept="3cpWs8" id="3R" role="3cqZAp">
-                    <node concept="3cpWsn" id="3V" role="3cpWs9">
+          <node concept="3KbdKl" id="2a" role="3KbHQx">
+            <node concept="3clFbS" id="3P" role="3Kbo56">
+              <node concept="3clFbJ" id="3R" role="3cqZAp">
+                <node concept="3clFbS" id="3T" role="3clFbx">
+                  <node concept="3cpWs8" id="3V" role="3cqZAp">
+                    <node concept="3cpWsn" id="3Y" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="3W" role="1tU5fm">
+                      <node concept="3uibUv" id="3Z" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="3X" role="33vP2m">
-                        <node concept="1pGfFk" id="3Y" role="2ShVmc">
+                      <node concept="2ShNRf" id="40" role="33vP2m">
+                        <node concept="1pGfFk" id="41" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="3S" role="3cqZAp">
-                    <node concept="2OqwBi" id="3Z" role="3clFbG">
-                      <node concept="37vLTw" id="40" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3V" resolve="cpb" />
+                  <node concept="3clFbF" id="3W" role="3cqZAp">
+                    <node concept="2OqwBi" id="42" role="3clFbG">
+                      <node concept="37vLTw" id="43" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3Y" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="41" role="2OqNvi">
+                      <node concept="liA8E" id="44" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294695721" />
+                        <node concept="Xl_RD" id="45" role="37wK5m">
+                          <property role="Xl_RC" value="border-size" />
+                          <uo k="s:originTrace" v="n:2728748097294695721" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="3X" role="3cqZAp">
+                    <node concept="37vLTI" id="46" role="3clFbG">
+                      <node concept="2OqwBi" id="47" role="37vLTx">
+                        <node concept="37vLTw" id="49" role="2Oq$k0">
+                          <ref role="3cqZAo" node="3Y" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="4a" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="48" role="37vLTJ">
+                        <ref role="3cqZAo" node="5" resolve="props_BorderSizeStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="3U" role="3clFbw">
+                  <node concept="10Nm6u" id="4b" role="3uHU7w" />
+                  <node concept="37vLTw" id="4c" role="3uHU7B">
+                    <ref role="3cqZAo" node="5" resolve="props_BorderSizeStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="3S" role="3cqZAp">
+                <node concept="37vLTw" id="4d" role="3cqZAk">
+                  <ref role="3cqZAo" node="5" resolve="props_BorderSizeStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="3Q" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h6" resolve="BorderSizeStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2b" role="3KbHQx">
+            <node concept="3clFbS" id="4e" role="3Kbo56">
+              <node concept="3clFbJ" id="4g" role="3cqZAp">
+                <node concept="3clFbS" id="4i" role="3clFbx">
+                  <node concept="3cpWs8" id="4k" role="3cqZAp">
+                    <node concept="3cpWsn" id="4m" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="4n" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="4o" role="33vP2m">
+                        <node concept="1pGfFk" id="4p" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="4l" role="3cqZAp">
+                    <node concept="37vLTI" id="4q" role="3clFbG">
+                      <node concept="2OqwBi" id="4r" role="37vLTx">
+                        <node concept="37vLTw" id="4t" role="2Oq$k0">
+                          <ref role="3cqZAo" node="4m" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="4u" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="4s" role="37vLTJ">
+                        <ref role="3cqZAo" node="6" resolve="props_ColorStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="4j" role="3clFbw">
+                  <node concept="10Nm6u" id="4v" role="3uHU7w" />
+                  <node concept="37vLTw" id="4w" role="3uHU7B">
+                    <ref role="3cqZAo" node="6" resolve="props_ColorStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="4h" role="3cqZAp">
+                <node concept="37vLTw" id="4x" role="3cqZAk">
+                  <ref role="3cqZAo" node="6" resolve="props_ColorStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="4f" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h7" resolve="ColorStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2c" role="3KbHQx">
+            <node concept="3clFbS" id="4y" role="3Kbo56">
+              <node concept="3clFbJ" id="4$" role="3cqZAp">
+                <node concept="3clFbS" id="4A" role="3clFbx">
+                  <node concept="3cpWs8" id="4C" role="3cqZAp">
+                    <node concept="3cpWsn" id="4G" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="4H" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="4I" role="33vP2m">
+                        <node concept="1pGfFk" id="4J" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="4D" role="3cqZAp">
+                    <node concept="2OqwBi" id="4K" role="3clFbG">
+                      <node concept="37vLTw" id="4L" role="2Oq$k0">
+                        <ref role="3cqZAo" node="4G" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="4M" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.deprecated(boolean)" resolve="deprecated" />
-                        <node concept="3clFbT" id="42" role="37wK5m">
+                        <node concept="3clFbT" id="4N" role="37wK5m">
                           <property role="3clFbU" value="true" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="3T" role="3cqZAp">
-                    <node concept="2OqwBi" id="43" role="3clFbG">
-                      <node concept="37vLTw" id="44" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3V" resolve="cpb" />
+                  <node concept="3clFbF" id="4E" role="3cqZAp">
+                    <node concept="2OqwBi" id="4O" role="3clFbG">
+                      <node concept="37vLTw" id="4P" role="2Oq$k0">
+                        <ref role="3cqZAo" node="4G" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="45" role="2OqNvi">
+                      <node concept="liA8E" id="4Q" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:4682418030829299311" />
-                        <node concept="Xl_RD" id="46" role="37wK5m">
+                        <node concept="Xl_RD" id="4R" role="37wK5m">
                           <property role="Xl_RC" value="font-family" />
                           <uo k="s:originTrace" v="n:4682418030829299311" />
                         </node>
-                        <node concept="asaX9" id="47" role="lGtFl">
+                        <node concept="asaX9" id="4S" role="lGtFl">
                           <property role="YLQ7P" value="Use the style provided by MPS" />
                           <uo k="s:originTrace" v="n:4159435463406001810" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="3U" role="3cqZAp">
-                    <node concept="37vLTI" id="48" role="3clFbG">
-                      <node concept="2OqwBi" id="49" role="37vLTx">
-                        <node concept="37vLTw" id="4b" role="2Oq$k0">
-                          <ref role="3cqZAo" node="3V" resolve="cpb" />
+                  <node concept="3clFbF" id="4F" role="3cqZAp">
+                    <node concept="37vLTI" id="4T" role="3clFbG">
+                      <node concept="2OqwBi" id="4U" role="37vLTx">
+                        <node concept="37vLTw" id="4W" role="2Oq$k0">
+                          <ref role="3cqZAo" node="4G" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="4c" role="2OqNvi">
+                        <node concept="liA8E" id="4X" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="4a" role="37vLTJ">
-                        <ref role="3cqZAo" node="6" resolve="props_FontFamilyStyle" />
+                      <node concept="37vLTw" id="4V" role="37vLTJ">
+                        <ref role="3cqZAo" node="7" resolve="props_FontFamilyStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="3Q" role="3clFbw">
-                  <node concept="10Nm6u" id="4d" role="3uHU7w" />
-                  <node concept="37vLTw" id="4e" role="3uHU7B">
-                    <ref role="3cqZAo" node="6" resolve="props_FontFamilyStyle" />
+                <node concept="3clFbC" id="4B" role="3clFbw">
+                  <node concept="10Nm6u" id="4Y" role="3uHU7w" />
+                  <node concept="37vLTw" id="4Z" role="3uHU7B">
+                    <ref role="3cqZAo" node="7" resolve="props_FontFamilyStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="3O" role="3cqZAp">
-                <node concept="37vLTw" id="4f" role="3cqZAk">
-                  <ref role="3cqZAo" node="6" resolve="props_FontFamilyStyle" />
+              <node concept="3cpWs6" id="4_" role="3cqZAp">
+                <node concept="37vLTw" id="50" role="3cqZAk">
+                  <ref role="3cqZAo" node="7" resolve="props_FontFamilyStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="3M" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ep" resolve="FontFamilyStyle" />
+            <node concept="10M0yZ" id="4z" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h8" resolve="FontFamilyStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1U" role="3KbHQx">
-            <node concept="3clFbS" id="4g" role="3Kbo56">
-              <node concept="3clFbJ" id="4i" role="3cqZAp">
-                <node concept="3clFbS" id="4k" role="3clFbx">
-                  <node concept="3cpWs8" id="4m" role="3cqZAp">
-                    <node concept="3cpWsn" id="4p" role="3cpWs9">
+          <node concept="3KbdKl" id="2d" role="3KbHQx">
+            <node concept="3clFbS" id="51" role="3Kbo56">
+              <node concept="3clFbJ" id="53" role="3cqZAp">
+                <node concept="3clFbS" id="55" role="3clFbx">
+                  <node concept="3cpWs8" id="57" role="3cqZAp">
+                    <node concept="3cpWsn" id="5a" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="4q" role="1tU5fm">
+                      <node concept="3uibUv" id="5b" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="4r" role="33vP2m">
-                        <node concept="1pGfFk" id="4s" role="2ShVmc">
+                      <node concept="2ShNRf" id="5c" role="33vP2m">
+                        <node concept="1pGfFk" id="5d" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="4n" role="3cqZAp">
-                    <node concept="2OqwBi" id="4t" role="3clFbG">
-                      <node concept="37vLTw" id="4u" role="2Oq$k0">
-                        <ref role="3cqZAo" node="4p" resolve="cpb" />
+                  <node concept="3clFbF" id="58" role="3cqZAp">
+                    <node concept="2OqwBi" id="5e" role="3clFbG">
+                      <node concept="37vLTw" id="5f" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5a" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="4v" role="2OqNvi">
+                      <node concept="liA8E" id="5g" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:8000069645376918054" />
-                        <node concept="Xl_RD" id="4w" role="37wK5m">
+                        <node concept="Xl_RD" id="5h" role="37wK5m">
                           <property role="Xl_RC" value="full-width-root" />
                           <uo k="s:originTrace" v="n:8000069645376918054" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="4o" role="3cqZAp">
-                    <node concept="37vLTI" id="4x" role="3clFbG">
-                      <node concept="2OqwBi" id="4y" role="37vLTx">
-                        <node concept="37vLTw" id="4$" role="2Oq$k0">
-                          <ref role="3cqZAo" node="4p" resolve="cpb" />
+                  <node concept="3clFbF" id="59" role="3cqZAp">
+                    <node concept="37vLTI" id="5i" role="3clFbG">
+                      <node concept="2OqwBi" id="5j" role="37vLTx">
+                        <node concept="37vLTw" id="5l" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5a" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="4_" role="2OqNvi">
+                        <node concept="liA8E" id="5m" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="4z" role="37vLTJ">
-                        <ref role="3cqZAo" node="7" resolve="props_FullWidthRootStyle" />
+                      <node concept="37vLTw" id="5k" role="37vLTJ">
+                        <ref role="3cqZAo" node="8" resolve="props_FullWidthRootStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="4l" role="3clFbw">
-                  <node concept="10Nm6u" id="4A" role="3uHU7w" />
-                  <node concept="37vLTw" id="4B" role="3uHU7B">
-                    <ref role="3cqZAo" node="7" resolve="props_FullWidthRootStyle" />
+                <node concept="3clFbC" id="56" role="3clFbw">
+                  <node concept="10Nm6u" id="5n" role="3uHU7w" />
+                  <node concept="37vLTw" id="5o" role="3uHU7B">
+                    <ref role="3cqZAo" node="8" resolve="props_FullWidthRootStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="4j" role="3cqZAp">
-                <node concept="37vLTw" id="4C" role="3cqZAk">
-                  <ref role="3cqZAo" node="7" resolve="props_FullWidthRootStyle" />
+              <node concept="3cpWs6" id="54" role="3cqZAp">
+                <node concept="37vLTw" id="5p" role="3cqZAk">
+                  <ref role="3cqZAo" node="8" resolve="props_FullWidthRootStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="4h" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eq" resolve="FullWidthRootStyle" />
+            <node concept="10M0yZ" id="52" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h9" resolve="FullWidthRootStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1V" role="3KbHQx">
-            <node concept="3clFbS" id="4D" role="3Kbo56">
-              <node concept="3clFbJ" id="4F" role="3cqZAp">
-                <node concept="3clFbS" id="4H" role="3clFbx">
-                  <node concept="3cpWs8" id="4J" role="3cqZAp">
-                    <node concept="3cpWsn" id="4M" role="3cpWs9">
+          <node concept="3KbdKl" id="2e" role="3KbHQx">
+            <node concept="3clFbS" id="5q" role="3Kbo56">
+              <node concept="3clFbJ" id="5s" role="3cqZAp">
+                <node concept="3clFbS" id="5u" role="3clFbx">
+                  <node concept="3cpWs8" id="5w" role="3cqZAp">
+                    <node concept="3cpWsn" id="5z" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="4N" role="1tU5fm">
+                      <node concept="3uibUv" id="5$" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="4O" role="33vP2m">
-                        <node concept="1pGfFk" id="4P" role="2ShVmc">
+                      <node concept="2ShNRf" id="5_" role="33vP2m">
+                        <node concept="1pGfFk" id="5A" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="4K" role="3cqZAp">
-                    <node concept="2OqwBi" id="4Q" role="3clFbG">
-                      <node concept="37vLTw" id="4R" role="2Oq$k0">
-                        <ref role="3cqZAo" node="4M" resolve="cpb" />
+                  <node concept="3clFbF" id="5x" role="3cqZAp">
+                    <node concept="2OqwBi" id="5B" role="3clFbG">
+                      <node concept="37vLTw" id="5C" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5z" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="4S" role="2OqNvi">
+                      <node concept="liA8E" id="5D" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:1059142979230420839" />
-                        <node concept="Xl_RD" id="4T" role="37wK5m">
+                        <node concept="Xl_RD" id="5E" role="37wK5m">
                           <property role="Xl_RC" value="grid-layout-column-span" />
                           <uo k="s:originTrace" v="n:1059142979230420839" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="4L" role="3cqZAp">
-                    <node concept="37vLTI" id="4U" role="3clFbG">
-                      <node concept="2OqwBi" id="4V" role="37vLTx">
-                        <node concept="37vLTw" id="4X" role="2Oq$k0">
-                          <ref role="3cqZAo" node="4M" resolve="cpb" />
+                  <node concept="3clFbF" id="5y" role="3cqZAp">
+                    <node concept="37vLTI" id="5F" role="3clFbG">
+                      <node concept="2OqwBi" id="5G" role="37vLTx">
+                        <node concept="37vLTw" id="5I" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5z" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="4Y" role="2OqNvi">
+                        <node concept="liA8E" id="5J" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="4W" role="37vLTJ">
-                        <ref role="3cqZAo" node="8" resolve="props_GridLayoutColumnSpanStyle" />
+                      <node concept="37vLTw" id="5H" role="37vLTJ">
+                        <ref role="3cqZAo" node="9" resolve="props_GridLayoutColumnSpanStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="4I" role="3clFbw">
-                  <node concept="10Nm6u" id="4Z" role="3uHU7w" />
-                  <node concept="37vLTw" id="50" role="3uHU7B">
-                    <ref role="3cqZAo" node="8" resolve="props_GridLayoutColumnSpanStyle" />
+                <node concept="3clFbC" id="5v" role="3clFbw">
+                  <node concept="10Nm6u" id="5K" role="3uHU7w" />
+                  <node concept="37vLTw" id="5L" role="3uHU7B">
+                    <ref role="3cqZAo" node="9" resolve="props_GridLayoutColumnSpanStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="4G" role="3cqZAp">
-                <node concept="37vLTw" id="51" role="3cqZAk">
-                  <ref role="3cqZAo" node="8" resolve="props_GridLayoutColumnSpanStyle" />
+              <node concept="3cpWs6" id="5t" role="3cqZAp">
+                <node concept="37vLTw" id="5M" role="3cqZAk">
+                  <ref role="3cqZAo" node="9" resolve="props_GridLayoutColumnSpanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="4E" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="er" resolve="GridLayoutColumnSpanStyle" />
+            <node concept="10M0yZ" id="5r" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ha" resolve="GridLayoutColumnSpanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1W" role="3KbHQx">
-            <node concept="3clFbS" id="52" role="3Kbo56">
-              <node concept="3clFbJ" id="54" role="3cqZAp">
-                <node concept="3clFbS" id="56" role="3clFbx">
-                  <node concept="3cpWs8" id="58" role="3cqZAp">
-                    <node concept="3cpWsn" id="5b" role="3cpWs9">
+          <node concept="3KbdKl" id="2f" role="3KbHQx">
+            <node concept="3clFbS" id="5N" role="3Kbo56">
+              <node concept="3clFbJ" id="5P" role="3cqZAp">
+                <node concept="3clFbS" id="5R" role="3clFbx">
+                  <node concept="3cpWs8" id="5T" role="3cqZAp">
+                    <node concept="3cpWsn" id="5W" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="5c" role="1tU5fm">
+                      <node concept="3uibUv" id="5X" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="5d" role="33vP2m">
-                        <node concept="1pGfFk" id="5e" role="2ShVmc">
+                      <node concept="2ShNRf" id="5Y" role="33vP2m">
+                        <node concept="1pGfFk" id="5Z" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="59" role="3cqZAp">
-                    <node concept="2OqwBi" id="5f" role="3clFbG">
-                      <node concept="37vLTw" id="5g" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5b" resolve="cpb" />
+                  <node concept="3clFbF" id="5U" role="3cqZAp">
+                    <node concept="2OqwBi" id="60" role="3clFbG">
+                      <node concept="37vLTw" id="61" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5W" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="5h" role="2OqNvi">
+                      <node concept="liA8E" id="62" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:9000758320091481718" />
-                        <node concept="Xl_RD" id="5i" role="37wK5m">
+                        <node concept="Xl_RD" id="63" role="37wK5m">
                           <property role="Xl_RC" value="grid-layout-flatten" />
                           <uo k="s:originTrace" v="n:9000758320091481718" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="5a" role="3cqZAp">
-                    <node concept="37vLTI" id="5j" role="3clFbG">
-                      <node concept="2OqwBi" id="5k" role="37vLTx">
-                        <node concept="37vLTw" id="5m" role="2Oq$k0">
-                          <ref role="3cqZAo" node="5b" resolve="cpb" />
+                  <node concept="3clFbF" id="5V" role="3cqZAp">
+                    <node concept="37vLTI" id="64" role="3clFbG">
+                      <node concept="2OqwBi" id="65" role="37vLTx">
+                        <node concept="37vLTw" id="67" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5W" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="5n" role="2OqNvi">
+                        <node concept="liA8E" id="68" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="5l" role="37vLTJ">
-                        <ref role="3cqZAo" node="9" resolve="props_GridLayoutFlattenStyle" />
+                      <node concept="37vLTw" id="66" role="37vLTJ">
+                        <ref role="3cqZAo" node="a" resolve="props_GridLayoutFlattenStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="57" role="3clFbw">
-                  <node concept="10Nm6u" id="5o" role="3uHU7w" />
-                  <node concept="37vLTw" id="5p" role="3uHU7B">
-                    <ref role="3cqZAo" node="9" resolve="props_GridLayoutFlattenStyle" />
+                <node concept="3clFbC" id="5S" role="3clFbw">
+                  <node concept="10Nm6u" id="69" role="3uHU7w" />
+                  <node concept="37vLTw" id="6a" role="3uHU7B">
+                    <ref role="3cqZAo" node="a" resolve="props_GridLayoutFlattenStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="55" role="3cqZAp">
-                <node concept="37vLTw" id="5q" role="3cqZAk">
-                  <ref role="3cqZAo" node="9" resolve="props_GridLayoutFlattenStyle" />
+              <node concept="3cpWs6" id="5Q" role="3cqZAp">
+                <node concept="37vLTw" id="6b" role="3cqZAk">
+                  <ref role="3cqZAo" node="a" resolve="props_GridLayoutFlattenStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="53" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="es" resolve="GridLayoutFlattenStyle" />
+            <node concept="10M0yZ" id="5O" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hb" resolve="GridLayoutFlattenStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1X" role="3KbHQx">
-            <node concept="3clFbS" id="5r" role="3Kbo56">
-              <node concept="3clFbJ" id="5t" role="3cqZAp">
-                <node concept="3clFbS" id="5v" role="3clFbx">
-                  <node concept="3cpWs8" id="5x" role="3cqZAp">
-                    <node concept="3cpWsn" id="5$" role="3cpWs9">
+          <node concept="3KbdKl" id="2g" role="3KbHQx">
+            <node concept="3clFbS" id="6c" role="3Kbo56">
+              <node concept="3clFbJ" id="6e" role="3cqZAp">
+                <node concept="3clFbS" id="6g" role="3clFbx">
+                  <node concept="3cpWs8" id="6i" role="3cqZAp">
+                    <node concept="3cpWsn" id="6l" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="5_" role="1tU5fm">
+                      <node concept="3uibUv" id="6m" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="5A" role="33vP2m">
-                        <node concept="1pGfFk" id="5B" role="2ShVmc">
+                      <node concept="2ShNRf" id="6n" role="33vP2m">
+                        <node concept="1pGfFk" id="6o" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="5y" role="3cqZAp">
-                    <node concept="2OqwBi" id="5C" role="3clFbG">
-                      <node concept="37vLTw" id="5D" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5$" resolve="cpb" />
+                  <node concept="3clFbF" id="6j" role="3cqZAp">
+                    <node concept="2OqwBi" id="6p" role="3clFbG">
+                      <node concept="37vLTw" id="6q" role="2Oq$k0">
+                        <ref role="3cqZAo" node="6l" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="5E" role="2OqNvi">
+                      <node concept="liA8E" id="6r" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:1059142979230421498" />
-                        <node concept="Xl_RD" id="5F" role="37wK5m">
+                        <node concept="Xl_RD" id="6s" role="37wK5m">
                           <property role="Xl_RC" value="grid-layout-row-span" />
                           <uo k="s:originTrace" v="n:1059142979230421498" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="5z" role="3cqZAp">
-                    <node concept="37vLTI" id="5G" role="3clFbG">
-                      <node concept="2OqwBi" id="5H" role="37vLTx">
-                        <node concept="37vLTw" id="5J" role="2Oq$k0">
-                          <ref role="3cqZAo" node="5$" resolve="cpb" />
+                  <node concept="3clFbF" id="6k" role="3cqZAp">
+                    <node concept="37vLTI" id="6t" role="3clFbG">
+                      <node concept="2OqwBi" id="6u" role="37vLTx">
+                        <node concept="37vLTw" id="6w" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6l" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="5K" role="2OqNvi">
+                        <node concept="liA8E" id="6x" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="5I" role="37vLTJ">
-                        <ref role="3cqZAo" node="a" resolve="props_GridLayoutRowSpanStyle" />
+                      <node concept="37vLTw" id="6v" role="37vLTJ">
+                        <ref role="3cqZAo" node="b" resolve="props_GridLayoutRowSpanStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="5w" role="3clFbw">
-                  <node concept="10Nm6u" id="5L" role="3uHU7w" />
-                  <node concept="37vLTw" id="5M" role="3uHU7B">
-                    <ref role="3cqZAo" node="a" resolve="props_GridLayoutRowSpanStyle" />
+                <node concept="3clFbC" id="6h" role="3clFbw">
+                  <node concept="10Nm6u" id="6y" role="3uHU7w" />
+                  <node concept="37vLTw" id="6z" role="3uHU7B">
+                    <ref role="3cqZAo" node="b" resolve="props_GridLayoutRowSpanStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="5u" role="3cqZAp">
-                <node concept="37vLTw" id="5N" role="3cqZAk">
-                  <ref role="3cqZAo" node="a" resolve="props_GridLayoutRowSpanStyle" />
+              <node concept="3cpWs6" id="6f" role="3cqZAp">
+                <node concept="37vLTw" id="6$" role="3cqZAk">
+                  <ref role="3cqZAo" node="b" resolve="props_GridLayoutRowSpanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="5s" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="et" resolve="GridLayoutRowSpanStyle" />
+            <node concept="10M0yZ" id="6d" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hc" resolve="GridLayoutRowSpanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1Y" role="3KbHQx">
-            <node concept="3clFbS" id="5O" role="3Kbo56">
-              <node concept="3clFbJ" id="5Q" role="3cqZAp">
-                <node concept="3clFbS" id="5S" role="3clFbx">
-                  <node concept="3cpWs8" id="5U" role="3cqZAp">
-                    <node concept="3cpWsn" id="5X" role="3cpWs9">
+          <node concept="3KbdKl" id="2h" role="3KbHQx">
+            <node concept="3clFbS" id="6_" role="3Kbo56">
+              <node concept="3clFbJ" id="6B" role="3cqZAp">
+                <node concept="3clFbS" id="6D" role="3clFbx">
+                  <node concept="3cpWs8" id="6F" role="3cqZAp">
+                    <node concept="3cpWsn" id="6I" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="5Y" role="1tU5fm">
+                      <node concept="3uibUv" id="6J" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="5Z" role="33vP2m">
-                        <node concept="1pGfFk" id="60" role="2ShVmc">
+                      <node concept="2ShNRf" id="6K" role="33vP2m">
+                        <node concept="1pGfFk" id="6L" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="5V" role="3cqZAp">
-                    <node concept="2OqwBi" id="61" role="3clFbG">
-                      <node concept="37vLTw" id="62" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5X" resolve="cpb" />
+                  <node concept="3clFbF" id="6G" role="3cqZAp">
+                    <node concept="2OqwBi" id="6M" role="3clFbG">
+                      <node concept="37vLTw" id="6N" role="2Oq$k0">
+                        <ref role="3cqZAo" node="6I" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="63" role="2OqNvi">
+                      <node concept="liA8E" id="6O" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:4159435463404697501" />
-                        <node concept="Xl_RD" id="64" role="37wK5m">
+                        <node concept="Xl_RD" id="6P" role="37wK5m">
                           <property role="Xl_RC" value="vertical grid (with flatten support)" />
                           <uo k="s:originTrace" v="n:4159435463404697501" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="5W" role="3cqZAp">
-                    <node concept="37vLTI" id="65" role="3clFbG">
-                      <node concept="2OqwBi" id="66" role="37vLTx">
-                        <node concept="37vLTw" id="68" role="2Oq$k0">
-                          <ref role="3cqZAo" node="5X" resolve="cpb" />
+                  <node concept="3clFbF" id="6H" role="3cqZAp">
+                    <node concept="37vLTI" id="6Q" role="3clFbG">
+                      <node concept="2OqwBi" id="6R" role="37vLTx">
+                        <node concept="37vLTw" id="6T" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6I" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="69" role="2OqNvi">
+                        <node concept="liA8E" id="6U" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="67" role="37vLTJ">
-                        <ref role="3cqZAo" node="b" resolve="props_GridLayoutWithFlattenSupport" />
+                      <node concept="37vLTw" id="6S" role="37vLTJ">
+                        <ref role="3cqZAo" node="c" resolve="props_GridLayoutWithFlattenSupport" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="5T" role="3clFbw">
-                  <node concept="10Nm6u" id="6a" role="3uHU7w" />
-                  <node concept="37vLTw" id="6b" role="3uHU7B">
-                    <ref role="3cqZAo" node="b" resolve="props_GridLayoutWithFlattenSupport" />
+                <node concept="3clFbC" id="6E" role="3clFbw">
+                  <node concept="10Nm6u" id="6V" role="3uHU7w" />
+                  <node concept="37vLTw" id="6W" role="3uHU7B">
+                    <ref role="3cqZAo" node="c" resolve="props_GridLayoutWithFlattenSupport" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="5R" role="3cqZAp">
-                <node concept="37vLTw" id="6c" role="3cqZAk">
-                  <ref role="3cqZAo" node="b" resolve="props_GridLayoutWithFlattenSupport" />
+              <node concept="3cpWs6" id="6C" role="3cqZAp">
+                <node concept="37vLTw" id="6X" role="3cqZAk">
+                  <ref role="3cqZAo" node="c" resolve="props_GridLayoutWithFlattenSupport" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="5P" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eu" resolve="GridLayoutWithFlattenSupport" />
+            <node concept="10M0yZ" id="6A" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hd" resolve="GridLayoutWithFlattenSupport" />
             </node>
           </node>
-          <node concept="3KbdKl" id="1Z" role="3KbHQx">
-            <node concept="3clFbS" id="6d" role="3Kbo56">
-              <node concept="3clFbJ" id="6f" role="3cqZAp">
-                <node concept="3clFbS" id="6h" role="3clFbx">
-                  <node concept="3cpWs8" id="6j" role="3cqZAp">
-                    <node concept="3cpWsn" id="6m" role="3cpWs9">
+          <node concept="3KbdKl" id="2i" role="3KbHQx">
+            <node concept="3clFbS" id="6Y" role="3Kbo56">
+              <node concept="3clFbJ" id="70" role="3cqZAp">
+                <node concept="3clFbS" id="72" role="3clFbx">
+                  <node concept="3cpWs8" id="74" role="3cqZAp">
+                    <node concept="3cpWsn" id="77" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="6n" role="1tU5fm">
+                      <node concept="3uibUv" id="78" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="6o" role="33vP2m">
-                        <node concept="1pGfFk" id="6p" role="2ShVmc">
+                      <node concept="2ShNRf" id="79" role="33vP2m">
+                        <node concept="1pGfFk" id="7a" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="6k" role="3cqZAp">
-                    <node concept="2OqwBi" id="6q" role="3clFbG">
-                      <node concept="37vLTw" id="6r" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6m" resolve="cpb" />
+                  <node concept="3clFbF" id="75" role="3cqZAp">
+                    <node concept="2OqwBi" id="7b" role="3clFbG">
+                      <node concept="37vLTw" id="7c" role="2Oq$k0">
+                        <ref role="3cqZAo" node="77" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="6s" role="2OqNvi">
+                      <node concept="liA8E" id="7d" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:2728748097294410385" />
-                        <node concept="Xl_RD" id="6t" role="37wK5m">
+                        <node concept="Xl_RD" id="7e" role="37wK5m">
                           <property role="Xl_RC" value="grow-x" />
                           <uo k="s:originTrace" v="n:2728748097294410385" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="6l" role="3cqZAp">
-                    <node concept="37vLTI" id="6u" role="3clFbG">
-                      <node concept="2OqwBi" id="6v" role="37vLTx">
-                        <node concept="37vLTw" id="6x" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6m" resolve="cpb" />
+                  <node concept="3clFbF" id="76" role="3cqZAp">
+                    <node concept="37vLTI" id="7f" role="3clFbG">
+                      <node concept="2OqwBi" id="7g" role="37vLTx">
+                        <node concept="37vLTw" id="7i" role="2Oq$k0">
+                          <ref role="3cqZAo" node="77" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="6y" role="2OqNvi">
+                        <node concept="liA8E" id="7j" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="6w" role="37vLTJ">
-                        <ref role="3cqZAo" node="c" resolve="props_GrowXStyle" />
+                      <node concept="37vLTw" id="7h" role="37vLTJ">
+                        <ref role="3cqZAo" node="d" resolve="props_GrowXStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="6i" role="3clFbw">
-                  <node concept="10Nm6u" id="6z" role="3uHU7w" />
-                  <node concept="37vLTw" id="6$" role="3uHU7B">
-                    <ref role="3cqZAo" node="c" resolve="props_GrowXStyle" />
+                <node concept="3clFbC" id="73" role="3clFbw">
+                  <node concept="10Nm6u" id="7k" role="3uHU7w" />
+                  <node concept="37vLTw" id="7l" role="3uHU7B">
+                    <ref role="3cqZAo" node="d" resolve="props_GrowXStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="6g" role="3cqZAp">
-                <node concept="37vLTw" id="6_" role="3cqZAk">
-                  <ref role="3cqZAo" node="c" resolve="props_GrowXStyle" />
+              <node concept="3cpWs6" id="71" role="3cqZAp">
+                <node concept="37vLTw" id="7m" role="3cqZAk">
+                  <ref role="3cqZAo" node="d" resolve="props_GrowXStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="6e" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ev" resolve="GrowXStyle" />
+            <node concept="10M0yZ" id="6Z" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="he" resolve="GrowXStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="20" role="3KbHQx">
-            <node concept="3clFbS" id="6A" role="3Kbo56">
-              <node concept="3clFbJ" id="6C" role="3cqZAp">
-                <node concept="3clFbS" id="6E" role="3clFbx">
-                  <node concept="3cpWs8" id="6G" role="3cqZAp">
-                    <node concept="3cpWsn" id="6J" role="3cpWs9">
+          <node concept="3KbdKl" id="2j" role="3KbHQx">
+            <node concept="3clFbS" id="7n" role="3Kbo56">
+              <node concept="3clFbJ" id="7p" role="3cqZAp">
+                <node concept="3clFbS" id="7r" role="3clFbx">
+                  <node concept="3cpWs8" id="7t" role="3cqZAp">
+                    <node concept="3cpWsn" id="7w" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="6K" role="1tU5fm">
+                      <node concept="3uibUv" id="7x" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="6L" role="33vP2m">
-                        <node concept="1pGfFk" id="6M" role="2ShVmc">
+                      <node concept="2ShNRf" id="7y" role="33vP2m">
+                        <node concept="1pGfFk" id="7z" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="6H" role="3cqZAp">
-                    <node concept="2OqwBi" id="6N" role="3clFbG">
-                      <node concept="37vLTw" id="6O" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6J" resolve="cpb" />
+                  <node concept="3clFbF" id="7u" role="3cqZAp">
+                    <node concept="2OqwBi" id="7$" role="3clFbG">
+                      <node concept="37vLTw" id="7_" role="2Oq$k0">
+                        <ref role="3cqZAo" node="7w" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="6P" role="2OqNvi">
+                      <node concept="liA8E" id="7A" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:2728748097294411280" />
-                        <node concept="Xl_RD" id="6Q" role="37wK5m">
+                        <node concept="Xl_RD" id="7B" role="37wK5m">
                           <property role="Xl_RC" value="grow-y" />
                           <uo k="s:originTrace" v="n:2728748097294411280" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="6I" role="3cqZAp">
-                    <node concept="37vLTI" id="6R" role="3clFbG">
-                      <node concept="2OqwBi" id="6S" role="37vLTx">
-                        <node concept="37vLTw" id="6U" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6J" resolve="cpb" />
+                  <node concept="3clFbF" id="7v" role="3cqZAp">
+                    <node concept="37vLTI" id="7C" role="3clFbG">
+                      <node concept="2OqwBi" id="7D" role="37vLTx">
+                        <node concept="37vLTw" id="7F" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7w" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="6V" role="2OqNvi">
+                        <node concept="liA8E" id="7G" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="6T" role="37vLTJ">
-                        <ref role="3cqZAo" node="d" resolve="props_GrowYStyle" />
+                      <node concept="37vLTw" id="7E" role="37vLTJ">
+                        <ref role="3cqZAo" node="e" resolve="props_GrowYStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="6F" role="3clFbw">
-                  <node concept="10Nm6u" id="6W" role="3uHU7w" />
-                  <node concept="37vLTw" id="6X" role="3uHU7B">
-                    <ref role="3cqZAo" node="d" resolve="props_GrowYStyle" />
+                <node concept="3clFbC" id="7s" role="3clFbw">
+                  <node concept="10Nm6u" id="7H" role="3uHU7w" />
+                  <node concept="37vLTw" id="7I" role="3uHU7B">
+                    <ref role="3cqZAo" node="e" resolve="props_GrowYStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="6D" role="3cqZAp">
-                <node concept="37vLTw" id="6Y" role="3cqZAk">
-                  <ref role="3cqZAo" node="d" resolve="props_GrowYStyle" />
+              <node concept="3cpWs6" id="7q" role="3cqZAp">
+                <node concept="37vLTw" id="7J" role="3cqZAk">
+                  <ref role="3cqZAo" node="e" resolve="props_GrowYStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="6B" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ew" resolve="GrowYStyle" />
+            <node concept="10M0yZ" id="7o" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hf" resolve="GrowYStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="21" role="3KbHQx">
-            <node concept="3clFbS" id="6Z" role="3Kbo56">
-              <node concept="3clFbJ" id="71" role="3cqZAp">
-                <node concept="3clFbS" id="73" role="3clFbx">
-                  <node concept="3cpWs8" id="75" role="3cqZAp">
-                    <node concept="3cpWsn" id="78" role="3cpWs9">
+          <node concept="3KbdKl" id="2k" role="3KbHQx">
+            <node concept="3clFbS" id="7K" role="3Kbo56">
+              <node concept="3clFbJ" id="7M" role="3cqZAp">
+                <node concept="3clFbS" id="7O" role="3clFbx">
+                  <node concept="3cpWs8" id="7Q" role="3cqZAp">
+                    <node concept="3cpWsn" id="7T" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="79" role="1tU5fm">
+                      <node concept="3uibUv" id="7U" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="7a" role="33vP2m">
-                        <node concept="1pGfFk" id="7b" role="2ShVmc">
+                      <node concept="2ShNRf" id="7V" role="33vP2m">
+                        <node concept="1pGfFk" id="7W" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="76" role="3cqZAp">
-                    <node concept="2OqwBi" id="7c" role="3clFbG">
-                      <node concept="37vLTw" id="7d" role="2Oq$k0">
-                        <ref role="3cqZAo" node="78" resolve="cpb" />
+                  <node concept="3clFbF" id="7R" role="3cqZAp">
+                    <node concept="2OqwBi" id="7X" role="3clFbG">
+                      <node concept="37vLTw" id="7Y" role="2Oq$k0">
+                        <ref role="3cqZAo" node="7T" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="7e" role="2OqNvi">
+                      <node concept="liA8E" id="7Z" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:4682418030828725523" />
-                        <node concept="Xl_RD" id="7f" role="37wK5m">
+                        <node concept="Xl_RD" id="80" role="37wK5m">
                           <property role="Xl_RC" value="horizontal-line" />
                           <uo k="s:originTrace" v="n:4682418030828725523" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="77" role="3cqZAp">
-                    <node concept="37vLTI" id="7g" role="3clFbG">
-                      <node concept="2OqwBi" id="7h" role="37vLTx">
-                        <node concept="37vLTw" id="7j" role="2Oq$k0">
-                          <ref role="3cqZAo" node="78" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="7k" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="7i" role="37vLTJ">
-                        <ref role="3cqZAo" node="e" resolve="props_HorizontalLineCell" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="74" role="3clFbw">
-                  <node concept="10Nm6u" id="7l" role="3uHU7w" />
-                  <node concept="37vLTw" id="7m" role="3uHU7B">
-                    <ref role="3cqZAo" node="e" resolve="props_HorizontalLineCell" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="72" role="3cqZAp">
-                <node concept="37vLTw" id="7n" role="3cqZAk">
-                  <ref role="3cqZAo" node="e" resolve="props_HorizontalLineCell" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="70" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ex" resolve="HorizontalLineCell" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="22" role="3KbHQx">
-            <node concept="3clFbS" id="7o" role="3Kbo56">
-              <node concept="3clFbJ" id="7q" role="3cqZAp">
-                <node concept="3clFbS" id="7s" role="3clFbx">
-                  <node concept="3cpWs8" id="7u" role="3cqZAp">
-                    <node concept="3cpWsn" id="7x" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="7y" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="7z" role="33vP2m">
-                        <node concept="1pGfFk" id="7$" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="7v" role="3cqZAp">
-                    <node concept="2OqwBi" id="7_" role="3clFbG">
-                      <node concept="37vLTw" id="7A" role="2Oq$k0">
-                        <ref role="3cqZAo" node="7x" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="7B" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:4682418030828844315" />
-                        <node concept="Xl_RD" id="7C" role="37wK5m">
-                          <property role="Xl_RC" value="horizontal-line-color" />
-                          <uo k="s:originTrace" v="n:4682418030828844315" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="7w" role="3cqZAp">
-                    <node concept="37vLTI" id="7D" role="3clFbG">
-                      <node concept="2OqwBi" id="7E" role="37vLTx">
-                        <node concept="37vLTw" id="7G" role="2Oq$k0">
-                          <ref role="3cqZAo" node="7x" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="7H" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="7F" role="37vLTJ">
-                        <ref role="3cqZAo" node="f" resolve="props_HorizontalLineColorStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="7t" role="3clFbw">
-                  <node concept="10Nm6u" id="7I" role="3uHU7w" />
-                  <node concept="37vLTw" id="7J" role="3uHU7B">
-                    <ref role="3cqZAo" node="f" resolve="props_HorizontalLineColorStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="7r" role="3cqZAp">
-                <node concept="37vLTw" id="7K" role="3cqZAk">
-                  <ref role="3cqZAo" node="f" resolve="props_HorizontalLineColorStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="7p" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ey" resolve="HorizontalLineColorStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="23" role="3KbHQx">
-            <node concept="3clFbS" id="7L" role="3Kbo56">
-              <node concept="3clFbJ" id="7N" role="3cqZAp">
-                <node concept="3clFbS" id="7P" role="3clFbx">
-                  <node concept="3cpWs8" id="7R" role="3cqZAp">
-                    <node concept="3cpWsn" id="7U" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="7V" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="7W" role="33vP2m">
-                        <node concept="1pGfFk" id="7X" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
                   <node concept="3clFbF" id="7S" role="3cqZAp">
-                    <node concept="2OqwBi" id="7Y" role="3clFbG">
-                      <node concept="37vLTw" id="7Z" role="2Oq$k0">
-                        <ref role="3cqZAo" node="7U" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="80" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:4682418030828844314" />
-                        <node concept="Xl_RD" id="81" role="37wK5m">
-                          <property role="Xl_RC" value="horizontal-line-width" />
-                          <uo k="s:originTrace" v="n:4682418030828844314" />
+                    <node concept="37vLTI" id="81" role="3clFbG">
+                      <node concept="2OqwBi" id="82" role="37vLTx">
+                        <node concept="37vLTw" id="84" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7T" resolve="cpb" />
                         </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="7T" role="3cqZAp">
-                    <node concept="37vLTI" id="82" role="3clFbG">
-                      <node concept="2OqwBi" id="83" role="37vLTx">
-                        <node concept="37vLTw" id="85" role="2Oq$k0">
-                          <ref role="3cqZAo" node="7U" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="86" role="2OqNvi">
+                        <node concept="liA8E" id="85" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="84" role="37vLTJ">
-                        <ref role="3cqZAo" node="g" resolve="props_HorzontalLineWidthStyle" />
+                      <node concept="37vLTw" id="83" role="37vLTJ">
+                        <ref role="3cqZAo" node="f" resolve="props_HorizontalLineCell" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="7Q" role="3clFbw">
-                  <node concept="10Nm6u" id="87" role="3uHU7w" />
-                  <node concept="37vLTw" id="88" role="3uHU7B">
-                    <ref role="3cqZAo" node="g" resolve="props_HorzontalLineWidthStyle" />
+                <node concept="3clFbC" id="7P" role="3clFbw">
+                  <node concept="10Nm6u" id="86" role="3uHU7w" />
+                  <node concept="37vLTw" id="87" role="3uHU7B">
+                    <ref role="3cqZAo" node="f" resolve="props_HorizontalLineCell" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="7O" role="3cqZAp">
-                <node concept="37vLTw" id="89" role="3cqZAk">
-                  <ref role="3cqZAo" node="g" resolve="props_HorzontalLineWidthStyle" />
+              <node concept="3cpWs6" id="7N" role="3cqZAp">
+                <node concept="37vLTw" id="88" role="3cqZAk">
+                  <ref role="3cqZAo" node="f" resolve="props_HorizontalLineCell" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="7M" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ez" resolve="HorzontalLineWidthStyle" />
+            <node concept="10M0yZ" id="7L" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hg" resolve="HorizontalLineCell" />
             </node>
           </node>
-          <node concept="3KbdKl" id="24" role="3KbHQx">
-            <node concept="3clFbS" id="8a" role="3Kbo56">
-              <node concept="3clFbJ" id="8c" role="3cqZAp">
-                <node concept="3clFbS" id="8e" role="3clFbx">
-                  <node concept="3cpWs8" id="8g" role="3cqZAp">
+          <node concept="3KbdKl" id="2l" role="3KbHQx">
+            <node concept="3clFbS" id="89" role="3Kbo56">
+              <node concept="3clFbJ" id="8b" role="3cqZAp">
+                <node concept="3clFbS" id="8d" role="3clFbx">
+                  <node concept="3cpWs8" id="8f" role="3cqZAp">
                     <node concept="3cpWsn" id="8i" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
                       <node concept="3uibUv" id="8j" role="1tU5fm">
@@ -1563,690 +1557,690 @@
                       </node>
                     </node>
                   </node>
+                  <node concept="3clFbF" id="8g" role="3cqZAp">
+                    <node concept="2OqwBi" id="8m" role="3clFbG">
+                      <node concept="37vLTw" id="8n" role="2Oq$k0">
+                        <ref role="3cqZAo" node="8i" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="8o" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:4682418030828844315" />
+                        <node concept="Xl_RD" id="8p" role="37wK5m">
+                          <property role="Xl_RC" value="horizontal-line-color" />
+                          <uo k="s:originTrace" v="n:4682418030828844315" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                   <node concept="3clFbF" id="8h" role="3cqZAp">
-                    <node concept="37vLTI" id="8m" role="3clFbG">
-                      <node concept="2OqwBi" id="8n" role="37vLTx">
-                        <node concept="37vLTw" id="8p" role="2Oq$k0">
+                    <node concept="37vLTI" id="8q" role="3clFbG">
+                      <node concept="2OqwBi" id="8r" role="37vLTx">
+                        <node concept="37vLTw" id="8t" role="2Oq$k0">
                           <ref role="3cqZAo" node="8i" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="8q" role="2OqNvi">
+                        <node concept="liA8E" id="8u" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="8o" role="37vLTJ">
-                        <ref role="3cqZAo" node="h" resolve="props_IUserDefinedStyle" />
+                      <node concept="37vLTw" id="8s" role="37vLTJ">
+                        <ref role="3cqZAo" node="g" resolve="props_HorizontalLineColorStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="8f" role="3clFbw">
-                  <node concept="10Nm6u" id="8r" role="3uHU7w" />
-                  <node concept="37vLTw" id="8s" role="3uHU7B">
-                    <ref role="3cqZAo" node="h" resolve="props_IUserDefinedStyle" />
+                <node concept="3clFbC" id="8e" role="3clFbw">
+                  <node concept="10Nm6u" id="8v" role="3uHU7w" />
+                  <node concept="37vLTw" id="8w" role="3uHU7B">
+                    <ref role="3cqZAo" node="g" resolve="props_HorizontalLineColorStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="8d" role="3cqZAp">
-                <node concept="37vLTw" id="8t" role="3cqZAk">
-                  <ref role="3cqZAo" node="h" resolve="props_IUserDefinedStyle" />
+              <node concept="3cpWs6" id="8c" role="3cqZAp">
+                <node concept="37vLTw" id="8x" role="3cqZAk">
+                  <ref role="3cqZAo" node="g" resolve="props_HorizontalLineColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="8b" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="e$" resolve="IUserDefinedStyle" />
+            <node concept="10M0yZ" id="8a" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hh" resolve="HorizontalLineColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="25" role="3KbHQx">
-            <node concept="3clFbS" id="8u" role="3Kbo56">
-              <node concept="3clFbJ" id="8w" role="3cqZAp">
-                <node concept="3clFbS" id="8y" role="3clFbx">
-                  <node concept="3cpWs8" id="8$" role="3cqZAp">
-                    <node concept="3cpWsn" id="8A" role="3cpWs9">
+          <node concept="3KbdKl" id="2m" role="3KbHQx">
+            <node concept="3clFbS" id="8y" role="3Kbo56">
+              <node concept="3clFbJ" id="8$" role="3cqZAp">
+                <node concept="3clFbS" id="8A" role="3clFbx">
+                  <node concept="3cpWs8" id="8C" role="3cqZAp">
+                    <node concept="3cpWsn" id="8F" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="8B" role="1tU5fm">
+                      <node concept="3uibUv" id="8G" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="8C" role="33vP2m">
-                        <node concept="1pGfFk" id="8D" role="2ShVmc">
+                      <node concept="2ShNRf" id="8H" role="33vP2m">
+                        <node concept="1pGfFk" id="8I" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="8_" role="3cqZAp">
-                    <node concept="37vLTI" id="8E" role="3clFbG">
-                      <node concept="2OqwBi" id="8F" role="37vLTx">
-                        <node concept="37vLTw" id="8H" role="2Oq$k0">
-                          <ref role="3cqZAo" node="8A" resolve="cpb" />
+                  <node concept="3clFbF" id="8D" role="3cqZAp">
+                    <node concept="2OqwBi" id="8J" role="3clFbG">
+                      <node concept="37vLTw" id="8K" role="2Oq$k0">
+                        <ref role="3cqZAo" node="8F" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="8L" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:4682418030828844314" />
+                        <node concept="Xl_RD" id="8M" role="37wK5m">
+                          <property role="Xl_RC" value="horizontal-line-width" />
+                          <uo k="s:originTrace" v="n:4682418030828844314" />
                         </node>
-                        <node concept="liA8E" id="8I" role="2OqNvi">
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="8E" role="3cqZAp">
+                    <node concept="37vLTI" id="8N" role="3clFbG">
+                      <node concept="2OqwBi" id="8O" role="37vLTx">
+                        <node concept="37vLTw" id="8Q" role="2Oq$k0">
+                          <ref role="3cqZAo" node="8F" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="8R" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="8G" role="37vLTJ">
-                        <ref role="3cqZAo" node="i" resolve="props_IntegerStyle" />
+                      <node concept="37vLTw" id="8P" role="37vLTJ">
+                        <ref role="3cqZAo" node="h" resolve="props_HorzontalLineWidthStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="8z" role="3clFbw">
-                  <node concept="10Nm6u" id="8J" role="3uHU7w" />
-                  <node concept="37vLTw" id="8K" role="3uHU7B">
-                    <ref role="3cqZAo" node="i" resolve="props_IntegerStyle" />
+                <node concept="3clFbC" id="8B" role="3clFbw">
+                  <node concept="10Nm6u" id="8S" role="3uHU7w" />
+                  <node concept="37vLTw" id="8T" role="3uHU7B">
+                    <ref role="3cqZAo" node="h" resolve="props_HorzontalLineWidthStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="8x" role="3cqZAp">
-                <node concept="37vLTw" id="8L" role="3cqZAk">
-                  <ref role="3cqZAo" node="i" resolve="props_IntegerStyle" />
+              <node concept="3cpWs6" id="8_" role="3cqZAp">
+                <node concept="37vLTw" id="8U" role="3cqZAk">
+                  <ref role="3cqZAo" node="h" resolve="props_HorzontalLineWidthStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="8v" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="e_" resolve="IntegerStyle" />
+            <node concept="10M0yZ" id="8z" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hi" resolve="HorzontalLineWidthStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="26" role="3KbHQx">
-            <node concept="3clFbS" id="8M" role="3Kbo56">
-              <node concept="3clFbJ" id="8O" role="3cqZAp">
-                <node concept="3clFbS" id="8Q" role="3clFbx">
-                  <node concept="3cpWs8" id="8S" role="3cqZAp">
-                    <node concept="3cpWsn" id="8V" role="3cpWs9">
+          <node concept="3KbdKl" id="2n" role="3KbHQx">
+            <node concept="3clFbS" id="8V" role="3Kbo56">
+              <node concept="3clFbJ" id="8X" role="3cqZAp">
+                <node concept="3clFbS" id="8Z" role="3clFbx">
+                  <node concept="3cpWs8" id="91" role="3cqZAp">
+                    <node concept="3cpWsn" id="93" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="8W" role="1tU5fm">
+                      <node concept="3uibUv" id="94" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="8X" role="33vP2m">
-                        <node concept="1pGfFk" id="8Y" role="2ShVmc">
+                      <node concept="2ShNRf" id="95" role="33vP2m">
+                        <node concept="1pGfFk" id="96" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="8T" role="3cqZAp">
-                    <node concept="2OqwBi" id="8Z" role="3clFbG">
-                      <node concept="37vLTw" id="90" role="2Oq$k0">
-                        <ref role="3cqZAo" node="8V" resolve="cpb" />
+                  <node concept="3clFbF" id="92" role="3cqZAp">
+                    <node concept="37vLTI" id="97" role="3clFbG">
+                      <node concept="2OqwBi" id="98" role="37vLTx">
+                        <node concept="37vLTw" id="9a" role="2Oq$k0">
+                          <ref role="3cqZAo" node="93" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="9b" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
                       </node>
-                      <node concept="liA8E" id="91" role="2OqNvi">
+                      <node concept="37vLTw" id="99" role="37vLTJ">
+                        <ref role="3cqZAo" node="i" resolve="props_IUserDefinedStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="90" role="3clFbw">
+                  <node concept="10Nm6u" id="9c" role="3uHU7w" />
+                  <node concept="37vLTw" id="9d" role="3uHU7B">
+                    <ref role="3cqZAo" node="i" resolve="props_IUserDefinedStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="8Y" role="3cqZAp">
+                <node concept="37vLTw" id="9e" role="3cqZAk">
+                  <ref role="3cqZAo" node="i" resolve="props_IUserDefinedStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="8W" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hj" resolve="IUserDefinedStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2o" role="3KbHQx">
+            <node concept="3clFbS" id="9f" role="3Kbo56">
+              <node concept="3clFbJ" id="9h" role="3cqZAp">
+                <node concept="3clFbS" id="9j" role="3clFbx">
+                  <node concept="3cpWs8" id="9l" role="3cqZAp">
+                    <node concept="3cpWsn" id="9n" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="9o" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="9p" role="33vP2m">
+                        <node concept="1pGfFk" id="9q" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="9m" role="3cqZAp">
+                    <node concept="37vLTI" id="9r" role="3clFbG">
+                      <node concept="2OqwBi" id="9s" role="37vLTx">
+                        <node concept="37vLTw" id="9u" role="2Oq$k0">
+                          <ref role="3cqZAo" node="9n" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="9v" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="9t" role="37vLTJ">
+                        <ref role="3cqZAo" node="j" resolve="props_IntegerStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="9k" role="3clFbw">
+                  <node concept="10Nm6u" id="9w" role="3uHU7w" />
+                  <node concept="37vLTw" id="9x" role="3uHU7B">
+                    <ref role="3cqZAo" node="j" resolve="props_IntegerStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="9i" role="3cqZAp">
+                <node concept="37vLTw" id="9y" role="3cqZAk">
+                  <ref role="3cqZAo" node="j" resolve="props_IntegerStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="9g" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hk" resolve="IntegerStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2p" role="3KbHQx">
+            <node concept="3clFbS" id="9z" role="3Kbo56">
+              <node concept="3clFbJ" id="9_" role="3cqZAp">
+                <node concept="3clFbS" id="9B" role="3clFbx">
+                  <node concept="3cpWs8" id="9D" role="3cqZAp">
+                    <node concept="3cpWsn" id="9G" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="9H" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="9I" role="33vP2m">
+                        <node concept="1pGfFk" id="9J" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="9E" role="3cqZAp">
+                    <node concept="2OqwBi" id="9K" role="3clFbG">
+                      <node concept="37vLTw" id="9L" role="2Oq$k0">
+                        <ref role="3cqZAo" node="9G" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="9M" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:6153654780887712491" />
+                        <node concept="Xl_RD" id="9N" role="37wK5m">
+                          <property role="Xl_RC" value="line-break-after" />
+                          <uo k="s:originTrace" v="n:6153654780887712491" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="9F" role="3cqZAp">
+                    <node concept="37vLTI" id="9O" role="3clFbG">
+                      <node concept="2OqwBi" id="9P" role="37vLTx">
+                        <node concept="37vLTw" id="9R" role="2Oq$k0">
+                          <ref role="3cqZAo" node="9G" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="9S" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="9Q" role="37vLTJ">
+                        <ref role="3cqZAo" node="k" resolve="props_LineBreakAfterStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="9C" role="3clFbw">
+                  <node concept="10Nm6u" id="9T" role="3uHU7w" />
+                  <node concept="37vLTw" id="9U" role="3uHU7B">
+                    <ref role="3cqZAo" node="k" resolve="props_LineBreakAfterStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="9A" role="3cqZAp">
+                <node concept="37vLTw" id="9V" role="3cqZAk">
+                  <ref role="3cqZAo" node="k" resolve="props_LineBreakAfterStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="9$" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hl" resolve="LineBreakAfterStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2q" role="3KbHQx">
+            <node concept="3clFbS" id="9W" role="3Kbo56">
+              <node concept="3clFbJ" id="9Y" role="3cqZAp">
+                <node concept="3clFbS" id="a0" role="3clFbx">
+                  <node concept="3cpWs8" id="a2" role="3cqZAp">
+                    <node concept="3cpWsn" id="a5" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="a6" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="a7" role="33vP2m">
+                        <node concept="1pGfFk" id="a8" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="a3" role="3cqZAp">
+                    <node concept="2OqwBi" id="a9" role="3clFbG">
+                      <node concept="37vLTw" id="aa" role="2Oq$k0">
+                        <ref role="3cqZAo" node="a5" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="ab" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:6153654780887712441" />
+                        <node concept="Xl_RD" id="ac" role="37wK5m">
+                          <property role="Xl_RC" value="line-break-before" />
+                          <uo k="s:originTrace" v="n:6153654780887712441" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="a4" role="3cqZAp">
+                    <node concept="37vLTI" id="ad" role="3clFbG">
+                      <node concept="2OqwBi" id="ae" role="37vLTx">
+                        <node concept="37vLTw" id="ag" role="2Oq$k0">
+                          <ref role="3cqZAo" node="a5" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="ah" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="af" role="37vLTJ">
+                        <ref role="3cqZAo" node="l" resolve="props_LineBreakBeforeStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="a1" role="3clFbw">
+                  <node concept="10Nm6u" id="ai" role="3uHU7w" />
+                  <node concept="37vLTw" id="aj" role="3uHU7B">
+                    <ref role="3cqZAo" node="l" resolve="props_LineBreakBeforeStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="9Z" role="3cqZAp">
+                <node concept="37vLTw" id="ak" role="3cqZAk">
+                  <ref role="3cqZAo" node="l" resolve="props_LineBreakBeforeStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="9X" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hm" resolve="LineBreakBeforeStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2r" role="3KbHQx">
+            <node concept="3clFbS" id="al" role="3Kbo56">
+              <node concept="3clFbJ" id="an" role="3cqZAp">
+                <node concept="3clFbS" id="ap" role="3clFbx">
+                  <node concept="3cpWs8" id="ar" role="3cqZAp">
+                    <node concept="3cpWsn" id="au" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="av" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="aw" role="33vP2m">
+                        <node concept="1pGfFk" id="ax" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="as" role="3cqZAp">
+                    <node concept="2OqwBi" id="ay" role="3clFbG">
+                      <node concept="37vLTw" id="az" role="2Oq$k0">
+                        <ref role="3cqZAo" node="au" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="a$" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:6153654780887712594" />
+                        <node concept="Xl_RD" id="a_" role="37wK5m">
+                          <property role="Xl_RC" value="line-break-block" />
+                          <uo k="s:originTrace" v="n:6153654780887712594" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="at" role="3cqZAp">
+                    <node concept="37vLTI" id="aA" role="3clFbG">
+                      <node concept="2OqwBi" id="aB" role="37vLTx">
+                        <node concept="37vLTw" id="aD" role="2Oq$k0">
+                          <ref role="3cqZAo" node="au" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="aE" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="aC" role="37vLTJ">
+                        <ref role="3cqZAo" node="m" resolve="props_LineBreakBlockStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="aq" role="3clFbw">
+                  <node concept="10Nm6u" id="aF" role="3uHU7w" />
+                  <node concept="37vLTw" id="aG" role="3uHU7B">
+                    <ref role="3cqZAo" node="m" resolve="props_LineBreakBlockStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="ao" role="3cqZAp">
+                <node concept="37vLTw" id="aH" role="3cqZAk">
+                  <ref role="3cqZAo" node="m" resolve="props_LineBreakBlockStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="am" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hn" resolve="LineBreakBlockStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2s" role="3KbHQx">
+            <node concept="3clFbS" id="aI" role="3Kbo56">
+              <node concept="3clFbJ" id="aK" role="3cqZAp">
+                <node concept="3clFbS" id="aM" role="3clFbx">
+                  <node concept="3cpWs8" id="aO" role="3cqZAp">
+                    <node concept="3cpWsn" id="aR" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="aS" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="aT" role="33vP2m">
+                        <node concept="1pGfFk" id="aU" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="aP" role="3cqZAp">
+                    <node concept="2OqwBi" id="aV" role="3clFbG">
+                      <node concept="37vLTw" id="aW" role="2Oq$k0">
+                        <ref role="3cqZAo" node="aR" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="aX" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:6153654780887712542" />
+                        <node concept="Xl_RD" id="aY" role="37wK5m">
+                          <property role="Xl_RC" value="line-break-closing" />
+                          <uo k="s:originTrace" v="n:6153654780887712542" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="aQ" role="3cqZAp">
+                    <node concept="37vLTI" id="aZ" role="3clFbG">
+                      <node concept="2OqwBi" id="b0" role="37vLTx">
+                        <node concept="37vLTw" id="b2" role="2Oq$k0">
+                          <ref role="3cqZAo" node="aR" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="b3" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="b1" role="37vLTJ">
+                        <ref role="3cqZAo" node="n" resolve="props_LineBreakClosingStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="aN" role="3clFbw">
+                  <node concept="10Nm6u" id="b4" role="3uHU7w" />
+                  <node concept="37vLTw" id="b5" role="3uHU7B">
+                    <ref role="3cqZAo" node="n" resolve="props_LineBreakClosingStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="aL" role="3cqZAp">
+                <node concept="37vLTw" id="b6" role="3cqZAk">
+                  <ref role="3cqZAo" node="n" resolve="props_LineBreakClosingStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="aJ" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ho" resolve="LineBreakClosingStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2t" role="3KbHQx">
+            <node concept="3clFbS" id="b7" role="3Kbo56">
+              <node concept="3clFbJ" id="b9" role="3cqZAp">
+                <node concept="3clFbS" id="bb" role="3clFbx">
+                  <node concept="3cpWs8" id="bd" role="3cqZAp">
+                    <node concept="3cpWsn" id="bg" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="bh" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="bi" role="33vP2m">
+                        <node concept="1pGfFk" id="bj" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="be" role="3cqZAp">
+                    <node concept="2OqwBi" id="bk" role="3clFbG">
+                      <node concept="37vLTw" id="bl" role="2Oq$k0">
+                        <ref role="3cqZAo" node="bg" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="bm" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:6153654780887696331" />
+                        <node concept="Xl_RD" id="bn" role="37wK5m">
+                          <property role="Xl_RC" value="line-break-group" />
+                          <uo k="s:originTrace" v="n:6153654780887696331" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="bf" role="3cqZAp">
+                    <node concept="37vLTI" id="bo" role="3clFbG">
+                      <node concept="2OqwBi" id="bp" role="37vLTx">
+                        <node concept="37vLTw" id="br" role="2Oq$k0">
+                          <ref role="3cqZAo" node="bg" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="bs" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="bq" role="37vLTJ">
+                        <ref role="3cqZAo" node="o" resolve="props_LineBreakGroupStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="bc" role="3clFbw">
+                  <node concept="10Nm6u" id="bt" role="3uHU7w" />
+                  <node concept="37vLTw" id="bu" role="3uHU7B">
+                    <ref role="3cqZAo" node="o" resolve="props_LineBreakGroupStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="ba" role="3cqZAp">
+                <node concept="37vLTw" id="bv" role="3cqZAk">
+                  <ref role="3cqZAo" node="o" resolve="props_LineBreakGroupStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="b8" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hp" resolve="LineBreakGroupStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2u" role="3KbHQx">
+            <node concept="3clFbS" id="bw" role="3Kbo56">
+              <node concept="3clFbJ" id="by" role="3cqZAp">
+                <node concept="3clFbS" id="b$" role="3clFbx">
+                  <node concept="3cpWs8" id="bA" role="3cqZAp">
+                    <node concept="3cpWsn" id="bD" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="bE" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="bF" role="33vP2m">
+                        <node concept="1pGfFk" id="bG" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="bB" role="3cqZAp">
+                    <node concept="2OqwBi" id="bH" role="3clFbG">
+                      <node concept="37vLTw" id="bI" role="2Oq$k0">
+                        <ref role="3cqZAo" node="bD" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="bJ" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:2728748097294299887" />
-                        <node concept="Xl_RD" id="92" role="37wK5m">
+                        <node concept="Xl_RD" id="bK" role="37wK5m">
                           <property role="Xl_RC" value="margin-bottom" />
                           <uo k="s:originTrace" v="n:2728748097294299887" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="8U" role="3cqZAp">
-                    <node concept="37vLTI" id="93" role="3clFbG">
-                      <node concept="2OqwBi" id="94" role="37vLTx">
-                        <node concept="37vLTw" id="96" role="2Oq$k0">
-                          <ref role="3cqZAo" node="8V" resolve="cpb" />
+                  <node concept="3clFbF" id="bC" role="3cqZAp">
+                    <node concept="37vLTI" id="bL" role="3clFbG">
+                      <node concept="2OqwBi" id="bM" role="37vLTx">
+                        <node concept="37vLTw" id="bO" role="2Oq$k0">
+                          <ref role="3cqZAo" node="bD" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="97" role="2OqNvi">
+                        <node concept="liA8E" id="bP" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="95" role="37vLTJ">
-                        <ref role="3cqZAo" node="j" resolve="props_MarginBottomStyle" />
+                      <node concept="37vLTw" id="bN" role="37vLTJ">
+                        <ref role="3cqZAo" node="p" resolve="props_MarginBottomStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="8R" role="3clFbw">
-                  <node concept="10Nm6u" id="98" role="3uHU7w" />
-                  <node concept="37vLTw" id="99" role="3uHU7B">
-                    <ref role="3cqZAo" node="j" resolve="props_MarginBottomStyle" />
+                <node concept="3clFbC" id="b_" role="3clFbw">
+                  <node concept="10Nm6u" id="bQ" role="3uHU7w" />
+                  <node concept="37vLTw" id="bR" role="3uHU7B">
+                    <ref role="3cqZAo" node="p" resolve="props_MarginBottomStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="8P" role="3cqZAp">
-                <node concept="37vLTw" id="9a" role="3cqZAk">
-                  <ref role="3cqZAo" node="j" resolve="props_MarginBottomStyle" />
+              <node concept="3cpWs6" id="bz" role="3cqZAp">
+                <node concept="37vLTw" id="bS" role="3cqZAk">
+                  <ref role="3cqZAo" node="p" resolve="props_MarginBottomStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="8N" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eA" resolve="MarginBottomStyle" />
+            <node concept="10M0yZ" id="bx" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hq" resolve="MarginBottomStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="27" role="3KbHQx">
-            <node concept="3clFbS" id="9b" role="3Kbo56">
-              <node concept="3clFbJ" id="9d" role="3cqZAp">
-                <node concept="3clFbS" id="9f" role="3clFbx">
-                  <node concept="3cpWs8" id="9h" role="3cqZAp">
-                    <node concept="3cpWsn" id="9k" role="3cpWs9">
+          <node concept="3KbdKl" id="2v" role="3KbHQx">
+            <node concept="3clFbS" id="bT" role="3Kbo56">
+              <node concept="3clFbJ" id="bV" role="3cqZAp">
+                <node concept="3clFbS" id="bX" role="3clFbx">
+                  <node concept="3cpWs8" id="bZ" role="3cqZAp">
+                    <node concept="3cpWsn" id="c2" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="9l" role="1tU5fm">
+                      <node concept="3uibUv" id="c3" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="9m" role="33vP2m">
-                        <node concept="1pGfFk" id="9n" role="2ShVmc">
+                      <node concept="2ShNRf" id="c4" role="33vP2m">
+                        <node concept="1pGfFk" id="c5" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="9i" role="3cqZAp">
-                    <node concept="2OqwBi" id="9o" role="3clFbG">
-                      <node concept="37vLTw" id="9p" role="2Oq$k0">
-                        <ref role="3cqZAo" node="9k" resolve="cpb" />
+                  <node concept="3clFbF" id="c0" role="3cqZAp">
+                    <node concept="2OqwBi" id="c6" role="3clFbG">
+                      <node concept="37vLTw" id="c7" role="2Oq$k0">
+                        <ref role="3cqZAo" node="c2" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="9q" role="2OqNvi">
+                      <node concept="liA8E" id="c8" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:2728748097294299101" />
-                        <node concept="Xl_RD" id="9r" role="37wK5m">
+                        <node concept="Xl_RD" id="c9" role="37wK5m">
                           <property role="Xl_RC" value="margin-left" />
                           <uo k="s:originTrace" v="n:2728748097294299101" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="9j" role="3cqZAp">
-                    <node concept="37vLTI" id="9s" role="3clFbG">
-                      <node concept="2OqwBi" id="9t" role="37vLTx">
-                        <node concept="37vLTw" id="9v" role="2Oq$k0">
-                          <ref role="3cqZAo" node="9k" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="9w" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="9u" role="37vLTJ">
-                        <ref role="3cqZAo" node="k" resolve="props_MarginLeftStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="9g" role="3clFbw">
-                  <node concept="10Nm6u" id="9x" role="3uHU7w" />
-                  <node concept="37vLTw" id="9y" role="3uHU7B">
-                    <ref role="3cqZAo" node="k" resolve="props_MarginLeftStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="9e" role="3cqZAp">
-                <node concept="37vLTw" id="9z" role="3cqZAk">
-                  <ref role="3cqZAo" node="k" resolve="props_MarginLeftStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="9c" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eB" resolve="MarginLeftStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="28" role="3KbHQx">
-            <node concept="3clFbS" id="9$" role="3Kbo56">
-              <node concept="3clFbJ" id="9A" role="3cqZAp">
-                <node concept="3clFbS" id="9C" role="3clFbx">
-                  <node concept="3cpWs8" id="9E" role="3cqZAp">
-                    <node concept="3cpWsn" id="9H" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="9I" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="9J" role="33vP2m">
-                        <node concept="1pGfFk" id="9K" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="9F" role="3cqZAp">
-                    <node concept="2OqwBi" id="9L" role="3clFbG">
-                      <node concept="37vLTw" id="9M" role="2Oq$k0">
-                        <ref role="3cqZAo" node="9H" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="9N" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294300619" />
-                        <node concept="Xl_RD" id="9O" role="37wK5m">
-                          <property role="Xl_RC" value="margin-right" />
-                          <uo k="s:originTrace" v="n:2728748097294300619" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="9G" role="3cqZAp">
-                    <node concept="37vLTI" id="9P" role="3clFbG">
-                      <node concept="2OqwBi" id="9Q" role="37vLTx">
-                        <node concept="37vLTw" id="9S" role="2Oq$k0">
-                          <ref role="3cqZAo" node="9H" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="9T" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="9R" role="37vLTJ">
-                        <ref role="3cqZAo" node="l" resolve="props_MarginRightStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="9D" role="3clFbw">
-                  <node concept="10Nm6u" id="9U" role="3uHU7w" />
-                  <node concept="37vLTw" id="9V" role="3uHU7B">
-                    <ref role="3cqZAo" node="l" resolve="props_MarginRightStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="9B" role="3cqZAp">
-                <node concept="37vLTw" id="9W" role="3cqZAk">
-                  <ref role="3cqZAo" node="l" resolve="props_MarginRightStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="9_" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eC" resolve="MarginRightStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="29" role="3KbHQx">
-            <node concept="3clFbS" id="9X" role="3Kbo56">
-              <node concept="3clFbJ" id="9Z" role="3cqZAp">
-                <node concept="3clFbS" id="a1" role="3clFbx">
-                  <node concept="3cpWs8" id="a3" role="3cqZAp">
-                    <node concept="3cpWsn" id="a6" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="a7" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="a8" role="33vP2m">
-                        <node concept="1pGfFk" id="a9" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="a4" role="3cqZAp">
-                    <node concept="2OqwBi" id="aa" role="3clFbG">
-                      <node concept="37vLTw" id="ab" role="2Oq$k0">
-                        <ref role="3cqZAo" node="a6" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="ac" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294685743" />
-                        <node concept="Xl_RD" id="ad" role="37wK5m">
-                          <property role="Xl_RC" value="margin" />
-                          <uo k="s:originTrace" v="n:2728748097294685743" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="a5" role="3cqZAp">
-                    <node concept="37vLTI" id="ae" role="3clFbG">
-                      <node concept="2OqwBi" id="af" role="37vLTx">
-                        <node concept="37vLTw" id="ah" role="2Oq$k0">
-                          <ref role="3cqZAo" node="a6" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="ai" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="ag" role="37vLTJ">
-                        <ref role="3cqZAo" node="m" resolve="props_MarginStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="a2" role="3clFbw">
-                  <node concept="10Nm6u" id="aj" role="3uHU7w" />
-                  <node concept="37vLTw" id="ak" role="3uHU7B">
-                    <ref role="3cqZAo" node="m" resolve="props_MarginStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="a0" role="3cqZAp">
-                <node concept="37vLTw" id="al" role="3cqZAk">
-                  <ref role="3cqZAo" node="m" resolve="props_MarginStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="9Y" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eD" resolve="MarginStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="2a" role="3KbHQx">
-            <node concept="3clFbS" id="am" role="3Kbo56">
-              <node concept="3clFbJ" id="ao" role="3cqZAp">
-                <node concept="3clFbS" id="aq" role="3clFbx">
-                  <node concept="3cpWs8" id="as" role="3cqZAp">
-                    <node concept="3cpWsn" id="av" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="aw" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="ax" role="33vP2m">
-                        <node concept="1pGfFk" id="ay" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="at" role="3cqZAp">
-                    <node concept="2OqwBi" id="az" role="3clFbG">
-                      <node concept="37vLTw" id="a$" role="2Oq$k0">
-                        <ref role="3cqZAo" node="av" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="a_" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294254141" />
-                        <node concept="Xl_RD" id="aA" role="37wK5m">
-                          <property role="Xl_RC" value="margin-top" />
-                          <uo k="s:originTrace" v="n:2728748097294254141" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="au" role="3cqZAp">
-                    <node concept="37vLTI" id="aB" role="3clFbG">
-                      <node concept="2OqwBi" id="aC" role="37vLTx">
-                        <node concept="37vLTw" id="aE" role="2Oq$k0">
-                          <ref role="3cqZAo" node="av" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="aF" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="aD" role="37vLTJ">
-                        <ref role="3cqZAo" node="n" resolve="props_MarginTopStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="ar" role="3clFbw">
-                  <node concept="10Nm6u" id="aG" role="3uHU7w" />
-                  <node concept="37vLTw" id="aH" role="3uHU7B">
-                    <ref role="3cqZAo" node="n" resolve="props_MarginTopStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="ap" role="3cqZAp">
-                <node concept="37vLTw" id="aI" role="3cqZAk">
-                  <ref role="3cqZAo" node="n" resolve="props_MarginTopStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="an" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eE" resolve="MarginTopStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="2b" role="3KbHQx">
-            <node concept="3clFbS" id="aJ" role="3Kbo56">
-              <node concept="3clFbJ" id="aL" role="3cqZAp">
-                <node concept="3clFbS" id="aN" role="3clFbx">
-                  <node concept="3cpWs8" id="aP" role="3cqZAp">
-                    <node concept="3cpWsn" id="aS" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="aT" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="aU" role="33vP2m">
-                        <node concept="1pGfFk" id="aV" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="aQ" role="3cqZAp">
-                    <node concept="2OqwBi" id="aW" role="3clFbG">
-                      <node concept="37vLTw" id="aX" role="2Oq$k0">
-                        <ref role="3cqZAo" node="aS" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="aY" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294684357" />
-                        <node concept="Xl_RD" id="aZ" role="37wK5m">
-                          <property role="Xl_RC" value="overflow-x" />
-                          <uo k="s:originTrace" v="n:2728748097294684357" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="aR" role="3cqZAp">
-                    <node concept="37vLTI" id="b0" role="3clFbG">
-                      <node concept="2OqwBi" id="b1" role="37vLTx">
-                        <node concept="37vLTw" id="b3" role="2Oq$k0">
-                          <ref role="3cqZAo" node="aS" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="b4" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="b2" role="37vLTJ">
-                        <ref role="3cqZAo" node="o" resolve="props_OverflowXStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="aO" role="3clFbw">
-                  <node concept="10Nm6u" id="b5" role="3uHU7w" />
-                  <node concept="37vLTw" id="b6" role="3uHU7B">
-                    <ref role="3cqZAo" node="o" resolve="props_OverflowXStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="aM" role="3cqZAp">
-                <node concept="37vLTw" id="b7" role="3cqZAk">
-                  <ref role="3cqZAo" node="o" resolve="props_OverflowXStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="aK" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eF" resolve="OverflowXStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="2c" role="3KbHQx">
-            <node concept="3clFbS" id="b8" role="3Kbo56">
-              <node concept="3clFbJ" id="ba" role="3cqZAp">
-                <node concept="3clFbS" id="bc" role="3clFbx">
-                  <node concept="3cpWs8" id="be" role="3cqZAp">
-                    <node concept="3cpWsn" id="bh" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="bi" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="bj" role="33vP2m">
-                        <node concept="1pGfFk" id="bk" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="bf" role="3cqZAp">
-                    <node concept="2OqwBi" id="bl" role="3clFbG">
-                      <node concept="37vLTw" id="bm" role="2Oq$k0">
-                        <ref role="3cqZAo" node="bh" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="bn" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294685078" />
-                        <node concept="Xl_RD" id="bo" role="37wK5m">
-                          <property role="Xl_RC" value="overflow-y" />
-                          <uo k="s:originTrace" v="n:2728748097294685078" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="bg" role="3cqZAp">
-                    <node concept="37vLTI" id="bp" role="3clFbG">
-                      <node concept="2OqwBi" id="bq" role="37vLTx">
-                        <node concept="37vLTw" id="bs" role="2Oq$k0">
-                          <ref role="3cqZAo" node="bh" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="bt" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="br" role="37vLTJ">
-                        <ref role="3cqZAo" node="p" resolve="props_OverflowYStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="bd" role="3clFbw">
-                  <node concept="10Nm6u" id="bu" role="3uHU7w" />
-                  <node concept="37vLTw" id="bv" role="3uHU7B">
-                    <ref role="3cqZAo" node="p" resolve="props_OverflowYStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="bb" role="3cqZAp">
-                <node concept="37vLTw" id="bw" role="3cqZAk">
-                  <ref role="3cqZAo" node="p" resolve="props_OverflowYStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="b9" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eG" resolve="OverflowYStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="2d" role="3KbHQx">
-            <node concept="3clFbS" id="bx" role="3Kbo56">
-              <node concept="3clFbJ" id="bz" role="3cqZAp">
-                <node concept="3clFbS" id="b_" role="3clFbx">
-                  <node concept="3cpWs8" id="bB" role="3cqZAp">
-                    <node concept="3cpWsn" id="bE" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="bF" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="bG" role="33vP2m">
-                        <node concept="1pGfFk" id="bH" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="bC" role="3cqZAp">
-                    <node concept="2OqwBi" id="bI" role="3clFbG">
-                      <node concept="37vLTw" id="bJ" role="2Oq$k0">
-                        <ref role="3cqZAo" node="bE" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="bK" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294412051" />
-                        <node concept="Xl_RD" id="bL" role="37wK5m">
-                          <property role="Xl_RC" value="push-x" />
-                          <uo k="s:originTrace" v="n:2728748097294412051" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="bD" role="3cqZAp">
-                    <node concept="37vLTI" id="bM" role="3clFbG">
-                      <node concept="2OqwBi" id="bN" role="37vLTx">
-                        <node concept="37vLTw" id="bP" role="2Oq$k0">
-                          <ref role="3cqZAo" node="bE" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="bQ" role="2OqNvi">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
-                        </node>
-                      </node>
-                      <node concept="37vLTw" id="bO" role="37vLTJ">
-                        <ref role="3cqZAo" node="q" resolve="props_PushXStyle" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbC" id="bA" role="3clFbw">
-                  <node concept="10Nm6u" id="bR" role="3uHU7w" />
-                  <node concept="37vLTw" id="bS" role="3uHU7B">
-                    <ref role="3cqZAo" node="q" resolve="props_PushXStyle" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs6" id="b$" role="3cqZAp">
-                <node concept="37vLTw" id="bT" role="3cqZAk">
-                  <ref role="3cqZAo" node="q" resolve="props_PushXStyle" />
-                </node>
-              </node>
-            </node>
-            <node concept="10M0yZ" id="by" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eH" resolve="PushXStyle" />
-            </node>
-          </node>
-          <node concept="3KbdKl" id="2e" role="3KbHQx">
-            <node concept="3clFbS" id="bU" role="3Kbo56">
-              <node concept="3clFbJ" id="bW" role="3cqZAp">
-                <node concept="3clFbS" id="bY" role="3clFbx">
-                  <node concept="3cpWs8" id="c0" role="3cqZAp">
-                    <node concept="3cpWsn" id="c3" role="3cpWs9">
-                      <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="c4" role="1tU5fm">
-                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
-                      </node>
-                      <node concept="2ShNRf" id="c5" role="33vP2m">
-                        <node concept="1pGfFk" id="c6" role="2ShVmc">
-                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
                   <node concept="3clFbF" id="c1" role="3cqZAp">
-                    <node concept="2OqwBi" id="c7" role="3clFbG">
-                      <node concept="37vLTw" id="c8" role="2Oq$k0">
-                        <ref role="3cqZAo" node="c3" resolve="cpb" />
-                      </node>
-                      <node concept="liA8E" id="c9" role="2OqNvi">
-                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
-                        <uo k="s:originTrace" v="n:2728748097294412708" />
-                        <node concept="Xl_RD" id="ca" role="37wK5m">
-                          <property role="Xl_RC" value="push-y" />
-                          <uo k="s:originTrace" v="n:2728748097294412708" />
+                    <node concept="37vLTI" id="ca" role="3clFbG">
+                      <node concept="2OqwBi" id="cb" role="37vLTx">
+                        <node concept="37vLTw" id="cd" role="2Oq$k0">
+                          <ref role="3cqZAo" node="c2" resolve="cpb" />
                         </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbF" id="c2" role="3cqZAp">
-                    <node concept="37vLTI" id="cb" role="3clFbG">
-                      <node concept="2OqwBi" id="cc" role="37vLTx">
-                        <node concept="37vLTw" id="ce" role="2Oq$k0">
-                          <ref role="3cqZAo" node="c3" resolve="cpb" />
-                        </node>
-                        <node concept="liA8E" id="cf" role="2OqNvi">
+                        <node concept="liA8E" id="ce" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="cd" role="37vLTJ">
-                        <ref role="3cqZAo" node="r" resolve="props_PushYStyle" />
+                      <node concept="37vLTw" id="cc" role="37vLTJ">
+                        <ref role="3cqZAo" node="q" resolve="props_MarginLeftStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="bZ" role="3clFbw">
-                  <node concept="10Nm6u" id="cg" role="3uHU7w" />
-                  <node concept="37vLTw" id="ch" role="3uHU7B">
-                    <ref role="3cqZAo" node="r" resolve="props_PushYStyle" />
+                <node concept="3clFbC" id="bY" role="3clFbw">
+                  <node concept="10Nm6u" id="cf" role="3uHU7w" />
+                  <node concept="37vLTw" id="cg" role="3uHU7B">
+                    <ref role="3cqZAo" node="q" resolve="props_MarginLeftStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="bX" role="3cqZAp">
-                <node concept="37vLTw" id="ci" role="3cqZAk">
-                  <ref role="3cqZAo" node="r" resolve="props_PushYStyle" />
+              <node concept="3cpWs6" id="bW" role="3cqZAp">
+                <node concept="37vLTw" id="ch" role="3cqZAk">
+                  <ref role="3cqZAo" node="q" resolve="props_MarginLeftStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="bV" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eI" resolve="PushYStyle" />
+            <node concept="10M0yZ" id="bU" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hr" resolve="MarginLeftStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="2f" role="3KbHQx">
-            <node concept="3clFbS" id="cj" role="3Kbo56">
-              <node concept="3clFbJ" id="cl" role="3cqZAp">
-                <node concept="3clFbS" id="cn" role="3clFbx">
-                  <node concept="3cpWs8" id="cp" role="3cqZAp">
+          <node concept="3KbdKl" id="2w" role="3KbHQx">
+            <node concept="3clFbS" id="ci" role="3Kbo56">
+              <node concept="3clFbJ" id="ck" role="3cqZAp">
+                <node concept="3clFbS" id="cm" role="3clFbx">
+                  <node concept="3cpWs8" id="co" role="3cqZAp">
                     <node concept="3cpWsn" id="cr" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
                       <node concept="3uibUv" id="cs" role="1tU5fm">
@@ -2259,4951 +2253,4952 @@
                       </node>
                     </node>
                   </node>
+                  <node concept="3clFbF" id="cp" role="3cqZAp">
+                    <node concept="2OqwBi" id="cv" role="3clFbG">
+                      <node concept="37vLTw" id="cw" role="2Oq$k0">
+                        <ref role="3cqZAo" node="cr" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="cx" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294300619" />
+                        <node concept="Xl_RD" id="cy" role="37wK5m">
+                          <property role="Xl_RC" value="margin-right" />
+                          <uo k="s:originTrace" v="n:2728748097294300619" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                   <node concept="3clFbF" id="cq" role="3cqZAp">
-                    <node concept="37vLTI" id="cv" role="3clFbG">
-                      <node concept="2OqwBi" id="cw" role="37vLTx">
-                        <node concept="37vLTw" id="cy" role="2Oq$k0">
+                    <node concept="37vLTI" id="cz" role="3clFbG">
+                      <node concept="2OqwBi" id="c$" role="37vLTx">
+                        <node concept="37vLTw" id="cA" role="2Oq$k0">
                           <ref role="3cqZAo" node="cr" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="cz" role="2OqNvi">
+                        <node concept="liA8E" id="cB" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="cx" role="37vLTJ">
-                        <ref role="3cqZAo" node="s" resolve="props_StringStyle" />
+                      <node concept="37vLTw" id="c_" role="37vLTJ">
+                        <ref role="3cqZAo" node="r" resolve="props_MarginRightStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="co" role="3clFbw">
-                  <node concept="10Nm6u" id="c$" role="3uHU7w" />
-                  <node concept="37vLTw" id="c_" role="3uHU7B">
-                    <ref role="3cqZAo" node="s" resolve="props_StringStyle" />
+                <node concept="3clFbC" id="cn" role="3clFbw">
+                  <node concept="10Nm6u" id="cC" role="3uHU7w" />
+                  <node concept="37vLTw" id="cD" role="3uHU7B">
+                    <ref role="3cqZAo" node="r" resolve="props_MarginRightStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="cm" role="3cqZAp">
-                <node concept="37vLTw" id="cA" role="3cqZAk">
-                  <ref role="3cqZAo" node="s" resolve="props_StringStyle" />
+              <node concept="3cpWs6" id="cl" role="3cqZAp">
+                <node concept="37vLTw" id="cE" role="3cqZAk">
+                  <ref role="3cqZAo" node="r" resolve="props_MarginRightStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="ck" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eJ" resolve="StringStyle" />
+            <node concept="10M0yZ" id="cj" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hs" resolve="MarginRightStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="2g" role="3KbHQx">
-            <node concept="3clFbS" id="cB" role="3Kbo56">
-              <node concept="3clFbJ" id="cD" role="3cqZAp">
-                <node concept="3clFbS" id="cF" role="3clFbx">
-                  <node concept="3cpWs8" id="cH" role="3cqZAp">
-                    <node concept="3cpWsn" id="cK" role="3cpWs9">
+          <node concept="3KbdKl" id="2x" role="3KbHQx">
+            <node concept="3clFbS" id="cF" role="3Kbo56">
+              <node concept="3clFbJ" id="cH" role="3cqZAp">
+                <node concept="3clFbS" id="cJ" role="3clFbx">
+                  <node concept="3cpWs8" id="cL" role="3cqZAp">
+                    <node concept="3cpWsn" id="cO" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="cL" role="1tU5fm">
+                      <node concept="3uibUv" id="cP" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="cM" role="33vP2m">
-                        <node concept="1pGfFk" id="cN" role="2ShVmc">
+                      <node concept="2ShNRf" id="cQ" role="33vP2m">
+                        <node concept="1pGfFk" id="cR" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="cI" role="3cqZAp">
-                    <node concept="2OqwBi" id="cO" role="3clFbG">
-                      <node concept="37vLTw" id="cP" role="2Oq$k0">
-                        <ref role="3cqZAo" node="cK" resolve="cpb" />
+                  <node concept="3clFbF" id="cM" role="3cqZAp">
+                    <node concept="2OqwBi" id="cS" role="3clFbG">
+                      <node concept="37vLTw" id="cT" role="2Oq$k0">
+                        <ref role="3cqZAo" node="cO" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="cQ" role="2OqNvi">
+                      <node concept="liA8E" id="cU" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294685743" />
+                        <node concept="Xl_RD" id="cV" role="37wK5m">
+                          <property role="Xl_RC" value="margin" />
+                          <uo k="s:originTrace" v="n:2728748097294685743" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="cN" role="3cqZAp">
+                    <node concept="37vLTI" id="cW" role="3clFbG">
+                      <node concept="2OqwBi" id="cX" role="37vLTx">
+                        <node concept="37vLTw" id="cZ" role="2Oq$k0">
+                          <ref role="3cqZAo" node="cO" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="d0" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="cY" role="37vLTJ">
+                        <ref role="3cqZAo" node="s" resolve="props_MarginStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="cK" role="3clFbw">
+                  <node concept="10Nm6u" id="d1" role="3uHU7w" />
+                  <node concept="37vLTw" id="d2" role="3uHU7B">
+                    <ref role="3cqZAo" node="s" resolve="props_MarginStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="cI" role="3cqZAp">
+                <node concept="37vLTw" id="d3" role="3cqZAk">
+                  <ref role="3cqZAo" node="s" resolve="props_MarginStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="cG" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ht" resolve="MarginStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2y" role="3KbHQx">
+            <node concept="3clFbS" id="d4" role="3Kbo56">
+              <node concept="3clFbJ" id="d6" role="3cqZAp">
+                <node concept="3clFbS" id="d8" role="3clFbx">
+                  <node concept="3cpWs8" id="da" role="3cqZAp">
+                    <node concept="3cpWsn" id="dd" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="de" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="df" role="33vP2m">
+                        <node concept="1pGfFk" id="dg" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="db" role="3cqZAp">
+                    <node concept="2OqwBi" id="dh" role="3clFbG">
+                      <node concept="37vLTw" id="di" role="2Oq$k0">
+                        <ref role="3cqZAo" node="dd" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="dj" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294254141" />
+                        <node concept="Xl_RD" id="dk" role="37wK5m">
+                          <property role="Xl_RC" value="margin-top" />
+                          <uo k="s:originTrace" v="n:2728748097294254141" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="dc" role="3cqZAp">
+                    <node concept="37vLTI" id="dl" role="3clFbG">
+                      <node concept="2OqwBi" id="dm" role="37vLTx">
+                        <node concept="37vLTw" id="do" role="2Oq$k0">
+                          <ref role="3cqZAo" node="dd" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="dp" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="dn" role="37vLTJ">
+                        <ref role="3cqZAo" node="t" resolve="props_MarginTopStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="d9" role="3clFbw">
+                  <node concept="10Nm6u" id="dq" role="3uHU7w" />
+                  <node concept="37vLTw" id="dr" role="3uHU7B">
+                    <ref role="3cqZAo" node="t" resolve="props_MarginTopStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="d7" role="3cqZAp">
+                <node concept="37vLTw" id="ds" role="3cqZAk">
+                  <ref role="3cqZAo" node="t" resolve="props_MarginTopStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="d5" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hu" resolve="MarginTopStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2z" role="3KbHQx">
+            <node concept="3clFbS" id="dt" role="3Kbo56">
+              <node concept="3clFbJ" id="dv" role="3cqZAp">
+                <node concept="3clFbS" id="dx" role="3clFbx">
+                  <node concept="3cpWs8" id="dz" role="3cqZAp">
+                    <node concept="3cpWsn" id="dA" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="dB" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="dC" role="33vP2m">
+                        <node concept="1pGfFk" id="dD" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="d$" role="3cqZAp">
+                    <node concept="2OqwBi" id="dE" role="3clFbG">
+                      <node concept="37vLTw" id="dF" role="2Oq$k0">
+                        <ref role="3cqZAo" node="dA" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="dG" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294684357" />
+                        <node concept="Xl_RD" id="dH" role="37wK5m">
+                          <property role="Xl_RC" value="overflow-x" />
+                          <uo k="s:originTrace" v="n:2728748097294684357" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="d_" role="3cqZAp">
+                    <node concept="37vLTI" id="dI" role="3clFbG">
+                      <node concept="2OqwBi" id="dJ" role="37vLTx">
+                        <node concept="37vLTw" id="dL" role="2Oq$k0">
+                          <ref role="3cqZAo" node="dA" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="dM" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="dK" role="37vLTJ">
+                        <ref role="3cqZAo" node="u" resolve="props_OverflowXStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="dy" role="3clFbw">
+                  <node concept="10Nm6u" id="dN" role="3uHU7w" />
+                  <node concept="37vLTw" id="dO" role="3uHU7B">
+                    <ref role="3cqZAo" node="u" resolve="props_OverflowXStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="dw" role="3cqZAp">
+                <node concept="37vLTw" id="dP" role="3cqZAk">
+                  <ref role="3cqZAo" node="u" resolve="props_OverflowXStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="du" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hv" resolve="OverflowXStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2$" role="3KbHQx">
+            <node concept="3clFbS" id="dQ" role="3Kbo56">
+              <node concept="3clFbJ" id="dS" role="3cqZAp">
+                <node concept="3clFbS" id="dU" role="3clFbx">
+                  <node concept="3cpWs8" id="dW" role="3cqZAp">
+                    <node concept="3cpWsn" id="dZ" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="e0" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="e1" role="33vP2m">
+                        <node concept="1pGfFk" id="e2" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="dX" role="3cqZAp">
+                    <node concept="2OqwBi" id="e3" role="3clFbG">
+                      <node concept="37vLTw" id="e4" role="2Oq$k0">
+                        <ref role="3cqZAo" node="dZ" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="e5" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294685078" />
+                        <node concept="Xl_RD" id="e6" role="37wK5m">
+                          <property role="Xl_RC" value="overflow-y" />
+                          <uo k="s:originTrace" v="n:2728748097294685078" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="dY" role="3cqZAp">
+                    <node concept="37vLTI" id="e7" role="3clFbG">
+                      <node concept="2OqwBi" id="e8" role="37vLTx">
+                        <node concept="37vLTw" id="ea" role="2Oq$k0">
+                          <ref role="3cqZAo" node="dZ" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="eb" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="e9" role="37vLTJ">
+                        <ref role="3cqZAo" node="v" resolve="props_OverflowYStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="dV" role="3clFbw">
+                  <node concept="10Nm6u" id="ec" role="3uHU7w" />
+                  <node concept="37vLTw" id="ed" role="3uHU7B">
+                    <ref role="3cqZAo" node="v" resolve="props_OverflowYStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="dT" role="3cqZAp">
+                <node concept="37vLTw" id="ee" role="3cqZAk">
+                  <ref role="3cqZAo" node="v" resolve="props_OverflowYStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="dR" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hw" resolve="OverflowYStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2_" role="3KbHQx">
+            <node concept="3clFbS" id="ef" role="3Kbo56">
+              <node concept="3clFbJ" id="eh" role="3cqZAp">
+                <node concept="3clFbS" id="ej" role="3clFbx">
+                  <node concept="3cpWs8" id="el" role="3cqZAp">
+                    <node concept="3cpWsn" id="eo" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="ep" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="eq" role="33vP2m">
+                        <node concept="1pGfFk" id="er" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="em" role="3cqZAp">
+                    <node concept="2OqwBi" id="es" role="3clFbG">
+                      <node concept="37vLTw" id="et" role="2Oq$k0">
+                        <ref role="3cqZAo" node="eo" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="eu" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294412051" />
+                        <node concept="Xl_RD" id="ev" role="37wK5m">
+                          <property role="Xl_RC" value="push-x" />
+                          <uo k="s:originTrace" v="n:2728748097294412051" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="en" role="3cqZAp">
+                    <node concept="37vLTI" id="ew" role="3clFbG">
+                      <node concept="2OqwBi" id="ex" role="37vLTx">
+                        <node concept="37vLTw" id="ez" role="2Oq$k0">
+                          <ref role="3cqZAo" node="eo" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="e$" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="ey" role="37vLTJ">
+                        <ref role="3cqZAo" node="w" resolve="props_PushXStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="ek" role="3clFbw">
+                  <node concept="10Nm6u" id="e_" role="3uHU7w" />
+                  <node concept="37vLTw" id="eA" role="3uHU7B">
+                    <ref role="3cqZAo" node="w" resolve="props_PushXStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="ei" role="3cqZAp">
+                <node concept="37vLTw" id="eB" role="3cqZAk">
+                  <ref role="3cqZAo" node="w" resolve="props_PushXStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="eg" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hx" resolve="PushXStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2A" role="3KbHQx">
+            <node concept="3clFbS" id="eC" role="3Kbo56">
+              <node concept="3clFbJ" id="eE" role="3cqZAp">
+                <node concept="3clFbS" id="eG" role="3clFbx">
+                  <node concept="3cpWs8" id="eI" role="3cqZAp">
+                    <node concept="3cpWsn" id="eL" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="eM" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="eN" role="33vP2m">
+                        <node concept="1pGfFk" id="eO" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="eJ" role="3cqZAp">
+                    <node concept="2OqwBi" id="eP" role="3clFbG">
+                      <node concept="37vLTw" id="eQ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="eL" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="eR" role="2OqNvi">
+                        <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
+                        <uo k="s:originTrace" v="n:2728748097294412708" />
+                        <node concept="Xl_RD" id="eS" role="37wK5m">
+                          <property role="Xl_RC" value="push-y" />
+                          <uo k="s:originTrace" v="n:2728748097294412708" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="eK" role="3cqZAp">
+                    <node concept="37vLTI" id="eT" role="3clFbG">
+                      <node concept="2OqwBi" id="eU" role="37vLTx">
+                        <node concept="37vLTw" id="eW" role="2Oq$k0">
+                          <ref role="3cqZAo" node="eL" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="eX" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="eV" role="37vLTJ">
+                        <ref role="3cqZAo" node="x" resolve="props_PushYStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="eH" role="3clFbw">
+                  <node concept="10Nm6u" id="eY" role="3uHU7w" />
+                  <node concept="37vLTw" id="eZ" role="3uHU7B">
+                    <ref role="3cqZAo" node="x" resolve="props_PushYStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="eF" role="3cqZAp">
+                <node concept="37vLTw" id="f0" role="3cqZAk">
+                  <ref role="3cqZAo" node="x" resolve="props_PushYStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="eD" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hy" resolve="PushYStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2B" role="3KbHQx">
+            <node concept="3clFbS" id="f1" role="3Kbo56">
+              <node concept="3clFbJ" id="f3" role="3cqZAp">
+                <node concept="3clFbS" id="f5" role="3clFbx">
+                  <node concept="3cpWs8" id="f7" role="3cqZAp">
+                    <node concept="3cpWsn" id="f9" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="fa" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="fb" role="33vP2m">
+                        <node concept="1pGfFk" id="fc" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="f8" role="3cqZAp">
+                    <node concept="37vLTI" id="fd" role="3clFbG">
+                      <node concept="2OqwBi" id="fe" role="37vLTx">
+                        <node concept="37vLTw" id="fg" role="2Oq$k0">
+                          <ref role="3cqZAo" node="f9" resolve="cpb" />
+                        </node>
+                        <node concept="liA8E" id="fh" role="2OqNvi">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="ff" role="37vLTJ">
+                        <ref role="3cqZAo" node="y" resolve="props_StringStyle" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbC" id="f6" role="3clFbw">
+                  <node concept="10Nm6u" id="fi" role="3uHU7w" />
+                  <node concept="37vLTw" id="fj" role="3uHU7B">
+                    <ref role="3cqZAo" node="y" resolve="props_StringStyle" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs6" id="f4" role="3cqZAp">
+                <node concept="37vLTw" id="fk" role="3cqZAk">
+                  <ref role="3cqZAo" node="y" resolve="props_StringStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="f2" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hz" resolve="StringStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="2C" role="3KbHQx">
+            <node concept="3clFbS" id="fl" role="3Kbo56">
+              <node concept="3clFbJ" id="fn" role="3cqZAp">
+                <node concept="3clFbS" id="fp" role="3clFbx">
+                  <node concept="3cpWs8" id="fr" role="3cqZAp">
+                    <node concept="3cpWsn" id="fu" role="3cpWs9">
+                      <property role="TrG5h" value="cpb" />
+                      <node concept="3uibUv" id="fv" role="1tU5fm">
+                        <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
+                      </node>
+                      <node concept="2ShNRf" id="fw" role="33vP2m">
+                        <node concept="1pGfFk" id="fx" role="2ShVmc">
+                          <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="fs" role="3cqZAp">
+                    <node concept="2OqwBi" id="fy" role="3clFbG">
+                      <node concept="37vLTw" id="fz" role="2Oq$k0">
+                        <ref role="3cqZAo" node="fu" resolve="cpb" />
+                      </node>
+                      <node concept="liA8E" id="f$" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:4159435463405238565" />
-                        <node concept="Xl_RD" id="cR" role="37wK5m">
+                        <node concept="Xl_RD" id="f_" role="37wK5m">
                           <property role="Xl_RC" value="topDownLayout" />
                           <uo k="s:originTrace" v="n:4159435463405238565" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="cJ" role="3cqZAp">
-                    <node concept="37vLTI" id="cS" role="3clFbG">
-                      <node concept="2OqwBi" id="cT" role="37vLTx">
-                        <node concept="37vLTw" id="cV" role="2Oq$k0">
-                          <ref role="3cqZAo" node="cK" resolve="cpb" />
+                  <node concept="3clFbF" id="ft" role="3cqZAp">
+                    <node concept="37vLTI" id="fA" role="3clFbG">
+                      <node concept="2OqwBi" id="fB" role="37vLTx">
+                        <node concept="37vLTw" id="fD" role="2Oq$k0">
+                          <ref role="3cqZAo" node="fu" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="cW" role="2OqNvi">
+                        <node concept="liA8E" id="fE" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="cU" role="37vLTJ">
-                        <ref role="3cqZAo" node="t" resolve="props_TopDownLayoutCell" />
+                      <node concept="37vLTw" id="fC" role="37vLTJ">
+                        <ref role="3cqZAo" node="z" resolve="props_TopDownLayoutCell" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="cG" role="3clFbw">
-                  <node concept="10Nm6u" id="cX" role="3uHU7w" />
-                  <node concept="37vLTw" id="cY" role="3uHU7B">
-                    <ref role="3cqZAo" node="t" resolve="props_TopDownLayoutCell" />
+                <node concept="3clFbC" id="fq" role="3clFbw">
+                  <node concept="10Nm6u" id="fF" role="3uHU7w" />
+                  <node concept="37vLTw" id="fG" role="3uHU7B">
+                    <ref role="3cqZAo" node="z" resolve="props_TopDownLayoutCell" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="cE" role="3cqZAp">
-                <node concept="37vLTw" id="cZ" role="3cqZAk">
-                  <ref role="3cqZAo" node="t" resolve="props_TopDownLayoutCell" />
+              <node concept="3cpWs6" id="fo" role="3cqZAp">
+                <node concept="37vLTw" id="fH" role="3cqZAk">
+                  <ref role="3cqZAo" node="z" resolve="props_TopDownLayoutCell" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="cC" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eK" resolve="TopDownLayoutCell" />
+            <node concept="10M0yZ" id="fm" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h$" resolve="TopDownLayoutCell" />
             </node>
           </node>
-          <node concept="3KbdKl" id="2h" role="3KbHQx">
-            <node concept="3clFbS" id="d0" role="3Kbo56">
-              <node concept="3clFbJ" id="d2" role="3cqZAp">
-                <node concept="3clFbS" id="d4" role="3clFbx">
-                  <node concept="3cpWs8" id="d6" role="3cqZAp">
-                    <node concept="3cpWsn" id="d9" role="3cpWs9">
+          <node concept="3KbdKl" id="2D" role="3KbHQx">
+            <node concept="3clFbS" id="fI" role="3Kbo56">
+              <node concept="3clFbJ" id="fK" role="3cqZAp">
+                <node concept="3clFbS" id="fM" role="3clFbx">
+                  <node concept="3cpWs8" id="fO" role="3cqZAp">
+                    <node concept="3cpWsn" id="fR" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="da" role="1tU5fm">
+                      <node concept="3uibUv" id="fS" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="db" role="33vP2m">
-                        <node concept="1pGfFk" id="dc" role="2ShVmc">
+                      <node concept="2ShNRf" id="fT" role="33vP2m">
+                        <node concept="1pGfFk" id="fU" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="d7" role="3cqZAp">
-                    <node concept="2OqwBi" id="dd" role="3clFbG">
-                      <node concept="37vLTw" id="de" role="2Oq$k0">
-                        <ref role="3cqZAo" node="d9" resolve="cpb" />
+                  <node concept="3clFbF" id="fP" role="3cqZAp">
+                    <node concept="2OqwBi" id="fV" role="3clFbG">
+                      <node concept="37vLTw" id="fW" role="2Oq$k0">
+                        <ref role="3cqZAo" node="fR" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="df" role="2OqNvi">
+                      <node concept="liA8E" id="fX" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:8304752469786031156" />
-                        <node concept="Xl_RD" id="dg" role="37wK5m">
+                        <node concept="Xl_RD" id="fY" role="37wK5m">
                           <property role="Xl_RC" value="vertical-line" />
                           <uo k="s:originTrace" v="n:8304752469786031156" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="d8" role="3cqZAp">
-                    <node concept="37vLTI" id="dh" role="3clFbG">
-                      <node concept="2OqwBi" id="di" role="37vLTx">
-                        <node concept="37vLTw" id="dk" role="2Oq$k0">
-                          <ref role="3cqZAo" node="d9" resolve="cpb" />
+                  <node concept="3clFbF" id="fQ" role="3cqZAp">
+                    <node concept="37vLTI" id="fZ" role="3clFbG">
+                      <node concept="2OqwBi" id="g0" role="37vLTx">
+                        <node concept="37vLTw" id="g2" role="2Oq$k0">
+                          <ref role="3cqZAo" node="fR" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="dl" role="2OqNvi">
+                        <node concept="liA8E" id="g3" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="dj" role="37vLTJ">
-                        <ref role="3cqZAo" node="u" resolve="props_VerticalLineCell" />
+                      <node concept="37vLTw" id="g1" role="37vLTJ">
+                        <ref role="3cqZAo" node="$" resolve="props_VerticalLineCell" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="d5" role="3clFbw">
-                  <node concept="10Nm6u" id="dm" role="3uHU7w" />
-                  <node concept="37vLTw" id="dn" role="3uHU7B">
-                    <ref role="3cqZAo" node="u" resolve="props_VerticalLineCell" />
+                <node concept="3clFbC" id="fN" role="3clFbw">
+                  <node concept="10Nm6u" id="g4" role="3uHU7w" />
+                  <node concept="37vLTw" id="g5" role="3uHU7B">
+                    <ref role="3cqZAo" node="$" resolve="props_VerticalLineCell" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="d3" role="3cqZAp">
-                <node concept="37vLTw" id="do" role="3cqZAk">
-                  <ref role="3cqZAo" node="u" resolve="props_VerticalLineCell" />
+              <node concept="3cpWs6" id="fL" role="3cqZAp">
+                <node concept="37vLTw" id="g6" role="3cqZAk">
+                  <ref role="3cqZAo" node="$" resolve="props_VerticalLineCell" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="d1" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eL" resolve="VerticalLineCell" />
+            <node concept="10M0yZ" id="fJ" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h_" resolve="VerticalLineCell" />
             </node>
           </node>
-          <node concept="3KbdKl" id="2i" role="3KbHQx">
-            <node concept="3clFbS" id="dp" role="3Kbo56">
-              <node concept="3clFbJ" id="dr" role="3cqZAp">
-                <node concept="3clFbS" id="dt" role="3clFbx">
-                  <node concept="3cpWs8" id="dv" role="3cqZAp">
-                    <node concept="3cpWsn" id="dy" role="3cpWs9">
+          <node concept="3KbdKl" id="2E" role="3KbHQx">
+            <node concept="3clFbS" id="g7" role="3Kbo56">
+              <node concept="3clFbJ" id="g9" role="3cqZAp">
+                <node concept="3clFbS" id="gb" role="3clFbx">
+                  <node concept="3cpWs8" id="gd" role="3cqZAp">
+                    <node concept="3cpWsn" id="gg" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="dz" role="1tU5fm">
+                      <node concept="3uibUv" id="gh" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="d$" role="33vP2m">
-                        <node concept="1pGfFk" id="d_" role="2ShVmc">
+                      <node concept="2ShNRf" id="gi" role="33vP2m">
+                        <node concept="1pGfFk" id="gj" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="dw" role="3cqZAp">
-                    <node concept="2OqwBi" id="dA" role="3clFbG">
-                      <node concept="37vLTw" id="dB" role="2Oq$k0">
-                        <ref role="3cqZAo" node="dy" resolve="cpb" />
+                  <node concept="3clFbF" id="ge" role="3cqZAp">
+                    <node concept="2OqwBi" id="gk" role="3clFbG">
+                      <node concept="37vLTw" id="gl" role="2Oq$k0">
+                        <ref role="3cqZAo" node="gg" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="dC" role="2OqNvi">
+                      <node concept="liA8E" id="gm" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:8304752469786524965" />
-                        <node concept="Xl_RD" id="dD" role="37wK5m">
+                        <node concept="Xl_RD" id="gn" role="37wK5m">
                           <property role="Xl_RC" value="vertical-line-color" />
                           <uo k="s:originTrace" v="n:8304752469786524965" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="dx" role="3cqZAp">
-                    <node concept="37vLTI" id="dE" role="3clFbG">
-                      <node concept="2OqwBi" id="dF" role="37vLTx">
-                        <node concept="37vLTw" id="dH" role="2Oq$k0">
-                          <ref role="3cqZAo" node="dy" resolve="cpb" />
+                  <node concept="3clFbF" id="gf" role="3cqZAp">
+                    <node concept="37vLTI" id="go" role="3clFbG">
+                      <node concept="2OqwBi" id="gp" role="37vLTx">
+                        <node concept="37vLTw" id="gr" role="2Oq$k0">
+                          <ref role="3cqZAo" node="gg" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="dI" role="2OqNvi">
+                        <node concept="liA8E" id="gs" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="dG" role="37vLTJ">
-                        <ref role="3cqZAo" node="v" resolve="props_VerticalLineColorStyle" />
+                      <node concept="37vLTw" id="gq" role="37vLTJ">
+                        <ref role="3cqZAo" node="_" resolve="props_VerticalLineColorStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="du" role="3clFbw">
-                  <node concept="10Nm6u" id="dJ" role="3uHU7w" />
-                  <node concept="37vLTw" id="dK" role="3uHU7B">
-                    <ref role="3cqZAo" node="v" resolve="props_VerticalLineColorStyle" />
+                <node concept="3clFbC" id="gc" role="3clFbw">
+                  <node concept="10Nm6u" id="gt" role="3uHU7w" />
+                  <node concept="37vLTw" id="gu" role="3uHU7B">
+                    <ref role="3cqZAo" node="_" resolve="props_VerticalLineColorStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="ds" role="3cqZAp">
-                <node concept="37vLTw" id="dL" role="3cqZAk">
-                  <ref role="3cqZAo" node="v" resolve="props_VerticalLineColorStyle" />
+              <node concept="3cpWs6" id="ga" role="3cqZAp">
+                <node concept="37vLTw" id="gv" role="3cqZAk">
+                  <ref role="3cqZAo" node="_" resolve="props_VerticalLineColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="dq" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eM" resolve="VerticalLineColorStyle" />
+            <node concept="10M0yZ" id="g8" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hA" resolve="VerticalLineColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="2j" role="3KbHQx">
-            <node concept="3clFbS" id="dM" role="3Kbo56">
-              <node concept="3clFbJ" id="dO" role="3cqZAp">
-                <node concept="3clFbS" id="dQ" role="3clFbx">
-                  <node concept="3cpWs8" id="dS" role="3cqZAp">
-                    <node concept="3cpWsn" id="dV" role="3cpWs9">
+          <node concept="3KbdKl" id="2F" role="3KbHQx">
+            <node concept="3clFbS" id="gw" role="3Kbo56">
+              <node concept="3clFbJ" id="gy" role="3cqZAp">
+                <node concept="3clFbS" id="g$" role="3clFbx">
+                  <node concept="3cpWs8" id="gA" role="3cqZAp">
+                    <node concept="3cpWsn" id="gD" role="3cpWs9">
                       <property role="TrG5h" value="cpb" />
-                      <node concept="3uibUv" id="dW" role="1tU5fm">
+                      <node concept="3uibUv" id="gE" role="1tU5fm">
                         <ref role="3uigEE" to="ze1i:~ConceptPresentationBuilder" resolve="ConceptPresentationBuilder" />
                       </node>
-                      <node concept="2ShNRf" id="dX" role="33vP2m">
-                        <node concept="1pGfFk" id="dY" role="2ShVmc">
+                      <node concept="2ShNRf" id="gF" role="33vP2m">
+                        <node concept="1pGfFk" id="gG" role="2ShVmc">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.&lt;init&gt;()" resolve="ConceptPresentationBuilder" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="dT" role="3cqZAp">
-                    <node concept="2OqwBi" id="dZ" role="3clFbG">
-                      <node concept="37vLTw" id="e0" role="2Oq$k0">
-                        <ref role="3cqZAo" node="dV" resolve="cpb" />
+                  <node concept="3clFbF" id="gB" role="3cqZAp">
+                    <node concept="2OqwBi" id="gH" role="3clFbG">
+                      <node concept="37vLTw" id="gI" role="2Oq$k0">
+                        <ref role="3cqZAo" node="gD" resolve="cpb" />
                       </node>
-                      <node concept="liA8E" id="e1" role="2OqNvi">
+                      <node concept="liA8E" id="gJ" role="2OqNvi">
                         <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.rawPresentation(java.lang.String)" resolve="rawPresentation" />
                         <uo k="s:originTrace" v="n:8304752469786516942" />
-                        <node concept="Xl_RD" id="e2" role="37wK5m">
+                        <node concept="Xl_RD" id="gK" role="37wK5m">
                           <property role="Xl_RC" value="vertical-line-width" />
                           <uo k="s:originTrace" v="n:8304752469786516942" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="3clFbF" id="dU" role="3cqZAp">
-                    <node concept="37vLTI" id="e3" role="3clFbG">
-                      <node concept="2OqwBi" id="e4" role="37vLTx">
-                        <node concept="37vLTw" id="e6" role="2Oq$k0">
-                          <ref role="3cqZAo" node="dV" resolve="cpb" />
+                  <node concept="3clFbF" id="gC" role="3cqZAp">
+                    <node concept="37vLTI" id="gL" role="3clFbG">
+                      <node concept="2OqwBi" id="gM" role="37vLTx">
+                        <node concept="37vLTw" id="gO" role="2Oq$k0">
+                          <ref role="3cqZAo" node="gD" resolve="cpb" />
                         </node>
-                        <node concept="liA8E" id="e7" role="2OqNvi">
+                        <node concept="liA8E" id="gP" role="2OqNvi">
                           <ref role="37wK5l" to="ze1i:~ConceptPresentationBuilder.create()" resolve="create" />
                         </node>
                       </node>
-                      <node concept="37vLTw" id="e5" role="37vLTJ">
-                        <ref role="3cqZAo" node="w" resolve="props_VerticalLineWidthStyle" />
+                      <node concept="37vLTw" id="gN" role="37vLTJ">
+                        <ref role="3cqZAo" node="A" resolve="props_VerticalLineWidthStyle" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3clFbC" id="dR" role="3clFbw">
-                  <node concept="10Nm6u" id="e8" role="3uHU7w" />
-                  <node concept="37vLTw" id="e9" role="3uHU7B">
-                    <ref role="3cqZAo" node="w" resolve="props_VerticalLineWidthStyle" />
+                <node concept="3clFbC" id="g_" role="3clFbw">
+                  <node concept="10Nm6u" id="gQ" role="3uHU7w" />
+                  <node concept="37vLTw" id="gR" role="3uHU7B">
+                    <ref role="3cqZAo" node="A" resolve="props_VerticalLineWidthStyle" />
                   </node>
                 </node>
               </node>
-              <node concept="3cpWs6" id="dP" role="3cqZAp">
-                <node concept="37vLTw" id="ea" role="3cqZAk">
-                  <ref role="3cqZAo" node="w" resolve="props_VerticalLineWidthStyle" />
+              <node concept="3cpWs6" id="gz" role="3cqZAp">
+                <node concept="37vLTw" id="gS" role="3cqZAk">
+                  <ref role="3cqZAo" node="A" resolve="props_VerticalLineWidthStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="dN" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eN" resolve="VerticalLineWidthStyle" />
+            <node concept="10M0yZ" id="gx" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hB" resolve="VerticalLineWidthStyle" />
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="1F" role="3cqZAp">
-          <node concept="10Nm6u" id="eb" role="3cqZAk" />
+        <node concept="3cpWs6" id="1X" role="3cqZAp">
+          <node concept="10Nm6u" id="gT" role="3cqZAk" />
         </node>
       </node>
-      <node concept="3uibUv" id="1_" role="3clF45">
+      <node concept="3uibUv" id="1R" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptPresentation" resolve="ConceptPresentation" />
       </node>
-      <node concept="2AHcQZ" id="1A" role="2AJF6D">
+      <node concept="2AHcQZ" id="1S" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
-      <node concept="2AHcQZ" id="1B" role="2AJF6D">
+      <node concept="2AHcQZ" id="1T" role="2AJF6D">
         <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
       </node>
     </node>
   </node>
-  <node concept="39dXUE" id="ec">
-    <node concept="39e2AJ" id="ed" role="39e2AI">
+  <node concept="39dXUE" id="gU">
+    <node concept="39e2AJ" id="gV" role="39e2AI">
       <property role="39e3Y2" value="ConceptPresentationAspectClass" />
-      <node concept="39e2AG" id="ef" role="39e3Y0">
+      <node concept="39e2AG" id="gX" role="39e3Y0">
         <property role="2mV_xN" value="true" />
-        <node concept="39e2AT" id="eg" role="39e2AY">
+        <node concept="39e2AT" id="gY" role="39e2AY">
           <ref role="39e2AS" node="0" resolve="ConceptPresentationAspectImpl" />
         </node>
       </node>
     </node>
-    <node concept="39e2AJ" id="ee" role="39e2AI">
+    <node concept="39e2AJ" id="gW" role="39e2AI">
       <property role="39e3Y2" value="StructureAspectDescriptorCons" />
-      <node concept="39e2AG" id="eh" role="39e3Y0">
+      <node concept="39e2AG" id="gZ" role="39e3Y0">
         <property role="2mV_xN" value="true" />
-        <node concept="39e2AT" id="ei" role="39e2AY">
-          <ref role="39e2AS" node="kr" resolve="StructureAspectDescriptor" />
+        <node concept="39e2AT" id="h0" role="39e2AY">
+          <ref role="39e2AS" node="ob" resolve="StructureAspectDescriptor" />
         </node>
       </node>
     </node>
   </node>
-  <node concept="312cEu" id="ej">
+  <node concept="312cEu" id="h1">
     <property role="TrG5h" value="LanguageConceptSwitch" />
     <property role="1EXbeo" value="true" />
-    <node concept="312cEg" id="ek" role="jymVt">
+    <node concept="312cEg" id="h2" role="jymVt">
       <property role="34CwA1" value="false" />
       <property role="eg7rD" value="false" />
       <property role="TrG5h" value="myIndex" />
       <property role="3TUv4t" value="true" />
-      <node concept="3Tm6S6" id="eV" role="1B3o_S" />
-      <node concept="3uibUv" id="eW" role="1tU5fm">
+      <node concept="3Tm6S6" id="hJ" role="1B3o_S" />
+      <node concept="3uibUv" id="hK" role="1tU5fm">
         <ref role="3uigEE" to="ksn4:~LanguageConceptIndex" resolve="LanguageConceptIndex" />
       </node>
     </node>
-    <node concept="Wx3nA" id="el" role="jymVt">
+    <node concept="Wx3nA" id="h3" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="AlignGroupStyle" />
+      <node concept="3Tm1VV" id="hL" role="1B3o_S" />
+      <node concept="10Oyi0" id="hM" role="1tU5fm" />
+      <node concept="3cmrfG" id="hN" role="33vP2m">
+        <property role="3cmrfH" value="0" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="h4" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="BooleanStyle" />
-      <node concept="3Tm1VV" id="eX" role="1B3o_S" />
-      <node concept="10Oyi0" id="eY" role="1tU5fm" />
-      <node concept="3cmrfG" id="eZ" role="33vP2m">
-        <property role="3cmrfH" value="0" />
+      <node concept="3Tm1VV" id="hO" role="1B3o_S" />
+      <node concept="10Oyi0" id="hP" role="1tU5fm" />
+      <node concept="3cmrfG" id="hQ" role="33vP2m">
+        <property role="3cmrfH" value="1" />
       </node>
     </node>
-    <node concept="Wx3nA" id="em" role="jymVt">
+    <node concept="Wx3nA" id="h5" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="BorderColorStyle" />
-      <node concept="3Tm1VV" id="f0" role="1B3o_S" />
-      <node concept="10Oyi0" id="f1" role="1tU5fm" />
-      <node concept="3cmrfG" id="f2" role="33vP2m">
-        <property role="3cmrfH" value="1" />
+      <node concept="3Tm1VV" id="hR" role="1B3o_S" />
+      <node concept="10Oyi0" id="hS" role="1tU5fm" />
+      <node concept="3cmrfG" id="hT" role="33vP2m">
+        <property role="3cmrfH" value="2" />
       </node>
     </node>
-    <node concept="Wx3nA" id="en" role="jymVt">
+    <node concept="Wx3nA" id="h6" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="BorderSizeStyle" />
-      <node concept="3Tm1VV" id="f3" role="1B3o_S" />
-      <node concept="10Oyi0" id="f4" role="1tU5fm" />
-      <node concept="3cmrfG" id="f5" role="33vP2m">
-        <property role="3cmrfH" value="2" />
+      <node concept="3Tm1VV" id="hU" role="1B3o_S" />
+      <node concept="10Oyi0" id="hV" role="1tU5fm" />
+      <node concept="3cmrfG" id="hW" role="33vP2m">
+        <property role="3cmrfH" value="3" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eo" role="jymVt">
+    <node concept="Wx3nA" id="h7" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="ColorStyle" />
-      <node concept="3Tm1VV" id="f6" role="1B3o_S" />
-      <node concept="10Oyi0" id="f7" role="1tU5fm" />
-      <node concept="3cmrfG" id="f8" role="33vP2m">
-        <property role="3cmrfH" value="3" />
+      <node concept="3Tm1VV" id="hX" role="1B3o_S" />
+      <node concept="10Oyi0" id="hY" role="1tU5fm" />
+      <node concept="3cmrfG" id="hZ" role="33vP2m">
+        <property role="3cmrfH" value="4" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ep" role="jymVt">
+    <node concept="Wx3nA" id="h8" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="FontFamilyStyle" />
-      <node concept="3Tm1VV" id="f9" role="1B3o_S" />
-      <node concept="10Oyi0" id="fa" role="1tU5fm" />
-      <node concept="3cmrfG" id="fb" role="33vP2m">
-        <property role="3cmrfH" value="4" />
+      <node concept="3Tm1VV" id="i0" role="1B3o_S" />
+      <node concept="10Oyi0" id="i1" role="1tU5fm" />
+      <node concept="3cmrfG" id="i2" role="33vP2m">
+        <property role="3cmrfH" value="5" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eq" role="jymVt">
+    <node concept="Wx3nA" id="h9" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="FullWidthRootStyle" />
-      <node concept="3Tm1VV" id="fc" role="1B3o_S" />
-      <node concept="10Oyi0" id="fd" role="1tU5fm" />
-      <node concept="3cmrfG" id="fe" role="33vP2m">
-        <property role="3cmrfH" value="5" />
+      <node concept="3Tm1VV" id="i3" role="1B3o_S" />
+      <node concept="10Oyi0" id="i4" role="1tU5fm" />
+      <node concept="3cmrfG" id="i5" role="33vP2m">
+        <property role="3cmrfH" value="6" />
       </node>
     </node>
-    <node concept="Wx3nA" id="er" role="jymVt">
+    <node concept="Wx3nA" id="ha" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GridLayoutColumnSpanStyle" />
-      <node concept="3Tm1VV" id="ff" role="1B3o_S" />
-      <node concept="10Oyi0" id="fg" role="1tU5fm" />
-      <node concept="3cmrfG" id="fh" role="33vP2m">
-        <property role="3cmrfH" value="6" />
+      <node concept="3Tm1VV" id="i6" role="1B3o_S" />
+      <node concept="10Oyi0" id="i7" role="1tU5fm" />
+      <node concept="3cmrfG" id="i8" role="33vP2m">
+        <property role="3cmrfH" value="7" />
       </node>
     </node>
-    <node concept="Wx3nA" id="es" role="jymVt">
+    <node concept="Wx3nA" id="hb" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GridLayoutFlattenStyle" />
-      <node concept="3Tm1VV" id="fi" role="1B3o_S" />
-      <node concept="10Oyi0" id="fj" role="1tU5fm" />
-      <node concept="3cmrfG" id="fk" role="33vP2m">
-        <property role="3cmrfH" value="7" />
+      <node concept="3Tm1VV" id="i9" role="1B3o_S" />
+      <node concept="10Oyi0" id="ia" role="1tU5fm" />
+      <node concept="3cmrfG" id="ib" role="33vP2m">
+        <property role="3cmrfH" value="8" />
       </node>
     </node>
-    <node concept="Wx3nA" id="et" role="jymVt">
+    <node concept="Wx3nA" id="hc" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GridLayoutRowSpanStyle" />
-      <node concept="3Tm1VV" id="fl" role="1B3o_S" />
-      <node concept="10Oyi0" id="fm" role="1tU5fm" />
-      <node concept="3cmrfG" id="fn" role="33vP2m">
-        <property role="3cmrfH" value="8" />
+      <node concept="3Tm1VV" id="ic" role="1B3o_S" />
+      <node concept="10Oyi0" id="id" role="1tU5fm" />
+      <node concept="3cmrfG" id="ie" role="33vP2m">
+        <property role="3cmrfH" value="9" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eu" role="jymVt">
+    <node concept="Wx3nA" id="hd" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GridLayoutWithFlattenSupport" />
-      <node concept="3Tm1VV" id="fo" role="1B3o_S" />
-      <node concept="10Oyi0" id="fp" role="1tU5fm" />
-      <node concept="3cmrfG" id="fq" role="33vP2m">
-        <property role="3cmrfH" value="9" />
+      <node concept="3Tm1VV" id="if" role="1B3o_S" />
+      <node concept="10Oyi0" id="ig" role="1tU5fm" />
+      <node concept="3cmrfG" id="ih" role="33vP2m">
+        <property role="3cmrfH" value="10" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ev" role="jymVt">
+    <node concept="Wx3nA" id="he" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GrowXStyle" />
-      <node concept="3Tm1VV" id="fr" role="1B3o_S" />
-      <node concept="10Oyi0" id="fs" role="1tU5fm" />
-      <node concept="3cmrfG" id="ft" role="33vP2m">
-        <property role="3cmrfH" value="10" />
+      <node concept="3Tm1VV" id="ii" role="1B3o_S" />
+      <node concept="10Oyi0" id="ij" role="1tU5fm" />
+      <node concept="3cmrfG" id="ik" role="33vP2m">
+        <property role="3cmrfH" value="11" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ew" role="jymVt">
+    <node concept="Wx3nA" id="hf" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="GrowYStyle" />
-      <node concept="3Tm1VV" id="fu" role="1B3o_S" />
-      <node concept="10Oyi0" id="fv" role="1tU5fm" />
-      <node concept="3cmrfG" id="fw" role="33vP2m">
-        <property role="3cmrfH" value="11" />
+      <node concept="3Tm1VV" id="il" role="1B3o_S" />
+      <node concept="10Oyi0" id="im" role="1tU5fm" />
+      <node concept="3cmrfG" id="in" role="33vP2m">
+        <property role="3cmrfH" value="12" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ex" role="jymVt">
+    <node concept="Wx3nA" id="hg" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="HorizontalLineCell" />
-      <node concept="3Tm1VV" id="fx" role="1B3o_S" />
-      <node concept="10Oyi0" id="fy" role="1tU5fm" />
-      <node concept="3cmrfG" id="fz" role="33vP2m">
-        <property role="3cmrfH" value="12" />
+      <node concept="3Tm1VV" id="io" role="1B3o_S" />
+      <node concept="10Oyi0" id="ip" role="1tU5fm" />
+      <node concept="3cmrfG" id="iq" role="33vP2m">
+        <property role="3cmrfH" value="13" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ey" role="jymVt">
+    <node concept="Wx3nA" id="hh" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="HorizontalLineColorStyle" />
-      <node concept="3Tm1VV" id="f$" role="1B3o_S" />
-      <node concept="10Oyi0" id="f_" role="1tU5fm" />
-      <node concept="3cmrfG" id="fA" role="33vP2m">
-        <property role="3cmrfH" value="13" />
+      <node concept="3Tm1VV" id="ir" role="1B3o_S" />
+      <node concept="10Oyi0" id="is" role="1tU5fm" />
+      <node concept="3cmrfG" id="it" role="33vP2m">
+        <property role="3cmrfH" value="14" />
       </node>
     </node>
-    <node concept="Wx3nA" id="ez" role="jymVt">
+    <node concept="Wx3nA" id="hi" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="HorzontalLineWidthStyle" />
-      <node concept="3Tm1VV" id="fB" role="1B3o_S" />
-      <node concept="10Oyi0" id="fC" role="1tU5fm" />
-      <node concept="3cmrfG" id="fD" role="33vP2m">
-        <property role="3cmrfH" value="14" />
+      <node concept="3Tm1VV" id="iu" role="1B3o_S" />
+      <node concept="10Oyi0" id="iv" role="1tU5fm" />
+      <node concept="3cmrfG" id="iw" role="33vP2m">
+        <property role="3cmrfH" value="15" />
       </node>
     </node>
-    <node concept="Wx3nA" id="e$" role="jymVt">
+    <node concept="Wx3nA" id="hj" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="IUserDefinedStyle" />
-      <node concept="3Tm1VV" id="fE" role="1B3o_S" />
-      <node concept="10Oyi0" id="fF" role="1tU5fm" />
-      <node concept="3cmrfG" id="fG" role="33vP2m">
-        <property role="3cmrfH" value="15" />
+      <node concept="3Tm1VV" id="ix" role="1B3o_S" />
+      <node concept="10Oyi0" id="iy" role="1tU5fm" />
+      <node concept="3cmrfG" id="iz" role="33vP2m">
+        <property role="3cmrfH" value="16" />
       </node>
     </node>
-    <node concept="Wx3nA" id="e_" role="jymVt">
+    <node concept="Wx3nA" id="hk" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="IntegerStyle" />
-      <node concept="3Tm1VV" id="fH" role="1B3o_S" />
-      <node concept="10Oyi0" id="fI" role="1tU5fm" />
-      <node concept="3cmrfG" id="fJ" role="33vP2m">
-        <property role="3cmrfH" value="16" />
+      <node concept="3Tm1VV" id="i$" role="1B3o_S" />
+      <node concept="10Oyi0" id="i_" role="1tU5fm" />
+      <node concept="3cmrfG" id="iA" role="33vP2m">
+        <property role="3cmrfH" value="17" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eA" role="jymVt">
+    <node concept="Wx3nA" id="hl" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="LineBreakAfterStyle" />
+      <node concept="3Tm1VV" id="iB" role="1B3o_S" />
+      <node concept="10Oyi0" id="iC" role="1tU5fm" />
+      <node concept="3cmrfG" id="iD" role="33vP2m">
+        <property role="3cmrfH" value="18" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="hm" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="LineBreakBeforeStyle" />
+      <node concept="3Tm1VV" id="iE" role="1B3o_S" />
+      <node concept="10Oyi0" id="iF" role="1tU5fm" />
+      <node concept="3cmrfG" id="iG" role="33vP2m">
+        <property role="3cmrfH" value="19" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="hn" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="LineBreakBlockStyle" />
+      <node concept="3Tm1VV" id="iH" role="1B3o_S" />
+      <node concept="10Oyi0" id="iI" role="1tU5fm" />
+      <node concept="3cmrfG" id="iJ" role="33vP2m">
+        <property role="3cmrfH" value="20" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="ho" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="LineBreakClosingStyle" />
+      <node concept="3Tm1VV" id="iK" role="1B3o_S" />
+      <node concept="10Oyi0" id="iL" role="1tU5fm" />
+      <node concept="3cmrfG" id="iM" role="33vP2m">
+        <property role="3cmrfH" value="21" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="hp" role="jymVt">
+      <property role="2dlcS1" value="false" />
+      <property role="2dld4O" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="LineBreakGroupStyle" />
+      <node concept="3Tm1VV" id="iN" role="1B3o_S" />
+      <node concept="10Oyi0" id="iO" role="1tU5fm" />
+      <node concept="3cmrfG" id="iP" role="33vP2m">
+        <property role="3cmrfH" value="22" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="hq" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="MarginBottomStyle" />
-      <node concept="3Tm1VV" id="fK" role="1B3o_S" />
-      <node concept="10Oyi0" id="fL" role="1tU5fm" />
-      <node concept="3cmrfG" id="fM" role="33vP2m">
-        <property role="3cmrfH" value="17" />
+      <node concept="3Tm1VV" id="iQ" role="1B3o_S" />
+      <node concept="10Oyi0" id="iR" role="1tU5fm" />
+      <node concept="3cmrfG" id="iS" role="33vP2m">
+        <property role="3cmrfH" value="23" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eB" role="jymVt">
+    <node concept="Wx3nA" id="hr" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="MarginLeftStyle" />
-      <node concept="3Tm1VV" id="fN" role="1B3o_S" />
-      <node concept="10Oyi0" id="fO" role="1tU5fm" />
-      <node concept="3cmrfG" id="fP" role="33vP2m">
-        <property role="3cmrfH" value="18" />
+      <node concept="3Tm1VV" id="iT" role="1B3o_S" />
+      <node concept="10Oyi0" id="iU" role="1tU5fm" />
+      <node concept="3cmrfG" id="iV" role="33vP2m">
+        <property role="3cmrfH" value="24" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eC" role="jymVt">
+    <node concept="Wx3nA" id="hs" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="MarginRightStyle" />
-      <node concept="3Tm1VV" id="fQ" role="1B3o_S" />
-      <node concept="10Oyi0" id="fR" role="1tU5fm" />
-      <node concept="3cmrfG" id="fS" role="33vP2m">
-        <property role="3cmrfH" value="19" />
+      <node concept="3Tm1VV" id="iW" role="1B3o_S" />
+      <node concept="10Oyi0" id="iX" role="1tU5fm" />
+      <node concept="3cmrfG" id="iY" role="33vP2m">
+        <property role="3cmrfH" value="25" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eD" role="jymVt">
+    <node concept="Wx3nA" id="ht" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="MarginStyle" />
-      <node concept="3Tm1VV" id="fT" role="1B3o_S" />
-      <node concept="10Oyi0" id="fU" role="1tU5fm" />
-      <node concept="3cmrfG" id="fV" role="33vP2m">
-        <property role="3cmrfH" value="20" />
+      <node concept="3Tm1VV" id="iZ" role="1B3o_S" />
+      <node concept="10Oyi0" id="j0" role="1tU5fm" />
+      <node concept="3cmrfG" id="j1" role="33vP2m">
+        <property role="3cmrfH" value="26" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eE" role="jymVt">
+    <node concept="Wx3nA" id="hu" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="MarginTopStyle" />
-      <node concept="3Tm1VV" id="fW" role="1B3o_S" />
-      <node concept="10Oyi0" id="fX" role="1tU5fm" />
-      <node concept="3cmrfG" id="fY" role="33vP2m">
-        <property role="3cmrfH" value="21" />
+      <node concept="3Tm1VV" id="j2" role="1B3o_S" />
+      <node concept="10Oyi0" id="j3" role="1tU5fm" />
+      <node concept="3cmrfG" id="j4" role="33vP2m">
+        <property role="3cmrfH" value="27" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eF" role="jymVt">
+    <node concept="Wx3nA" id="hv" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="OverflowXStyle" />
-      <node concept="3Tm1VV" id="fZ" role="1B3o_S" />
-      <node concept="10Oyi0" id="g0" role="1tU5fm" />
-      <node concept="3cmrfG" id="g1" role="33vP2m">
-        <property role="3cmrfH" value="22" />
+      <node concept="3Tm1VV" id="j5" role="1B3o_S" />
+      <node concept="10Oyi0" id="j6" role="1tU5fm" />
+      <node concept="3cmrfG" id="j7" role="33vP2m">
+        <property role="3cmrfH" value="28" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eG" role="jymVt">
+    <node concept="Wx3nA" id="hw" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="OverflowYStyle" />
-      <node concept="3Tm1VV" id="g2" role="1B3o_S" />
-      <node concept="10Oyi0" id="g3" role="1tU5fm" />
-      <node concept="3cmrfG" id="g4" role="33vP2m">
-        <property role="3cmrfH" value="23" />
+      <node concept="3Tm1VV" id="j8" role="1B3o_S" />
+      <node concept="10Oyi0" id="j9" role="1tU5fm" />
+      <node concept="3cmrfG" id="ja" role="33vP2m">
+        <property role="3cmrfH" value="29" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eH" role="jymVt">
+    <node concept="Wx3nA" id="hx" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="PushXStyle" />
-      <node concept="3Tm1VV" id="g5" role="1B3o_S" />
-      <node concept="10Oyi0" id="g6" role="1tU5fm" />
-      <node concept="3cmrfG" id="g7" role="33vP2m">
-        <property role="3cmrfH" value="24" />
+      <node concept="3Tm1VV" id="jb" role="1B3o_S" />
+      <node concept="10Oyi0" id="jc" role="1tU5fm" />
+      <node concept="3cmrfG" id="jd" role="33vP2m">
+        <property role="3cmrfH" value="30" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eI" role="jymVt">
+    <node concept="Wx3nA" id="hy" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="PushYStyle" />
-      <node concept="3Tm1VV" id="g8" role="1B3o_S" />
-      <node concept="10Oyi0" id="g9" role="1tU5fm" />
-      <node concept="3cmrfG" id="ga" role="33vP2m">
-        <property role="3cmrfH" value="25" />
+      <node concept="3Tm1VV" id="je" role="1B3o_S" />
+      <node concept="10Oyi0" id="jf" role="1tU5fm" />
+      <node concept="3cmrfG" id="jg" role="33vP2m">
+        <property role="3cmrfH" value="31" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eJ" role="jymVt">
+    <node concept="Wx3nA" id="hz" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="StringStyle" />
-      <node concept="3Tm1VV" id="gb" role="1B3o_S" />
-      <node concept="10Oyi0" id="gc" role="1tU5fm" />
-      <node concept="3cmrfG" id="gd" role="33vP2m">
-        <property role="3cmrfH" value="26" />
+      <node concept="3Tm1VV" id="jh" role="1B3o_S" />
+      <node concept="10Oyi0" id="ji" role="1tU5fm" />
+      <node concept="3cmrfG" id="jj" role="33vP2m">
+        <property role="3cmrfH" value="32" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eK" role="jymVt">
+    <node concept="Wx3nA" id="h$" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="TopDownLayoutCell" />
-      <node concept="3Tm1VV" id="ge" role="1B3o_S" />
-      <node concept="10Oyi0" id="gf" role="1tU5fm" />
-      <node concept="3cmrfG" id="gg" role="33vP2m">
-        <property role="3cmrfH" value="27" />
+      <node concept="3Tm1VV" id="jk" role="1B3o_S" />
+      <node concept="10Oyi0" id="jl" role="1tU5fm" />
+      <node concept="3cmrfG" id="jm" role="33vP2m">
+        <property role="3cmrfH" value="33" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eL" role="jymVt">
+    <node concept="Wx3nA" id="h_" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="VerticalLineCell" />
-      <node concept="3Tm1VV" id="gh" role="1B3o_S" />
-      <node concept="10Oyi0" id="gi" role="1tU5fm" />
-      <node concept="3cmrfG" id="gj" role="33vP2m">
-        <property role="3cmrfH" value="28" />
+      <node concept="3Tm1VV" id="jn" role="1B3o_S" />
+      <node concept="10Oyi0" id="jo" role="1tU5fm" />
+      <node concept="3cmrfG" id="jp" role="33vP2m">
+        <property role="3cmrfH" value="34" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eM" role="jymVt">
+    <node concept="Wx3nA" id="hA" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="VerticalLineColorStyle" />
-      <node concept="3Tm1VV" id="gk" role="1B3o_S" />
-      <node concept="10Oyi0" id="gl" role="1tU5fm" />
-      <node concept="3cmrfG" id="gm" role="33vP2m">
-        <property role="3cmrfH" value="29" />
+      <node concept="3Tm1VV" id="jq" role="1B3o_S" />
+      <node concept="10Oyi0" id="jr" role="1tU5fm" />
+      <node concept="3cmrfG" id="js" role="33vP2m">
+        <property role="3cmrfH" value="35" />
       </node>
     </node>
-    <node concept="Wx3nA" id="eN" role="jymVt">
+    <node concept="Wx3nA" id="hB" role="jymVt">
       <property role="2dlcS1" value="false" />
       <property role="2dld4O" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="VerticalLineWidthStyle" />
-      <node concept="3Tm1VV" id="gn" role="1B3o_S" />
-      <node concept="10Oyi0" id="go" role="1tU5fm" />
-      <node concept="3cmrfG" id="gp" role="33vP2m">
-        <property role="3cmrfH" value="30" />
+      <node concept="3Tm1VV" id="jt" role="1B3o_S" />
+      <node concept="10Oyi0" id="ju" role="1tU5fm" />
+      <node concept="3cmrfG" id="jv" role="33vP2m">
+        <property role="3cmrfH" value="36" />
       </node>
     </node>
-    <node concept="2tJIrI" id="eO" role="jymVt" />
-    <node concept="3clFbW" id="eP" role="jymVt">
-      <node concept="3cqZAl" id="gq" role="3clF45" />
-      <node concept="3Tm1VV" id="gr" role="1B3o_S" />
-      <node concept="3clFbS" id="gs" role="3clF47">
-        <node concept="3cpWs8" id="gt" role="3cqZAp">
-          <node concept="3cpWsn" id="gY" role="3cpWs9">
+    <node concept="2tJIrI" id="hC" role="jymVt" />
+    <node concept="3clFbW" id="hD" role="jymVt">
+      <node concept="3cqZAl" id="jw" role="3clF45" />
+      <node concept="3Tm1VV" id="jx" role="1B3o_S" />
+      <node concept="3clFbS" id="jy" role="3clF47">
+        <node concept="3cpWs8" id="jz" role="3cqZAp">
+          <node concept="3cpWsn" id="ka" role="3cpWs9">
             <property role="TrG5h" value="builder" />
-            <node concept="3uibUv" id="gZ" role="1tU5fm">
+            <node concept="3uibUv" id="kb" role="1tU5fm">
               <ref role="3uigEE" to="ksn4:~LanguageConceptIndexBuilder" resolve="LanguageConceptIndexBuilder" />
             </node>
-            <node concept="2ShNRf" id="h0" role="33vP2m">
-              <node concept="1pGfFk" id="h1" role="2ShVmc">
+            <node concept="2ShNRf" id="kc" role="33vP2m">
+              <node concept="1pGfFk" id="kd" role="2ShVmc">
                 <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.&lt;init&gt;(long,long)" resolve="LanguageConceptIndexBuilder" />
-                <node concept="11gdke" id="h2" role="37wK5m">
+                <node concept="11gdke" id="ke" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="h3" role="37wK5m">
+                <node concept="11gdke" id="kf" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gu" role="3cqZAp">
-          <node concept="2OqwBi" id="h4" role="3clFbG">
-            <node concept="37vLTw" id="h5" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="j$" role="3cqZAp">
+          <node concept="2OqwBi" id="kg" role="3clFbG">
+            <node concept="37vLTw" id="kh" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="h6" role="2OqNvi">
+            <node concept="liA8E" id="ki" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="h7" role="37wK5m">
+              <node concept="11gdke" id="kj" role="37wK5m">
+                <property role="11gdj1" value="6e881d87ecc1bf37L" />
+              </node>
+              <node concept="37vLTw" id="kk" role="37wK5m">
+                <ref role="3cqZAo" node="h3" resolve="AlignGroupStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="j_" role="3cqZAp">
+          <node concept="2OqwBi" id="kl" role="3clFbG">
+            <node concept="37vLTw" id="km" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="kn" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="ko" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
-              <node concept="37vLTw" id="h8" role="37wK5m">
-                <ref role="3cqZAo" node="el" resolve="BooleanStyle" />
+              <node concept="37vLTw" id="kp" role="37wK5m">
+                <ref role="3cqZAo" node="h4" resolve="BooleanStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gv" role="3cqZAp">
-          <node concept="2OqwBi" id="h9" role="3clFbG">
-            <node concept="37vLTw" id="ha" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jA" role="3cqZAp">
+          <node concept="2OqwBi" id="kq" role="3clFbG">
+            <node concept="37vLTw" id="kr" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hb" role="2OqNvi">
+            <node concept="liA8E" id="ks" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hc" role="37wK5m">
+              <node concept="11gdke" id="kt" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc69d0aL" />
               </node>
-              <node concept="37vLTw" id="hd" role="37wK5m">
-                <ref role="3cqZAo" node="em" resolve="BorderColorStyle" />
+              <node concept="37vLTw" id="ku" role="37wK5m">
+                <ref role="3cqZAo" node="h5" resolve="BorderColorStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gw" role="3cqZAp">
-          <node concept="2OqwBi" id="he" role="3clFbG">
-            <node concept="37vLTw" id="hf" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jB" role="3cqZAp">
+          <node concept="2OqwBi" id="kv" role="3clFbG">
+            <node concept="37vLTw" id="kw" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hg" role="2OqNvi">
+            <node concept="liA8E" id="kx" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hh" role="37wK5m">
+              <node concept="11gdke" id="ky" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5fd29L" />
               </node>
-              <node concept="37vLTw" id="hi" role="37wK5m">
-                <ref role="3cqZAo" node="en" resolve="BorderSizeStyle" />
+              <node concept="37vLTw" id="kz" role="37wK5m">
+                <ref role="3cqZAo" node="h6" resolve="BorderSizeStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gx" role="3cqZAp">
-          <node concept="2OqwBi" id="hj" role="3clFbG">
-            <node concept="37vLTw" id="hk" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jC" role="3cqZAp">
+          <node concept="2OqwBi" id="k$" role="3clFbG">
+            <node concept="37vLTw" id="k_" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hl" role="2OqNvi">
+            <node concept="liA8E" id="kA" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hm" role="37wK5m">
+              <node concept="11gdke" id="kB" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5ffc1L" />
               </node>
-              <node concept="37vLTw" id="hn" role="37wK5m">
-                <ref role="3cqZAo" node="eo" resolve="ColorStyle" />
+              <node concept="37vLTw" id="kC" role="37wK5m">
+                <ref role="3cqZAo" node="h7" resolve="ColorStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gy" role="3cqZAp">
-          <node concept="2OqwBi" id="ho" role="3clFbG">
-            <node concept="37vLTw" id="hp" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jD" role="3cqZAp">
+          <node concept="2OqwBi" id="kD" role="3clFbG">
+            <node concept="37vLTw" id="kE" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hq" role="2OqNvi">
+            <node concept="liA8E" id="kF" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hr" role="37wK5m">
+              <node concept="11gdke" id="kG" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f976e66fL" />
               </node>
-              <node concept="37vLTw" id="hs" role="37wK5m">
-                <ref role="3cqZAo" node="ep" resolve="FontFamilyStyle" />
+              <node concept="37vLTw" id="kH" role="37wK5m">
+                <ref role="3cqZAo" node="h8" resolve="FontFamilyStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gz" role="3cqZAp">
-          <node concept="2OqwBi" id="ht" role="3clFbG">
-            <node concept="37vLTw" id="hu" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jE" role="3cqZAp">
+          <node concept="2OqwBi" id="kI" role="3clFbG">
+            <node concept="37vLTw" id="kJ" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hv" role="2OqNvi">
+            <node concept="liA8E" id="kK" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hw" role="37wK5m">
+              <node concept="11gdke" id="kL" role="37wK5m">
                 <property role="11gdj1" value="6f05f4f4cf139226L" />
               </node>
-              <node concept="37vLTw" id="hx" role="37wK5m">
-                <ref role="3cqZAo" node="eq" resolve="FullWidthRootStyle" />
+              <node concept="37vLTw" id="kM" role="37wK5m">
+                <ref role="3cqZAo" node="h9" resolve="FullWidthRootStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="g$" role="3cqZAp">
-          <node concept="2OqwBi" id="hy" role="3clFbG">
-            <node concept="37vLTw" id="hz" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jF" role="3cqZAp">
+          <node concept="2OqwBi" id="kN" role="3clFbG">
+            <node concept="37vLTw" id="kO" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="h$" role="2OqNvi">
+            <node concept="liA8E" id="kP" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="h_" role="37wK5m">
+              <node concept="11gdke" id="kQ" role="37wK5m">
                 <property role="11gdj1" value="eb2d4ed9360cf67L" />
               </node>
-              <node concept="37vLTw" id="hA" role="37wK5m">
-                <ref role="3cqZAo" node="er" resolve="GridLayoutColumnSpanStyle" />
+              <node concept="37vLTw" id="kR" role="37wK5m">
+                <ref role="3cqZAo" node="ha" resolve="GridLayoutColumnSpanStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="g_" role="3cqZAp">
-          <node concept="2OqwBi" id="hB" role="3clFbG">
-            <node concept="37vLTw" id="hC" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jG" role="3cqZAp">
+          <node concept="2OqwBi" id="kS" role="3clFbG">
+            <node concept="37vLTw" id="kT" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hD" role="2OqNvi">
+            <node concept="liA8E" id="kU" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hE" role="37wK5m">
+              <node concept="11gdke" id="kV" role="37wK5m">
                 <property role="11gdj1" value="7ce91e010a31c676L" />
               </node>
-              <node concept="37vLTw" id="hF" role="37wK5m">
-                <ref role="3cqZAo" node="es" resolve="GridLayoutFlattenStyle" />
+              <node concept="37vLTw" id="kW" role="37wK5m">
+                <ref role="3cqZAo" node="hb" resolve="GridLayoutFlattenStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gA" role="3cqZAp">
-          <node concept="2OqwBi" id="hG" role="3clFbG">
-            <node concept="37vLTw" id="hH" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jH" role="3cqZAp">
+          <node concept="2OqwBi" id="kX" role="3clFbG">
+            <node concept="37vLTw" id="kY" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hI" role="2OqNvi">
+            <node concept="liA8E" id="kZ" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hJ" role="37wK5m">
+              <node concept="11gdke" id="l0" role="37wK5m">
                 <property role="11gdj1" value="eb2d4ed9360d1faL" />
               </node>
-              <node concept="37vLTw" id="hK" role="37wK5m">
-                <ref role="3cqZAo" node="et" resolve="GridLayoutRowSpanStyle" />
+              <node concept="37vLTw" id="l1" role="37wK5m">
+                <ref role="3cqZAo" node="hc" resolve="GridLayoutRowSpanStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gB" role="3cqZAp">
-          <node concept="2OqwBi" id="hL" role="3clFbG">
-            <node concept="37vLTw" id="hM" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jI" role="3cqZAp">
+          <node concept="2OqwBi" id="l2" role="3clFbG">
+            <node concept="37vLTw" id="l3" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hN" role="2OqNvi">
+            <node concept="liA8E" id="l4" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hO" role="37wK5m">
+              <node concept="11gdke" id="l5" role="37wK5m">
                 <property role="11gdj1" value="39b948842e66379dL" />
               </node>
-              <node concept="37vLTw" id="hP" role="37wK5m">
-                <ref role="3cqZAo" node="eu" resolve="GridLayoutWithFlattenSupport" />
+              <node concept="37vLTw" id="l6" role="37wK5m">
+                <ref role="3cqZAo" node="hd" resolve="GridLayoutWithFlattenSupport" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gC" role="3cqZAp">
-          <node concept="2OqwBi" id="hQ" role="3clFbG">
-            <node concept="37vLTw" id="hR" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jJ" role="3cqZAp">
+          <node concept="2OqwBi" id="l7" role="3clFbG">
+            <node concept="37vLTw" id="l8" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hS" role="2OqNvi">
+            <node concept="liA8E" id="l9" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hT" role="37wK5m">
+              <node concept="11gdke" id="la" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc1a291L" />
               </node>
-              <node concept="37vLTw" id="hU" role="37wK5m">
-                <ref role="3cqZAo" node="ev" resolve="GrowXStyle" />
+              <node concept="37vLTw" id="lb" role="37wK5m">
+                <ref role="3cqZAo" node="he" resolve="GrowXStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gD" role="3cqZAp">
-          <node concept="2OqwBi" id="hV" role="3clFbG">
-            <node concept="37vLTw" id="hW" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jK" role="3cqZAp">
+          <node concept="2OqwBi" id="lc" role="3clFbG">
+            <node concept="37vLTw" id="ld" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="hX" role="2OqNvi">
+            <node concept="liA8E" id="le" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="hY" role="37wK5m">
+              <node concept="11gdke" id="lf" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc1a610L" />
               </node>
-              <node concept="37vLTw" id="hZ" role="37wK5m">
-                <ref role="3cqZAo" node="ew" resolve="GrowYStyle" />
+              <node concept="37vLTw" id="lg" role="37wK5m">
+                <ref role="3cqZAo" node="hf" resolve="GrowYStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gE" role="3cqZAp">
-          <node concept="2OqwBi" id="i0" role="3clFbG">
-            <node concept="37vLTw" id="i1" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jL" role="3cqZAp">
+          <node concept="2OqwBi" id="lh" role="3clFbG">
+            <node concept="37vLTw" id="li" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="i2" role="2OqNvi">
+            <node concept="liA8E" id="lj" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="i3" role="37wK5m">
+              <node concept="11gdke" id="lk" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f96e2513L" />
               </node>
-              <node concept="37vLTw" id="i4" role="37wK5m">
-                <ref role="3cqZAo" node="ex" resolve="HorizontalLineCell" />
+              <node concept="37vLTw" id="ll" role="37wK5m">
+                <ref role="3cqZAo" node="hg" resolve="HorizontalLineCell" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gF" role="3cqZAp">
-          <node concept="2OqwBi" id="i5" role="3clFbG">
-            <node concept="37vLTw" id="i6" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jM" role="3cqZAp">
+          <node concept="2OqwBi" id="lm" role="3clFbG">
+            <node concept="37vLTw" id="ln" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="i7" role="2OqNvi">
+            <node concept="liA8E" id="lo" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="i8" role="37wK5m">
+              <node concept="11gdke" id="lp" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f96ff51bL" />
               </node>
-              <node concept="37vLTw" id="i9" role="37wK5m">
-                <ref role="3cqZAo" node="ey" resolve="HorizontalLineColorStyle" />
+              <node concept="37vLTw" id="lq" role="37wK5m">
+                <ref role="3cqZAo" node="hh" resolve="HorizontalLineColorStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gG" role="3cqZAp">
-          <node concept="2OqwBi" id="ia" role="3clFbG">
-            <node concept="37vLTw" id="ib" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jN" role="3cqZAp">
+          <node concept="2OqwBi" id="lr" role="3clFbG">
+            <node concept="37vLTw" id="ls" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="ic" role="2OqNvi">
+            <node concept="liA8E" id="lt" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="id" role="37wK5m">
+              <node concept="11gdke" id="lu" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f96ff51aL" />
               </node>
-              <node concept="37vLTw" id="ie" role="37wK5m">
-                <ref role="3cqZAo" node="ez" resolve="HorzontalLineWidthStyle" />
+              <node concept="37vLTw" id="lv" role="37wK5m">
+                <ref role="3cqZAo" node="hi" resolve="HorzontalLineWidthStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gH" role="3cqZAp">
-          <node concept="2OqwBi" id="if" role="3clFbG">
-            <node concept="37vLTw" id="ig" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jO" role="3cqZAp">
+          <node concept="2OqwBi" id="lw" role="3clFbG">
+            <node concept="37vLTw" id="lx" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="ih" role="2OqNvi">
+            <node concept="liA8E" id="ly" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="ii" role="37wK5m">
+              <node concept="11gdke" id="lz" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcca5903L" />
               </node>
-              <node concept="37vLTw" id="ij" role="37wK5m">
-                <ref role="3cqZAo" node="e$" resolve="IUserDefinedStyle" />
+              <node concept="37vLTw" id="l$" role="37wK5m">
+                <ref role="3cqZAo" node="hj" resolve="IUserDefinedStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gI" role="3cqZAp">
-          <node concept="2OqwBi" id="ik" role="3clFbG">
-            <node concept="37vLTw" id="il" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jP" role="3cqZAp">
+          <node concept="2OqwBi" id="l_" role="3clFbG">
+            <node concept="37vLTw" id="lA" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="im" role="2OqNvi">
+            <node concept="liA8E" id="lB" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="in" role="37wK5m">
+              <node concept="11gdke" id="lC" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbe511aL" />
               </node>
-              <node concept="37vLTw" id="io" role="37wK5m">
-                <ref role="3cqZAo" node="e_" resolve="IntegerStyle" />
+              <node concept="37vLTw" id="lD" role="37wK5m">
+                <ref role="3cqZAo" node="hk" resolve="IntegerStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gJ" role="3cqZAp">
-          <node concept="2OqwBi" id="ip" role="3clFbG">
-            <node concept="37vLTw" id="iq" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jQ" role="3cqZAp">
+          <node concept="2OqwBi" id="lE" role="3clFbG">
+            <node concept="37vLTw" id="lF" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="ir" role="2OqNvi">
+            <node concept="liA8E" id="lG" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="is" role="37wK5m">
+              <node concept="11gdke" id="lH" role="37wK5m">
+                <property role="11gdj1" value="711ebff9d7b68641L" />
+              </node>
+              <node concept="37vLTw" id="lI" role="37wK5m">
+                <ref role="3cqZAo" node="hl" resolve="LineBreakAfterStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="jR" role="3cqZAp">
+          <node concept="2OqwBi" id="lJ" role="3clFbG">
+            <node concept="37vLTw" id="lK" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="lL" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="lM" role="37wK5m">
+                <property role="11gdj1" value="74f7b579e757c188L" />
+              </node>
+              <node concept="37vLTw" id="lN" role="37wK5m">
+                <ref role="3cqZAo" node="hm" resolve="LineBreakBeforeStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="jS" role="3cqZAp">
+          <node concept="2OqwBi" id="lO" role="3clFbG">
+            <node concept="37vLTw" id="lP" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="lQ" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="lR" role="37wK5m">
+                <property role="11gdj1" value="3d7163c90d7fc41aL" />
+              </node>
+              <node concept="37vLTw" id="lS" role="37wK5m">
+                <ref role="3cqZAo" node="hn" resolve="LineBreakBlockStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="jT" role="3cqZAp">
+          <node concept="2OqwBi" id="lT" role="3clFbG">
+            <node concept="37vLTw" id="lU" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="lV" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="lW" role="37wK5m">
+                <property role="11gdj1" value="6c1be2f009b5c8f5L" />
+              </node>
+              <node concept="37vLTw" id="lX" role="37wK5m">
+                <ref role="3cqZAo" node="ho" resolve="LineBreakClosingStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="jU" role="3cqZAp">
+          <node concept="2OqwBi" id="lY" role="3clFbG">
+            <node concept="37vLTw" id="lZ" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="m0" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="m1" role="37wK5m">
+                <property role="11gdj1" value="5f299786b7576bd2L" />
+              </node>
+              <node concept="37vLTw" id="m2" role="37wK5m">
+                <ref role="3cqZAo" node="hp" resolve="LineBreakGroupStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="jV" role="3cqZAp">
+          <node concept="2OqwBi" id="m3" role="3clFbG">
+            <node concept="37vLTw" id="m4" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
+            </node>
+            <node concept="liA8E" id="m5" role="2OqNvi">
+              <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
+              <node concept="11gdke" id="m6" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbff2efL" />
               </node>
-              <node concept="37vLTw" id="it" role="37wK5m">
-                <ref role="3cqZAo" node="eA" resolve="MarginBottomStyle" />
+              <node concept="37vLTw" id="m7" role="37wK5m">
+                <ref role="3cqZAo" node="hq" resolve="MarginBottomStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gK" role="3cqZAp">
-          <node concept="2OqwBi" id="iu" role="3clFbG">
-            <node concept="37vLTw" id="iv" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jW" role="3cqZAp">
+          <node concept="2OqwBi" id="m8" role="3clFbG">
+            <node concept="37vLTw" id="m9" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iw" role="2OqNvi">
+            <node concept="liA8E" id="ma" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="ix" role="37wK5m">
+              <node concept="11gdke" id="mb" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbfefddL" />
               </node>
-              <node concept="37vLTw" id="iy" role="37wK5m">
-                <ref role="3cqZAo" node="eB" resolve="MarginLeftStyle" />
+              <node concept="37vLTw" id="mc" role="37wK5m">
+                <ref role="3cqZAo" node="hr" resolve="MarginLeftStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gL" role="3cqZAp">
-          <node concept="2OqwBi" id="iz" role="3clFbG">
-            <node concept="37vLTw" id="i$" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jX" role="3cqZAp">
+          <node concept="2OqwBi" id="md" role="3clFbG">
+            <node concept="37vLTw" id="me" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="i_" role="2OqNvi">
+            <node concept="liA8E" id="mf" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iA" role="37wK5m">
+              <node concept="11gdke" id="mg" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbff5cbL" />
               </node>
-              <node concept="37vLTw" id="iB" role="37wK5m">
-                <ref role="3cqZAo" node="eC" resolve="MarginRightStyle" />
+              <node concept="37vLTw" id="mh" role="37wK5m">
+                <ref role="3cqZAo" node="hs" resolve="MarginRightStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gM" role="3cqZAp">
-          <node concept="2OqwBi" id="iC" role="3clFbG">
-            <node concept="37vLTw" id="iD" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jY" role="3cqZAp">
+          <node concept="2OqwBi" id="mi" role="3clFbG">
+            <node concept="37vLTw" id="mj" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iE" role="2OqNvi">
+            <node concept="liA8E" id="mk" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iF" role="37wK5m">
+              <node concept="11gdke" id="ml" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5d62fL" />
               </node>
-              <node concept="37vLTw" id="iG" role="37wK5m">
-                <ref role="3cqZAo" node="eD" resolve="MarginStyle" />
+              <node concept="37vLTw" id="mm" role="37wK5m">
+                <ref role="3cqZAo" node="ht" resolve="MarginStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gN" role="3cqZAp">
-          <node concept="2OqwBi" id="iH" role="3clFbG">
-            <node concept="37vLTw" id="iI" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="jZ" role="3cqZAp">
+          <node concept="2OqwBi" id="mn" role="3clFbG">
+            <node concept="37vLTw" id="mo" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iJ" role="2OqNvi">
+            <node concept="liA8E" id="mp" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iK" role="37wK5m">
+              <node concept="11gdke" id="mq" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbf403dL" />
               </node>
-              <node concept="37vLTw" id="iL" role="37wK5m">
-                <ref role="3cqZAo" node="eE" resolve="MarginTopStyle" />
+              <node concept="37vLTw" id="mr" role="37wK5m">
+                <ref role="3cqZAo" node="hu" resolve="MarginTopStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gO" role="3cqZAp">
-          <node concept="2OqwBi" id="iM" role="3clFbG">
-            <node concept="37vLTw" id="iN" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k0" role="3cqZAp">
+          <node concept="2OqwBi" id="ms" role="3clFbG">
+            <node concept="37vLTw" id="mt" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iO" role="2OqNvi">
+            <node concept="liA8E" id="mu" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iP" role="37wK5m">
+              <node concept="11gdke" id="mv" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5d0c5L" />
               </node>
-              <node concept="37vLTw" id="iQ" role="37wK5m">
-                <ref role="3cqZAo" node="eF" resolve="OverflowXStyle" />
+              <node concept="37vLTw" id="mw" role="37wK5m">
+                <ref role="3cqZAo" node="hv" resolve="OverflowXStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gP" role="3cqZAp">
-          <node concept="2OqwBi" id="iR" role="3clFbG">
-            <node concept="37vLTw" id="iS" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k1" role="3cqZAp">
+          <node concept="2OqwBi" id="mx" role="3clFbG">
+            <node concept="37vLTw" id="my" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iT" role="2OqNvi">
+            <node concept="liA8E" id="mz" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iU" role="37wK5m">
+              <node concept="11gdke" id="m$" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5d396L" />
               </node>
-              <node concept="37vLTw" id="iV" role="37wK5m">
-                <ref role="3cqZAo" node="eG" resolve="OverflowYStyle" />
+              <node concept="37vLTw" id="m_" role="37wK5m">
+                <ref role="3cqZAo" node="hw" resolve="OverflowYStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gQ" role="3cqZAp">
-          <node concept="2OqwBi" id="iW" role="3clFbG">
-            <node concept="37vLTw" id="iX" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k2" role="3cqZAp">
+          <node concept="2OqwBi" id="mA" role="3clFbG">
+            <node concept="37vLTw" id="mB" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="iY" role="2OqNvi">
+            <node concept="liA8E" id="mC" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="iZ" role="37wK5m">
+              <node concept="11gdke" id="mD" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc1a913L" />
               </node>
-              <node concept="37vLTw" id="j0" role="37wK5m">
-                <ref role="3cqZAo" node="eH" resolve="PushXStyle" />
+              <node concept="37vLTw" id="mE" role="37wK5m">
+                <ref role="3cqZAo" node="hx" resolve="PushXStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gR" role="3cqZAp">
-          <node concept="2OqwBi" id="j1" role="3clFbG">
-            <node concept="37vLTw" id="j2" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k3" role="3cqZAp">
+          <node concept="2OqwBi" id="mF" role="3clFbG">
+            <node concept="37vLTw" id="mG" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="j3" role="2OqNvi">
+            <node concept="liA8E" id="mH" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="j4" role="37wK5m">
+              <node concept="11gdke" id="mI" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc1aba4L" />
               </node>
-              <node concept="37vLTw" id="j5" role="37wK5m">
-                <ref role="3cqZAo" node="eI" resolve="PushYStyle" />
+              <node concept="37vLTw" id="mJ" role="37wK5m">
+                <ref role="3cqZAo" node="hy" resolve="PushYStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gS" role="3cqZAp">
-          <node concept="2OqwBi" id="j6" role="3clFbG">
-            <node concept="37vLTw" id="j7" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k4" role="3cqZAp">
+          <node concept="2OqwBi" id="mK" role="3clFbG">
+            <node concept="37vLTw" id="mL" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="j8" role="2OqNvi">
+            <node concept="liA8E" id="mM" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="j9" role="37wK5m">
+              <node concept="11gdke" id="mN" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f97611b3L" />
               </node>
-              <node concept="37vLTw" id="ja" role="37wK5m">
-                <ref role="3cqZAo" node="eJ" resolve="StringStyle" />
+              <node concept="37vLTw" id="mO" role="37wK5m">
+                <ref role="3cqZAo" node="hz" resolve="StringStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gT" role="3cqZAp">
-          <node concept="2OqwBi" id="jb" role="3clFbG">
-            <node concept="37vLTw" id="jc" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k5" role="3cqZAp">
+          <node concept="2OqwBi" id="mP" role="3clFbG">
+            <node concept="37vLTw" id="mQ" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="jd" role="2OqNvi">
+            <node concept="liA8E" id="mR" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="je" role="37wK5m">
+              <node concept="11gdke" id="mS" role="37wK5m">
                 <property role="11gdj1" value="39b948842e6e7925L" />
               </node>
-              <node concept="37vLTw" id="jf" role="37wK5m">
-                <ref role="3cqZAo" node="eK" resolve="TopDownLayoutCell" />
+              <node concept="37vLTw" id="mT" role="37wK5m">
+                <ref role="3cqZAo" node="h$" resolve="TopDownLayoutCell" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gU" role="3cqZAp">
-          <node concept="2OqwBi" id="jg" role="3clFbG">
-            <node concept="37vLTw" id="jh" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k6" role="3cqZAp">
+          <node concept="2OqwBi" id="mU" role="3clFbG">
+            <node concept="37vLTw" id="mV" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="ji" role="2OqNvi">
+            <node concept="liA8E" id="mW" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="jj" role="37wK5m">
+              <node concept="11gdke" id="mX" role="37wK5m">
                 <property role="11gdj1" value="7340685eed24f434L" />
               </node>
-              <node concept="37vLTw" id="jk" role="37wK5m">
-                <ref role="3cqZAo" node="eL" resolve="VerticalLineCell" />
+              <node concept="37vLTw" id="mY" role="37wK5m">
+                <ref role="3cqZAo" node="h_" resolve="VerticalLineCell" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gV" role="3cqZAp">
-          <node concept="2OqwBi" id="jl" role="3clFbG">
-            <node concept="37vLTw" id="jm" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k7" role="3cqZAp">
+          <node concept="2OqwBi" id="mZ" role="3clFbG">
+            <node concept="37vLTw" id="n0" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="jn" role="2OqNvi">
+            <node concept="liA8E" id="n1" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="jo" role="37wK5m">
+              <node concept="11gdke" id="n2" role="37wK5m">
                 <property role="11gdj1" value="7340685eed2c7d25L" />
               </node>
-              <node concept="37vLTw" id="jp" role="37wK5m">
-                <ref role="3cqZAo" node="eM" resolve="VerticalLineColorStyle" />
+              <node concept="37vLTw" id="n3" role="37wK5m">
+                <ref role="3cqZAo" node="hA" resolve="VerticalLineColorStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gW" role="3cqZAp">
-          <node concept="2OqwBi" id="jq" role="3clFbG">
-            <node concept="37vLTw" id="jr" role="2Oq$k0">
-              <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k8" role="3cqZAp">
+          <node concept="2OqwBi" id="n4" role="3clFbG">
+            <node concept="37vLTw" id="n5" role="2Oq$k0">
+              <ref role="3cqZAo" node="ka" resolve="builder" />
             </node>
-            <node concept="liA8E" id="js" role="2OqNvi">
+            <node concept="liA8E" id="n6" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.put(long,int)" resolve="put" />
-              <node concept="11gdke" id="jt" role="37wK5m">
+              <node concept="11gdke" id="n7" role="37wK5m">
                 <property role="11gdj1" value="7340685eed2c5dceL" />
               </node>
-              <node concept="37vLTw" id="ju" role="37wK5m">
-                <ref role="3cqZAo" node="eN" resolve="VerticalLineWidthStyle" />
+              <node concept="37vLTw" id="n8" role="37wK5m">
+                <ref role="3cqZAo" node="hB" resolve="VerticalLineWidthStyle" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="gX" role="3cqZAp">
-          <node concept="37vLTI" id="jv" role="3clFbG">
-            <node concept="2OqwBi" id="jw" role="37vLTx">
-              <node concept="37vLTw" id="jy" role="2Oq$k0">
-                <ref role="3cqZAo" node="gY" resolve="builder" />
+        <node concept="3clFbF" id="k9" role="3cqZAp">
+          <node concept="37vLTI" id="n9" role="3clFbG">
+            <node concept="2OqwBi" id="na" role="37vLTx">
+              <node concept="37vLTw" id="nc" role="2Oq$k0">
+                <ref role="3cqZAo" node="ka" resolve="builder" />
               </node>
-              <node concept="liA8E" id="jz" role="2OqNvi">
+              <node concept="liA8E" id="nd" role="2OqNvi">
                 <ref role="37wK5l" to="ksn4:~LanguageConceptIndexBuilder.seal()" resolve="seal" />
               </node>
             </node>
-            <node concept="37vLTw" id="jx" role="37vLTJ">
-              <ref role="3cqZAo" node="ek" resolve="myIndex" />
+            <node concept="37vLTw" id="nb" role="37vLTJ">
+              <ref role="3cqZAo" node="h2" resolve="myIndex" />
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="eQ" role="jymVt" />
-    <node concept="3clFb_" id="eR" role="jymVt">
+    <node concept="2tJIrI" id="hE" role="jymVt" />
+    <node concept="3clFb_" id="hF" role="jymVt">
       <property role="TrG5h" value="index" />
-      <node concept="10Oyi0" id="j$" role="3clF45" />
-      <node concept="3clFbS" id="j_" role="3clF47">
-        <node concept="3cpWs6" id="jB" role="3cqZAp">
-          <node concept="2OqwBi" id="jC" role="3cqZAk">
-            <node concept="37vLTw" id="jD" role="2Oq$k0">
-              <ref role="3cqZAo" node="ek" resolve="myIndex" />
+      <node concept="10Oyi0" id="ne" role="3clF45" />
+      <node concept="3clFbS" id="nf" role="3clF47">
+        <node concept="3cpWs6" id="nh" role="3cqZAp">
+          <node concept="2OqwBi" id="ni" role="3cqZAk">
+            <node concept="37vLTw" id="nj" role="2Oq$k0">
+              <ref role="3cqZAo" node="h2" resolve="myIndex" />
             </node>
-            <node concept="liA8E" id="jE" role="2OqNvi">
+            <node concept="liA8E" id="nk" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~LanguageConceptIndex.index(jetbrains.mps.smodel.adapter.ids.SConceptId)" resolve="index" />
-              <node concept="37vLTw" id="jF" role="37wK5m">
-                <ref role="3cqZAo" node="jA" resolve="cid" />
+              <node concept="37vLTw" id="nl" role="37wK5m">
+                <ref role="3cqZAo" node="ng" resolve="cid" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="37vLTG" id="jA" role="3clF46">
+      <node concept="37vLTG" id="ng" role="3clF46">
         <property role="TrG5h" value="cid" />
-        <node concept="3uibUv" id="jG" role="1tU5fm">
+        <node concept="3uibUv" id="nm" role="1tU5fm">
           <ref role="3uigEE" to="e8bb:~SConceptId" resolve="SConceptId" />
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="eS" role="jymVt" />
-    <node concept="3clFb_" id="eT" role="jymVt">
+    <node concept="2tJIrI" id="hG" role="jymVt" />
+    <node concept="3clFb_" id="hH" role="jymVt">
       <property role="TrG5h" value="index" />
-      <node concept="10Oyi0" id="jH" role="3clF45" />
-      <node concept="3Tm1VV" id="jI" role="1B3o_S" />
-      <node concept="3clFbS" id="jJ" role="3clF47">
-        <node concept="3cpWs6" id="jL" role="3cqZAp">
-          <node concept="2OqwBi" id="jM" role="3cqZAk">
-            <node concept="37vLTw" id="jN" role="2Oq$k0">
-              <ref role="3cqZAo" node="ek" resolve="myIndex" />
+      <node concept="10Oyi0" id="nn" role="3clF45" />
+      <node concept="3Tm1VV" id="no" role="1B3o_S" />
+      <node concept="3clFbS" id="np" role="3clF47">
+        <node concept="3cpWs6" id="nr" role="3cqZAp">
+          <node concept="2OqwBi" id="ns" role="3cqZAk">
+            <node concept="37vLTw" id="nt" role="2Oq$k0">
+              <ref role="3cqZAo" node="h2" resolve="myIndex" />
             </node>
-            <node concept="liA8E" id="jO" role="2OqNvi">
+            <node concept="liA8E" id="nu" role="2OqNvi">
               <ref role="37wK5l" to="ksn4:~ConceptIndex.index(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="index" />
-              <node concept="37vLTw" id="jP" role="37wK5m">
-                <ref role="3cqZAo" node="jK" resolve="concept" />
+              <node concept="37vLTw" id="nv" role="37wK5m">
+                <ref role="3cqZAo" node="nq" resolve="concept" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="37vLTG" id="jK" role="3clF46">
+      <node concept="37vLTG" id="nq" role="3clF46">
         <property role="TrG5h" value="concept" />
-        <node concept="3uibUv" id="jQ" role="1tU5fm">
+        <node concept="3uibUv" id="nw" role="1tU5fm">
           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
         </node>
       </node>
     </node>
-    <node concept="3Tm1VV" id="eU" role="1B3o_S" />
+    <node concept="3Tm1VV" id="hI" role="1B3o_S" />
   </node>
-  <node concept="312cEu" id="jR">
+  <node concept="312cEu" id="nx">
     <property role="TrG5h" value="StructureAspectDescriptor" />
-    <node concept="3uibUv" id="jS" role="1zkMxy">
+    <node concept="3uibUv" id="ny" role="1zkMxy">
       <ref role="3uigEE" to="ze1i:~BaseStructureAspectDescriptor" resolve="BaseStructureAspectDescriptor" />
     </node>
-    <node concept="312cEg" id="jT" role="jymVt">
+    <node concept="312cEg" id="nz" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptAlignGroupStyle" />
+      <node concept="3uibUv" id="oW" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="oX" role="33vP2m">
+        <ref role="37wK5l" node="on" resolve="createDescriptorForAlignGroupStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="n$" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptBooleanStyle" />
-      <node concept="3uibUv" id="l6" role="1tU5fm">
+      <node concept="3uibUv" id="oY" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="l7" role="33vP2m">
-        <ref role="37wK5l" node="kB" resolve="createDescriptorForBooleanStyle" />
+      <node concept="1rXfSq" id="oZ" role="33vP2m">
+        <ref role="37wK5l" node="oo" resolve="createDescriptorForBooleanStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jU" role="jymVt">
+    <node concept="312cEg" id="n_" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptBorderColorStyle" />
-      <node concept="3uibUv" id="l8" role="1tU5fm">
+      <node concept="3uibUv" id="p0" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="l9" role="33vP2m">
-        <ref role="37wK5l" node="kC" resolve="createDescriptorForBorderColorStyle" />
+      <node concept="1rXfSq" id="p1" role="33vP2m">
+        <ref role="37wK5l" node="op" resolve="createDescriptorForBorderColorStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jV" role="jymVt">
+    <node concept="312cEg" id="nA" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptBorderSizeStyle" />
-      <node concept="3uibUv" id="la" role="1tU5fm">
+      <node concept="3uibUv" id="p2" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lb" role="33vP2m">
-        <ref role="37wK5l" node="kD" resolve="createDescriptorForBorderSizeStyle" />
+      <node concept="1rXfSq" id="p3" role="33vP2m">
+        <ref role="37wK5l" node="oq" resolve="createDescriptorForBorderSizeStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jW" role="jymVt">
+    <node concept="312cEg" id="nB" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptColorStyle" />
-      <node concept="3uibUv" id="lc" role="1tU5fm">
+      <node concept="3uibUv" id="p4" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="ld" role="33vP2m">
-        <ref role="37wK5l" node="kE" resolve="createDescriptorForColorStyle" />
+      <node concept="1rXfSq" id="p5" role="33vP2m">
+        <ref role="37wK5l" node="or" resolve="createDescriptorForColorStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jX" role="jymVt">
+    <node concept="312cEg" id="nC" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptFontFamilyStyle" />
-      <node concept="3uibUv" id="le" role="1tU5fm">
+      <node concept="3uibUv" id="p6" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lf" role="33vP2m">
-        <ref role="37wK5l" node="kF" resolve="createDescriptorForFontFamilyStyle" />
+      <node concept="1rXfSq" id="p7" role="33vP2m">
+        <ref role="37wK5l" node="os" resolve="createDescriptorForFontFamilyStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jY" role="jymVt">
+    <node concept="312cEg" id="nD" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptFullWidthRootStyle" />
-      <node concept="3uibUv" id="lg" role="1tU5fm">
+      <node concept="3uibUv" id="p8" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lh" role="33vP2m">
-        <ref role="37wK5l" node="kG" resolve="createDescriptorForFullWidthRootStyle" />
+      <node concept="1rXfSq" id="p9" role="33vP2m">
+        <ref role="37wK5l" node="ot" resolve="createDescriptorForFullWidthRootStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="jZ" role="jymVt">
+    <node concept="312cEg" id="nE" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGridLayoutColumnSpanStyle" />
-      <node concept="3uibUv" id="li" role="1tU5fm">
+      <node concept="3uibUv" id="pa" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lj" role="33vP2m">
-        <ref role="37wK5l" node="kH" resolve="createDescriptorForGridLayoutColumnSpanStyle" />
+      <node concept="1rXfSq" id="pb" role="33vP2m">
+        <ref role="37wK5l" node="ou" resolve="createDescriptorForGridLayoutColumnSpanStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k0" role="jymVt">
+    <node concept="312cEg" id="nF" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGridLayoutFlattenStyle" />
-      <node concept="3uibUv" id="lk" role="1tU5fm">
+      <node concept="3uibUv" id="pc" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="ll" role="33vP2m">
-        <ref role="37wK5l" node="kI" resolve="createDescriptorForGridLayoutFlattenStyle" />
+      <node concept="1rXfSq" id="pd" role="33vP2m">
+        <ref role="37wK5l" node="ov" resolve="createDescriptorForGridLayoutFlattenStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k1" role="jymVt">
+    <node concept="312cEg" id="nG" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGridLayoutRowSpanStyle" />
-      <node concept="3uibUv" id="lm" role="1tU5fm">
+      <node concept="3uibUv" id="pe" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="ln" role="33vP2m">
-        <ref role="37wK5l" node="kJ" resolve="createDescriptorForGridLayoutRowSpanStyle" />
+      <node concept="1rXfSq" id="pf" role="33vP2m">
+        <ref role="37wK5l" node="ow" resolve="createDescriptorForGridLayoutRowSpanStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k2" role="jymVt">
+    <node concept="312cEg" id="nH" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGridLayoutWithFlattenSupport" />
-      <node concept="3uibUv" id="lo" role="1tU5fm">
+      <node concept="3uibUv" id="pg" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lp" role="33vP2m">
-        <ref role="37wK5l" node="kK" resolve="createDescriptorForGridLayoutWithFlattenSupport" />
+      <node concept="1rXfSq" id="ph" role="33vP2m">
+        <ref role="37wK5l" node="ox" resolve="createDescriptorForGridLayoutWithFlattenSupport" />
       </node>
     </node>
-    <node concept="312cEg" id="k3" role="jymVt">
+    <node concept="312cEg" id="nI" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGrowXStyle" />
-      <node concept="3uibUv" id="lq" role="1tU5fm">
+      <node concept="3uibUv" id="pi" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lr" role="33vP2m">
-        <ref role="37wK5l" node="kL" resolve="createDescriptorForGrowXStyle" />
+      <node concept="1rXfSq" id="pj" role="33vP2m">
+        <ref role="37wK5l" node="oy" resolve="createDescriptorForGrowXStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k4" role="jymVt">
+    <node concept="312cEg" id="nJ" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptGrowYStyle" />
-      <node concept="3uibUv" id="ls" role="1tU5fm">
+      <node concept="3uibUv" id="pk" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lt" role="33vP2m">
-        <ref role="37wK5l" node="kM" resolve="createDescriptorForGrowYStyle" />
+      <node concept="1rXfSq" id="pl" role="33vP2m">
+        <ref role="37wK5l" node="oz" resolve="createDescriptorForGrowYStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k5" role="jymVt">
+    <node concept="312cEg" id="nK" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptHorizontalLineCell" />
-      <node concept="3uibUv" id="lu" role="1tU5fm">
+      <node concept="3uibUv" id="pm" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lv" role="33vP2m">
-        <ref role="37wK5l" node="kN" resolve="createDescriptorForHorizontalLineCell" />
+      <node concept="1rXfSq" id="pn" role="33vP2m">
+        <ref role="37wK5l" node="o$" resolve="createDescriptorForHorizontalLineCell" />
       </node>
     </node>
-    <node concept="312cEg" id="k6" role="jymVt">
+    <node concept="312cEg" id="nL" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptHorizontalLineColorStyle" />
-      <node concept="3uibUv" id="lw" role="1tU5fm">
+      <node concept="3uibUv" id="po" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lx" role="33vP2m">
-        <ref role="37wK5l" node="kO" resolve="createDescriptorForHorizontalLineColorStyle" />
+      <node concept="1rXfSq" id="pp" role="33vP2m">
+        <ref role="37wK5l" node="o_" resolve="createDescriptorForHorizontalLineColorStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k7" role="jymVt">
+    <node concept="312cEg" id="nM" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptHorzontalLineWidthStyle" />
-      <node concept="3uibUv" id="ly" role="1tU5fm">
+      <node concept="3uibUv" id="pq" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lz" role="33vP2m">
-        <ref role="37wK5l" node="kP" resolve="createDescriptorForHorzontalLineWidthStyle" />
+      <node concept="1rXfSq" id="pr" role="33vP2m">
+        <ref role="37wK5l" node="oA" resolve="createDescriptorForHorzontalLineWidthStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k8" role="jymVt">
+    <node concept="312cEg" id="nN" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptIUserDefinedStyle" />
-      <node concept="3uibUv" id="l$" role="1tU5fm">
+      <node concept="3uibUv" id="ps" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="l_" role="33vP2m">
-        <ref role="37wK5l" node="kQ" resolve="createDescriptorForIUserDefinedStyle" />
+      <node concept="1rXfSq" id="pt" role="33vP2m">
+        <ref role="37wK5l" node="oB" resolve="createDescriptorForIUserDefinedStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="k9" role="jymVt">
+    <node concept="312cEg" id="nO" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptIntegerStyle" />
-      <node concept="3uibUv" id="lA" role="1tU5fm">
+      <node concept="3uibUv" id="pu" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lB" role="33vP2m">
-        <ref role="37wK5l" node="kR" resolve="createDescriptorForIntegerStyle" />
+      <node concept="1rXfSq" id="pv" role="33vP2m">
+        <ref role="37wK5l" node="oC" resolve="createDescriptorForIntegerStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="ka" role="jymVt">
+    <node concept="312cEg" id="nP" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptLineBreakAfterStyle" />
+      <node concept="3uibUv" id="pw" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="px" role="33vP2m">
+        <ref role="37wK5l" node="oD" resolve="createDescriptorForLineBreakAfterStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="nQ" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptLineBreakBeforeStyle" />
+      <node concept="3uibUv" id="py" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="pz" role="33vP2m">
+        <ref role="37wK5l" node="oE" resolve="createDescriptorForLineBreakBeforeStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="nR" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptLineBreakBlockStyle" />
+      <node concept="3uibUv" id="p$" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="p_" role="33vP2m">
+        <ref role="37wK5l" node="oF" resolve="createDescriptorForLineBreakBlockStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="nS" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptLineBreakClosingStyle" />
+      <node concept="3uibUv" id="pA" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="pB" role="33vP2m">
+        <ref role="37wK5l" node="oG" resolve="createDescriptorForLineBreakClosingStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="nT" role="jymVt">
+      <property role="eg7rD" value="false" />
+      <property role="34CwA1" value="false" />
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="myConceptLineBreakGroupStyle" />
+      <node concept="3uibUv" id="pC" role="1tU5fm">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+      <node concept="1rXfSq" id="pD" role="33vP2m">
+        <ref role="37wK5l" node="oH" resolve="createDescriptorForLineBreakGroupStyle" />
+      </node>
+    </node>
+    <node concept="312cEg" id="nU" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptMarginBottomStyle" />
-      <node concept="3uibUv" id="lC" role="1tU5fm">
+      <node concept="3uibUv" id="pE" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lD" role="33vP2m">
-        <ref role="37wK5l" node="kS" resolve="createDescriptorForMarginBottomStyle" />
+      <node concept="1rXfSq" id="pF" role="33vP2m">
+        <ref role="37wK5l" node="oI" resolve="createDescriptorForMarginBottomStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kb" role="jymVt">
+    <node concept="312cEg" id="nV" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptMarginLeftStyle" />
-      <node concept="3uibUv" id="lE" role="1tU5fm">
+      <node concept="3uibUv" id="pG" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lF" role="33vP2m">
-        <ref role="37wK5l" node="kT" resolve="createDescriptorForMarginLeftStyle" />
+      <node concept="1rXfSq" id="pH" role="33vP2m">
+        <ref role="37wK5l" node="oJ" resolve="createDescriptorForMarginLeftStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kc" role="jymVt">
+    <node concept="312cEg" id="nW" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptMarginRightStyle" />
-      <node concept="3uibUv" id="lG" role="1tU5fm">
+      <node concept="3uibUv" id="pI" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lH" role="33vP2m">
-        <ref role="37wK5l" node="kU" resolve="createDescriptorForMarginRightStyle" />
+      <node concept="1rXfSq" id="pJ" role="33vP2m">
+        <ref role="37wK5l" node="oK" resolve="createDescriptorForMarginRightStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kd" role="jymVt">
+    <node concept="312cEg" id="nX" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptMarginStyle" />
-      <node concept="3uibUv" id="lI" role="1tU5fm">
+      <node concept="3uibUv" id="pK" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lJ" role="33vP2m">
-        <ref role="37wK5l" node="kV" resolve="createDescriptorForMarginStyle" />
+      <node concept="1rXfSq" id="pL" role="33vP2m">
+        <ref role="37wK5l" node="oL" resolve="createDescriptorForMarginStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="ke" role="jymVt">
+    <node concept="312cEg" id="nY" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptMarginTopStyle" />
-      <node concept="3uibUv" id="lK" role="1tU5fm">
+      <node concept="3uibUv" id="pM" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lL" role="33vP2m">
-        <ref role="37wK5l" node="kW" resolve="createDescriptorForMarginTopStyle" />
+      <node concept="1rXfSq" id="pN" role="33vP2m">
+        <ref role="37wK5l" node="oM" resolve="createDescriptorForMarginTopStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kf" role="jymVt">
+    <node concept="312cEg" id="nZ" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptOverflowXStyle" />
-      <node concept="3uibUv" id="lM" role="1tU5fm">
+      <node concept="3uibUv" id="pO" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lN" role="33vP2m">
-        <ref role="37wK5l" node="kX" resolve="createDescriptorForOverflowXStyle" />
+      <node concept="1rXfSq" id="pP" role="33vP2m">
+        <ref role="37wK5l" node="oN" resolve="createDescriptorForOverflowXStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kg" role="jymVt">
+    <node concept="312cEg" id="o0" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptOverflowYStyle" />
-      <node concept="3uibUv" id="lO" role="1tU5fm">
+      <node concept="3uibUv" id="pQ" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lP" role="33vP2m">
-        <ref role="37wK5l" node="kY" resolve="createDescriptorForOverflowYStyle" />
+      <node concept="1rXfSq" id="pR" role="33vP2m">
+        <ref role="37wK5l" node="oO" resolve="createDescriptorForOverflowYStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kh" role="jymVt">
+    <node concept="312cEg" id="o1" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptPushXStyle" />
-      <node concept="3uibUv" id="lQ" role="1tU5fm">
+      <node concept="3uibUv" id="pS" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lR" role="33vP2m">
-        <ref role="37wK5l" node="kZ" resolve="createDescriptorForPushXStyle" />
+      <node concept="1rXfSq" id="pT" role="33vP2m">
+        <ref role="37wK5l" node="oP" resolve="createDescriptorForPushXStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="ki" role="jymVt">
+    <node concept="312cEg" id="o2" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptPushYStyle" />
-      <node concept="3uibUv" id="lS" role="1tU5fm">
+      <node concept="3uibUv" id="pU" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lT" role="33vP2m">
-        <ref role="37wK5l" node="l0" resolve="createDescriptorForPushYStyle" />
+      <node concept="1rXfSq" id="pV" role="33vP2m">
+        <ref role="37wK5l" node="oQ" resolve="createDescriptorForPushYStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kj" role="jymVt">
+    <node concept="312cEg" id="o3" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptStringStyle" />
-      <node concept="3uibUv" id="lU" role="1tU5fm">
+      <node concept="3uibUv" id="pW" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lV" role="33vP2m">
-        <ref role="37wK5l" node="l1" resolve="createDescriptorForStringStyle" />
+      <node concept="1rXfSq" id="pX" role="33vP2m">
+        <ref role="37wK5l" node="oR" resolve="createDescriptorForStringStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kk" role="jymVt">
+    <node concept="312cEg" id="o4" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptTopDownLayoutCell" />
-      <node concept="3uibUv" id="lW" role="1tU5fm">
+      <node concept="3uibUv" id="pY" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lX" role="33vP2m">
-        <ref role="37wK5l" node="l2" resolve="createDescriptorForTopDownLayoutCell" />
+      <node concept="1rXfSq" id="pZ" role="33vP2m">
+        <ref role="37wK5l" node="oS" resolve="createDescriptorForTopDownLayoutCell" />
       </node>
     </node>
-    <node concept="312cEg" id="kl" role="jymVt">
+    <node concept="312cEg" id="o5" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptVerticalLineCell" />
-      <node concept="3uibUv" id="lY" role="1tU5fm">
+      <node concept="3uibUv" id="q0" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="lZ" role="33vP2m">
-        <ref role="37wK5l" node="l3" resolve="createDescriptorForVerticalLineCell" />
+      <node concept="1rXfSq" id="q1" role="33vP2m">
+        <ref role="37wK5l" node="oT" resolve="createDescriptorForVerticalLineCell" />
       </node>
     </node>
-    <node concept="312cEg" id="km" role="jymVt">
+    <node concept="312cEg" id="o6" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptVerticalLineColorStyle" />
-      <node concept="3uibUv" id="m0" role="1tU5fm">
+      <node concept="3uibUv" id="q2" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="m1" role="33vP2m">
-        <ref role="37wK5l" node="l4" resolve="createDescriptorForVerticalLineColorStyle" />
+      <node concept="1rXfSq" id="q3" role="33vP2m">
+        <ref role="37wK5l" node="oU" resolve="createDescriptorForVerticalLineColorStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="kn" role="jymVt">
+    <node concept="312cEg" id="o7" role="jymVt">
       <property role="eg7rD" value="false" />
       <property role="34CwA1" value="false" />
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="myConceptVerticalLineWidthStyle" />
-      <node concept="3uibUv" id="m2" role="1tU5fm">
+      <node concept="3uibUv" id="q4" role="1tU5fm">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="1rXfSq" id="m3" role="33vP2m">
-        <ref role="37wK5l" node="l5" resolve="createDescriptorForVerticalLineWidthStyle" />
+      <node concept="1rXfSq" id="q5" role="33vP2m">
+        <ref role="37wK5l" node="oV" resolve="createDescriptorForVerticalLineWidthStyle" />
       </node>
     </node>
-    <node concept="312cEg" id="ko" role="jymVt">
+    <node concept="312cEg" id="o8" role="jymVt">
       <property role="TrG5h" value="myIndexSwitch" />
       <property role="3TUv4t" value="true" />
-      <node concept="3Tm6S6" id="m4" role="1B3o_S" />
-      <node concept="3uibUv" id="m5" role="1tU5fm">
-        <ref role="3uigEE" node="ej" resolve="LanguageConceptSwitch" />
+      <node concept="3Tm6S6" id="q6" role="1B3o_S" />
+      <node concept="3uibUv" id="q7" role="1tU5fm">
+        <ref role="3uigEE" node="h1" resolve="LanguageConceptSwitch" />
       </node>
     </node>
-    <node concept="3Tm1VV" id="kp" role="1B3o_S" />
-    <node concept="2tJIrI" id="kq" role="jymVt" />
-    <node concept="3clFbW" id="kr" role="jymVt">
-      <node concept="3cqZAl" id="m6" role="3clF45" />
-      <node concept="3Tm1VV" id="m7" role="1B3o_S" />
-      <node concept="3clFbS" id="m8" role="3clF47">
-        <node concept="3clFbF" id="m9" role="3cqZAp">
-          <node concept="37vLTI" id="ma" role="3clFbG">
-            <node concept="2ShNRf" id="mb" role="37vLTx">
-              <node concept="1pGfFk" id="md" role="2ShVmc">
-                <ref role="37wK5l" node="eP" resolve="LanguageConceptSwitch" />
+    <node concept="3Tm1VV" id="o9" role="1B3o_S" />
+    <node concept="2tJIrI" id="oa" role="jymVt" />
+    <node concept="3clFbW" id="ob" role="jymVt">
+      <node concept="3cqZAl" id="q8" role="3clF45" />
+      <node concept="3Tm1VV" id="q9" role="1B3o_S" />
+      <node concept="3clFbS" id="qa" role="3clF47">
+        <node concept="3clFbF" id="qb" role="3cqZAp">
+          <node concept="37vLTI" id="qc" role="3clFbG">
+            <node concept="2ShNRf" id="qd" role="37vLTx">
+              <node concept="1pGfFk" id="qf" role="2ShVmc">
+                <ref role="37wK5l" node="hD" resolve="LanguageConceptSwitch" />
               </node>
             </node>
-            <node concept="37vLTw" id="mc" role="37vLTJ">
-              <ref role="3cqZAo" node="ko" resolve="myIndexSwitch" />
+            <node concept="37vLTw" id="qe" role="37vLTJ">
+              <ref role="3cqZAo" node="o8" resolve="myIndexSwitch" />
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="ks" role="jymVt" />
-    <node concept="2tJIrI" id="kt" role="jymVt" />
-    <node concept="3clFb_" id="ku" role="jymVt">
+    <node concept="2tJIrI" id="oc" role="jymVt" />
+    <node concept="2tJIrI" id="od" role="jymVt" />
+    <node concept="3clFb_" id="oe" role="jymVt">
       <property role="TrG5h" value="reportDependencies" />
-      <node concept="3Tm1VV" id="me" role="1B3o_S" />
-      <node concept="3cqZAl" id="mf" role="3clF45" />
-      <node concept="37vLTG" id="mg" role="3clF46">
+      <node concept="3Tm1VV" id="qg" role="1B3o_S" />
+      <node concept="3cqZAl" id="qh" role="3clF45" />
+      <node concept="37vLTG" id="qi" role="3clF46">
         <property role="TrG5h" value="deps" />
-        <node concept="3uibUv" id="mj" role="1tU5fm">
+        <node concept="3uibUv" id="ql" role="1tU5fm">
           <ref role="3uigEE" to="ze1i:~StructureAspectDescriptor$Dependencies" resolve="StructureAspectDescriptor.Dependencies" />
         </node>
       </node>
-      <node concept="3clFbS" id="mh" role="3clF47">
-        <node concept="3clFbF" id="mk" role="3cqZAp">
-          <node concept="2OqwBi" id="mm" role="3clFbG">
-            <node concept="37vLTw" id="mn" role="2Oq$k0">
-              <ref role="3cqZAo" node="mg" resolve="deps" />
+      <node concept="3clFbS" id="qj" role="3clF47">
+        <node concept="3clFbF" id="qm" role="3cqZAp">
+          <node concept="2OqwBi" id="qo" role="3clFbG">
+            <node concept="37vLTw" id="qp" role="2Oq$k0">
+              <ref role="3cqZAo" node="qi" resolve="deps" />
             </node>
-            <node concept="liA8E" id="mo" role="2OqNvi">
+            <node concept="liA8E" id="qq" role="2OqNvi">
               <ref role="37wK5l" to="ze1i:~StructureAspectDescriptor$Dependencies.extendedLanguage(long,long,java.lang.String)" resolve="extendedLanguage" />
-              <node concept="11gdke" id="mp" role="37wK5m">
+              <node concept="11gdke" id="qr" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="mq" role="37wK5m">
+              <node concept="11gdke" id="qs" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="Xl_RD" id="mr" role="37wK5m">
+              <node concept="Xl_RD" id="qt" role="37wK5m">
                 <property role="Xl_RC" value="jetbrains.mps.lang.editor" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="ml" role="3cqZAp">
-          <node concept="2OqwBi" id="ms" role="3clFbG">
-            <node concept="37vLTw" id="mt" role="2Oq$k0">
-              <ref role="3cqZAo" node="mg" resolve="deps" />
+        <node concept="3clFbF" id="qn" role="3cqZAp">
+          <node concept="2OqwBi" id="qu" role="3clFbG">
+            <node concept="37vLTw" id="qv" role="2Oq$k0">
+              <ref role="3cqZAo" node="qi" resolve="deps" />
             </node>
-            <node concept="liA8E" id="mu" role="2OqNvi">
+            <node concept="liA8E" id="qw" role="2OqNvi">
               <ref role="37wK5l" to="ze1i:~StructureAspectDescriptor$Dependencies.aggregatedLanguage(long,long,java.lang.String)" resolve="aggregatedLanguage" />
-              <node concept="11gdke" id="mv" role="37wK5m">
+              <node concept="11gdke" id="qx" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="mw" role="37wK5m">
+              <node concept="11gdke" id="qy" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="Xl_RD" id="mx" role="37wK5m">
+              <node concept="Xl_RD" id="qz" role="37wK5m">
                 <property role="Xl_RC" value="jetbrains.mps.lang.editor" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="2AHcQZ" id="mi" role="2AJF6D">
+      <node concept="2AHcQZ" id="qk" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
     </node>
-    <node concept="2tJIrI" id="kv" role="jymVt" />
-    <node concept="3clFb_" id="kw" role="jymVt">
+    <node concept="2tJIrI" id="of" role="jymVt" />
+    <node concept="3clFb_" id="og" role="jymVt">
       <property role="1EzhhJ" value="false" />
       <property role="od$2w" value="false" />
       <property role="TrG5h" value="getDescriptors" />
       <property role="DiZV1" value="false" />
-      <node concept="3clFbS" id="my" role="3clF47">
-        <node concept="3cpWs6" id="mA" role="3cqZAp">
-          <node concept="2YIFZM" id="mB" role="3cqZAk">
+      <node concept="3clFbS" id="q$" role="3clF47">
+        <node concept="3cpWs6" id="qC" role="3cqZAp">
+          <node concept="2YIFZM" id="qD" role="3cqZAk">
             <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
             <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
-            <node concept="37vLTw" id="mC" role="37wK5m">
-              <ref role="3cqZAo" node="jT" resolve="myConceptBooleanStyle" />
+            <node concept="37vLTw" id="qE" role="37wK5m">
+              <ref role="3cqZAo" node="nz" resolve="myConceptAlignGroupStyle" />
             </node>
-            <node concept="37vLTw" id="mD" role="37wK5m">
-              <ref role="3cqZAo" node="jU" resolve="myConceptBorderColorStyle" />
+            <node concept="37vLTw" id="qF" role="37wK5m">
+              <ref role="3cqZAo" node="n$" resolve="myConceptBooleanStyle" />
             </node>
-            <node concept="37vLTw" id="mE" role="37wK5m">
-              <ref role="3cqZAo" node="jV" resolve="myConceptBorderSizeStyle" />
+            <node concept="37vLTw" id="qG" role="37wK5m">
+              <ref role="3cqZAo" node="n_" resolve="myConceptBorderColorStyle" />
             </node>
-            <node concept="37vLTw" id="mF" role="37wK5m">
-              <ref role="3cqZAo" node="jW" resolve="myConceptColorStyle" />
+            <node concept="37vLTw" id="qH" role="37wK5m">
+              <ref role="3cqZAo" node="nA" resolve="myConceptBorderSizeStyle" />
             </node>
-            <node concept="37vLTw" id="mG" role="37wK5m">
-              <ref role="3cqZAo" node="jX" resolve="myConceptFontFamilyStyle" />
+            <node concept="37vLTw" id="qI" role="37wK5m">
+              <ref role="3cqZAo" node="nB" resolve="myConceptColorStyle" />
             </node>
-            <node concept="37vLTw" id="mH" role="37wK5m">
-              <ref role="3cqZAo" node="jY" resolve="myConceptFullWidthRootStyle" />
+            <node concept="37vLTw" id="qJ" role="37wK5m">
+              <ref role="3cqZAo" node="nC" resolve="myConceptFontFamilyStyle" />
             </node>
-            <node concept="37vLTw" id="mI" role="37wK5m">
-              <ref role="3cqZAo" node="jZ" resolve="myConceptGridLayoutColumnSpanStyle" />
+            <node concept="37vLTw" id="qK" role="37wK5m">
+              <ref role="3cqZAo" node="nD" resolve="myConceptFullWidthRootStyle" />
             </node>
-            <node concept="37vLTw" id="mJ" role="37wK5m">
-              <ref role="3cqZAo" node="k0" resolve="myConceptGridLayoutFlattenStyle" />
+            <node concept="37vLTw" id="qL" role="37wK5m">
+              <ref role="3cqZAo" node="nE" resolve="myConceptGridLayoutColumnSpanStyle" />
             </node>
-            <node concept="37vLTw" id="mK" role="37wK5m">
-              <ref role="3cqZAo" node="k1" resolve="myConceptGridLayoutRowSpanStyle" />
+            <node concept="37vLTw" id="qM" role="37wK5m">
+              <ref role="3cqZAo" node="nF" resolve="myConceptGridLayoutFlattenStyle" />
             </node>
-            <node concept="37vLTw" id="mL" role="37wK5m">
-              <ref role="3cqZAo" node="k2" resolve="myConceptGridLayoutWithFlattenSupport" />
+            <node concept="37vLTw" id="qN" role="37wK5m">
+              <ref role="3cqZAo" node="nG" resolve="myConceptGridLayoutRowSpanStyle" />
             </node>
-            <node concept="37vLTw" id="mM" role="37wK5m">
-              <ref role="3cqZAo" node="k3" resolve="myConceptGrowXStyle" />
+            <node concept="37vLTw" id="qO" role="37wK5m">
+              <ref role="3cqZAo" node="nH" resolve="myConceptGridLayoutWithFlattenSupport" />
             </node>
-            <node concept="37vLTw" id="mN" role="37wK5m">
-              <ref role="3cqZAo" node="k4" resolve="myConceptGrowYStyle" />
+            <node concept="37vLTw" id="qP" role="37wK5m">
+              <ref role="3cqZAo" node="nI" resolve="myConceptGrowXStyle" />
             </node>
-            <node concept="37vLTw" id="mO" role="37wK5m">
-              <ref role="3cqZAo" node="k5" resolve="myConceptHorizontalLineCell" />
+            <node concept="37vLTw" id="qQ" role="37wK5m">
+              <ref role="3cqZAo" node="nJ" resolve="myConceptGrowYStyle" />
             </node>
-            <node concept="37vLTw" id="mP" role="37wK5m">
-              <ref role="3cqZAo" node="k6" resolve="myConceptHorizontalLineColorStyle" />
+            <node concept="37vLTw" id="qR" role="37wK5m">
+              <ref role="3cqZAo" node="nK" resolve="myConceptHorizontalLineCell" />
             </node>
-            <node concept="37vLTw" id="mQ" role="37wK5m">
-              <ref role="3cqZAo" node="k7" resolve="myConceptHorzontalLineWidthStyle" />
+            <node concept="37vLTw" id="qS" role="37wK5m">
+              <ref role="3cqZAo" node="nL" resolve="myConceptHorizontalLineColorStyle" />
             </node>
-            <node concept="37vLTw" id="mR" role="37wK5m">
-              <ref role="3cqZAo" node="k8" resolve="myConceptIUserDefinedStyle" />
+            <node concept="37vLTw" id="qT" role="37wK5m">
+              <ref role="3cqZAo" node="nM" resolve="myConceptHorzontalLineWidthStyle" />
             </node>
-            <node concept="37vLTw" id="mS" role="37wK5m">
-              <ref role="3cqZAo" node="k9" resolve="myConceptIntegerStyle" />
+            <node concept="37vLTw" id="qU" role="37wK5m">
+              <ref role="3cqZAo" node="nN" resolve="myConceptIUserDefinedStyle" />
             </node>
-            <node concept="37vLTw" id="mT" role="37wK5m">
-              <ref role="3cqZAo" node="ka" resolve="myConceptMarginBottomStyle" />
+            <node concept="37vLTw" id="qV" role="37wK5m">
+              <ref role="3cqZAo" node="nO" resolve="myConceptIntegerStyle" />
             </node>
-            <node concept="37vLTw" id="mU" role="37wK5m">
-              <ref role="3cqZAo" node="kb" resolve="myConceptMarginLeftStyle" />
+            <node concept="37vLTw" id="qW" role="37wK5m">
+              <ref role="3cqZAo" node="nP" resolve="myConceptLineBreakAfterStyle" />
             </node>
-            <node concept="37vLTw" id="mV" role="37wK5m">
-              <ref role="3cqZAo" node="kc" resolve="myConceptMarginRightStyle" />
+            <node concept="37vLTw" id="qX" role="37wK5m">
+              <ref role="3cqZAo" node="nQ" resolve="myConceptLineBreakBeforeStyle" />
             </node>
-            <node concept="37vLTw" id="mW" role="37wK5m">
-              <ref role="3cqZAo" node="kd" resolve="myConceptMarginStyle" />
+            <node concept="37vLTw" id="qY" role="37wK5m">
+              <ref role="3cqZAo" node="nR" resolve="myConceptLineBreakBlockStyle" />
             </node>
-            <node concept="37vLTw" id="mX" role="37wK5m">
-              <ref role="3cqZAo" node="ke" resolve="myConceptMarginTopStyle" />
+            <node concept="37vLTw" id="qZ" role="37wK5m">
+              <ref role="3cqZAo" node="nS" resolve="myConceptLineBreakClosingStyle" />
             </node>
-            <node concept="37vLTw" id="mY" role="37wK5m">
-              <ref role="3cqZAo" node="kf" resolve="myConceptOverflowXStyle" />
+            <node concept="37vLTw" id="r0" role="37wK5m">
+              <ref role="3cqZAo" node="nT" resolve="myConceptLineBreakGroupStyle" />
             </node>
-            <node concept="37vLTw" id="mZ" role="37wK5m">
-              <ref role="3cqZAo" node="kg" resolve="myConceptOverflowYStyle" />
+            <node concept="37vLTw" id="r1" role="37wK5m">
+              <ref role="3cqZAo" node="nU" resolve="myConceptMarginBottomStyle" />
             </node>
-            <node concept="37vLTw" id="n0" role="37wK5m">
-              <ref role="3cqZAo" node="kh" resolve="myConceptPushXStyle" />
+            <node concept="37vLTw" id="r2" role="37wK5m">
+              <ref role="3cqZAo" node="nV" resolve="myConceptMarginLeftStyle" />
             </node>
-            <node concept="37vLTw" id="n1" role="37wK5m">
-              <ref role="3cqZAo" node="ki" resolve="myConceptPushYStyle" />
+            <node concept="37vLTw" id="r3" role="37wK5m">
+              <ref role="3cqZAo" node="nW" resolve="myConceptMarginRightStyle" />
             </node>
-            <node concept="37vLTw" id="n2" role="37wK5m">
-              <ref role="3cqZAo" node="kj" resolve="myConceptStringStyle" />
+            <node concept="37vLTw" id="r4" role="37wK5m">
+              <ref role="3cqZAo" node="nX" resolve="myConceptMarginStyle" />
             </node>
-            <node concept="37vLTw" id="n3" role="37wK5m">
-              <ref role="3cqZAo" node="kk" resolve="myConceptTopDownLayoutCell" />
+            <node concept="37vLTw" id="r5" role="37wK5m">
+              <ref role="3cqZAo" node="nY" resolve="myConceptMarginTopStyle" />
             </node>
-            <node concept="37vLTw" id="n4" role="37wK5m">
-              <ref role="3cqZAo" node="kl" resolve="myConceptVerticalLineCell" />
+            <node concept="37vLTw" id="r6" role="37wK5m">
+              <ref role="3cqZAo" node="nZ" resolve="myConceptOverflowXStyle" />
             </node>
-            <node concept="37vLTw" id="n5" role="37wK5m">
-              <ref role="3cqZAo" node="km" resolve="myConceptVerticalLineColorStyle" />
+            <node concept="37vLTw" id="r7" role="37wK5m">
+              <ref role="3cqZAo" node="o0" resolve="myConceptOverflowYStyle" />
             </node>
-            <node concept="37vLTw" id="n6" role="37wK5m">
-              <ref role="3cqZAo" node="kn" resolve="myConceptVerticalLineWidthStyle" />
+            <node concept="37vLTw" id="r8" role="37wK5m">
+              <ref role="3cqZAo" node="o1" resolve="myConceptPushXStyle" />
+            </node>
+            <node concept="37vLTw" id="r9" role="37wK5m">
+              <ref role="3cqZAo" node="o2" resolve="myConceptPushYStyle" />
+            </node>
+            <node concept="37vLTw" id="ra" role="37wK5m">
+              <ref role="3cqZAo" node="o3" resolve="myConceptStringStyle" />
+            </node>
+            <node concept="37vLTw" id="rb" role="37wK5m">
+              <ref role="3cqZAo" node="o4" resolve="myConceptTopDownLayoutCell" />
+            </node>
+            <node concept="37vLTw" id="rc" role="37wK5m">
+              <ref role="3cqZAo" node="o5" resolve="myConceptVerticalLineCell" />
+            </node>
+            <node concept="37vLTw" id="rd" role="37wK5m">
+              <ref role="3cqZAo" node="o6" resolve="myConceptVerticalLineColorStyle" />
+            </node>
+            <node concept="37vLTw" id="re" role="37wK5m">
+              <ref role="3cqZAo" node="o7" resolve="myConceptVerticalLineWidthStyle" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm1VV" id="mz" role="1B3o_S" />
-      <node concept="3uibUv" id="m$" role="3clF45">
+      <node concept="3Tm1VV" id="q_" role="1B3o_S" />
+      <node concept="3uibUv" id="qA" role="3clF45">
         <ref role="3uigEE" to="33ny:~Collection" resolve="Collection" />
-        <node concept="3uibUv" id="n7" role="11_B2D">
+        <node concept="3uibUv" id="rf" role="11_B2D">
           <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
         </node>
       </node>
-      <node concept="2AHcQZ" id="m_" role="2AJF6D">
+      <node concept="2AHcQZ" id="qB" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
     </node>
-    <node concept="2tJIrI" id="kx" role="jymVt" />
-    <node concept="3clFb_" id="ky" role="jymVt">
+    <node concept="2tJIrI" id="oh" role="jymVt" />
+    <node concept="3clFb_" id="oi" role="jymVt">
       <property role="1EzhhJ" value="false" />
       <property role="TrG5h" value="getDescriptor" />
       <property role="DiZV1" value="false" />
-      <node concept="3Tm1VV" id="n8" role="1B3o_S" />
-      <node concept="37vLTG" id="n9" role="3clF46">
+      <node concept="3Tm1VV" id="rg" role="1B3o_S" />
+      <node concept="37vLTG" id="rh" role="3clF46">
         <property role="TrG5h" value="id" />
-        <node concept="3uibUv" id="ne" role="1tU5fm">
+        <node concept="3uibUv" id="rm" role="1tU5fm">
           <ref role="3uigEE" to="e8bb:~SConceptId" resolve="SConceptId" />
         </node>
       </node>
-      <node concept="3clFbS" id="na" role="3clF47">
-        <node concept="3KaCP$" id="nf" role="3cqZAp">
-          <node concept="3KbdKl" id="ng" role="3KbHQx">
-            <node concept="3clFbS" id="nL" role="3Kbo56">
-              <node concept="3cpWs6" id="nN" role="3cqZAp">
-                <node concept="37vLTw" id="nO" role="3cqZAk">
-                  <ref role="3cqZAo" node="jT" resolve="myConceptBooleanStyle" />
+      <node concept="3clFbS" id="ri" role="3clF47">
+        <node concept="3KaCP$" id="rn" role="3cqZAp">
+          <node concept="3KbdKl" id="ro" role="3KbHQx">
+            <node concept="3clFbS" id="rZ" role="3Kbo56">
+              <node concept="3cpWs6" id="s1" role="3cqZAp">
+                <node concept="37vLTw" id="s2" role="3cqZAk">
+                  <ref role="3cqZAo" node="nz" resolve="myConceptAlignGroupStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="nM" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="el" resolve="BooleanStyle" />
+            <node concept="10M0yZ" id="s0" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h3" resolve="AlignGroupStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nh" role="3KbHQx">
-            <node concept="3clFbS" id="nP" role="3Kbo56">
-              <node concept="3cpWs6" id="nR" role="3cqZAp">
-                <node concept="37vLTw" id="nS" role="3cqZAk">
-                  <ref role="3cqZAo" node="jU" resolve="myConceptBorderColorStyle" />
+          <node concept="3KbdKl" id="rp" role="3KbHQx">
+            <node concept="3clFbS" id="s3" role="3Kbo56">
+              <node concept="3cpWs6" id="s5" role="3cqZAp">
+                <node concept="37vLTw" id="s6" role="3cqZAk">
+                  <ref role="3cqZAo" node="n$" resolve="myConceptBooleanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="nQ" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="em" resolve="BorderColorStyle" />
+            <node concept="10M0yZ" id="s4" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h4" resolve="BooleanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="ni" role="3KbHQx">
-            <node concept="3clFbS" id="nT" role="3Kbo56">
-              <node concept="3cpWs6" id="nV" role="3cqZAp">
-                <node concept="37vLTw" id="nW" role="3cqZAk">
-                  <ref role="3cqZAo" node="jV" resolve="myConceptBorderSizeStyle" />
+          <node concept="3KbdKl" id="rq" role="3KbHQx">
+            <node concept="3clFbS" id="s7" role="3Kbo56">
+              <node concept="3cpWs6" id="s9" role="3cqZAp">
+                <node concept="37vLTw" id="sa" role="3cqZAk">
+                  <ref role="3cqZAo" node="n_" resolve="myConceptBorderColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="nU" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="en" resolve="BorderSizeStyle" />
+            <node concept="10M0yZ" id="s8" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h5" resolve="BorderColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nj" role="3KbHQx">
-            <node concept="3clFbS" id="nX" role="3Kbo56">
-              <node concept="3cpWs6" id="nZ" role="3cqZAp">
-                <node concept="37vLTw" id="o0" role="3cqZAk">
-                  <ref role="3cqZAo" node="jW" resolve="myConceptColorStyle" />
+          <node concept="3KbdKl" id="rr" role="3KbHQx">
+            <node concept="3clFbS" id="sb" role="3Kbo56">
+              <node concept="3cpWs6" id="sd" role="3cqZAp">
+                <node concept="37vLTw" id="se" role="3cqZAk">
+                  <ref role="3cqZAo" node="nA" resolve="myConceptBorderSizeStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="nY" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eo" resolve="ColorStyle" />
+            <node concept="10M0yZ" id="sc" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h6" resolve="BorderSizeStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nk" role="3KbHQx">
-            <node concept="3clFbS" id="o1" role="3Kbo56">
-              <node concept="3cpWs6" id="o3" role="3cqZAp">
-                <node concept="37vLTw" id="o4" role="3cqZAk">
-                  <ref role="3cqZAo" node="jX" resolve="myConceptFontFamilyStyle" />
+          <node concept="3KbdKl" id="rs" role="3KbHQx">
+            <node concept="3clFbS" id="sf" role="3Kbo56">
+              <node concept="3cpWs6" id="sh" role="3cqZAp">
+                <node concept="37vLTw" id="si" role="3cqZAk">
+                  <ref role="3cqZAo" node="nB" resolve="myConceptColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="o2" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ep" resolve="FontFamilyStyle" />
+            <node concept="10M0yZ" id="sg" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h7" resolve="ColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nl" role="3KbHQx">
-            <node concept="3clFbS" id="o5" role="3Kbo56">
-              <node concept="3cpWs6" id="o7" role="3cqZAp">
-                <node concept="37vLTw" id="o8" role="3cqZAk">
-                  <ref role="3cqZAo" node="jY" resolve="myConceptFullWidthRootStyle" />
+          <node concept="3KbdKl" id="rt" role="3KbHQx">
+            <node concept="3clFbS" id="sj" role="3Kbo56">
+              <node concept="3cpWs6" id="sl" role="3cqZAp">
+                <node concept="37vLTw" id="sm" role="3cqZAk">
+                  <ref role="3cqZAo" node="nC" resolve="myConceptFontFamilyStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="o6" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eq" resolve="FullWidthRootStyle" />
+            <node concept="10M0yZ" id="sk" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h8" resolve="FontFamilyStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nm" role="3KbHQx">
-            <node concept="3clFbS" id="o9" role="3Kbo56">
-              <node concept="3cpWs6" id="ob" role="3cqZAp">
-                <node concept="37vLTw" id="oc" role="3cqZAk">
-                  <ref role="3cqZAo" node="jZ" resolve="myConceptGridLayoutColumnSpanStyle" />
+          <node concept="3KbdKl" id="ru" role="3KbHQx">
+            <node concept="3clFbS" id="sn" role="3Kbo56">
+              <node concept="3cpWs6" id="sp" role="3cqZAp">
+                <node concept="37vLTw" id="sq" role="3cqZAk">
+                  <ref role="3cqZAo" node="nD" resolve="myConceptFullWidthRootStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oa" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="er" resolve="GridLayoutColumnSpanStyle" />
+            <node concept="10M0yZ" id="so" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h9" resolve="FullWidthRootStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nn" role="3KbHQx">
-            <node concept="3clFbS" id="od" role="3Kbo56">
-              <node concept="3cpWs6" id="of" role="3cqZAp">
-                <node concept="37vLTw" id="og" role="3cqZAk">
-                  <ref role="3cqZAo" node="k0" resolve="myConceptGridLayoutFlattenStyle" />
+          <node concept="3KbdKl" id="rv" role="3KbHQx">
+            <node concept="3clFbS" id="sr" role="3Kbo56">
+              <node concept="3cpWs6" id="st" role="3cqZAp">
+                <node concept="37vLTw" id="su" role="3cqZAk">
+                  <ref role="3cqZAo" node="nE" resolve="myConceptGridLayoutColumnSpanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oe" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="es" resolve="GridLayoutFlattenStyle" />
+            <node concept="10M0yZ" id="ss" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ha" resolve="GridLayoutColumnSpanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="no" role="3KbHQx">
-            <node concept="3clFbS" id="oh" role="3Kbo56">
-              <node concept="3cpWs6" id="oj" role="3cqZAp">
-                <node concept="37vLTw" id="ok" role="3cqZAk">
-                  <ref role="3cqZAo" node="k1" resolve="myConceptGridLayoutRowSpanStyle" />
+          <node concept="3KbdKl" id="rw" role="3KbHQx">
+            <node concept="3clFbS" id="sv" role="3Kbo56">
+              <node concept="3cpWs6" id="sx" role="3cqZAp">
+                <node concept="37vLTw" id="sy" role="3cqZAk">
+                  <ref role="3cqZAo" node="nF" resolve="myConceptGridLayoutFlattenStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oi" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="et" resolve="GridLayoutRowSpanStyle" />
+            <node concept="10M0yZ" id="sw" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hb" resolve="GridLayoutFlattenStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="np" role="3KbHQx">
-            <node concept="3clFbS" id="ol" role="3Kbo56">
-              <node concept="3cpWs6" id="on" role="3cqZAp">
-                <node concept="37vLTw" id="oo" role="3cqZAk">
-                  <ref role="3cqZAo" node="k2" resolve="myConceptGridLayoutWithFlattenSupport" />
+          <node concept="3KbdKl" id="rx" role="3KbHQx">
+            <node concept="3clFbS" id="sz" role="3Kbo56">
+              <node concept="3cpWs6" id="s_" role="3cqZAp">
+                <node concept="37vLTw" id="sA" role="3cqZAk">
+                  <ref role="3cqZAo" node="nG" resolve="myConceptGridLayoutRowSpanStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="om" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eu" resolve="GridLayoutWithFlattenSupport" />
+            <node concept="10M0yZ" id="s$" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hc" resolve="GridLayoutRowSpanStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nq" role="3KbHQx">
-            <node concept="3clFbS" id="op" role="3Kbo56">
-              <node concept="3cpWs6" id="or" role="3cqZAp">
-                <node concept="37vLTw" id="os" role="3cqZAk">
-                  <ref role="3cqZAo" node="k3" resolve="myConceptGrowXStyle" />
+          <node concept="3KbdKl" id="ry" role="3KbHQx">
+            <node concept="3clFbS" id="sB" role="3Kbo56">
+              <node concept="3cpWs6" id="sD" role="3cqZAp">
+                <node concept="37vLTw" id="sE" role="3cqZAk">
+                  <ref role="3cqZAo" node="nH" resolve="myConceptGridLayoutWithFlattenSupport" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oq" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ev" resolve="GrowXStyle" />
+            <node concept="10M0yZ" id="sC" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hd" resolve="GridLayoutWithFlattenSupport" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nr" role="3KbHQx">
-            <node concept="3clFbS" id="ot" role="3Kbo56">
-              <node concept="3cpWs6" id="ov" role="3cqZAp">
-                <node concept="37vLTw" id="ow" role="3cqZAk">
-                  <ref role="3cqZAo" node="k4" resolve="myConceptGrowYStyle" />
+          <node concept="3KbdKl" id="rz" role="3KbHQx">
+            <node concept="3clFbS" id="sF" role="3Kbo56">
+              <node concept="3cpWs6" id="sH" role="3cqZAp">
+                <node concept="37vLTw" id="sI" role="3cqZAk">
+                  <ref role="3cqZAo" node="nI" resolve="myConceptGrowXStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="ou" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ew" resolve="GrowYStyle" />
+            <node concept="10M0yZ" id="sG" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="he" resolve="GrowXStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="ns" role="3KbHQx">
-            <node concept="3clFbS" id="ox" role="3Kbo56">
-              <node concept="3cpWs6" id="oz" role="3cqZAp">
-                <node concept="37vLTw" id="o$" role="3cqZAk">
-                  <ref role="3cqZAo" node="k5" resolve="myConceptHorizontalLineCell" />
+          <node concept="3KbdKl" id="r$" role="3KbHQx">
+            <node concept="3clFbS" id="sJ" role="3Kbo56">
+              <node concept="3cpWs6" id="sL" role="3cqZAp">
+                <node concept="37vLTw" id="sM" role="3cqZAk">
+                  <ref role="3cqZAo" node="nJ" resolve="myConceptGrowYStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oy" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ex" resolve="HorizontalLineCell" />
+            <node concept="10M0yZ" id="sK" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hf" resolve="GrowYStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nt" role="3KbHQx">
-            <node concept="3clFbS" id="o_" role="3Kbo56">
-              <node concept="3cpWs6" id="oB" role="3cqZAp">
-                <node concept="37vLTw" id="oC" role="3cqZAk">
-                  <ref role="3cqZAo" node="k6" resolve="myConceptHorizontalLineColorStyle" />
+          <node concept="3KbdKl" id="r_" role="3KbHQx">
+            <node concept="3clFbS" id="sN" role="3Kbo56">
+              <node concept="3cpWs6" id="sP" role="3cqZAp">
+                <node concept="37vLTw" id="sQ" role="3cqZAk">
+                  <ref role="3cqZAo" node="nK" resolve="myConceptHorizontalLineCell" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oA" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ey" resolve="HorizontalLineColorStyle" />
+            <node concept="10M0yZ" id="sO" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hg" resolve="HorizontalLineCell" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nu" role="3KbHQx">
-            <node concept="3clFbS" id="oD" role="3Kbo56">
-              <node concept="3cpWs6" id="oF" role="3cqZAp">
-                <node concept="37vLTw" id="oG" role="3cqZAk">
-                  <ref role="3cqZAo" node="k7" resolve="myConceptHorzontalLineWidthStyle" />
+          <node concept="3KbdKl" id="rA" role="3KbHQx">
+            <node concept="3clFbS" id="sR" role="3Kbo56">
+              <node concept="3cpWs6" id="sT" role="3cqZAp">
+                <node concept="37vLTw" id="sU" role="3cqZAk">
+                  <ref role="3cqZAo" node="nL" resolve="myConceptHorizontalLineColorStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oE" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="ez" resolve="HorzontalLineWidthStyle" />
+            <node concept="10M0yZ" id="sS" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hh" resolve="HorizontalLineColorStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nv" role="3KbHQx">
-            <node concept="3clFbS" id="oH" role="3Kbo56">
-              <node concept="3cpWs6" id="oJ" role="3cqZAp">
-                <node concept="37vLTw" id="oK" role="3cqZAk">
-                  <ref role="3cqZAo" node="k8" resolve="myConceptIUserDefinedStyle" />
+          <node concept="3KbdKl" id="rB" role="3KbHQx">
+            <node concept="3clFbS" id="sV" role="3Kbo56">
+              <node concept="3cpWs6" id="sX" role="3cqZAp">
+                <node concept="37vLTw" id="sY" role="3cqZAk">
+                  <ref role="3cqZAo" node="nM" resolve="myConceptHorzontalLineWidthStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oI" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="e$" resolve="IUserDefinedStyle" />
+            <node concept="10M0yZ" id="sW" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hi" resolve="HorzontalLineWidthStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nw" role="3KbHQx">
-            <node concept="3clFbS" id="oL" role="3Kbo56">
-              <node concept="3cpWs6" id="oN" role="3cqZAp">
-                <node concept="37vLTw" id="oO" role="3cqZAk">
-                  <ref role="3cqZAo" node="k9" resolve="myConceptIntegerStyle" />
+          <node concept="3KbdKl" id="rC" role="3KbHQx">
+            <node concept="3clFbS" id="sZ" role="3Kbo56">
+              <node concept="3cpWs6" id="t1" role="3cqZAp">
+                <node concept="37vLTw" id="t2" role="3cqZAk">
+                  <ref role="3cqZAo" node="nN" resolve="myConceptIUserDefinedStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oM" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="e_" resolve="IntegerStyle" />
+            <node concept="10M0yZ" id="t0" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hj" resolve="IUserDefinedStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nx" role="3KbHQx">
-            <node concept="3clFbS" id="oP" role="3Kbo56">
-              <node concept="3cpWs6" id="oR" role="3cqZAp">
-                <node concept="37vLTw" id="oS" role="3cqZAk">
-                  <ref role="3cqZAo" node="ka" resolve="myConceptMarginBottomStyle" />
+          <node concept="3KbdKl" id="rD" role="3KbHQx">
+            <node concept="3clFbS" id="t3" role="3Kbo56">
+              <node concept="3cpWs6" id="t5" role="3cqZAp">
+                <node concept="37vLTw" id="t6" role="3cqZAk">
+                  <ref role="3cqZAo" node="nO" resolve="myConceptIntegerStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oQ" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eA" resolve="MarginBottomStyle" />
+            <node concept="10M0yZ" id="t4" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hk" resolve="IntegerStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="ny" role="3KbHQx">
-            <node concept="3clFbS" id="oT" role="3Kbo56">
-              <node concept="3cpWs6" id="oV" role="3cqZAp">
-                <node concept="37vLTw" id="oW" role="3cqZAk">
-                  <ref role="3cqZAo" node="kb" resolve="myConceptMarginLeftStyle" />
+          <node concept="3KbdKl" id="rE" role="3KbHQx">
+            <node concept="3clFbS" id="t7" role="3Kbo56">
+              <node concept="3cpWs6" id="t9" role="3cqZAp">
+                <node concept="37vLTw" id="ta" role="3cqZAk">
+                  <ref role="3cqZAo" node="nP" resolve="myConceptLineBreakAfterStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oU" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eB" resolve="MarginLeftStyle" />
+            <node concept="10M0yZ" id="t8" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hl" resolve="LineBreakAfterStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nz" role="3KbHQx">
-            <node concept="3clFbS" id="oX" role="3Kbo56">
-              <node concept="3cpWs6" id="oZ" role="3cqZAp">
-                <node concept="37vLTw" id="p0" role="3cqZAk">
-                  <ref role="3cqZAo" node="kc" resolve="myConceptMarginRightStyle" />
+          <node concept="3KbdKl" id="rF" role="3KbHQx">
+            <node concept="3clFbS" id="tb" role="3Kbo56">
+              <node concept="3cpWs6" id="td" role="3cqZAp">
+                <node concept="37vLTw" id="te" role="3cqZAk">
+                  <ref role="3cqZAo" node="nQ" resolve="myConceptLineBreakBeforeStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="oY" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eC" resolve="MarginRightStyle" />
+            <node concept="10M0yZ" id="tc" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hm" resolve="LineBreakBeforeStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="n$" role="3KbHQx">
-            <node concept="3clFbS" id="p1" role="3Kbo56">
-              <node concept="3cpWs6" id="p3" role="3cqZAp">
-                <node concept="37vLTw" id="p4" role="3cqZAk">
-                  <ref role="3cqZAo" node="kd" resolve="myConceptMarginStyle" />
+          <node concept="3KbdKl" id="rG" role="3KbHQx">
+            <node concept="3clFbS" id="tf" role="3Kbo56">
+              <node concept="3cpWs6" id="th" role="3cqZAp">
+                <node concept="37vLTw" id="ti" role="3cqZAk">
+                  <ref role="3cqZAo" node="nR" resolve="myConceptLineBreakBlockStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="p2" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eD" resolve="MarginStyle" />
+            <node concept="10M0yZ" id="tg" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hn" resolve="LineBreakBlockStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="n_" role="3KbHQx">
-            <node concept="3clFbS" id="p5" role="3Kbo56">
-              <node concept="3cpWs6" id="p7" role="3cqZAp">
-                <node concept="37vLTw" id="p8" role="3cqZAk">
-                  <ref role="3cqZAo" node="ke" resolve="myConceptMarginTopStyle" />
+          <node concept="3KbdKl" id="rH" role="3KbHQx">
+            <node concept="3clFbS" id="tj" role="3Kbo56">
+              <node concept="3cpWs6" id="tl" role="3cqZAp">
+                <node concept="37vLTw" id="tm" role="3cqZAk">
+                  <ref role="3cqZAo" node="nS" resolve="myConceptLineBreakClosingStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="p6" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eE" resolve="MarginTopStyle" />
+            <node concept="10M0yZ" id="tk" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ho" resolve="LineBreakClosingStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nA" role="3KbHQx">
-            <node concept="3clFbS" id="p9" role="3Kbo56">
-              <node concept="3cpWs6" id="pb" role="3cqZAp">
-                <node concept="37vLTw" id="pc" role="3cqZAk">
-                  <ref role="3cqZAo" node="kf" resolve="myConceptOverflowXStyle" />
+          <node concept="3KbdKl" id="rI" role="3KbHQx">
+            <node concept="3clFbS" id="tn" role="3Kbo56">
+              <node concept="3cpWs6" id="tp" role="3cqZAp">
+                <node concept="37vLTw" id="tq" role="3cqZAk">
+                  <ref role="3cqZAo" node="nT" resolve="myConceptLineBreakGroupStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pa" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eF" resolve="OverflowXStyle" />
+            <node concept="10M0yZ" id="to" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hp" resolve="LineBreakGroupStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nB" role="3KbHQx">
-            <node concept="3clFbS" id="pd" role="3Kbo56">
-              <node concept="3cpWs6" id="pf" role="3cqZAp">
-                <node concept="37vLTw" id="pg" role="3cqZAk">
-                  <ref role="3cqZAo" node="kg" resolve="myConceptOverflowYStyle" />
+          <node concept="3KbdKl" id="rJ" role="3KbHQx">
+            <node concept="3clFbS" id="tr" role="3Kbo56">
+              <node concept="3cpWs6" id="tt" role="3cqZAp">
+                <node concept="37vLTw" id="tu" role="3cqZAk">
+                  <ref role="3cqZAo" node="nU" resolve="myConceptMarginBottomStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pe" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eG" resolve="OverflowYStyle" />
+            <node concept="10M0yZ" id="ts" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hq" resolve="MarginBottomStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nC" role="3KbHQx">
-            <node concept="3clFbS" id="ph" role="3Kbo56">
-              <node concept="3cpWs6" id="pj" role="3cqZAp">
-                <node concept="37vLTw" id="pk" role="3cqZAk">
-                  <ref role="3cqZAo" node="kh" resolve="myConceptPushXStyle" />
+          <node concept="3KbdKl" id="rK" role="3KbHQx">
+            <node concept="3clFbS" id="tv" role="3Kbo56">
+              <node concept="3cpWs6" id="tx" role="3cqZAp">
+                <node concept="37vLTw" id="ty" role="3cqZAk">
+                  <ref role="3cqZAo" node="nV" resolve="myConceptMarginLeftStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pi" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eH" resolve="PushXStyle" />
+            <node concept="10M0yZ" id="tw" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hr" resolve="MarginLeftStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nD" role="3KbHQx">
-            <node concept="3clFbS" id="pl" role="3Kbo56">
-              <node concept="3cpWs6" id="pn" role="3cqZAp">
-                <node concept="37vLTw" id="po" role="3cqZAk">
-                  <ref role="3cqZAo" node="ki" resolve="myConceptPushYStyle" />
+          <node concept="3KbdKl" id="rL" role="3KbHQx">
+            <node concept="3clFbS" id="tz" role="3Kbo56">
+              <node concept="3cpWs6" id="t_" role="3cqZAp">
+                <node concept="37vLTw" id="tA" role="3cqZAk">
+                  <ref role="3cqZAo" node="nW" resolve="myConceptMarginRightStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pm" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eI" resolve="PushYStyle" />
+            <node concept="10M0yZ" id="t$" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hs" resolve="MarginRightStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nE" role="3KbHQx">
-            <node concept="3clFbS" id="pp" role="3Kbo56">
-              <node concept="3cpWs6" id="pr" role="3cqZAp">
-                <node concept="37vLTw" id="ps" role="3cqZAk">
-                  <ref role="3cqZAo" node="kj" resolve="myConceptStringStyle" />
+          <node concept="3KbdKl" id="rM" role="3KbHQx">
+            <node concept="3clFbS" id="tB" role="3Kbo56">
+              <node concept="3cpWs6" id="tD" role="3cqZAp">
+                <node concept="37vLTw" id="tE" role="3cqZAk">
+                  <ref role="3cqZAo" node="nX" resolve="myConceptMarginStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pq" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eJ" resolve="StringStyle" />
+            <node concept="10M0yZ" id="tC" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="ht" resolve="MarginStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nF" role="3KbHQx">
-            <node concept="3clFbS" id="pt" role="3Kbo56">
-              <node concept="3cpWs6" id="pv" role="3cqZAp">
-                <node concept="37vLTw" id="pw" role="3cqZAk">
-                  <ref role="3cqZAo" node="kk" resolve="myConceptTopDownLayoutCell" />
+          <node concept="3KbdKl" id="rN" role="3KbHQx">
+            <node concept="3clFbS" id="tF" role="3Kbo56">
+              <node concept="3cpWs6" id="tH" role="3cqZAp">
+                <node concept="37vLTw" id="tI" role="3cqZAk">
+                  <ref role="3cqZAo" node="nY" resolve="myConceptMarginTopStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pu" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eK" resolve="TopDownLayoutCell" />
+            <node concept="10M0yZ" id="tG" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hu" resolve="MarginTopStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nG" role="3KbHQx">
-            <node concept="3clFbS" id="px" role="3Kbo56">
-              <node concept="3cpWs6" id="pz" role="3cqZAp">
-                <node concept="37vLTw" id="p$" role="3cqZAk">
-                  <ref role="3cqZAo" node="kl" resolve="myConceptVerticalLineCell" />
+          <node concept="3KbdKl" id="rO" role="3KbHQx">
+            <node concept="3clFbS" id="tJ" role="3Kbo56">
+              <node concept="3cpWs6" id="tL" role="3cqZAp">
+                <node concept="37vLTw" id="tM" role="3cqZAk">
+                  <ref role="3cqZAo" node="nZ" resolve="myConceptOverflowXStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="py" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eL" resolve="VerticalLineCell" />
+            <node concept="10M0yZ" id="tK" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hv" resolve="OverflowXStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nH" role="3KbHQx">
-            <node concept="3clFbS" id="p_" role="3Kbo56">
-              <node concept="3cpWs6" id="pB" role="3cqZAp">
-                <node concept="37vLTw" id="pC" role="3cqZAk">
-                  <ref role="3cqZAo" node="km" resolve="myConceptVerticalLineColorStyle" />
+          <node concept="3KbdKl" id="rP" role="3KbHQx">
+            <node concept="3clFbS" id="tN" role="3Kbo56">
+              <node concept="3cpWs6" id="tP" role="3cqZAp">
+                <node concept="37vLTw" id="tQ" role="3cqZAk">
+                  <ref role="3cqZAo" node="o0" resolve="myConceptOverflowYStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pA" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eM" resolve="VerticalLineColorStyle" />
+            <node concept="10M0yZ" id="tO" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hw" resolve="OverflowYStyle" />
             </node>
           </node>
-          <node concept="3KbdKl" id="nI" role="3KbHQx">
-            <node concept="3clFbS" id="pD" role="3Kbo56">
-              <node concept="3cpWs6" id="pF" role="3cqZAp">
-                <node concept="37vLTw" id="pG" role="3cqZAk">
-                  <ref role="3cqZAo" node="kn" resolve="myConceptVerticalLineWidthStyle" />
+          <node concept="3KbdKl" id="rQ" role="3KbHQx">
+            <node concept="3clFbS" id="tR" role="3Kbo56">
+              <node concept="3cpWs6" id="tT" role="3cqZAp">
+                <node concept="37vLTw" id="tU" role="3cqZAk">
+                  <ref role="3cqZAo" node="o1" resolve="myConceptPushXStyle" />
                 </node>
               </node>
             </node>
-            <node concept="10M0yZ" id="pE" role="3Kbmr1">
-              <ref role="1PxDUh" node="ej" resolve="LanguageConceptSwitch" />
-              <ref role="3cqZAo" node="eN" resolve="VerticalLineWidthStyle" />
+            <node concept="10M0yZ" id="tS" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hx" resolve="PushXStyle" />
             </node>
           </node>
-          <node concept="2OqwBi" id="nJ" role="3KbGdf">
-            <node concept="37vLTw" id="pH" role="2Oq$k0">
-              <ref role="3cqZAo" node="ko" resolve="myIndexSwitch" />
+          <node concept="3KbdKl" id="rR" role="3KbHQx">
+            <node concept="3clFbS" id="tV" role="3Kbo56">
+              <node concept="3cpWs6" id="tX" role="3cqZAp">
+                <node concept="37vLTw" id="tY" role="3cqZAk">
+                  <ref role="3cqZAo" node="o2" resolve="myConceptPushYStyle" />
+                </node>
+              </node>
             </node>
-            <node concept="liA8E" id="pI" role="2OqNvi">
-              <ref role="37wK5l" node="eR" resolve="index" />
-              <node concept="37vLTw" id="pJ" role="37wK5m">
-                <ref role="3cqZAo" node="n9" resolve="id" />
+            <node concept="10M0yZ" id="tW" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hy" resolve="PushYStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="rS" role="3KbHQx">
+            <node concept="3clFbS" id="tZ" role="3Kbo56">
+              <node concept="3cpWs6" id="u1" role="3cqZAp">
+                <node concept="37vLTw" id="u2" role="3cqZAk">
+                  <ref role="3cqZAo" node="o3" resolve="myConceptStringStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="u0" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hz" resolve="StringStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="rT" role="3KbHQx">
+            <node concept="3clFbS" id="u3" role="3Kbo56">
+              <node concept="3cpWs6" id="u5" role="3cqZAp">
+                <node concept="37vLTw" id="u6" role="3cqZAk">
+                  <ref role="3cqZAo" node="o4" resolve="myConceptTopDownLayoutCell" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="u4" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h$" resolve="TopDownLayoutCell" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="rU" role="3KbHQx">
+            <node concept="3clFbS" id="u7" role="3Kbo56">
+              <node concept="3cpWs6" id="u9" role="3cqZAp">
+                <node concept="37vLTw" id="ua" role="3cqZAk">
+                  <ref role="3cqZAo" node="o5" resolve="myConceptVerticalLineCell" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="u8" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="h_" resolve="VerticalLineCell" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="rV" role="3KbHQx">
+            <node concept="3clFbS" id="ub" role="3Kbo56">
+              <node concept="3cpWs6" id="ud" role="3cqZAp">
+                <node concept="37vLTw" id="ue" role="3cqZAk">
+                  <ref role="3cqZAo" node="o6" resolve="myConceptVerticalLineColorStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="uc" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hA" resolve="VerticalLineColorStyle" />
+            </node>
+          </node>
+          <node concept="3KbdKl" id="rW" role="3KbHQx">
+            <node concept="3clFbS" id="uf" role="3Kbo56">
+              <node concept="3cpWs6" id="uh" role="3cqZAp">
+                <node concept="37vLTw" id="ui" role="3cqZAk">
+                  <ref role="3cqZAo" node="o7" resolve="myConceptVerticalLineWidthStyle" />
+                </node>
+              </node>
+            </node>
+            <node concept="10M0yZ" id="ug" role="3Kbmr1">
+              <ref role="1PxDUh" node="h1" resolve="LanguageConceptSwitch" />
+              <ref role="3cqZAo" node="hB" resolve="VerticalLineWidthStyle" />
+            </node>
+          </node>
+          <node concept="2OqwBi" id="rX" role="3KbGdf">
+            <node concept="37vLTw" id="uj" role="2Oq$k0">
+              <ref role="3cqZAo" node="o8" resolve="myIndexSwitch" />
+            </node>
+            <node concept="liA8E" id="uk" role="2OqNvi">
+              <ref role="37wK5l" node="hF" resolve="index" />
+              <node concept="37vLTw" id="ul" role="37wK5m">
+                <ref role="3cqZAo" node="rh" resolve="id" />
               </node>
             </node>
           </node>
-          <node concept="3clFbS" id="nK" role="3Kb1Dw">
-            <node concept="3cpWs6" id="pK" role="3cqZAp">
-              <node concept="10Nm6u" id="pL" role="3cqZAk" />
+          <node concept="3clFbS" id="rY" role="3Kb1Dw">
+            <node concept="3cpWs6" id="um" role="3cqZAp">
+              <node concept="10Nm6u" id="un" role="3cqZAk" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3uibUv" id="nb" role="3clF45">
+      <node concept="3uibUv" id="rj" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
-      <node concept="2AHcQZ" id="nc" role="2AJF6D">
+      <node concept="2AHcQZ" id="rk" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
-      <node concept="2AHcQZ" id="nd" role="2AJF6D">
+      <node concept="2AHcQZ" id="rl" role="2AJF6D">
         <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
       </node>
     </node>
-    <node concept="2tJIrI" id="kz" role="jymVt" />
-    <node concept="2tJIrI" id="k$" role="jymVt" />
-    <node concept="3clFb_" id="k_" role="jymVt">
+    <node concept="2tJIrI" id="oj" role="jymVt" />
+    <node concept="2tJIrI" id="ok" role="jymVt" />
+    <node concept="3clFb_" id="ol" role="jymVt">
       <property role="TrG5h" value="internalIndex" />
-      <node concept="10Oyi0" id="pM" role="3clF45" />
-      <node concept="3clFbS" id="pN" role="3clF47">
-        <node concept="3cpWs6" id="pP" role="3cqZAp">
-          <node concept="2OqwBi" id="pQ" role="3cqZAk">
-            <node concept="37vLTw" id="pR" role="2Oq$k0">
-              <ref role="3cqZAo" node="ko" resolve="myIndexSwitch" />
+      <node concept="10Oyi0" id="uo" role="3clF45" />
+      <node concept="3clFbS" id="up" role="3clF47">
+        <node concept="3cpWs6" id="ur" role="3cqZAp">
+          <node concept="2OqwBi" id="us" role="3cqZAk">
+            <node concept="37vLTw" id="ut" role="2Oq$k0">
+              <ref role="3cqZAo" node="o8" resolve="myIndexSwitch" />
             </node>
-            <node concept="liA8E" id="pS" role="2OqNvi">
-              <ref role="37wK5l" node="eT" resolve="index" />
-              <node concept="37vLTw" id="pT" role="37wK5m">
-                <ref role="3cqZAo" node="pO" resolve="c" />
+            <node concept="liA8E" id="uu" role="2OqNvi">
+              <ref role="37wK5l" node="hH" resolve="index" />
+              <node concept="37vLTw" id="uv" role="37wK5m">
+                <ref role="3cqZAo" node="uq" resolve="c" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="37vLTG" id="pO" role="3clF46">
+      <node concept="37vLTG" id="uq" role="3clF46">
         <property role="TrG5h" value="c" />
-        <node concept="3uibUv" id="pU" role="1tU5fm">
+        <node concept="3uibUv" id="uw" role="1tU5fm">
           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="kA" role="jymVt" />
-    <node concept="2YIFZL" id="kB" role="jymVt">
+    <node concept="2tJIrI" id="om" role="jymVt" />
+    <node concept="2YIFZL" id="on" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForAlignGroupStyle" />
+      <node concept="3clFbS" id="ux" role="3clF47">
+        <node concept="3cpWs8" id="u$" role="3cqZAp">
+          <node concept="3cpWsn" id="uH" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="uI" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="uJ" role="33vP2m">
+              <node concept="1pGfFk" id="uK" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="uL" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="uM" role="37wK5m">
+                  <property role="Xl_RC" value="AlignGroupStyle" />
+                </node>
+                <node concept="11gdke" id="uN" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="uO" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="uP" role="37wK5m">
+                  <property role="11gdj1" value="6e881d87ecc1bf37L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="u_" role="3cqZAp">
+          <node concept="2OqwBi" id="uQ" role="3clFbG">
+            <node concept="37vLTw" id="uR" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="uS" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="uT" role="37wK5m" />
+              <node concept="3clFbT" id="uU" role="37wK5m" />
+              <node concept="3clFbT" id="uV" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="uA" role="3cqZAp">
+          <node concept="1PaTwC" id="uW" role="1aUNEU">
+            <node concept="3oM_SD" id="uX" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="uY" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.StringStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="uB" role="3cqZAp">
+          <node concept="15s5l7" id="uZ" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="v0" role="3clFbG">
+            <node concept="37vLTw" id="v1" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="v2" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="v3" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="v4" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="v5" role="37wK5m">
+                <property role="11gdj1" value="40fb4a63f97611b3L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="uC" role="3cqZAp">
+          <node concept="2OqwBi" id="v6" role="3clFbG">
+            <node concept="37vLTw" id="v7" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="v8" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="v9" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696563" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="uD" role="3cqZAp">
+          <node concept="2OqwBi" id="va" role="3clFbG">
+            <node concept="37vLTw" id="vb" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="vc" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="vd" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="uE" role="3cqZAp">
+          <node concept="2OqwBi" id="ve" role="3clFbG">
+            <node concept="37vLTw" id="vf" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="vg" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="vh" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="vi" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="uF" role="3cqZAp">
+          <node concept="2OqwBi" id="vj" role="3clFbG">
+            <node concept="37vLTw" id="vk" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="vl" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="vm" role="37wK5m">
+                <property role="Xl_RC" value="align-group" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="uG" role="3cqZAp">
+          <node concept="2OqwBi" id="vn" role="3cqZAk">
+            <node concept="37vLTw" id="vo" role="2Oq$k0">
+              <ref role="3cqZAo" node="uH" resolve="b" />
+            </node>
+            <node concept="liA8E" id="vp" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="uy" role="1B3o_S" />
+      <node concept="3uibUv" id="uz" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oo" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForBooleanStyle" />
-      <node concept="3clFbS" id="pV" role="3clF47">
-        <node concept="3cpWs8" id="pY" role="3cqZAp">
-          <node concept="3cpWsn" id="q7" role="3cpWs9">
+      <node concept="3clFbS" id="vq" role="3clF47">
+        <node concept="3cpWs8" id="vt" role="3cqZAp">
+          <node concept="3cpWsn" id="vA" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="q8" role="1tU5fm">
+            <node concept="3uibUv" id="vB" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="q9" role="33vP2m">
-              <node concept="1pGfFk" id="qa" role="2ShVmc">
+            <node concept="2ShNRf" id="vC" role="33vP2m">
+              <node concept="1pGfFk" id="vD" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="qb" role="37wK5m">
+                <node concept="Xl_RD" id="vE" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="qc" role="37wK5m">
+                <node concept="Xl_RD" id="vF" role="37wK5m">
                   <property role="Xl_RC" value="BooleanStyle" />
                 </node>
-                <node concept="11gdke" id="qd" role="37wK5m">
+                <node concept="11gdke" id="vG" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="qe" role="37wK5m">
+                <node concept="11gdke" id="vH" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="qf" role="37wK5m">
+                <node concept="11gdke" id="vI" role="37wK5m">
                   <property role="11gdj1" value="25de75efdcc171b6L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="pZ" role="3cqZAp">
-          <node concept="2OqwBi" id="qg" role="3clFbG">
-            <node concept="37vLTw" id="qh" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+        <node concept="3clFbF" id="vu" role="3cqZAp">
+          <node concept="2OqwBi" id="vJ" role="3clFbG">
+            <node concept="37vLTw" id="vK" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qi" role="2OqNvi">
+            <node concept="liA8E" id="vL" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="qj" role="37wK5m" />
-              <node concept="3clFbT" id="qk" role="37wK5m">
+              <node concept="3clFbT" id="vM" role="37wK5m" />
+              <node concept="3clFbT" id="vN" role="37wK5m">
                 <property role="3clFbU" value="true" />
               </node>
-              <node concept="3clFbT" id="ql" role="37wK5m" />
+              <node concept="3clFbT" id="vO" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="q0" role="3cqZAp">
-          <node concept="1PaTwC" id="qm" role="1aUNEU">
-            <node concept="3oM_SD" id="qn" role="1PaTwD">
+        <node concept="3SKdUt" id="vv" role="3cqZAp">
+          <node concept="1PaTwC" id="vP" role="1aUNEU">
+            <node concept="3oM_SD" id="vQ" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="qo" role="1PaTwD">
+            <node concept="3oM_SD" id="vR" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.BooleanStyleSheetItem" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="q1" role="3cqZAp">
-          <node concept="15s5l7" id="qp" role="lGtFl">
+        <node concept="3clFbF" id="vw" role="3cqZAp">
+          <node concept="15s5l7" id="vS" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="qq" role="3clFbG">
-            <node concept="37vLTw" id="qr" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+          <node concept="2OqwBi" id="vT" role="3clFbG">
+            <node concept="37vLTw" id="vU" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qs" role="2OqNvi">
+            <node concept="liA8E" id="vV" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="qt" role="37wK5m">
+              <node concept="11gdke" id="vW" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="qu" role="37wK5m">
+              <node concept="11gdke" id="vX" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="qv" role="37wK5m">
+              <node concept="11gdke" id="vY" role="37wK5m">
                 <property role="11gdj1" value="1143bd1283bL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="q2" role="3cqZAp">
-          <node concept="2OqwBi" id="qw" role="3clFbG">
-            <node concept="37vLTw" id="qx" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
+        <node concept="3clFbF" id="vx" role="3cqZAp">
+          <node concept="2OqwBi" id="vZ" role="3clFbG">
+            <node concept="37vLTw" id="w0" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="liA8E" id="qy" role="2OqNvi">
+            <node concept="liA8E" id="w1" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
-              <node concept="11gdke" id="qz" role="37wK5m">
+              <node concept="11gdke" id="w2" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="q$" role="37wK5m">
+              <node concept="11gdke" id="w3" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="q_" role="37wK5m">
+              <node concept="11gdke" id="w4" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcca5903L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="q3" role="3cqZAp">
-          <node concept="2OqwBi" id="qA" role="3clFbG">
-            <node concept="37vLTw" id="qB" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+        <node concept="3clFbF" id="vy" role="3cqZAp">
+          <node concept="2OqwBi" id="w5" role="3clFbG">
+            <node concept="37vLTw" id="w6" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qC" role="2OqNvi">
+            <node concept="liA8E" id="w7" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="qD" role="37wK5m">
+              <node concept="Xl_RD" id="w8" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294397878" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="q4" role="3cqZAp">
-          <node concept="2OqwBi" id="qE" role="3clFbG">
-            <node concept="37vLTw" id="qF" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+        <node concept="3clFbF" id="vz" role="3cqZAp">
+          <node concept="2OqwBi" id="w9" role="3clFbG">
+            <node concept="37vLTw" id="wa" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qG" role="2OqNvi">
+            <node concept="liA8E" id="wb" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="qH" role="37wK5m">
+              <node concept="3cmrfG" id="wc" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="q5" role="3cqZAp">
-          <node concept="2OqwBi" id="qI" role="3clFbG">
-            <node concept="37vLTw" id="qJ" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+        <node concept="3clFbF" id="v$" role="3cqZAp">
+          <node concept="2OqwBi" id="wd" role="3clFbG">
+            <node concept="37vLTw" id="we" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qK" role="2OqNvi">
+            <node concept="liA8E" id="wf" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="qL" role="37wK5m">
+              <node concept="Rm8GO" id="wg" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="qM" role="37wK5m">
+              <node concept="Rm8GO" id="wh" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="q6" role="3cqZAp">
-          <node concept="2OqwBi" id="qN" role="3cqZAk">
-            <node concept="37vLTw" id="qO" role="2Oq$k0">
-              <ref role="3cqZAo" node="q7" resolve="b" />
+        <node concept="3cpWs6" id="v_" role="3cqZAp">
+          <node concept="2OqwBi" id="wi" role="3cqZAk">
+            <node concept="37vLTw" id="wj" role="2Oq$k0">
+              <ref role="3cqZAo" node="vA" resolve="b" />
             </node>
-            <node concept="liA8E" id="qP" role="2OqNvi">
+            <node concept="liA8E" id="wk" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="pW" role="1B3o_S" />
-      <node concept="3uibUv" id="pX" role="3clF45">
+      <node concept="3Tm6S6" id="vr" role="1B3o_S" />
+      <node concept="3uibUv" id="vs" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kC" role="jymVt">
+    <node concept="2YIFZL" id="op" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForBorderColorStyle" />
-      <node concept="3clFbS" id="qQ" role="3clF47">
-        <node concept="3cpWs8" id="qT" role="3cqZAp">
-          <node concept="3cpWsn" id="r2" role="3cpWs9">
+      <node concept="3clFbS" id="wl" role="3clF47">
+        <node concept="3cpWs8" id="wo" role="3cqZAp">
+          <node concept="3cpWsn" id="wx" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="r3" role="1tU5fm">
+            <node concept="3uibUv" id="wy" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="r4" role="33vP2m">
-              <node concept="1pGfFk" id="r5" role="2ShVmc">
+            <node concept="2ShNRf" id="wz" role="33vP2m">
+              <node concept="1pGfFk" id="w$" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="r6" role="37wK5m">
+                <node concept="Xl_RD" id="w_" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="r7" role="37wK5m">
+                <node concept="Xl_RD" id="wA" role="37wK5m">
                   <property role="Xl_RC" value="BorderColorStyle" />
                 </node>
-                <node concept="11gdke" id="r8" role="37wK5m">
+                <node concept="11gdke" id="wB" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="r9" role="37wK5m">
+                <node concept="11gdke" id="wC" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="ra" role="37wK5m">
+                <node concept="11gdke" id="wD" role="37wK5m">
                   <property role="11gdj1" value="25de75efdcc69d0aL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="qU" role="3cqZAp">
-          <node concept="2OqwBi" id="rb" role="3clFbG">
-            <node concept="37vLTw" id="rc" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3clFbF" id="wp" role="3cqZAp">
+          <node concept="2OqwBi" id="wE" role="3clFbG">
+            <node concept="37vLTw" id="wF" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rd" role="2OqNvi">
+            <node concept="liA8E" id="wG" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="re" role="37wK5m" />
-              <node concept="3clFbT" id="rf" role="37wK5m" />
-              <node concept="3clFbT" id="rg" role="37wK5m" />
+              <node concept="3clFbT" id="wH" role="37wK5m" />
+              <node concept="3clFbT" id="wI" role="37wK5m" />
+              <node concept="3clFbT" id="wJ" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="qV" role="3cqZAp">
-          <node concept="1PaTwC" id="rh" role="1aUNEU">
-            <node concept="3oM_SD" id="ri" role="1PaTwD">
+        <node concept="3SKdUt" id="wq" role="3cqZAp">
+          <node concept="1PaTwC" id="wK" role="1aUNEU">
+            <node concept="3oM_SD" id="wL" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="rj" role="1PaTwD">
+            <node concept="3oM_SD" id="wM" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.ColorStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="qW" role="3cqZAp">
-          <node concept="15s5l7" id="rk" role="lGtFl">
+        <node concept="3clFbF" id="wr" role="3cqZAp">
+          <node concept="15s5l7" id="wN" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="rl" role="3clFbG">
-            <node concept="37vLTw" id="rm" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+          <node concept="2OqwBi" id="wO" role="3clFbG">
+            <node concept="37vLTw" id="wP" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rn" role="2OqNvi">
+            <node concept="liA8E" id="wQ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="ro" role="37wK5m">
+              <node concept="11gdke" id="wR" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="rp" role="37wK5m">
+              <node concept="11gdke" id="wS" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="rq" role="37wK5m">
+              <node concept="11gdke" id="wT" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5ffc1L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="qX" role="3cqZAp">
-          <node concept="2OqwBi" id="rr" role="3clFbG">
-            <node concept="37vLTw" id="rs" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3clFbF" id="ws" role="3cqZAp">
+          <node concept="2OqwBi" id="wU" role="3clFbG">
+            <node concept="37vLTw" id="wV" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rt" role="2OqNvi">
+            <node concept="liA8E" id="wW" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="ru" role="37wK5m">
+              <node concept="Xl_RD" id="wX" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294736650" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="qY" role="3cqZAp">
-          <node concept="2OqwBi" id="rv" role="3clFbG">
-            <node concept="37vLTw" id="rw" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3clFbF" id="wt" role="3cqZAp">
+          <node concept="2OqwBi" id="wY" role="3clFbG">
+            <node concept="37vLTw" id="wZ" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rx" role="2OqNvi">
+            <node concept="liA8E" id="x0" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="ry" role="37wK5m">
+              <node concept="3cmrfG" id="x1" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="qZ" role="3cqZAp">
-          <node concept="2OqwBi" id="rz" role="3clFbG">
-            <node concept="37vLTw" id="r$" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3clFbF" id="wu" role="3cqZAp">
+          <node concept="2OqwBi" id="x2" role="3clFbG">
+            <node concept="37vLTw" id="x3" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="r_" role="2OqNvi">
+            <node concept="liA8E" id="x4" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="rA" role="37wK5m">
+              <node concept="Rm8GO" id="x5" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="rB" role="37wK5m">
+              <node concept="Rm8GO" id="x6" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="r0" role="3cqZAp">
-          <node concept="2OqwBi" id="rC" role="3clFbG">
-            <node concept="37vLTw" id="rD" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3clFbF" id="wv" role="3cqZAp">
+          <node concept="2OqwBi" id="x7" role="3clFbG">
+            <node concept="37vLTw" id="x8" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rE" role="2OqNvi">
+            <node concept="liA8E" id="x9" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="rF" role="37wK5m">
+              <node concept="Xl_RD" id="xa" role="37wK5m">
                 <property role="Xl_RC" value="border-color" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="r1" role="3cqZAp">
-          <node concept="2OqwBi" id="rG" role="3cqZAk">
-            <node concept="37vLTw" id="rH" role="2Oq$k0">
-              <ref role="3cqZAo" node="r2" resolve="b" />
+        <node concept="3cpWs6" id="ww" role="3cqZAp">
+          <node concept="2OqwBi" id="xb" role="3cqZAk">
+            <node concept="37vLTw" id="xc" role="2Oq$k0">
+              <ref role="3cqZAo" node="wx" resolve="b" />
             </node>
-            <node concept="liA8E" id="rI" role="2OqNvi">
+            <node concept="liA8E" id="xd" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="qR" role="1B3o_S" />
-      <node concept="3uibUv" id="qS" role="3clF45">
+      <node concept="3Tm6S6" id="wm" role="1B3o_S" />
+      <node concept="3uibUv" id="wn" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kD" role="jymVt">
+    <node concept="2YIFZL" id="oq" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForBorderSizeStyle" />
-      <node concept="3clFbS" id="rJ" role="3clF47">
-        <node concept="3cpWs8" id="rM" role="3cqZAp">
-          <node concept="3cpWsn" id="rV" role="3cpWs9">
+      <node concept="3clFbS" id="xe" role="3clF47">
+        <node concept="3cpWs8" id="xh" role="3cqZAp">
+          <node concept="3cpWsn" id="xq" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="rW" role="1tU5fm">
+            <node concept="3uibUv" id="xr" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="rX" role="33vP2m">
-              <node concept="1pGfFk" id="rY" role="2ShVmc">
+            <node concept="2ShNRf" id="xs" role="33vP2m">
+              <node concept="1pGfFk" id="xt" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="rZ" role="37wK5m">
+                <node concept="Xl_RD" id="xu" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="s0" role="37wK5m">
+                <node concept="Xl_RD" id="xv" role="37wK5m">
                   <property role="Xl_RC" value="BorderSizeStyle" />
                 </node>
-                <node concept="11gdke" id="s1" role="37wK5m">
+                <node concept="11gdke" id="xw" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="s2" role="37wK5m">
+                <node concept="11gdke" id="xx" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="s3" role="37wK5m">
+                <node concept="11gdke" id="xy" role="37wK5m">
                   <property role="11gdj1" value="25de75efdcc5fd29L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rN" role="3cqZAp">
-          <node concept="2OqwBi" id="s4" role="3clFbG">
-            <node concept="37vLTw" id="s5" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3clFbF" id="xi" role="3cqZAp">
+          <node concept="2OqwBi" id="xz" role="3clFbG">
+            <node concept="37vLTw" id="x$" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="s6" role="2OqNvi">
+            <node concept="liA8E" id="x_" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="s7" role="37wK5m" />
-              <node concept="3clFbT" id="s8" role="37wK5m" />
-              <node concept="3clFbT" id="s9" role="37wK5m" />
+              <node concept="3clFbT" id="xA" role="37wK5m" />
+              <node concept="3clFbT" id="xB" role="37wK5m" />
+              <node concept="3clFbT" id="xC" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="rO" role="3cqZAp">
-          <node concept="1PaTwC" id="sa" role="1aUNEU">
-            <node concept="3oM_SD" id="sb" role="1PaTwD">
+        <node concept="3SKdUt" id="xj" role="3cqZAp">
+          <node concept="1PaTwC" id="xD" role="1aUNEU">
+            <node concept="3oM_SD" id="xE" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="sc" role="1PaTwD">
+            <node concept="3oM_SD" id="xF" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rP" role="3cqZAp">
-          <node concept="15s5l7" id="sd" role="lGtFl">
+        <node concept="3clFbF" id="xk" role="3cqZAp">
+          <node concept="15s5l7" id="xG" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="se" role="3clFbG">
-            <node concept="37vLTw" id="sf" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+          <node concept="2OqwBi" id="xH" role="3clFbG">
+            <node concept="37vLTw" id="xI" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="sg" role="2OqNvi">
+            <node concept="liA8E" id="xJ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="sh" role="37wK5m">
+              <node concept="11gdke" id="xK" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="si" role="37wK5m">
+              <node concept="11gdke" id="xL" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="sj" role="37wK5m">
+              <node concept="11gdke" id="xM" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbe511aL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rQ" role="3cqZAp">
-          <node concept="2OqwBi" id="sk" role="3clFbG">
-            <node concept="37vLTw" id="sl" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3clFbF" id="xl" role="3cqZAp">
+          <node concept="2OqwBi" id="xN" role="3clFbG">
+            <node concept="37vLTw" id="xO" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="sm" role="2OqNvi">
+            <node concept="liA8E" id="xP" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="sn" role="37wK5m">
+              <node concept="Xl_RD" id="xQ" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294695721" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rR" role="3cqZAp">
-          <node concept="2OqwBi" id="so" role="3clFbG">
-            <node concept="37vLTw" id="sp" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3clFbF" id="xm" role="3cqZAp">
+          <node concept="2OqwBi" id="xR" role="3clFbG">
+            <node concept="37vLTw" id="xS" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="sq" role="2OqNvi">
+            <node concept="liA8E" id="xT" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="sr" role="37wK5m">
+              <node concept="3cmrfG" id="xU" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rS" role="3cqZAp">
-          <node concept="2OqwBi" id="ss" role="3clFbG">
-            <node concept="37vLTw" id="st" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3clFbF" id="xn" role="3cqZAp">
+          <node concept="2OqwBi" id="xV" role="3clFbG">
+            <node concept="37vLTw" id="xW" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="su" role="2OqNvi">
+            <node concept="liA8E" id="xX" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="sv" role="37wK5m">
+              <node concept="Rm8GO" id="xY" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="sw" role="37wK5m">
+              <node concept="Rm8GO" id="xZ" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="rT" role="3cqZAp">
-          <node concept="2OqwBi" id="sx" role="3clFbG">
-            <node concept="37vLTw" id="sy" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3clFbF" id="xo" role="3cqZAp">
+          <node concept="2OqwBi" id="y0" role="3clFbG">
+            <node concept="37vLTw" id="y1" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="sz" role="2OqNvi">
+            <node concept="liA8E" id="y2" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="s$" role="37wK5m">
+              <node concept="Xl_RD" id="y3" role="37wK5m">
                 <property role="Xl_RC" value="border-size" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="rU" role="3cqZAp">
-          <node concept="2OqwBi" id="s_" role="3cqZAk">
-            <node concept="37vLTw" id="sA" role="2Oq$k0">
-              <ref role="3cqZAo" node="rV" resolve="b" />
+        <node concept="3cpWs6" id="xp" role="3cqZAp">
+          <node concept="2OqwBi" id="y4" role="3cqZAk">
+            <node concept="37vLTw" id="y5" role="2Oq$k0">
+              <ref role="3cqZAo" node="xq" resolve="b" />
             </node>
-            <node concept="liA8E" id="sB" role="2OqNvi">
+            <node concept="liA8E" id="y6" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="rK" role="1B3o_S" />
-      <node concept="3uibUv" id="rL" role="3clF45">
+      <node concept="3Tm6S6" id="xf" role="1B3o_S" />
+      <node concept="3uibUv" id="xg" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kE" role="jymVt">
+    <node concept="2YIFZL" id="or" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForColorStyle" />
-      <node concept="3clFbS" id="sC" role="3clF47">
-        <node concept="3cpWs8" id="sF" role="3cqZAp">
-          <node concept="3cpWsn" id="sO" role="3cpWs9">
+      <node concept="3clFbS" id="y7" role="3clF47">
+        <node concept="3cpWs8" id="ya" role="3cqZAp">
+          <node concept="3cpWsn" id="yj" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="sP" role="1tU5fm">
+            <node concept="3uibUv" id="yk" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="sQ" role="33vP2m">
-              <node concept="1pGfFk" id="sR" role="2ShVmc">
+            <node concept="2ShNRf" id="yl" role="33vP2m">
+              <node concept="1pGfFk" id="ym" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="sS" role="37wK5m">
+                <node concept="Xl_RD" id="yn" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="sT" role="37wK5m">
+                <node concept="Xl_RD" id="yo" role="37wK5m">
                   <property role="Xl_RC" value="ColorStyle" />
                 </node>
-                <node concept="11gdke" id="sU" role="37wK5m">
+                <node concept="11gdke" id="yp" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="sV" role="37wK5m">
+                <node concept="11gdke" id="yq" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="sW" role="37wK5m">
+                <node concept="11gdke" id="yr" role="37wK5m">
                   <property role="11gdj1" value="25de75efdcc5ffc1L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sG" role="3cqZAp">
-          <node concept="2OqwBi" id="sX" role="3clFbG">
-            <node concept="37vLTw" id="sY" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+        <node concept="3clFbF" id="yb" role="3cqZAp">
+          <node concept="2OqwBi" id="ys" role="3clFbG">
+            <node concept="37vLTw" id="yt" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="sZ" role="2OqNvi">
+            <node concept="liA8E" id="yu" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="t0" role="37wK5m" />
-              <node concept="3clFbT" id="t1" role="37wK5m">
+              <node concept="3clFbT" id="yv" role="37wK5m" />
+              <node concept="3clFbT" id="yw" role="37wK5m">
                 <property role="3clFbU" value="true" />
               </node>
-              <node concept="3clFbT" id="t2" role="37wK5m" />
+              <node concept="3clFbT" id="yx" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="sH" role="3cqZAp">
-          <node concept="1PaTwC" id="t3" role="1aUNEU">
-            <node concept="3oM_SD" id="t4" role="1PaTwD">
+        <node concept="3SKdUt" id="yc" role="3cqZAp">
+          <node concept="1PaTwC" id="yy" role="1aUNEU">
+            <node concept="3oM_SD" id="yz" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="t5" role="1PaTwD">
+            <node concept="3oM_SD" id="y$" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.ColorStyleClassItem" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sI" role="3cqZAp">
-          <node concept="15s5l7" id="t6" role="lGtFl">
+        <node concept="3clFbF" id="yd" role="3cqZAp">
+          <node concept="15s5l7" id="y_" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="t7" role="3clFbG">
-            <node concept="37vLTw" id="t8" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+          <node concept="2OqwBi" id="yA" role="3clFbG">
+            <node concept="37vLTw" id="yB" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="t9" role="2OqNvi">
+            <node concept="liA8E" id="yC" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="ta" role="37wK5m">
+              <node concept="11gdke" id="yD" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="tb" role="37wK5m">
+              <node concept="11gdke" id="yE" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="tc" role="37wK5m">
+              <node concept="11gdke" id="yF" role="37wK5m">
                 <property role="11gdj1" value="1143b2bb8c4L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sJ" role="3cqZAp">
-          <node concept="2OqwBi" id="td" role="3clFbG">
-            <node concept="37vLTw" id="te" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
+        <node concept="3clFbF" id="ye" role="3cqZAp">
+          <node concept="2OqwBi" id="yG" role="3clFbG">
+            <node concept="37vLTw" id="yH" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="liA8E" id="tf" role="2OqNvi">
+            <node concept="liA8E" id="yI" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
-              <node concept="11gdke" id="tg" role="37wK5m">
+              <node concept="11gdke" id="yJ" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="th" role="37wK5m">
+              <node concept="11gdke" id="yK" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="ti" role="37wK5m">
+              <node concept="11gdke" id="yL" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcca5903L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sK" role="3cqZAp">
-          <node concept="2OqwBi" id="tj" role="3clFbG">
-            <node concept="37vLTw" id="tk" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+        <node concept="3clFbF" id="yf" role="3cqZAp">
+          <node concept="2OqwBi" id="yM" role="3clFbG">
+            <node concept="37vLTw" id="yN" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="tl" role="2OqNvi">
+            <node concept="liA8E" id="yO" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="tm" role="37wK5m">
+              <node concept="Xl_RD" id="yP" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294696385" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sL" role="3cqZAp">
-          <node concept="2OqwBi" id="tn" role="3clFbG">
-            <node concept="37vLTw" id="to" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+        <node concept="3clFbF" id="yg" role="3cqZAp">
+          <node concept="2OqwBi" id="yQ" role="3clFbG">
+            <node concept="37vLTw" id="yR" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="tp" role="2OqNvi">
+            <node concept="liA8E" id="yS" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="tq" role="37wK5m">
+              <node concept="3cmrfG" id="yT" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="sM" role="3cqZAp">
-          <node concept="2OqwBi" id="tr" role="3clFbG">
-            <node concept="37vLTw" id="ts" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+        <node concept="3clFbF" id="yh" role="3cqZAp">
+          <node concept="2OqwBi" id="yU" role="3clFbG">
+            <node concept="37vLTw" id="yV" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="tt" role="2OqNvi">
+            <node concept="liA8E" id="yW" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="tu" role="37wK5m">
+              <node concept="Rm8GO" id="yX" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="tv" role="37wK5m">
+              <node concept="Rm8GO" id="yY" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="sN" role="3cqZAp">
-          <node concept="2OqwBi" id="tw" role="3cqZAk">
-            <node concept="37vLTw" id="tx" role="2Oq$k0">
-              <ref role="3cqZAo" node="sO" resolve="b" />
+        <node concept="3cpWs6" id="yi" role="3cqZAp">
+          <node concept="2OqwBi" id="yZ" role="3cqZAk">
+            <node concept="37vLTw" id="z0" role="2Oq$k0">
+              <ref role="3cqZAo" node="yj" resolve="b" />
             </node>
-            <node concept="liA8E" id="ty" role="2OqNvi">
+            <node concept="liA8E" id="z1" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="sD" role="1B3o_S" />
-      <node concept="3uibUv" id="sE" role="3clF45">
+      <node concept="3Tm6S6" id="y8" role="1B3o_S" />
+      <node concept="3uibUv" id="y9" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kF" role="jymVt">
+    <node concept="2YIFZL" id="os" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForFontFamilyStyle" />
-      <node concept="3clFbS" id="tz" role="3clF47">
-        <node concept="3cpWs8" id="tA" role="3cqZAp">
-          <node concept="3cpWsn" id="tJ" role="3cpWs9">
+      <node concept="3clFbS" id="z2" role="3clF47">
+        <node concept="3cpWs8" id="z5" role="3cqZAp">
+          <node concept="3cpWsn" id="ze" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="tK" role="1tU5fm">
+            <node concept="3uibUv" id="zf" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="tL" role="33vP2m">
-              <node concept="1pGfFk" id="tM" role="2ShVmc">
+            <node concept="2ShNRf" id="zg" role="33vP2m">
+              <node concept="1pGfFk" id="zh" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="tN" role="37wK5m">
+                <node concept="Xl_RD" id="zi" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="tO" role="37wK5m">
+                <node concept="Xl_RD" id="zj" role="37wK5m">
                   <property role="Xl_RC" value="FontFamilyStyle" />
                 </node>
-                <node concept="11gdke" id="tP" role="37wK5m">
+                <node concept="11gdke" id="zk" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="tQ" role="37wK5m">
+                <node concept="11gdke" id="zl" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="tR" role="37wK5m">
+                <node concept="11gdke" id="zm" role="37wK5m">
                   <property role="11gdj1" value="40fb4a63f976e66fL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tB" role="3cqZAp">
-          <node concept="2OqwBi" id="tS" role="3clFbG">
-            <node concept="37vLTw" id="tT" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3clFbF" id="z6" role="3cqZAp">
+          <node concept="2OqwBi" id="zn" role="3clFbG">
+            <node concept="37vLTw" id="zo" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="tU" role="2OqNvi">
+            <node concept="liA8E" id="zp" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="tV" role="37wK5m" />
-              <node concept="3clFbT" id="tW" role="37wK5m" />
-              <node concept="3clFbT" id="tX" role="37wK5m" />
+              <node concept="3clFbT" id="zq" role="37wK5m" />
+              <node concept="3clFbT" id="zr" role="37wK5m" />
+              <node concept="3clFbT" id="zs" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="tC" role="3cqZAp">
-          <node concept="1PaTwC" id="tY" role="1aUNEU">
-            <node concept="3oM_SD" id="tZ" role="1PaTwD">
+        <node concept="3SKdUt" id="z7" role="3cqZAp">
+          <node concept="1PaTwC" id="zt" role="1aUNEU">
+            <node concept="3oM_SD" id="zu" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="u0" role="1PaTwD">
+            <node concept="3oM_SD" id="zv" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.StringStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tD" role="3cqZAp">
-          <node concept="15s5l7" id="u1" role="lGtFl">
+        <node concept="3clFbF" id="z8" role="3cqZAp">
+          <node concept="15s5l7" id="zw" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="u2" role="3clFbG">
-            <node concept="37vLTw" id="u3" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+          <node concept="2OqwBi" id="zx" role="3clFbG">
+            <node concept="37vLTw" id="zy" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="u4" role="2OqNvi">
+            <node concept="liA8E" id="zz" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="u5" role="37wK5m">
+              <node concept="11gdke" id="z$" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="u6" role="37wK5m">
+              <node concept="11gdke" id="z_" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="u7" role="37wK5m">
+              <node concept="11gdke" id="zA" role="37wK5m">
                 <property role="11gdj1" value="40fb4a63f97611b3L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tE" role="3cqZAp">
-          <node concept="2OqwBi" id="u8" role="3clFbG">
-            <node concept="37vLTw" id="u9" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3clFbF" id="z9" role="3cqZAp">
+          <node concept="2OqwBi" id="zB" role="3clFbG">
+            <node concept="37vLTw" id="zC" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="ua" role="2OqNvi">
+            <node concept="liA8E" id="zD" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="ub" role="37wK5m">
+              <node concept="Xl_RD" id="zE" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030829299311" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tF" role="3cqZAp">
-          <node concept="2OqwBi" id="uc" role="3clFbG">
-            <node concept="37vLTw" id="ud" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3clFbF" id="za" role="3cqZAp">
+          <node concept="2OqwBi" id="zF" role="3clFbG">
+            <node concept="37vLTw" id="zG" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="ue" role="2OqNvi">
+            <node concept="liA8E" id="zH" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="uf" role="37wK5m">
+              <node concept="3cmrfG" id="zI" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tG" role="3cqZAp">
-          <node concept="2OqwBi" id="ug" role="3clFbG">
-            <node concept="37vLTw" id="uh" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3clFbF" id="zb" role="3cqZAp">
+          <node concept="2OqwBi" id="zJ" role="3clFbG">
+            <node concept="37vLTw" id="zK" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="ui" role="2OqNvi">
+            <node concept="liA8E" id="zL" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="uj" role="37wK5m">
+              <node concept="Rm8GO" id="zM" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="uk" role="37wK5m">
+              <node concept="Rm8GO" id="zN" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="tH" role="3cqZAp">
-          <node concept="2OqwBi" id="ul" role="3clFbG">
-            <node concept="37vLTw" id="um" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3clFbF" id="zc" role="3cqZAp">
+          <node concept="2OqwBi" id="zO" role="3clFbG">
+            <node concept="37vLTw" id="zP" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="un" role="2OqNvi">
+            <node concept="liA8E" id="zQ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="uo" role="37wK5m">
+              <node concept="Xl_RD" id="zR" role="37wK5m">
                 <property role="Xl_RC" value="font-family" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="tI" role="3cqZAp">
-          <node concept="2OqwBi" id="up" role="3cqZAk">
-            <node concept="37vLTw" id="uq" role="2Oq$k0">
-              <ref role="3cqZAo" node="tJ" resolve="b" />
+        <node concept="3cpWs6" id="zd" role="3cqZAp">
+          <node concept="2OqwBi" id="zS" role="3cqZAk">
+            <node concept="37vLTw" id="zT" role="2Oq$k0">
+              <ref role="3cqZAo" node="ze" resolve="b" />
             </node>
-            <node concept="liA8E" id="ur" role="2OqNvi">
+            <node concept="liA8E" id="zU" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="t$" role="1B3o_S" />
-      <node concept="3uibUv" id="t_" role="3clF45">
+      <node concept="3Tm6S6" id="z3" role="1B3o_S" />
+      <node concept="3uibUv" id="z4" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kG" role="jymVt">
+    <node concept="2YIFZL" id="ot" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForFullWidthRootStyle" />
-      <node concept="3clFbS" id="us" role="3clF47">
-        <node concept="3cpWs8" id="uv" role="3cqZAp">
-          <node concept="3cpWsn" id="uC" role="3cpWs9">
+      <node concept="3clFbS" id="zV" role="3clF47">
+        <node concept="3cpWs8" id="zY" role="3cqZAp">
+          <node concept="3cpWsn" id="$7" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="uD" role="1tU5fm">
+            <node concept="3uibUv" id="$8" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="uE" role="33vP2m">
-              <node concept="1pGfFk" id="uF" role="2ShVmc">
+            <node concept="2ShNRf" id="$9" role="33vP2m">
+              <node concept="1pGfFk" id="$a" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="uG" role="37wK5m">
+                <node concept="Xl_RD" id="$b" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="uH" role="37wK5m">
+                <node concept="Xl_RD" id="$c" role="37wK5m">
                   <property role="Xl_RC" value="FullWidthRootStyle" />
                 </node>
-                <node concept="11gdke" id="uI" role="37wK5m">
+                <node concept="11gdke" id="$d" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="uJ" role="37wK5m">
+                <node concept="11gdke" id="$e" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="uK" role="37wK5m">
+                <node concept="11gdke" id="$f" role="37wK5m">
                   <property role="11gdj1" value="6f05f4f4cf139226L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="uw" role="3cqZAp">
-          <node concept="2OqwBi" id="uL" role="3clFbG">
-            <node concept="37vLTw" id="uM" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3clFbF" id="zZ" role="3cqZAp">
+          <node concept="2OqwBi" id="$g" role="3clFbG">
+            <node concept="37vLTw" id="$h" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="uN" role="2OqNvi">
+            <node concept="liA8E" id="$i" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="uO" role="37wK5m" />
-              <node concept="3clFbT" id="uP" role="37wK5m" />
-              <node concept="3clFbT" id="uQ" role="37wK5m" />
+              <node concept="3clFbT" id="$j" role="37wK5m" />
+              <node concept="3clFbT" id="$k" role="37wK5m" />
+              <node concept="3clFbT" id="$l" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="ux" role="3cqZAp">
-          <node concept="1PaTwC" id="uR" role="1aUNEU">
-            <node concept="3oM_SD" id="uS" role="1PaTwD">
+        <node concept="3SKdUt" id="$0" role="3cqZAp">
+          <node concept="1PaTwC" id="$m" role="1aUNEU">
+            <node concept="3oM_SD" id="$n" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="uT" role="1PaTwD">
+            <node concept="3oM_SD" id="$o" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="uy" role="3cqZAp">
-          <node concept="15s5l7" id="uU" role="lGtFl">
+        <node concept="3clFbF" id="$1" role="3cqZAp">
+          <node concept="15s5l7" id="$p" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="uV" role="3clFbG">
-            <node concept="37vLTw" id="uW" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+          <node concept="2OqwBi" id="$q" role="3clFbG">
+            <node concept="37vLTw" id="$r" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="uX" role="2OqNvi">
+            <node concept="liA8E" id="$s" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="uY" role="37wK5m">
+              <node concept="11gdke" id="$t" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="uZ" role="37wK5m">
+              <node concept="11gdke" id="$u" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="v0" role="37wK5m">
+              <node concept="11gdke" id="$v" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="uz" role="3cqZAp">
-          <node concept="2OqwBi" id="v1" role="3clFbG">
-            <node concept="37vLTw" id="v2" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3clFbF" id="$2" role="3cqZAp">
+          <node concept="2OqwBi" id="$w" role="3clFbG">
+            <node concept="37vLTw" id="$x" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="v3" role="2OqNvi">
+            <node concept="liA8E" id="$y" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="v4" role="37wK5m">
+              <node concept="Xl_RD" id="$z" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8000069645376918054" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="u$" role="3cqZAp">
-          <node concept="2OqwBi" id="v5" role="3clFbG">
-            <node concept="37vLTw" id="v6" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3clFbF" id="$3" role="3cqZAp">
+          <node concept="2OqwBi" id="$$" role="3clFbG">
+            <node concept="37vLTw" id="$_" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="v7" role="2OqNvi">
+            <node concept="liA8E" id="$A" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="v8" role="37wK5m">
+              <node concept="3cmrfG" id="$B" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="u_" role="3cqZAp">
-          <node concept="2OqwBi" id="v9" role="3clFbG">
-            <node concept="37vLTw" id="va" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3clFbF" id="$4" role="3cqZAp">
+          <node concept="2OqwBi" id="$C" role="3clFbG">
+            <node concept="37vLTw" id="$D" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="vb" role="2OqNvi">
+            <node concept="liA8E" id="$E" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="vc" role="37wK5m">
+              <node concept="Rm8GO" id="$F" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="vd" role="37wK5m">
+              <node concept="Rm8GO" id="$G" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="uA" role="3cqZAp">
-          <node concept="2OqwBi" id="ve" role="3clFbG">
-            <node concept="37vLTw" id="vf" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3clFbF" id="$5" role="3cqZAp">
+          <node concept="2OqwBi" id="$H" role="3clFbG">
+            <node concept="37vLTw" id="$I" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="vg" role="2OqNvi">
+            <node concept="liA8E" id="$J" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="vh" role="37wK5m">
+              <node concept="Xl_RD" id="$K" role="37wK5m">
                 <property role="Xl_RC" value="full-width-root" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="uB" role="3cqZAp">
-          <node concept="2OqwBi" id="vi" role="3cqZAk">
-            <node concept="37vLTw" id="vj" role="2Oq$k0">
-              <ref role="3cqZAo" node="uC" resolve="b" />
+        <node concept="3cpWs6" id="$6" role="3cqZAp">
+          <node concept="2OqwBi" id="$L" role="3cqZAk">
+            <node concept="37vLTw" id="$M" role="2Oq$k0">
+              <ref role="3cqZAo" node="$7" resolve="b" />
             </node>
-            <node concept="liA8E" id="vk" role="2OqNvi">
+            <node concept="liA8E" id="$N" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="ut" role="1B3o_S" />
-      <node concept="3uibUv" id="uu" role="3clF45">
+      <node concept="3Tm6S6" id="zW" role="1B3o_S" />
+      <node concept="3uibUv" id="zX" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kH" role="jymVt">
+    <node concept="2YIFZL" id="ou" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForGridLayoutColumnSpanStyle" />
-      <node concept="3clFbS" id="vl" role="3clF47">
-        <node concept="3cpWs8" id="vo" role="3cqZAp">
-          <node concept="3cpWsn" id="vx" role="3cpWs9">
+      <node concept="3clFbS" id="$O" role="3clF47">
+        <node concept="3cpWs8" id="$R" role="3cqZAp">
+          <node concept="3cpWsn" id="_0" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="vy" role="1tU5fm">
+            <node concept="3uibUv" id="_1" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="vz" role="33vP2m">
-              <node concept="1pGfFk" id="v$" role="2ShVmc">
+            <node concept="2ShNRf" id="_2" role="33vP2m">
+              <node concept="1pGfFk" id="_3" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="v_" role="37wK5m">
+                <node concept="Xl_RD" id="_4" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="vA" role="37wK5m">
+                <node concept="Xl_RD" id="_5" role="37wK5m">
                   <property role="Xl_RC" value="GridLayoutColumnSpanStyle" />
                 </node>
-                <node concept="11gdke" id="vB" role="37wK5m">
+                <node concept="11gdke" id="_6" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="vC" role="37wK5m">
+                <node concept="11gdke" id="_7" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="vD" role="37wK5m">
+                <node concept="11gdke" id="_8" role="37wK5m">
                   <property role="11gdj1" value="eb2d4ed9360cf67L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vp" role="3cqZAp">
-          <node concept="2OqwBi" id="vE" role="3clFbG">
-            <node concept="37vLTw" id="vF" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3clFbF" id="$S" role="3cqZAp">
+          <node concept="2OqwBi" id="_9" role="3clFbG">
+            <node concept="37vLTw" id="_a" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="vG" role="2OqNvi">
+            <node concept="liA8E" id="_b" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="vH" role="37wK5m" />
-              <node concept="3clFbT" id="vI" role="37wK5m" />
-              <node concept="3clFbT" id="vJ" role="37wK5m" />
+              <node concept="3clFbT" id="_c" role="37wK5m" />
+              <node concept="3clFbT" id="_d" role="37wK5m" />
+              <node concept="3clFbT" id="_e" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="vq" role="3cqZAp">
-          <node concept="1PaTwC" id="vK" role="1aUNEU">
-            <node concept="3oM_SD" id="vL" role="1PaTwD">
+        <node concept="3SKdUt" id="$T" role="3cqZAp">
+          <node concept="1PaTwC" id="_f" role="1aUNEU">
+            <node concept="3oM_SD" id="_g" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="vM" role="1PaTwD">
+            <node concept="3oM_SD" id="_h" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vr" role="3cqZAp">
-          <node concept="15s5l7" id="vN" role="lGtFl">
+        <node concept="3clFbF" id="$U" role="3cqZAp">
+          <node concept="15s5l7" id="_i" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="vO" role="3clFbG">
-            <node concept="37vLTw" id="vP" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+          <node concept="2OqwBi" id="_j" role="3clFbG">
+            <node concept="37vLTw" id="_k" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="vQ" role="2OqNvi">
+            <node concept="liA8E" id="_l" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="vR" role="37wK5m">
+              <node concept="11gdke" id="_m" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="vS" role="37wK5m">
+              <node concept="11gdke" id="_n" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="vT" role="37wK5m">
+              <node concept="11gdke" id="_o" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbe511aL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vs" role="3cqZAp">
-          <node concept="2OqwBi" id="vU" role="3clFbG">
-            <node concept="37vLTw" id="vV" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3clFbF" id="$V" role="3cqZAp">
+          <node concept="2OqwBi" id="_p" role="3clFbG">
+            <node concept="37vLTw" id="_q" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="vW" role="2OqNvi">
+            <node concept="liA8E" id="_r" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="vX" role="37wK5m">
+              <node concept="Xl_RD" id="_s" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/1059142979230420839" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vt" role="3cqZAp">
-          <node concept="2OqwBi" id="vY" role="3clFbG">
-            <node concept="37vLTw" id="vZ" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3clFbF" id="$W" role="3cqZAp">
+          <node concept="2OqwBi" id="_t" role="3clFbG">
+            <node concept="37vLTw" id="_u" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="w0" role="2OqNvi">
+            <node concept="liA8E" id="_v" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="w1" role="37wK5m">
+              <node concept="3cmrfG" id="_w" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vu" role="3cqZAp">
-          <node concept="2OqwBi" id="w2" role="3clFbG">
-            <node concept="37vLTw" id="w3" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3clFbF" id="$X" role="3cqZAp">
+          <node concept="2OqwBi" id="_x" role="3clFbG">
+            <node concept="37vLTw" id="_y" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="w4" role="2OqNvi">
+            <node concept="liA8E" id="_z" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="w5" role="37wK5m">
+              <node concept="Rm8GO" id="_$" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="w6" role="37wK5m">
+              <node concept="Rm8GO" id="__" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="vv" role="3cqZAp">
-          <node concept="2OqwBi" id="w7" role="3clFbG">
-            <node concept="37vLTw" id="w8" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3clFbF" id="$Y" role="3cqZAp">
+          <node concept="2OqwBi" id="_A" role="3clFbG">
+            <node concept="37vLTw" id="_B" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="w9" role="2OqNvi">
+            <node concept="liA8E" id="_C" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="wa" role="37wK5m">
+              <node concept="Xl_RD" id="_D" role="37wK5m">
                 <property role="Xl_RC" value="grid-layout-column-span" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="vw" role="3cqZAp">
-          <node concept="2OqwBi" id="wb" role="3cqZAk">
-            <node concept="37vLTw" id="wc" role="2Oq$k0">
-              <ref role="3cqZAo" node="vx" resolve="b" />
+        <node concept="3cpWs6" id="$Z" role="3cqZAp">
+          <node concept="2OqwBi" id="_E" role="3cqZAk">
+            <node concept="37vLTw" id="_F" role="2Oq$k0">
+              <ref role="3cqZAo" node="_0" resolve="b" />
             </node>
-            <node concept="liA8E" id="wd" role="2OqNvi">
+            <node concept="liA8E" id="_G" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="vm" role="1B3o_S" />
-      <node concept="3uibUv" id="vn" role="3clF45">
+      <node concept="3Tm6S6" id="$P" role="1B3o_S" />
+      <node concept="3uibUv" id="$Q" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kI" role="jymVt">
+    <node concept="2YIFZL" id="ov" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForGridLayoutFlattenStyle" />
-      <node concept="3clFbS" id="we" role="3clF47">
-        <node concept="3cpWs8" id="wh" role="3cqZAp">
-          <node concept="3cpWsn" id="wq" role="3cpWs9">
+      <node concept="3clFbS" id="_H" role="3clF47">
+        <node concept="3cpWs8" id="_K" role="3cqZAp">
+          <node concept="3cpWsn" id="_T" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="wr" role="1tU5fm">
+            <node concept="3uibUv" id="_U" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="ws" role="33vP2m">
-              <node concept="1pGfFk" id="wt" role="2ShVmc">
+            <node concept="2ShNRf" id="_V" role="33vP2m">
+              <node concept="1pGfFk" id="_W" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="wu" role="37wK5m">
+                <node concept="Xl_RD" id="_X" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="wv" role="37wK5m">
+                <node concept="Xl_RD" id="_Y" role="37wK5m">
                   <property role="Xl_RC" value="GridLayoutFlattenStyle" />
                 </node>
-                <node concept="11gdke" id="ww" role="37wK5m">
+                <node concept="11gdke" id="_Z" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="wx" role="37wK5m">
+                <node concept="11gdke" id="A0" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="wy" role="37wK5m">
+                <node concept="11gdke" id="A1" role="37wK5m">
                   <property role="11gdj1" value="7ce91e010a31c676L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wi" role="3cqZAp">
-          <node concept="2OqwBi" id="wz" role="3clFbG">
-            <node concept="37vLTw" id="w$" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3clFbF" id="_L" role="3cqZAp">
+          <node concept="2OqwBi" id="A2" role="3clFbG">
+            <node concept="37vLTw" id="A3" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="w_" role="2OqNvi">
+            <node concept="liA8E" id="A4" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="wA" role="37wK5m" />
-              <node concept="3clFbT" id="wB" role="37wK5m" />
-              <node concept="3clFbT" id="wC" role="37wK5m" />
+              <node concept="3clFbT" id="A5" role="37wK5m" />
+              <node concept="3clFbT" id="A6" role="37wK5m" />
+              <node concept="3clFbT" id="A7" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="wj" role="3cqZAp">
-          <node concept="1PaTwC" id="wD" role="1aUNEU">
-            <node concept="3oM_SD" id="wE" role="1PaTwD">
+        <node concept="3SKdUt" id="_M" role="3cqZAp">
+          <node concept="1PaTwC" id="A8" role="1aUNEU">
+            <node concept="3oM_SD" id="A9" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="wF" role="1PaTwD">
+            <node concept="3oM_SD" id="Aa" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wk" role="3cqZAp">
-          <node concept="15s5l7" id="wG" role="lGtFl">
+        <node concept="3clFbF" id="_N" role="3cqZAp">
+          <node concept="15s5l7" id="Ab" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="wH" role="3clFbG">
-            <node concept="37vLTw" id="wI" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+          <node concept="2OqwBi" id="Ac" role="3clFbG">
+            <node concept="37vLTw" id="Ad" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="wJ" role="2OqNvi">
+            <node concept="liA8E" id="Ae" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="wK" role="37wK5m">
+              <node concept="11gdke" id="Af" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="wL" role="37wK5m">
+              <node concept="11gdke" id="Ag" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="wM" role="37wK5m">
+              <node concept="11gdke" id="Ah" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wl" role="3cqZAp">
-          <node concept="2OqwBi" id="wN" role="3clFbG">
-            <node concept="37vLTw" id="wO" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3clFbF" id="_O" role="3cqZAp">
+          <node concept="2OqwBi" id="Ai" role="3clFbG">
+            <node concept="37vLTw" id="Aj" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="wP" role="2OqNvi">
+            <node concept="liA8E" id="Ak" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="wQ" role="37wK5m">
+              <node concept="Xl_RD" id="Al" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/9000758320091481718" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wm" role="3cqZAp">
-          <node concept="2OqwBi" id="wR" role="3clFbG">
-            <node concept="37vLTw" id="wS" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3clFbF" id="_P" role="3cqZAp">
+          <node concept="2OqwBi" id="Am" role="3clFbG">
+            <node concept="37vLTw" id="An" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="wT" role="2OqNvi">
+            <node concept="liA8E" id="Ao" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="wU" role="37wK5m">
+              <node concept="3cmrfG" id="Ap" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wn" role="3cqZAp">
-          <node concept="2OqwBi" id="wV" role="3clFbG">
-            <node concept="37vLTw" id="wW" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3clFbF" id="_Q" role="3cqZAp">
+          <node concept="2OqwBi" id="Aq" role="3clFbG">
+            <node concept="37vLTw" id="Ar" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="wX" role="2OqNvi">
+            <node concept="liA8E" id="As" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="wY" role="37wK5m">
+              <node concept="Rm8GO" id="At" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="wZ" role="37wK5m">
+              <node concept="Rm8GO" id="Au" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="wo" role="3cqZAp">
-          <node concept="2OqwBi" id="x0" role="3clFbG">
-            <node concept="37vLTw" id="x1" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3clFbF" id="_R" role="3cqZAp">
+          <node concept="2OqwBi" id="Av" role="3clFbG">
+            <node concept="37vLTw" id="Aw" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="x2" role="2OqNvi">
+            <node concept="liA8E" id="Ax" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="x3" role="37wK5m">
+              <node concept="Xl_RD" id="Ay" role="37wK5m">
                 <property role="Xl_RC" value="grid-layout-flatten" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="wp" role="3cqZAp">
-          <node concept="2OqwBi" id="x4" role="3cqZAk">
-            <node concept="37vLTw" id="x5" role="2Oq$k0">
-              <ref role="3cqZAo" node="wq" resolve="b" />
+        <node concept="3cpWs6" id="_S" role="3cqZAp">
+          <node concept="2OqwBi" id="Az" role="3cqZAk">
+            <node concept="37vLTw" id="A$" role="2Oq$k0">
+              <ref role="3cqZAo" node="_T" resolve="b" />
             </node>
-            <node concept="liA8E" id="x6" role="2OqNvi">
+            <node concept="liA8E" id="A_" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="wf" role="1B3o_S" />
-      <node concept="3uibUv" id="wg" role="3clF45">
+      <node concept="3Tm6S6" id="_I" role="1B3o_S" />
+      <node concept="3uibUv" id="_J" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kJ" role="jymVt">
+    <node concept="2YIFZL" id="ow" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForGridLayoutRowSpanStyle" />
-      <node concept="3clFbS" id="x7" role="3clF47">
-        <node concept="3cpWs8" id="xa" role="3cqZAp">
-          <node concept="3cpWsn" id="xj" role="3cpWs9">
+      <node concept="3clFbS" id="AA" role="3clF47">
+        <node concept="3cpWs8" id="AD" role="3cqZAp">
+          <node concept="3cpWsn" id="AM" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="xk" role="1tU5fm">
+            <node concept="3uibUv" id="AN" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="xl" role="33vP2m">
-              <node concept="1pGfFk" id="xm" role="2ShVmc">
+            <node concept="2ShNRf" id="AO" role="33vP2m">
+              <node concept="1pGfFk" id="AP" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="xn" role="37wK5m">
+                <node concept="Xl_RD" id="AQ" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="xo" role="37wK5m">
+                <node concept="Xl_RD" id="AR" role="37wK5m">
                   <property role="Xl_RC" value="GridLayoutRowSpanStyle" />
                 </node>
-                <node concept="11gdke" id="xp" role="37wK5m">
+                <node concept="11gdke" id="AS" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="xq" role="37wK5m">
+                <node concept="11gdke" id="AT" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="xr" role="37wK5m">
+                <node concept="11gdke" id="AU" role="37wK5m">
                   <property role="11gdj1" value="eb2d4ed9360d1faL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xb" role="3cqZAp">
-          <node concept="2OqwBi" id="xs" role="3clFbG">
-            <node concept="37vLTw" id="xt" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3clFbF" id="AE" role="3cqZAp">
+          <node concept="2OqwBi" id="AV" role="3clFbG">
+            <node concept="37vLTw" id="AW" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xu" role="2OqNvi">
+            <node concept="liA8E" id="AX" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="xv" role="37wK5m" />
-              <node concept="3clFbT" id="xw" role="37wK5m" />
-              <node concept="3clFbT" id="xx" role="37wK5m" />
+              <node concept="3clFbT" id="AY" role="37wK5m" />
+              <node concept="3clFbT" id="AZ" role="37wK5m" />
+              <node concept="3clFbT" id="B0" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="xc" role="3cqZAp">
-          <node concept="1PaTwC" id="xy" role="1aUNEU">
-            <node concept="3oM_SD" id="xz" role="1PaTwD">
+        <node concept="3SKdUt" id="AF" role="3cqZAp">
+          <node concept="1PaTwC" id="B1" role="1aUNEU">
+            <node concept="3oM_SD" id="B2" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="x$" role="1PaTwD">
+            <node concept="3oM_SD" id="B3" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xd" role="3cqZAp">
-          <node concept="15s5l7" id="x_" role="lGtFl">
+        <node concept="3clFbF" id="AG" role="3cqZAp">
+          <node concept="15s5l7" id="B4" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="xA" role="3clFbG">
-            <node concept="37vLTw" id="xB" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+          <node concept="2OqwBi" id="B5" role="3clFbG">
+            <node concept="37vLTw" id="B6" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xC" role="2OqNvi">
+            <node concept="liA8E" id="B7" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="xD" role="37wK5m">
+              <node concept="11gdke" id="B8" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="xE" role="37wK5m">
+              <node concept="11gdke" id="B9" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="xF" role="37wK5m">
+              <node concept="11gdke" id="Ba" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbe511aL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xe" role="3cqZAp">
-          <node concept="2OqwBi" id="xG" role="3clFbG">
-            <node concept="37vLTw" id="xH" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3clFbF" id="AH" role="3cqZAp">
+          <node concept="2OqwBi" id="Bb" role="3clFbG">
+            <node concept="37vLTw" id="Bc" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xI" role="2OqNvi">
+            <node concept="liA8E" id="Bd" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="xJ" role="37wK5m">
+              <node concept="Xl_RD" id="Be" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/1059142979230421498" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xf" role="3cqZAp">
-          <node concept="2OqwBi" id="xK" role="3clFbG">
-            <node concept="37vLTw" id="xL" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3clFbF" id="AI" role="3cqZAp">
+          <node concept="2OqwBi" id="Bf" role="3clFbG">
+            <node concept="37vLTw" id="Bg" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xM" role="2OqNvi">
+            <node concept="liA8E" id="Bh" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="xN" role="37wK5m">
+              <node concept="3cmrfG" id="Bi" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xg" role="3cqZAp">
-          <node concept="2OqwBi" id="xO" role="3clFbG">
-            <node concept="37vLTw" id="xP" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3clFbF" id="AJ" role="3cqZAp">
+          <node concept="2OqwBi" id="Bj" role="3clFbG">
+            <node concept="37vLTw" id="Bk" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xQ" role="2OqNvi">
+            <node concept="liA8E" id="Bl" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="xR" role="37wK5m">
+              <node concept="Rm8GO" id="Bm" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="xS" role="37wK5m">
+              <node concept="Rm8GO" id="Bn" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="xh" role="3cqZAp">
-          <node concept="2OqwBi" id="xT" role="3clFbG">
-            <node concept="37vLTw" id="xU" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3clFbF" id="AK" role="3cqZAp">
+          <node concept="2OqwBi" id="Bo" role="3clFbG">
+            <node concept="37vLTw" id="Bp" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xV" role="2OqNvi">
+            <node concept="liA8E" id="Bq" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="xW" role="37wK5m">
+              <node concept="Xl_RD" id="Br" role="37wK5m">
                 <property role="Xl_RC" value="grid-layout-row-span" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="xi" role="3cqZAp">
-          <node concept="2OqwBi" id="xX" role="3cqZAk">
-            <node concept="37vLTw" id="xY" role="2Oq$k0">
-              <ref role="3cqZAo" node="xj" resolve="b" />
+        <node concept="3cpWs6" id="AL" role="3cqZAp">
+          <node concept="2OqwBi" id="Bs" role="3cqZAk">
+            <node concept="37vLTw" id="Bt" role="2Oq$k0">
+              <ref role="3cqZAo" node="AM" resolve="b" />
             </node>
-            <node concept="liA8E" id="xZ" role="2OqNvi">
+            <node concept="liA8E" id="Bu" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="x8" role="1B3o_S" />
-      <node concept="3uibUv" id="x9" role="3clF45">
+      <node concept="3Tm6S6" id="AB" role="1B3o_S" />
+      <node concept="3uibUv" id="AC" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kK" role="jymVt">
+    <node concept="2YIFZL" id="ox" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForGridLayoutWithFlattenSupport" />
-      <node concept="3clFbS" id="y0" role="3clF47">
-        <node concept="3cpWs8" id="y3" role="3cqZAp">
-          <node concept="3cpWsn" id="yb" role="3cpWs9">
+      <node concept="3clFbS" id="Bv" role="3clF47">
+        <node concept="3cpWs8" id="By" role="3cqZAp">
+          <node concept="3cpWsn" id="BE" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="yc" role="1tU5fm">
+            <node concept="3uibUv" id="BF" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="yd" role="33vP2m">
-              <node concept="1pGfFk" id="ye" role="2ShVmc">
+            <node concept="2ShNRf" id="BG" role="33vP2m">
+              <node concept="1pGfFk" id="BH" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="yf" role="37wK5m">
+                <node concept="Xl_RD" id="BI" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="yg" role="37wK5m">
+                <node concept="Xl_RD" id="BJ" role="37wK5m">
                   <property role="Xl_RC" value="GridLayoutWithFlattenSupport" />
                 </node>
-                <node concept="11gdke" id="yh" role="37wK5m">
+                <node concept="11gdke" id="BK" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="yi" role="37wK5m">
+                <node concept="11gdke" id="BL" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="yj" role="37wK5m">
+                <node concept="11gdke" id="BM" role="37wK5m">
                   <property role="11gdj1" value="39b948842e66379dL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="y4" role="3cqZAp">
-          <node concept="2OqwBi" id="yk" role="3clFbG">
-            <node concept="37vLTw" id="yl" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+        <node concept="3clFbF" id="Bz" role="3cqZAp">
+          <node concept="2OqwBi" id="BN" role="3clFbG">
+            <node concept="37vLTw" id="BO" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="ym" role="2OqNvi">
+            <node concept="liA8E" id="BP" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="yn" role="37wK5m" />
-              <node concept="3clFbT" id="yo" role="37wK5m" />
-              <node concept="3clFbT" id="yp" role="37wK5m" />
+              <node concept="3clFbT" id="BQ" role="37wK5m" />
+              <node concept="3clFbT" id="BR" role="37wK5m" />
+              <node concept="3clFbT" id="BS" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="y5" role="3cqZAp">
-          <node concept="1PaTwC" id="yq" role="1aUNEU">
-            <node concept="3oM_SD" id="yr" role="1PaTwD">
+        <node concept="3SKdUt" id="B$" role="3cqZAp">
+          <node concept="1PaTwC" id="BT" role="1aUNEU">
+            <node concept="3oM_SD" id="BU" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="ys" role="1PaTwD">
+            <node concept="3oM_SD" id="BV" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.CellLayout" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="y6" role="3cqZAp">
-          <node concept="15s5l7" id="yt" role="lGtFl">
+        <node concept="3clFbF" id="B_" role="3cqZAp">
+          <node concept="15s5l7" id="BW" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="yu" role="3clFbG">
-            <node concept="37vLTw" id="yv" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+          <node concept="2OqwBi" id="BX" role="3clFbG">
+            <node concept="37vLTw" id="BY" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="yw" role="2OqNvi">
+            <node concept="liA8E" id="BZ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="yx" role="37wK5m">
+              <node concept="11gdke" id="C0" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="yy" role="37wK5m">
+              <node concept="11gdke" id="C1" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="yz" role="37wK5m">
+              <node concept="11gdke" id="C2" role="37wK5m">
                 <property role="11gdj1" value="10192dc11caL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="y7" role="3cqZAp">
-          <node concept="2OqwBi" id="y$" role="3clFbG">
-            <node concept="37vLTw" id="y_" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+        <node concept="3clFbF" id="BA" role="3cqZAp">
+          <node concept="2OqwBi" id="C3" role="3clFbG">
+            <node concept="37vLTw" id="C4" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="yA" role="2OqNvi">
+            <node concept="liA8E" id="C5" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="yB" role="37wK5m">
+              <node concept="Xl_RD" id="C6" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4159435463404697501" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="y8" role="3cqZAp">
-          <node concept="2OqwBi" id="yC" role="3clFbG">
-            <node concept="37vLTw" id="yD" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+        <node concept="3clFbF" id="BB" role="3cqZAp">
+          <node concept="2OqwBi" id="C7" role="3clFbG">
+            <node concept="37vLTw" id="C8" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="yE" role="2OqNvi">
+            <node concept="liA8E" id="C9" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="yF" role="37wK5m">
+              <node concept="3cmrfG" id="Ca" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="y9" role="3cqZAp">
-          <node concept="2OqwBi" id="yG" role="3clFbG">
-            <node concept="37vLTw" id="yH" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+        <node concept="3clFbF" id="BC" role="3cqZAp">
+          <node concept="2OqwBi" id="Cb" role="3clFbG">
+            <node concept="37vLTw" id="Cc" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="yI" role="2OqNvi">
+            <node concept="liA8E" id="Cd" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="yJ" role="37wK5m">
+              <node concept="Xl_RD" id="Ce" role="37wK5m">
                 <property role="Xl_RC" value="vertical grid (with flatten support)" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="ya" role="3cqZAp">
-          <node concept="2OqwBi" id="yK" role="3cqZAk">
-            <node concept="37vLTw" id="yL" role="2Oq$k0">
-              <ref role="3cqZAo" node="yb" resolve="b" />
+        <node concept="3cpWs6" id="BD" role="3cqZAp">
+          <node concept="2OqwBi" id="Cf" role="3cqZAk">
+            <node concept="37vLTw" id="Cg" role="2Oq$k0">
+              <ref role="3cqZAo" node="BE" resolve="b" />
             </node>
-            <node concept="liA8E" id="yM" role="2OqNvi">
+            <node concept="liA8E" id="Ch" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="y1" role="1B3o_S" />
-      <node concept="3uibUv" id="y2" role="3clF45">
+      <node concept="3Tm6S6" id="Bw" role="1B3o_S" />
+      <node concept="3uibUv" id="Bx" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kL" role="jymVt">
+    <node concept="2YIFZL" id="oy" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForGrowXStyle" />
-      <node concept="3clFbS" id="yN" role="3clF47">
-        <node concept="3cpWs8" id="yQ" role="3cqZAp">
-          <node concept="3cpWsn" id="yZ" role="3cpWs9">
+      <node concept="3clFbS" id="Ci" role="3clF47">
+        <node concept="3cpWs8" id="Cl" role="3cqZAp">
+          <node concept="3cpWsn" id="Cu" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="z0" role="1tU5fm">
+            <node concept="3uibUv" id="Cv" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="z1" role="33vP2m">
-              <node concept="1pGfFk" id="z2" role="2ShVmc">
+            <node concept="2ShNRf" id="Cw" role="33vP2m">
+              <node concept="1pGfFk" id="Cx" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="z3" role="37wK5m">
+                <node concept="Xl_RD" id="Cy" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="z4" role="37wK5m">
+                <node concept="Xl_RD" id="Cz" role="37wK5m">
                   <property role="Xl_RC" value="GrowXStyle" />
                 </node>
-                <node concept="11gdke" id="z5" role="37wK5m">
+                <node concept="11gdke" id="C$" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="z6" role="37wK5m">
+                <node concept="11gdke" id="C_" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="z7" role="37wK5m">
+                <node concept="11gdke" id="CA" role="37wK5m">
                   <property role="11gdj1" value="25de75efdcc1a291L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yR" role="3cqZAp">
-          <node concept="2OqwBi" id="z8" role="3clFbG">
-            <node concept="37vLTw" id="z9" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+        <node concept="3clFbF" id="Cm" role="3cqZAp">
+          <node concept="2OqwBi" id="CB" role="3clFbG">
+            <node concept="37vLTw" id="CC" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="za" role="2OqNvi">
+            <node concept="liA8E" id="CD" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="zb" role="37wK5m" />
-              <node concept="3clFbT" id="zc" role="37wK5m" />
-              <node concept="3clFbT" id="zd" role="37wK5m" />
+              <node concept="3clFbT" id="CE" role="37wK5m" />
+              <node concept="3clFbT" id="CF" role="37wK5m" />
+              <node concept="3clFbT" id="CG" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="yS" role="3cqZAp">
-          <node concept="1PaTwC" id="ze" role="1aUNEU">
-            <node concept="3oM_SD" id="zf" role="1PaTwD">
+        <node concept="3SKdUt" id="Cn" role="3cqZAp">
+          <node concept="1PaTwC" id="CH" role="1aUNEU">
+            <node concept="3oM_SD" id="CI" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="zg" role="1PaTwD">
+            <node concept="3oM_SD" id="CJ" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yT" role="3cqZAp">
-          <node concept="15s5l7" id="zh" role="lGtFl">
+        <node concept="3clFbF" id="Co" role="3cqZAp">
+          <node concept="15s5l7" id="CK" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="zi" role="3clFbG">
-            <node concept="37vLTw" id="zj" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+          <node concept="2OqwBi" id="CL" role="3clFbG">
+            <node concept="37vLTw" id="CM" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="zk" role="2OqNvi">
+            <node concept="liA8E" id="CN" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="zl" role="37wK5m">
+              <node concept="11gdke" id="CO" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="zm" role="37wK5m">
+              <node concept="11gdke" id="CP" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="zn" role="37wK5m">
+              <node concept="11gdke" id="CQ" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yU" role="3cqZAp">
-          <node concept="2OqwBi" id="zo" role="3clFbG">
-            <node concept="37vLTw" id="zp" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+        <node concept="3clFbF" id="Cp" role="3cqZAp">
+          <node concept="2OqwBi" id="CR" role="3clFbG">
+            <node concept="37vLTw" id="CS" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="zq" role="2OqNvi">
+            <node concept="liA8E" id="CT" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="zr" role="37wK5m">
+              <node concept="Xl_RD" id="CU" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294410385" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yV" role="3cqZAp">
-          <node concept="2OqwBi" id="zs" role="3clFbG">
-            <node concept="37vLTw" id="zt" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+        <node concept="3clFbF" id="Cq" role="3cqZAp">
+          <node concept="2OqwBi" id="CV" role="3clFbG">
+            <node concept="37vLTw" id="CW" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="zu" role="2OqNvi">
+            <node concept="liA8E" id="CX" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="zv" role="37wK5m">
+              <node concept="3cmrfG" id="CY" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yW" role="3cqZAp">
-          <node concept="2OqwBi" id="zw" role="3clFbG">
-            <node concept="37vLTw" id="zx" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+        <node concept="3clFbF" id="Cr" role="3cqZAp">
+          <node concept="2OqwBi" id="CZ" role="3clFbG">
+            <node concept="37vLTw" id="D0" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="zy" role="2OqNvi">
+            <node concept="liA8E" id="D1" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="zz" role="37wK5m">
+              <node concept="Rm8GO" id="D2" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="z$" role="37wK5m">
+              <node concept="Rm8GO" id="D3" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="yX" role="3cqZAp">
-          <node concept="2OqwBi" id="z_" role="3clFbG">
-            <node concept="37vLTw" id="zA" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
+        <node concept="3clFbF" id="Cs" role="3cqZAp">
+          <node concept="2OqwBi" id="D4" role="3clFbG">
+            <node concept="37vLTw" id="D5" role="2Oq$k0">
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
-            <node concept="liA8E" id="zB" role="2OqNvi">
+            <node concept="liA8E" id="D6" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="zC" role="37wK5m">
+              <node concept="Xl_RD" id="D7" role="37wK5m">
                 <property role="Xl_RC" value="grow-x" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="yY" role="3cqZAp">
-          <node concept="2OqwBi" id="zD" role="3cqZAk">
-            <node concept="37vLTw" id="zE" role="2Oq$k0">
-              <ref role="3cqZAo" node="yZ" resolve="b" />
-            </node>
-            <node concept="liA8E" id="zF" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="yO" role="1B3o_S" />
-      <node concept="3uibUv" id="yP" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kM" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForGrowYStyle" />
-      <node concept="3clFbS" id="zG" role="3clF47">
-        <node concept="3cpWs8" id="zJ" role="3cqZAp">
-          <node concept="3cpWsn" id="zS" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="zT" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="zU" role="33vP2m">
-              <node concept="1pGfFk" id="zV" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="zW" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="zX" role="37wK5m">
-                  <property role="Xl_RC" value="GrowYStyle" />
-                </node>
-                <node concept="11gdke" id="zY" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="zZ" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="$0" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc1a610L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zK" role="3cqZAp">
-          <node concept="2OqwBi" id="$1" role="3clFbG">
-            <node concept="37vLTw" id="$2" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$3" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="$4" role="37wK5m" />
-              <node concept="3clFbT" id="$5" role="37wK5m" />
-              <node concept="3clFbT" id="$6" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="zL" role="3cqZAp">
-          <node concept="1PaTwC" id="$7" role="1aUNEU">
-            <node concept="3oM_SD" id="$8" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="$9" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zM" role="3cqZAp">
-          <node concept="15s5l7" id="$a" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="$b" role="3clFbG">
-            <node concept="37vLTw" id="$c" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$d" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="$e" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="$f" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="$g" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc171b6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zN" role="3cqZAp">
-          <node concept="2OqwBi" id="$h" role="3clFbG">
-            <node concept="37vLTw" id="$i" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$j" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="$k" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294411280" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zO" role="3cqZAp">
-          <node concept="2OqwBi" id="$l" role="3clFbG">
-            <node concept="37vLTw" id="$m" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$n" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="$o" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zP" role="3cqZAp">
-          <node concept="2OqwBi" id="$p" role="3clFbG">
-            <node concept="37vLTw" id="$q" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$r" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="$s" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="$t" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="zQ" role="3cqZAp">
-          <node concept="2OqwBi" id="$u" role="3clFbG">
-            <node concept="37vLTw" id="$v" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$w" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="$x" role="37wK5m">
-                <property role="Xl_RC" value="grow-y" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="zR" role="3cqZAp">
-          <node concept="2OqwBi" id="$y" role="3cqZAk">
-            <node concept="37vLTw" id="$z" role="2Oq$k0">
-              <ref role="3cqZAo" node="zS" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$$" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="zH" role="1B3o_S" />
-      <node concept="3uibUv" id="zI" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kN" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForHorizontalLineCell" />
-      <node concept="3clFbS" id="$_" role="3clF47">
-        <node concept="3cpWs8" id="$C" role="3cqZAp">
-          <node concept="3cpWsn" id="$K" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="$L" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="$M" role="33vP2m">
-              <node concept="1pGfFk" id="$N" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="$O" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="$P" role="37wK5m">
-                  <property role="Xl_RC" value="HorizontalLineCell" />
-                </node>
-                <node concept="11gdke" id="$Q" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="$R" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="$S" role="37wK5m">
-                  <property role="11gdj1" value="40fb4a63f96e2513L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="$D" role="3cqZAp">
-          <node concept="2OqwBi" id="$T" role="3clFbG">
-            <node concept="37vLTw" id="$U" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="$V" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="$W" role="37wK5m" />
-              <node concept="3clFbT" id="$X" role="37wK5m" />
-              <node concept="3clFbT" id="$Y" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="$E" role="3cqZAp">
-          <node concept="1PaTwC" id="$Z" role="1aUNEU">
-            <node concept="3oM_SD" id="_0" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="_1" role="1PaTwD">
-              <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.EditorCellModel" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="$F" role="3cqZAp">
-          <node concept="15s5l7" id="_2" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="_3" role="3clFbG">
-            <node concept="37vLTw" id="_4" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_5" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="_6" role="37wK5m">
-                <property role="11gdj1" value="18bc659203a64e29L" />
-              </node>
-              <node concept="11gdke" id="_7" role="37wK5m">
-                <property role="11gdj1" value="a83a7ff23bde13baL" />
-              </node>
-              <node concept="11gdke" id="_8" role="37wK5m">
-                <property role="11gdj1" value="f9eafb9a39L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="$G" role="3cqZAp">
-          <node concept="2OqwBi" id="_9" role="3clFbG">
-            <node concept="37vLTw" id="_a" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_b" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="_c" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828725523" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="$H" role="3cqZAp">
-          <node concept="2OqwBi" id="_d" role="3clFbG">
-            <node concept="37vLTw" id="_e" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_f" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="_g" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="$I" role="3cqZAp">
-          <node concept="2OqwBi" id="_h" role="3clFbG">
-            <node concept="37vLTw" id="_i" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_j" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="_k" role="37wK5m">
-                <property role="Xl_RC" value="horizontal-line" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="$J" role="3cqZAp">
-          <node concept="2OqwBi" id="_l" role="3cqZAk">
-            <node concept="37vLTw" id="_m" role="2Oq$k0">
-              <ref role="3cqZAo" node="$K" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_n" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="$A" role="1B3o_S" />
-      <node concept="3uibUv" id="$B" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kO" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForHorizontalLineColorStyle" />
-      <node concept="3clFbS" id="_o" role="3clF47">
-        <node concept="3cpWs8" id="_r" role="3cqZAp">
-          <node concept="3cpWsn" id="_$" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="__" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="_A" role="33vP2m">
-              <node concept="1pGfFk" id="_B" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="_C" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="_D" role="37wK5m">
-                  <property role="Xl_RC" value="HorizontalLineColorStyle" />
-                </node>
-                <node concept="11gdke" id="_E" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="_F" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="_G" role="37wK5m">
-                  <property role="11gdj1" value="40fb4a63f96ff51bL" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_s" role="3cqZAp">
-          <node concept="2OqwBi" id="_H" role="3clFbG">
-            <node concept="37vLTw" id="_I" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_J" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="_K" role="37wK5m" />
-              <node concept="3clFbT" id="_L" role="37wK5m" />
-              <node concept="3clFbT" id="_M" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="_t" role="3cqZAp">
-          <node concept="1PaTwC" id="_N" role="1aUNEU">
-            <node concept="3oM_SD" id="_O" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="_P" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.ColorStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_u" role="3cqZAp">
-          <node concept="15s5l7" id="_Q" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="_R" role="3clFbG">
-            <node concept="37vLTw" id="_S" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_T" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="_U" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="_V" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="_W" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc5ffc1L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_v" role="3cqZAp">
-          <node concept="2OqwBi" id="_X" role="3clFbG">
-            <node concept="37vLTw" id="_Y" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="_Z" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="A0" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844315" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_w" role="3cqZAp">
-          <node concept="2OqwBi" id="A1" role="3clFbG">
-            <node concept="37vLTw" id="A2" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="A3" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="A4" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_x" role="3cqZAp">
-          <node concept="2OqwBi" id="A5" role="3clFbG">
-            <node concept="37vLTw" id="A6" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="A7" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="A8" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="A9" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="_y" role="3cqZAp">
-          <node concept="2OqwBi" id="Aa" role="3clFbG">
-            <node concept="37vLTw" id="Ab" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ac" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="Ad" role="37wK5m">
-                <property role="Xl_RC" value="horizontal-line-color" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="_z" role="3cqZAp">
-          <node concept="2OqwBi" id="Ae" role="3cqZAk">
-            <node concept="37vLTw" id="Af" role="2Oq$k0">
-              <ref role="3cqZAo" node="_$" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ag" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="_p" role="1B3o_S" />
-      <node concept="3uibUv" id="_q" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kP" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForHorzontalLineWidthStyle" />
-      <node concept="3clFbS" id="Ah" role="3clF47">
-        <node concept="3cpWs8" id="Ak" role="3cqZAp">
-          <node concept="3cpWsn" id="At" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Au" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="Av" role="33vP2m">
-              <node concept="1pGfFk" id="Aw" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Ax" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="Ay" role="37wK5m">
-                  <property role="Xl_RC" value="HorzontalLineWidthStyle" />
-                </node>
-                <node concept="11gdke" id="Az" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="A$" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="A_" role="37wK5m">
-                  <property role="11gdj1" value="40fb4a63f96ff51aL" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Al" role="3cqZAp">
-          <node concept="2OqwBi" id="AA" role="3clFbG">
-            <node concept="37vLTw" id="AB" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="AC" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="AD" role="37wK5m" />
-              <node concept="3clFbT" id="AE" role="37wK5m" />
-              <node concept="3clFbT" id="AF" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="Am" role="3cqZAp">
-          <node concept="1PaTwC" id="AG" role="1aUNEU">
-            <node concept="3oM_SD" id="AH" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="AI" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="An" role="3cqZAp">
-          <node concept="15s5l7" id="AJ" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="AK" role="3clFbG">
-            <node concept="37vLTw" id="AL" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="AM" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="AN" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="AO" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="AP" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ao" role="3cqZAp">
-          <node concept="2OqwBi" id="AQ" role="3clFbG">
-            <node concept="37vLTw" id="AR" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="AS" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="AT" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844314" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ap" role="3cqZAp">
-          <node concept="2OqwBi" id="AU" role="3clFbG">
-            <node concept="37vLTw" id="AV" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="AW" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="AX" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Aq" role="3cqZAp">
-          <node concept="2OqwBi" id="AY" role="3clFbG">
-            <node concept="37vLTw" id="AZ" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="B0" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="B1" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="B2" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ar" role="3cqZAp">
-          <node concept="2OqwBi" id="B3" role="3clFbG">
-            <node concept="37vLTw" id="B4" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="B5" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="B6" role="37wK5m">
-                <property role="Xl_RC" value="horizontal-line-width" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="As" role="3cqZAp">
-          <node concept="2OqwBi" id="B7" role="3cqZAk">
-            <node concept="37vLTw" id="B8" role="2Oq$k0">
-              <ref role="3cqZAo" node="At" resolve="b" />
-            </node>
-            <node concept="liA8E" id="B9" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="Ai" role="1B3o_S" />
-      <node concept="3uibUv" id="Aj" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kQ" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForIUserDefinedStyle" />
-      <node concept="3clFbS" id="Ba" role="3clF47">
-        <node concept="3cpWs8" id="Bd" role="3cqZAp">
-          <node concept="3cpWsn" id="Bi" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Bj" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="Bk" role="33vP2m">
-              <node concept="1pGfFk" id="Bl" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Bm" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="Bn" role="37wK5m">
-                  <property role="Xl_RC" value="IUserDefinedStyle" />
-                </node>
-                <node concept="11gdke" id="Bo" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="Bp" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="Bq" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcca5903L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Be" role="3cqZAp">
-          <node concept="2OqwBi" id="Br" role="3clFbG">
-            <node concept="37vLTw" id="Bs" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Bt" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.interface_()" resolve="interface_" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Bf" role="3cqZAp">
-          <node concept="2OqwBi" id="Bu" role="3clFbG">
-            <node concept="37vLTw" id="Bv" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Bw" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Bx" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294981379" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Bg" role="3cqZAp">
-          <node concept="2OqwBi" id="By" role="3clFbG">
-            <node concept="37vLTw" id="Bz" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
-            </node>
-            <node concept="liA8E" id="B$" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="B_" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="Bh" role="3cqZAp">
-          <node concept="2OqwBi" id="BA" role="3cqZAk">
-            <node concept="37vLTw" id="BB" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
-            </node>
-            <node concept="liA8E" id="BC" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="Bb" role="1B3o_S" />
-      <node concept="3uibUv" id="Bc" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kR" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForIntegerStyle" />
-      <node concept="3clFbS" id="BD" role="3clF47">
-        <node concept="3cpWs8" id="BG" role="3cqZAp">
-          <node concept="3cpWsn" id="BR" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="BS" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="BT" role="33vP2m">
-              <node concept="1pGfFk" id="BU" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="BV" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="BW" role="37wK5m">
-                  <property role="Xl_RC" value="IntegerStyle" />
-                </node>
-                <node concept="11gdke" id="BX" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="BY" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="BZ" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcbe511aL" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BH" role="3cqZAp">
-          <node concept="2OqwBi" id="C0" role="3clFbG">
-            <node concept="37vLTw" id="C1" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
-            </node>
-            <node concept="liA8E" id="C2" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="C3" role="37wK5m" />
-              <node concept="3clFbT" id="C4" role="37wK5m">
-                <property role="3clFbU" value="true" />
-              </node>
-              <node concept="3clFbT" id="C5" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="BI" role="3cqZAp">
-          <node concept="1PaTwC" id="C6" role="1aUNEU">
-            <node concept="3oM_SD" id="C7" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="C8" role="1PaTwD">
-              <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.StyleClassItem" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BJ" role="3cqZAp">
-          <node concept="15s5l7" id="C9" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="Ca" role="3clFbG">
-            <node concept="37vLTw" id="Cb" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Cc" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Cd" role="37wK5m">
-                <property role="11gdj1" value="18bc659203a64e29L" />
-              </node>
-              <node concept="11gdke" id="Ce" role="37wK5m">
-                <property role="11gdj1" value="a83a7ff23bde13baL" />
-              </node>
-              <node concept="11gdke" id="Cf" role="37wK5m">
-                <property role="11gdj1" value="1143b191dc6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BK" role="3cqZAp">
-          <node concept="2OqwBi" id="Cg" role="3clFbG">
-            <node concept="37vLTw" id="Ch" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ci" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
-              <node concept="11gdke" id="Cj" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="Ck" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="Cl" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcca5903L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BL" role="3cqZAp">
-          <node concept="2OqwBi" id="Cm" role="3clFbG">
-            <node concept="37vLTw" id="Cn" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Co" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Cp" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294192922" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BM" role="3cqZAp">
-          <node concept="2OqwBi" id="Cq" role="3clFbG">
-            <node concept="37vLTw" id="Cr" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Cs" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Ct" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BN" role="3cqZAp">
-          <node concept="2OqwBi" id="Cu" role="3clFbG">
-            <node concept="2OqwBi" id="Cv" role="2Oq$k0">
-              <node concept="2OqwBi" id="Cx" role="2Oq$k0">
-                <node concept="2OqwBi" id="Cz" role="2Oq$k0">
-                  <node concept="37vLTw" id="C_" role="2Oq$k0">
-                    <ref role="3cqZAo" node="BR" resolve="b" />
-                  </node>
-                  <node concept="liA8E" id="CA" role="2OqNvi">
-                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
-                    <node concept="Xl_RD" id="CB" role="37wK5m">
-                      <property role="Xl_RC" value="value" />
-                    </node>
-                    <node concept="11gdke" id="CC" role="37wK5m">
-                      <property role="11gdj1" value="11c55be37a1L" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="C$" role="2OqNvi">
-                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
-                  <node concept="Rm8GO" id="CD" role="37wK5m">
-                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.INTEGER" resolve="INTEGER" />
-                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
-                  </node>
-                </node>
-              </node>
-              <node concept="liA8E" id="Cy" role="2OqNvi">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="CE" role="37wK5m">
-                  <property role="Xl_RC" value="1221209241505" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="Cw" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BO" role="3cqZAp">
-          <node concept="2OqwBi" id="CF" role="3clFbG">
-            <node concept="2OqwBi" id="CG" role="2Oq$k0">
-              <node concept="2OqwBi" id="CI" role="2Oq$k0">
-                <node concept="2OqwBi" id="CK" role="2Oq$k0">
-                  <node concept="2OqwBi" id="CM" role="2Oq$k0">
-                    <node concept="2OqwBi" id="CO" role="2Oq$k0">
-                      <node concept="2OqwBi" id="CQ" role="2Oq$k0">
-                        <node concept="37vLTw" id="CS" role="2Oq$k0">
-                          <ref role="3cqZAo" node="BR" resolve="b" />
-                        </node>
-                        <node concept="liA8E" id="CT" role="2OqNvi">
-                          <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.aggregate(java.lang.String,long)" resolve="aggregate" />
-                          <node concept="Xl_RD" id="CU" role="37wK5m">
-                            <property role="Xl_RC" value="query" />
-                          </node>
-                          <node concept="11gdke" id="CV" role="37wK5m">
-                            <property role="11gdj1" value="11c4d20cb88L" />
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="CR" role="2OqNvi">
-                        <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.target(long,long,long)" resolve="target" />
-                        <node concept="11gdke" id="CW" role="37wK5m">
-                          <property role="11gdj1" value="18bc659203a64e29L" />
-                        </node>
-                        <node concept="11gdke" id="CX" role="37wK5m">
-                          <property role="11gdj1" value="a83a7ff23bde13baL" />
-                        </node>
-                        <node concept="11gdke" id="CY" role="37wK5m">
-                          <property role="11gdj1" value="11c4caca3eeL" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="CP" role="2OqNvi">
-                      <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.optional(boolean)" resolve="optional" />
-                      <node concept="3clFbT" id="CZ" role="37wK5m">
-                        <property role="3clFbU" value="true" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="CN" role="2OqNvi">
-                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.ordered(boolean)" resolve="ordered" />
-                    <node concept="3clFbT" id="D0" role="37wK5m">
-                      <property role="3clFbU" value="true" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="CL" role="2OqNvi">
-                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.multiple(boolean)" resolve="multiple" />
-                  <node concept="3clFbT" id="D1" role="37wK5m" />
-                </node>
-              </node>
-              <node concept="liA8E" id="CJ" role="2OqNvi">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="D2" role="37wK5m">
-                  <property role="Xl_RC" value="1221064706952" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="CH" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.done()" resolve="done" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="BP" role="3cqZAp">
-          <node concept="2OqwBi" id="D3" role="3clFbG">
-            <node concept="37vLTw" id="D4" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
-            </node>
-            <node concept="liA8E" id="D5" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="D6" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="D7" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="BQ" role="3cqZAp">
+        <node concept="3cpWs6" id="Ct" role="3cqZAp">
           <node concept="2OqwBi" id="D8" role="3cqZAk">
             <node concept="37vLTw" id="D9" role="2Oq$k0">
-              <ref role="3cqZAo" node="BR" resolve="b" />
+              <ref role="3cqZAo" node="Cu" resolve="b" />
             </node>
             <node concept="liA8E" id="Da" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
@@ -7211,16 +7206,16 @@
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="BE" role="1B3o_S" />
-      <node concept="3uibUv" id="BF" role="3clF45">
+      <node concept="3Tm6S6" id="Cj" role="1B3o_S" />
+      <node concept="3uibUv" id="Ck" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kS" role="jymVt">
+    <node concept="2YIFZL" id="oz" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForMarginBottomStyle" />
+      <property role="TrG5h" value="createDescriptorForGrowYStyle" />
       <node concept="3clFbS" id="Db" role="3clF47">
         <node concept="3cpWs8" id="De" role="3cqZAp">
           <node concept="3cpWsn" id="Dn" role="3cpWs9">
@@ -7235,7 +7230,7 @@
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
                 <node concept="Xl_RD" id="Ds" role="37wK5m">
-                  <property role="Xl_RC" value="MarginBottomStyle" />
+                  <property role="Xl_RC" value="GrowYStyle" />
                 </node>
                 <node concept="11gdke" id="Dt" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
@@ -7244,7 +7239,7 @@
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
                 <node concept="11gdke" id="Dv" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcbff2efL" />
+                  <property role="11gdj1" value="25de75efdcc1a610L" />
                 </node>
               </node>
             </node>
@@ -7269,7 +7264,7 @@
               <property role="3oM_SC" value="extends:" />
             </node>
             <node concept="3oM_SD" id="DC" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
             </node>
           </node>
         </node>
@@ -7291,7 +7286,7 @@
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
               <node concept="11gdke" id="DJ" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
+                <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
             </node>
           </node>
@@ -7304,7 +7299,7 @@
             <node concept="liA8E" id="DM" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
               <node concept="Xl_RD" id="DN" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299887" />
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294411280" />
               </node>
             </node>
           </node>
@@ -7348,7 +7343,7 @@
             <node concept="liA8E" id="DZ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
               <node concept="Xl_RD" id="E0" role="37wK5m">
-                <property role="Xl_RC" value="margin-bottom" />
+                <property role="Xl_RC" value="grow-y" />
               </node>
             </node>
           </node>
@@ -7369,149 +7364,131 @@
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kT" role="jymVt">
+    <node concept="2YIFZL" id="o$" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForMarginLeftStyle" />
+      <property role="TrG5h" value="createDescriptorForHorizontalLineCell" />
       <node concept="3clFbS" id="E4" role="3clF47">
         <node concept="3cpWs8" id="E7" role="3cqZAp">
-          <node concept="3cpWsn" id="Eg" role="3cpWs9">
+          <node concept="3cpWsn" id="Ef" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Eh" role="1tU5fm">
+            <node concept="3uibUv" id="Eg" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="Ei" role="33vP2m">
-              <node concept="1pGfFk" id="Ej" role="2ShVmc">
+            <node concept="2ShNRf" id="Eh" role="33vP2m">
+              <node concept="1pGfFk" id="Ei" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Ek" role="37wK5m">
+                <node concept="Xl_RD" id="Ej" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="El" role="37wK5m">
-                  <property role="Xl_RC" value="MarginLeftStyle" />
+                <node concept="Xl_RD" id="Ek" role="37wK5m">
+                  <property role="Xl_RC" value="HorizontalLineCell" />
                 </node>
-                <node concept="11gdke" id="Em" role="37wK5m">
+                <node concept="11gdke" id="El" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="En" role="37wK5m">
+                <node concept="11gdke" id="Em" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Eo" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcbfefddL" />
+                <node concept="11gdke" id="En" role="37wK5m">
+                  <property role="11gdj1" value="40fb4a63f96e2513L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="E8" role="3cqZAp">
-          <node concept="2OqwBi" id="Ep" role="3clFbG">
-            <node concept="37vLTw" id="Eq" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+          <node concept="2OqwBi" id="Eo" role="3clFbG">
+            <node concept="37vLTw" id="Ep" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="Er" role="2OqNvi">
+            <node concept="liA8E" id="Eq" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Er" role="37wK5m" />
               <node concept="3clFbT" id="Es" role="37wK5m" />
               <node concept="3clFbT" id="Et" role="37wK5m" />
-              <node concept="3clFbT" id="Eu" role="37wK5m" />
             </node>
           </node>
         </node>
         <node concept="3SKdUt" id="E9" role="3cqZAp">
-          <node concept="1PaTwC" id="Ev" role="1aUNEU">
-            <node concept="3oM_SD" id="Ew" role="1PaTwD">
+          <node concept="1PaTwC" id="Eu" role="1aUNEU">
+            <node concept="3oM_SD" id="Ev" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="Ex" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            <node concept="3oM_SD" id="Ew" role="1PaTwD">
+              <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.EditorCellModel" />
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="Ea" role="3cqZAp">
-          <node concept="15s5l7" id="Ey" role="lGtFl">
+          <node concept="15s5l7" id="Ex" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="Ez" role="3clFbG">
-            <node concept="37vLTw" id="E$" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+          <node concept="2OqwBi" id="Ey" role="3clFbG">
+            <node concept="37vLTw" id="Ez" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="E_" role="2OqNvi">
+            <node concept="liA8E" id="E$" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="E_" role="37wK5m">
+                <property role="11gdj1" value="18bc659203a64e29L" />
+              </node>
               <node concept="11gdke" id="EA" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
+                <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
               <node concept="11gdke" id="EB" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="EC" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
+                <property role="11gdj1" value="f9eafb9a39L" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="Eb" role="3cqZAp">
-          <node concept="2OqwBi" id="ED" role="3clFbG">
-            <node concept="37vLTw" id="EE" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+          <node concept="2OqwBi" id="EC" role="3clFbG">
+            <node concept="37vLTw" id="ED" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="EF" role="2OqNvi">
+            <node concept="liA8E" id="EE" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="EG" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299101" />
+              <node concept="Xl_RD" id="EF" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828725523" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="Ec" role="3cqZAp">
-          <node concept="2OqwBi" id="EH" role="3clFbG">
-            <node concept="37vLTw" id="EI" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+          <node concept="2OqwBi" id="EG" role="3clFbG">
+            <node concept="37vLTw" id="EH" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="EJ" role="2OqNvi">
+            <node concept="liA8E" id="EI" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="EK" role="37wK5m">
+              <node concept="3cmrfG" id="EJ" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="Ed" role="3cqZAp">
-          <node concept="2OqwBi" id="EL" role="3clFbG">
-            <node concept="37vLTw" id="EM" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+          <node concept="2OqwBi" id="EK" role="3clFbG">
+            <node concept="37vLTw" id="EL" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="EN" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="EO" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="EP" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ee" role="3cqZAp">
-          <node concept="2OqwBi" id="EQ" role="3clFbG">
-            <node concept="37vLTw" id="ER" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
-            </node>
-            <node concept="liA8E" id="ES" role="2OqNvi">
+            <node concept="liA8E" id="EM" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="ET" role="37wK5m">
-                <property role="Xl_RC" value="margin-left" />
+              <node concept="Xl_RD" id="EN" role="37wK5m">
+                <property role="Xl_RC" value="horizontal-line" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="Ef" role="3cqZAp">
-          <node concept="2OqwBi" id="EU" role="3cqZAk">
-            <node concept="37vLTw" id="EV" role="2Oq$k0">
-              <ref role="3cqZAo" node="Eg" resolve="b" />
+        <node concept="3cpWs6" id="Ee" role="3cqZAp">
+          <node concept="2OqwBi" id="EO" role="3cqZAk">
+            <node concept="37vLTw" id="EP" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ef" resolve="b" />
             </node>
-            <node concept="liA8E" id="EW" role="2OqNvi">
+            <node concept="liA8E" id="EQ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
@@ -7522,1166 +7499,1189 @@
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kU" role="jymVt">
+    <node concept="2YIFZL" id="o_" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForMarginRightStyle" />
-      <node concept="3clFbS" id="EX" role="3clF47">
-        <node concept="3cpWs8" id="F0" role="3cqZAp">
-          <node concept="3cpWsn" id="F9" role="3cpWs9">
+      <property role="TrG5h" value="createDescriptorForHorizontalLineColorStyle" />
+      <node concept="3clFbS" id="ER" role="3clF47">
+        <node concept="3cpWs8" id="EU" role="3cqZAp">
+          <node concept="3cpWsn" id="F3" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Fa" role="1tU5fm">
+            <node concept="3uibUv" id="F4" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="Fb" role="33vP2m">
-              <node concept="1pGfFk" id="Fc" role="2ShVmc">
+            <node concept="2ShNRf" id="F5" role="33vP2m">
+              <node concept="1pGfFk" id="F6" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Fd" role="37wK5m">
+                <node concept="Xl_RD" id="F7" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="Fe" role="37wK5m">
-                  <property role="Xl_RC" value="MarginRightStyle" />
+                <node concept="Xl_RD" id="F8" role="37wK5m">
+                  <property role="Xl_RC" value="HorizontalLineColorStyle" />
                 </node>
-                <node concept="11gdke" id="Ff" role="37wK5m">
+                <node concept="11gdke" id="F9" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="Fg" role="37wK5m">
+                <node concept="11gdke" id="Fa" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Fh" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcbff5cbL" />
+                <node concept="11gdke" id="Fb" role="37wK5m">
+                  <property role="11gdj1" value="40fb4a63f96ff51bL" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="EV" role="3cqZAp">
+          <node concept="2OqwBi" id="Fc" role="3clFbG">
+            <node concept="37vLTw" id="Fd" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Fe" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Ff" role="37wK5m" />
+              <node concept="3clFbT" id="Fg" role="37wK5m" />
+              <node concept="3clFbT" id="Fh" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="EW" role="3cqZAp">
+          <node concept="1PaTwC" id="Fi" role="1aUNEU">
+            <node concept="3oM_SD" id="Fj" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="Fk" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.ColorStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="EX" role="3cqZAp">
+          <node concept="15s5l7" id="Fl" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Fm" role="3clFbG">
+            <node concept="37vLTw" id="Fn" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Fo" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Fp" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Fq" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Fr" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc5ffc1L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="EY" role="3cqZAp">
+          <node concept="2OqwBi" id="Fs" role="3clFbG">
+            <node concept="37vLTw" id="Ft" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Fu" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Fv" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844315" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="EZ" role="3cqZAp">
+          <node concept="2OqwBi" id="Fw" role="3clFbG">
+            <node concept="37vLTw" id="Fx" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Fy" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Fz" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="F0" role="3cqZAp">
+          <node concept="2OqwBi" id="F$" role="3clFbG">
+            <node concept="37vLTw" id="F_" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
+            </node>
+            <node concept="liA8E" id="FA" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="FB" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="FC" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="F1" role="3cqZAp">
-          <node concept="2OqwBi" id="Fi" role="3clFbG">
-            <node concept="37vLTw" id="Fj" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
+          <node concept="2OqwBi" id="FD" role="3clFbG">
+            <node concept="37vLTw" id="FE" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
             </node>
-            <node concept="liA8E" id="Fk" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Fl" role="37wK5m" />
-              <node concept="3clFbT" id="Fm" role="37wK5m" />
-              <node concept="3clFbT" id="Fn" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="F2" role="3cqZAp">
-          <node concept="1PaTwC" id="Fo" role="1aUNEU">
-            <node concept="3oM_SD" id="Fp" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="Fq" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="F3" role="3cqZAp">
-          <node concept="15s5l7" id="Fr" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="Fs" role="3clFbG">
-            <node concept="37vLTw" id="Ft" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Fu" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Fv" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="Fw" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="Fx" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="F4" role="3cqZAp">
-          <node concept="2OqwBi" id="Fy" role="3clFbG">
-            <node concept="37vLTw" id="Fz" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
-            </node>
-            <node concept="liA8E" id="F$" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="F_" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294300619" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="F5" role="3cqZAp">
-          <node concept="2OqwBi" id="FA" role="3clFbG">
-            <node concept="37vLTw" id="FB" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
-            </node>
-            <node concept="liA8E" id="FC" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="FD" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="F6" role="3cqZAp">
-          <node concept="2OqwBi" id="FE" role="3clFbG">
-            <node concept="37vLTw" id="FF" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
-            </node>
-            <node concept="liA8E" id="FG" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="FH" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="FI" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="F7" role="3cqZAp">
-          <node concept="2OqwBi" id="FJ" role="3clFbG">
-            <node concept="37vLTw" id="FK" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
-            </node>
-            <node concept="liA8E" id="FL" role="2OqNvi">
+            <node concept="liA8E" id="FF" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="FM" role="37wK5m">
-                <property role="Xl_RC" value="margin-right" />
+              <node concept="Xl_RD" id="FG" role="37wK5m">
+                <property role="Xl_RC" value="horizontal-line-color" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="F8" role="3cqZAp">
-          <node concept="2OqwBi" id="FN" role="3cqZAk">
-            <node concept="37vLTw" id="FO" role="2Oq$k0">
-              <ref role="3cqZAo" node="F9" resolve="b" />
+        <node concept="3cpWs6" id="F2" role="3cqZAp">
+          <node concept="2OqwBi" id="FH" role="3cqZAk">
+            <node concept="37vLTw" id="FI" role="2Oq$k0">
+              <ref role="3cqZAo" node="F3" resolve="b" />
             </node>
-            <node concept="liA8E" id="FP" role="2OqNvi">
+            <node concept="liA8E" id="FJ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="EY" role="1B3o_S" />
-      <node concept="3uibUv" id="EZ" role="3clF45">
+      <node concept="3Tm6S6" id="ES" role="1B3o_S" />
+      <node concept="3uibUv" id="ET" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kV" role="jymVt">
+    <node concept="2YIFZL" id="oA" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForMarginStyle" />
-      <node concept="3clFbS" id="FQ" role="3clF47">
-        <node concept="3cpWs8" id="FT" role="3cqZAp">
-          <node concept="3cpWsn" id="G2" role="3cpWs9">
+      <property role="TrG5h" value="createDescriptorForHorzontalLineWidthStyle" />
+      <node concept="3clFbS" id="FK" role="3clF47">
+        <node concept="3cpWs8" id="FN" role="3cqZAp">
+          <node concept="3cpWsn" id="FW" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="G3" role="1tU5fm">
+            <node concept="3uibUv" id="FX" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="G4" role="33vP2m">
-              <node concept="1pGfFk" id="G5" role="2ShVmc">
+            <node concept="2ShNRf" id="FY" role="33vP2m">
+              <node concept="1pGfFk" id="FZ" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="G6" role="37wK5m">
+                <node concept="Xl_RD" id="G0" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="G7" role="37wK5m">
-                  <property role="Xl_RC" value="MarginStyle" />
+                <node concept="Xl_RD" id="G1" role="37wK5m">
+                  <property role="Xl_RC" value="HorzontalLineWidthStyle" />
                 </node>
-                <node concept="11gdke" id="G8" role="37wK5m">
+                <node concept="11gdke" id="G2" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="G9" role="37wK5m">
+                <node concept="11gdke" id="G3" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Ga" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc5d62fL" />
+                <node concept="11gdke" id="G4" role="37wK5m">
+                  <property role="11gdj1" value="40fb4a63f96ff51aL" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="FO" role="3cqZAp">
+          <node concept="2OqwBi" id="G5" role="3clFbG">
+            <node concept="37vLTw" id="G6" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
+            </node>
+            <node concept="liA8E" id="G7" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="G8" role="37wK5m" />
+              <node concept="3clFbT" id="G9" role="37wK5m" />
+              <node concept="3clFbT" id="Ga" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="FP" role="3cqZAp">
+          <node concept="1PaTwC" id="Gb" role="1aUNEU">
+            <node concept="3oM_SD" id="Gc" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="Gd" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="FQ" role="3cqZAp">
+          <node concept="15s5l7" id="Ge" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Gf" role="3clFbG">
+            <node concept="37vLTw" id="Gg" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Gh" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Gi" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Gj" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Gk" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="FR" role="3cqZAp">
+          <node concept="2OqwBi" id="Gl" role="3clFbG">
+            <node concept="37vLTw" id="Gm" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Gn" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Go" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030828844314" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="FS" role="3cqZAp">
+          <node concept="2OqwBi" id="Gp" role="3clFbG">
+            <node concept="37vLTw" id="Gq" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Gr" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Gs" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="FT" role="3cqZAp">
+          <node concept="2OqwBi" id="Gt" role="3clFbG">
+            <node concept="37vLTw" id="Gu" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Gv" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Gw" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Gx" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3clFbF" id="FU" role="3cqZAp">
-          <node concept="2OqwBi" id="Gb" role="3clFbG">
-            <node concept="37vLTw" id="Gc" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
+          <node concept="2OqwBi" id="Gy" role="3clFbG">
+            <node concept="37vLTw" id="Gz" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Gd" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Ge" role="37wK5m" />
-              <node concept="3clFbT" id="Gf" role="37wK5m" />
-              <node concept="3clFbT" id="Gg" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="FV" role="3cqZAp">
-          <node concept="1PaTwC" id="Gh" role="1aUNEU">
-            <node concept="3oM_SD" id="Gi" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="Gj" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="FW" role="3cqZAp">
-          <node concept="15s5l7" id="Gk" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="Gl" role="3clFbG">
-            <node concept="37vLTw" id="Gm" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Gn" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Go" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="Gp" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="Gq" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="FX" role="3cqZAp">
-          <node concept="2OqwBi" id="Gr" role="3clFbG">
-            <node concept="37vLTw" id="Gs" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Gt" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Gu" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685743" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="FY" role="3cqZAp">
-          <node concept="2OqwBi" id="Gv" role="3clFbG">
-            <node concept="37vLTw" id="Gw" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Gx" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Gy" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="FZ" role="3cqZAp">
-          <node concept="2OqwBi" id="Gz" role="3clFbG">
-            <node concept="37vLTw" id="G$" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
-            </node>
-            <node concept="liA8E" id="G_" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="GA" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="GB" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="G0" role="3cqZAp">
-          <node concept="2OqwBi" id="GC" role="3clFbG">
-            <node concept="37vLTw" id="GD" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
-            </node>
-            <node concept="liA8E" id="GE" role="2OqNvi">
+            <node concept="liA8E" id="G$" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="GF" role="37wK5m">
-                <property role="Xl_RC" value="margin" />
+              <node concept="Xl_RD" id="G_" role="37wK5m">
+                <property role="Xl_RC" value="horizontal-line-width" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="G1" role="3cqZAp">
-          <node concept="2OqwBi" id="GG" role="3cqZAk">
-            <node concept="37vLTw" id="GH" role="2Oq$k0">
-              <ref role="3cqZAo" node="G2" resolve="b" />
+        <node concept="3cpWs6" id="FV" role="3cqZAp">
+          <node concept="2OqwBi" id="GA" role="3cqZAk">
+            <node concept="37vLTw" id="GB" role="2Oq$k0">
+              <ref role="3cqZAo" node="FW" resolve="b" />
             </node>
-            <node concept="liA8E" id="GI" role="2OqNvi">
+            <node concept="liA8E" id="GC" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="FR" role="1B3o_S" />
-      <node concept="3uibUv" id="FS" role="3clF45">
+      <node concept="3Tm6S6" id="FL" role="1B3o_S" />
+      <node concept="3uibUv" id="FM" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kW" role="jymVt">
+    <node concept="2YIFZL" id="oB" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForMarginTopStyle" />
-      <node concept="3clFbS" id="GJ" role="3clF47">
-        <node concept="3cpWs8" id="GM" role="3cqZAp">
-          <node concept="3cpWsn" id="GV" role="3cpWs9">
+      <property role="TrG5h" value="createDescriptorForIUserDefinedStyle" />
+      <node concept="3clFbS" id="GD" role="3clF47">
+        <node concept="3cpWs8" id="GG" role="3cqZAp">
+          <node concept="3cpWsn" id="GL" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="GW" role="1tU5fm">
+            <node concept="3uibUv" id="GM" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="GX" role="33vP2m">
-              <node concept="1pGfFk" id="GY" role="2ShVmc">
+            <node concept="2ShNRf" id="GN" role="33vP2m">
+              <node concept="1pGfFk" id="GO" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="GZ" role="37wK5m">
+                <node concept="Xl_RD" id="GP" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="H0" role="37wK5m">
-                  <property role="Xl_RC" value="MarginTopStyle" />
+                <node concept="Xl_RD" id="GQ" role="37wK5m">
+                  <property role="Xl_RC" value="IUserDefinedStyle" />
                 </node>
-                <node concept="11gdke" id="H1" role="37wK5m">
+                <node concept="11gdke" id="GR" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="H2" role="37wK5m">
+                <node concept="11gdke" id="GS" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="H3" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcbf403dL" />
+                <node concept="11gdke" id="GT" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcca5903L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="GN" role="3cqZAp">
-          <node concept="2OqwBi" id="H4" role="3clFbG">
-            <node concept="37vLTw" id="H5" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
+        <node concept="3clFbF" id="GH" role="3cqZAp">
+          <node concept="2OqwBi" id="GU" role="3clFbG">
+            <node concept="37vLTw" id="GV" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="liA8E" id="H6" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="H7" role="37wK5m" />
-              <node concept="3clFbT" id="H8" role="37wK5m" />
-              <node concept="3clFbT" id="H9" role="37wK5m" />
+            <node concept="liA8E" id="GW" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.interface_()" resolve="interface_" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="GO" role="3cqZAp">
-          <node concept="1PaTwC" id="Ha" role="1aUNEU">
-            <node concept="3oM_SD" id="Hb" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
+        <node concept="3clFbF" id="GI" role="3cqZAp">
+          <node concept="2OqwBi" id="GX" role="3clFbG">
+            <node concept="37vLTw" id="GY" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="3oM_SD" id="Hc" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="GP" role="3cqZAp">
-          <node concept="15s5l7" id="Hd" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="He" role="3clFbG">
-            <node concept="37vLTw" id="Hf" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Hg" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Hh" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="Hi" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="Hj" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcbe511aL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="GQ" role="3cqZAp">
-          <node concept="2OqwBi" id="Hk" role="3clFbG">
-            <node concept="37vLTw" id="Hl" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Hm" role="2OqNvi">
+            <node concept="liA8E" id="GZ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Hn" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294254141" />
+              <node concept="Xl_RD" id="H0" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294981379" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="GR" role="3cqZAp">
-          <node concept="2OqwBi" id="Ho" role="3clFbG">
-            <node concept="37vLTw" id="Hp" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
+        <node concept="3clFbF" id="GJ" role="3cqZAp">
+          <node concept="2OqwBi" id="H1" role="3clFbG">
+            <node concept="37vLTw" id="H2" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="liA8E" id="Hq" role="2OqNvi">
+            <node concept="liA8E" id="H3" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Hr" role="37wK5m">
+              <node concept="3cmrfG" id="H4" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="GS" role="3cqZAp">
-          <node concept="2OqwBi" id="Hs" role="3clFbG">
-            <node concept="37vLTw" id="Ht" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
+        <node concept="3cpWs6" id="GK" role="3cqZAp">
+          <node concept="2OqwBi" id="H5" role="3cqZAk">
+            <node concept="37vLTw" id="H6" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
             </node>
-            <node concept="liA8E" id="Hu" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="Hv" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="Hw" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="GT" role="3cqZAp">
-          <node concept="2OqwBi" id="Hx" role="3clFbG">
-            <node concept="37vLTw" id="Hy" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Hz" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="H$" role="37wK5m">
-                <property role="Xl_RC" value="margin-top" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="GU" role="3cqZAp">
-          <node concept="2OqwBi" id="H_" role="3cqZAk">
-            <node concept="37vLTw" id="HA" role="2Oq$k0">
-              <ref role="3cqZAo" node="GV" resolve="b" />
-            </node>
-            <node concept="liA8E" id="HB" role="2OqNvi">
+            <node concept="liA8E" id="H7" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="GK" role="1B3o_S" />
-      <node concept="3uibUv" id="GL" role="3clF45">
+      <node concept="3Tm6S6" id="GE" role="1B3o_S" />
+      <node concept="3uibUv" id="GF" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="kX" role="jymVt">
+    <node concept="2YIFZL" id="oC" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForOverflowXStyle" />
-      <node concept="3clFbS" id="HC" role="3clF47">
-        <node concept="3cpWs8" id="HF" role="3cqZAp">
-          <node concept="3cpWsn" id="HO" role="3cpWs9">
+      <property role="TrG5h" value="createDescriptorForIntegerStyle" />
+      <node concept="3clFbS" id="H8" role="3clF47">
+        <node concept="3cpWs8" id="Hb" role="3cqZAp">
+          <node concept="3cpWsn" id="Hm" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="HP" role="1tU5fm">
+            <node concept="3uibUv" id="Hn" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="HQ" role="33vP2m">
-              <node concept="1pGfFk" id="HR" role="2ShVmc">
+            <node concept="2ShNRf" id="Ho" role="33vP2m">
+              <node concept="1pGfFk" id="Hp" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="HS" role="37wK5m">
+                <node concept="Xl_RD" id="Hq" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="HT" role="37wK5m">
-                  <property role="Xl_RC" value="OverflowXStyle" />
+                <node concept="Xl_RD" id="Hr" role="37wK5m">
+                  <property role="Xl_RC" value="IntegerStyle" />
                 </node>
-                <node concept="11gdke" id="HU" role="37wK5m">
+                <node concept="11gdke" id="Hs" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="HV" role="37wK5m">
+                <node concept="11gdke" id="Ht" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="HW" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc5d0c5L" />
+                <node concept="11gdke" id="Hu" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcbe511aL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="HG" role="3cqZAp">
-          <node concept="2OqwBi" id="HX" role="3clFbG">
-            <node concept="37vLTw" id="HY" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
+        <node concept="3clFbF" id="Hc" role="3cqZAp">
+          <node concept="2OqwBi" id="Hv" role="3clFbG">
+            <node concept="37vLTw" id="Hw" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
             </node>
-            <node concept="liA8E" id="HZ" role="2OqNvi">
+            <node concept="liA8E" id="Hx" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="I0" role="37wK5m" />
-              <node concept="3clFbT" id="I1" role="37wK5m" />
-              <node concept="3clFbT" id="I2" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="HH" role="3cqZAp">
-          <node concept="1PaTwC" id="I3" role="1aUNEU">
-            <node concept="3oM_SD" id="I4" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="I5" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="HI" role="3cqZAp">
-          <node concept="15s5l7" id="I6" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="I7" role="3clFbG">
-            <node concept="37vLTw" id="I8" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="I9" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Ia" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="Ib" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="Ic" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc171b6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="HJ" role="3cqZAp">
-          <node concept="2OqwBi" id="Id" role="3clFbG">
-            <node concept="37vLTw" id="Ie" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="If" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Ig" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294684357" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="HK" role="3cqZAp">
-          <node concept="2OqwBi" id="Ih" role="3clFbG">
-            <node concept="37vLTw" id="Ii" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ij" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Ik" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="HL" role="3cqZAp">
-          <node concept="2OqwBi" id="Il" role="3clFbG">
-            <node concept="37vLTw" id="Im" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="In" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="Io" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="Ip" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="HM" role="3cqZAp">
-          <node concept="2OqwBi" id="Iq" role="3clFbG">
-            <node concept="37vLTw" id="Ir" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Is" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="It" role="37wK5m">
-                <property role="Xl_RC" value="overflow-x" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="HN" role="3cqZAp">
-          <node concept="2OqwBi" id="Iu" role="3cqZAk">
-            <node concept="37vLTw" id="Iv" role="2Oq$k0">
-              <ref role="3cqZAo" node="HO" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Iw" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="HD" role="1B3o_S" />
-      <node concept="3uibUv" id="HE" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kY" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForOverflowYStyle" />
-      <node concept="3clFbS" id="Ix" role="3clF47">
-        <node concept="3cpWs8" id="I$" role="3cqZAp">
-          <node concept="3cpWsn" id="IH" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="II" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="IJ" role="33vP2m">
-              <node concept="1pGfFk" id="IK" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="IL" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="IM" role="37wK5m">
-                  <property role="Xl_RC" value="OverflowYStyle" />
-                </node>
-                <node concept="11gdke" id="IN" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="IO" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="IP" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc5d396L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="I_" role="3cqZAp">
-          <node concept="2OqwBi" id="IQ" role="3clFbG">
-            <node concept="37vLTw" id="IR" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="IS" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="IT" role="37wK5m" />
-              <node concept="3clFbT" id="IU" role="37wK5m" />
-              <node concept="3clFbT" id="IV" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="IA" role="3cqZAp">
-          <node concept="1PaTwC" id="IW" role="1aUNEU">
-            <node concept="3oM_SD" id="IX" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="IY" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="IB" role="3cqZAp">
-          <node concept="15s5l7" id="IZ" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="J0" role="3clFbG">
-            <node concept="37vLTw" id="J1" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="J2" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="J3" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="J4" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="J5" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc171b6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="IC" role="3cqZAp">
-          <node concept="2OqwBi" id="J6" role="3clFbG">
-            <node concept="37vLTw" id="J7" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="J8" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="J9" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685078" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="ID" role="3cqZAp">
-          <node concept="2OqwBi" id="Ja" role="3clFbG">
-            <node concept="37vLTw" id="Jb" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Jc" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Jd" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="IE" role="3cqZAp">
-          <node concept="2OqwBi" id="Je" role="3clFbG">
-            <node concept="37vLTw" id="Jf" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Jg" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="Jh" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="Ji" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="IF" role="3cqZAp">
-          <node concept="2OqwBi" id="Jj" role="3clFbG">
-            <node concept="37vLTw" id="Jk" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Jl" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="Jm" role="37wK5m">
-                <property role="Xl_RC" value="overflow-y" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="IG" role="3cqZAp">
-          <node concept="2OqwBi" id="Jn" role="3cqZAk">
-            <node concept="37vLTw" id="Jo" role="2Oq$k0">
-              <ref role="3cqZAo" node="IH" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Jp" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="Iy" role="1B3o_S" />
-      <node concept="3uibUv" id="Iz" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="kZ" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForPushXStyle" />
-      <node concept="3clFbS" id="Jq" role="3clF47">
-        <node concept="3cpWs8" id="Jt" role="3cqZAp">
-          <node concept="3cpWsn" id="JA" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="JB" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="JC" role="33vP2m">
-              <node concept="1pGfFk" id="JD" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="JE" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="JF" role="37wK5m">
-                  <property role="Xl_RC" value="PushXStyle" />
-                </node>
-                <node concept="11gdke" id="JG" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="JH" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="JI" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc1a913L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ju" role="3cqZAp">
-          <node concept="2OqwBi" id="JJ" role="3clFbG">
-            <node concept="37vLTw" id="JK" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="JL" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="JM" role="37wK5m" />
-              <node concept="3clFbT" id="JN" role="37wK5m" />
-              <node concept="3clFbT" id="JO" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="Jv" role="3cqZAp">
-          <node concept="1PaTwC" id="JP" role="1aUNEU">
-            <node concept="3oM_SD" id="JQ" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="JR" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Jw" role="3cqZAp">
-          <node concept="15s5l7" id="JS" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="JT" role="3clFbG">
-            <node concept="37vLTw" id="JU" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="JV" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="JW" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="JX" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="JY" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc171b6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Jx" role="3cqZAp">
-          <node concept="2OqwBi" id="JZ" role="3clFbG">
-            <node concept="37vLTw" id="K0" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="K1" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="K2" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412051" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Jy" role="3cqZAp">
-          <node concept="2OqwBi" id="K3" role="3clFbG">
-            <node concept="37vLTw" id="K4" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="K5" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="K6" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Jz" role="3cqZAp">
-          <node concept="2OqwBi" id="K7" role="3clFbG">
-            <node concept="37vLTw" id="K8" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="K9" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="Ka" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="Kb" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="J$" role="3cqZAp">
-          <node concept="2OqwBi" id="Kc" role="3clFbG">
-            <node concept="37vLTw" id="Kd" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ke" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="Kf" role="37wK5m">
-                <property role="Xl_RC" value="push-x" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="J_" role="3cqZAp">
-          <node concept="2OqwBi" id="Kg" role="3cqZAk">
-            <node concept="37vLTw" id="Kh" role="2Oq$k0">
-              <ref role="3cqZAo" node="JA" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Ki" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="Jr" role="1B3o_S" />
-      <node concept="3uibUv" id="Js" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="l0" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForPushYStyle" />
-      <node concept="3clFbS" id="Kj" role="3clF47">
-        <node concept="3cpWs8" id="Km" role="3cqZAp">
-          <node concept="3cpWsn" id="Kv" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Kw" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="Kx" role="33vP2m">
-              <node concept="1pGfFk" id="Ky" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Kz" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="K$" role="37wK5m">
-                  <property role="Xl_RC" value="PushYStyle" />
-                </node>
-                <node concept="11gdke" id="K_" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="KA" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="KB" role="37wK5m">
-                  <property role="11gdj1" value="25de75efdcc1aba4L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Kn" role="3cqZAp">
-          <node concept="2OqwBi" id="KC" role="3clFbG">
-            <node concept="37vLTw" id="KD" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="KE" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="KF" role="37wK5m" />
-              <node concept="3clFbT" id="KG" role="37wK5m" />
-              <node concept="3clFbT" id="KH" role="37wK5m" />
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="Ko" role="3cqZAp">
-          <node concept="1PaTwC" id="KI" role="1aUNEU">
-            <node concept="3oM_SD" id="KJ" role="1PaTwD">
-              <property role="3oM_SC" value="extends:" />
-            </node>
-            <node concept="3oM_SD" id="KK" role="1PaTwD">
-              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Kp" role="3cqZAp">
-          <node concept="15s5l7" id="KL" role="lGtFl">
-            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
-            <property role="huDt6" value="Error: wrong number of parameters" />
-          </node>
-          <node concept="2OqwBi" id="KM" role="3clFbG">
-            <node concept="37vLTw" id="KN" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="KO" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="KP" role="37wK5m">
-                <property role="11gdj1" value="1919c723b60b4592L" />
-              </node>
-              <node concept="11gdke" id="KQ" role="37wK5m">
-                <property role="11gdj1" value="93189ce96d91da44L" />
-              </node>
-              <node concept="11gdke" id="KR" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcc171b6L" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Kq" role="3cqZAp">
-          <node concept="2OqwBi" id="KS" role="3clFbG">
-            <node concept="37vLTw" id="KT" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="KU" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="KV" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412708" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Kr" role="3cqZAp">
-          <node concept="2OqwBi" id="KW" role="3clFbG">
-            <node concept="37vLTw" id="KX" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="KY" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="KZ" role="37wK5m">
-                <property role="3cmrfH" value="3" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ks" role="3cqZAp">
-          <node concept="2OqwBi" id="L0" role="3clFbG">
-            <node concept="37vLTw" id="L1" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="L2" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="L3" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
-                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
-              </node>
-              <node concept="Rm8GO" id="L4" role="37wK5m">
-                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
-                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Kt" role="3cqZAp">
-          <node concept="2OqwBi" id="L5" role="3clFbG">
-            <node concept="37vLTw" id="L6" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="L7" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="L8" role="37wK5m">
-                <property role="Xl_RC" value="push-y" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="Ku" role="3cqZAp">
-          <node concept="2OqwBi" id="L9" role="3cqZAk">
-            <node concept="37vLTw" id="La" role="2Oq$k0">
-              <ref role="3cqZAo" node="Kv" resolve="b" />
-            </node>
-            <node concept="liA8E" id="Lb" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="Kk" role="1B3o_S" />
-      <node concept="3uibUv" id="Kl" role="3clF45">
-        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
-      </node>
-    </node>
-    <node concept="2YIFZL" id="l1" role="jymVt">
-      <property role="od$2w" value="false" />
-      <property role="DiZV1" value="false" />
-      <property role="2aFKle" value="false" />
-      <property role="TrG5h" value="createDescriptorForStringStyle" />
-      <node concept="3clFbS" id="Lc" role="3clF47">
-        <node concept="3cpWs8" id="Lf" role="3cqZAp">
-          <node concept="3cpWsn" id="Lr" role="3cpWs9">
-            <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Ls" role="1tU5fm">
-              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
-            </node>
-            <node concept="2ShNRf" id="Lt" role="33vP2m">
-              <node concept="1pGfFk" id="Lu" role="2ShVmc">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Lv" role="37wK5m">
-                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
-                </node>
-                <node concept="Xl_RD" id="Lw" role="37wK5m">
-                  <property role="Xl_RC" value="StringStyle" />
-                </node>
-                <node concept="11gdke" id="Lx" role="37wK5m">
-                  <property role="11gdj1" value="1919c723b60b4592L" />
-                </node>
-                <node concept="11gdke" id="Ly" role="37wK5m">
-                  <property role="11gdj1" value="93189ce96d91da44L" />
-                </node>
-                <node concept="11gdke" id="Lz" role="37wK5m">
-                  <property role="11gdj1" value="40fb4a63f97611b3L" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Lg" role="3cqZAp">
-          <node concept="2OqwBi" id="L$" role="3clFbG">
-            <node concept="37vLTw" id="L_" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
-            </node>
-            <node concept="liA8E" id="LA" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="LB" role="37wK5m" />
-              <node concept="3clFbT" id="LC" role="37wK5m">
+              <node concept="3clFbT" id="Hy" role="37wK5m" />
+              <node concept="3clFbT" id="Hz" role="37wK5m">
                 <property role="3clFbU" value="true" />
               </node>
-              <node concept="3clFbT" id="LD" role="37wK5m" />
+              <node concept="3clFbT" id="H$" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="Lh" role="3cqZAp">
-          <node concept="1PaTwC" id="LE" role="1aUNEU">
-            <node concept="3oM_SD" id="LF" role="1PaTwD">
+        <node concept="3SKdUt" id="Hd" role="3cqZAp">
+          <node concept="1PaTwC" id="H_" role="1aUNEU">
+            <node concept="3oM_SD" id="HA" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="LG" role="1PaTwD">
+            <node concept="3oM_SD" id="HB" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.StyleClassItem" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Li" role="3cqZAp">
-          <node concept="15s5l7" id="LH" role="lGtFl">
+        <node concept="3clFbF" id="He" role="3cqZAp">
+          <node concept="15s5l7" id="HC" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="LI" role="3clFbG">
-            <node concept="37vLTw" id="LJ" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
+          <node concept="2OqwBi" id="HD" role="3clFbG">
+            <node concept="37vLTw" id="HE" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
             </node>
-            <node concept="liA8E" id="LK" role="2OqNvi">
+            <node concept="liA8E" id="HF" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="LL" role="37wK5m">
+              <node concept="11gdke" id="HG" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="LM" role="37wK5m">
+              <node concept="11gdke" id="HH" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="LN" role="37wK5m">
+              <node concept="11gdke" id="HI" role="37wK5m">
                 <property role="11gdj1" value="1143b191dc6L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Lj" role="3cqZAp">
+        <node concept="3clFbF" id="Hf" role="3cqZAp">
+          <node concept="2OqwBi" id="HJ" role="3clFbG">
+            <node concept="37vLTw" id="HK" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
+            </node>
+            <node concept="liA8E" id="HL" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
+              <node concept="11gdke" id="HM" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="HN" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="HO" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcca5903L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Hg" role="3cqZAp">
+          <node concept="2OqwBi" id="HP" role="3clFbG">
+            <node concept="37vLTw" id="HQ" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
+            </node>
+            <node concept="liA8E" id="HR" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="HS" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294192922" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Hh" role="3cqZAp">
+          <node concept="2OqwBi" id="HT" role="3clFbG">
+            <node concept="37vLTw" id="HU" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
+            </node>
+            <node concept="liA8E" id="HV" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="HW" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Hi" role="3cqZAp">
+          <node concept="2OqwBi" id="HX" role="3clFbG">
+            <node concept="2OqwBi" id="HY" role="2Oq$k0">
+              <node concept="2OqwBi" id="I0" role="2Oq$k0">
+                <node concept="2OqwBi" id="I2" role="2Oq$k0">
+                  <node concept="37vLTw" id="I4" role="2Oq$k0">
+                    <ref role="3cqZAo" node="Hm" resolve="b" />
+                  </node>
+                  <node concept="liA8E" id="I5" role="2OqNvi">
+                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
+                    <node concept="Xl_RD" id="I6" role="37wK5m">
+                      <property role="Xl_RC" value="value" />
+                    </node>
+                    <node concept="11gdke" id="I7" role="37wK5m">
+                      <property role="11gdj1" value="11c55be37a1L" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="I3" role="2OqNvi">
+                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
+                  <node concept="Rm8GO" id="I8" role="37wK5m">
+                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.INTEGER" resolve="INTEGER" />
+                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="I1" role="2OqNvi">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
+                <node concept="Xl_RD" id="I9" role="37wK5m">
+                  <property role="Xl_RC" value="1221209241505" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="HZ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Hj" role="3cqZAp">
+          <node concept="2OqwBi" id="Ia" role="3clFbG">
+            <node concept="2OqwBi" id="Ib" role="2Oq$k0">
+              <node concept="2OqwBi" id="Id" role="2Oq$k0">
+                <node concept="2OqwBi" id="If" role="2Oq$k0">
+                  <node concept="2OqwBi" id="Ih" role="2Oq$k0">
+                    <node concept="2OqwBi" id="Ij" role="2Oq$k0">
+                      <node concept="2OqwBi" id="Il" role="2Oq$k0">
+                        <node concept="37vLTw" id="In" role="2Oq$k0">
+                          <ref role="3cqZAo" node="Hm" resolve="b" />
+                        </node>
+                        <node concept="liA8E" id="Io" role="2OqNvi">
+                          <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.aggregate(java.lang.String,long)" resolve="aggregate" />
+                          <node concept="Xl_RD" id="Ip" role="37wK5m">
+                            <property role="Xl_RC" value="query" />
+                          </node>
+                          <node concept="11gdke" id="Iq" role="37wK5m">
+                            <property role="11gdj1" value="11c4d20cb88L" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="Im" role="2OqNvi">
+                        <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.target(long,long,long)" resolve="target" />
+                        <node concept="11gdke" id="Ir" role="37wK5m">
+                          <property role="11gdj1" value="18bc659203a64e29L" />
+                        </node>
+                        <node concept="11gdke" id="Is" role="37wK5m">
+                          <property role="11gdj1" value="a83a7ff23bde13baL" />
+                        </node>
+                        <node concept="11gdke" id="It" role="37wK5m">
+                          <property role="11gdj1" value="11c4caca3eeL" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="Ik" role="2OqNvi">
+                      <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.optional(boolean)" resolve="optional" />
+                      <node concept="3clFbT" id="Iu" role="37wK5m">
+                        <property role="3clFbU" value="true" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="Ii" role="2OqNvi">
+                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.ordered(boolean)" resolve="ordered" />
+                    <node concept="3clFbT" id="Iv" role="37wK5m">
+                      <property role="3clFbU" value="true" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="Ig" role="2OqNvi">
+                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.multiple(boolean)" resolve="multiple" />
+                  <node concept="3clFbT" id="Iw" role="37wK5m" />
+                </node>
+              </node>
+              <node concept="liA8E" id="Ie" role="2OqNvi">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.origin(java.lang.String)" resolve="origin" />
+                <node concept="Xl_RD" id="Ix" role="37wK5m">
+                  <property role="Xl_RC" value="1221064706952" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="Ic" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.done()" resolve="done" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Hk" role="3cqZAp">
+          <node concept="2OqwBi" id="Iy" role="3clFbG">
+            <node concept="37vLTw" id="Iz" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
+            </node>
+            <node concept="liA8E" id="I$" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="I_" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="IA" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Hl" role="3cqZAp">
+          <node concept="2OqwBi" id="IB" role="3cqZAk">
+            <node concept="37vLTw" id="IC" role="2Oq$k0">
+              <ref role="3cqZAo" node="Hm" resolve="b" />
+            </node>
+            <node concept="liA8E" id="ID" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="H9" role="1B3o_S" />
+      <node concept="3uibUv" id="Ha" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oD" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForLineBreakAfterStyle" />
+      <node concept="3clFbS" id="IE" role="3clF47">
+        <node concept="3cpWs8" id="IH" role="3cqZAp">
+          <node concept="3cpWsn" id="IQ" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="IR" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="IS" role="33vP2m">
+              <node concept="1pGfFk" id="IT" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="IU" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="IV" role="37wK5m">
+                  <property role="Xl_RC" value="LineBreakAfterStyle" />
+                </node>
+                <node concept="11gdke" id="IW" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="IX" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="IY" role="37wK5m">
+                  <property role="11gdj1" value="711ebff9d7b68641L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="II" role="3cqZAp">
+          <node concept="2OqwBi" id="IZ" role="3clFbG">
+            <node concept="37vLTw" id="J0" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="J1" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="J2" role="37wK5m" />
+              <node concept="3clFbT" id="J3" role="37wK5m" />
+              <node concept="3clFbT" id="J4" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="IJ" role="3cqZAp">
+          <node concept="1PaTwC" id="J5" role="1aUNEU">
+            <node concept="3oM_SD" id="J6" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="J7" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="IK" role="3cqZAp">
+          <node concept="15s5l7" id="J8" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="J9" role="3clFbG">
+            <node concept="37vLTw" id="Ja" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Jb" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Jc" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Jd" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Je" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="IL" role="3cqZAp">
+          <node concept="2OqwBi" id="Jf" role="3clFbG">
+            <node concept="37vLTw" id="Jg" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Jh" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Ji" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712491" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="IM" role="3cqZAp">
+          <node concept="2OqwBi" id="Jj" role="3clFbG">
+            <node concept="37vLTw" id="Jk" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Jl" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Jm" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="IN" role="3cqZAp">
+          <node concept="2OqwBi" id="Jn" role="3clFbG">
+            <node concept="37vLTw" id="Jo" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Jp" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Jq" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Jr" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="IO" role="3cqZAp">
+          <node concept="2OqwBi" id="Js" role="3clFbG">
+            <node concept="37vLTw" id="Jt" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ju" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Jv" role="37wK5m">
+                <property role="Xl_RC" value="line-break-after" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="IP" role="3cqZAp">
+          <node concept="2OqwBi" id="Jw" role="3cqZAk">
+            <node concept="37vLTw" id="Jx" role="2Oq$k0">
+              <ref role="3cqZAo" node="IQ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Jy" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="IF" role="1B3o_S" />
+      <node concept="3uibUv" id="IG" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oE" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForLineBreakBeforeStyle" />
+      <node concept="3clFbS" id="Jz" role="3clF47">
+        <node concept="3cpWs8" id="JA" role="3cqZAp">
+          <node concept="3cpWsn" id="JJ" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="JK" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="JL" role="33vP2m">
+              <node concept="1pGfFk" id="JM" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="JN" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="JO" role="37wK5m">
+                  <property role="Xl_RC" value="LineBreakBeforeStyle" />
+                </node>
+                <node concept="11gdke" id="JP" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="JQ" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="JR" role="37wK5m">
+                  <property role="11gdj1" value="74f7b579e757c188L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JB" role="3cqZAp">
+          <node concept="2OqwBi" id="JS" role="3clFbG">
+            <node concept="37vLTw" id="JT" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="JU" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="JV" role="37wK5m" />
+              <node concept="3clFbT" id="JW" role="37wK5m" />
+              <node concept="3clFbT" id="JX" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="JC" role="3cqZAp">
+          <node concept="1PaTwC" id="JY" role="1aUNEU">
+            <node concept="3oM_SD" id="JZ" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="K0" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JD" role="3cqZAp">
+          <node concept="15s5l7" id="K1" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="K2" role="3clFbG">
+            <node concept="37vLTw" id="K3" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="K4" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="K5" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="K6" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="K7" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JE" role="3cqZAp">
+          <node concept="2OqwBi" id="K8" role="3clFbG">
+            <node concept="37vLTw" id="K9" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ka" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Kb" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712441" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JF" role="3cqZAp">
+          <node concept="2OqwBi" id="Kc" role="3clFbG">
+            <node concept="37vLTw" id="Kd" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ke" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Kf" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JG" role="3cqZAp">
+          <node concept="2OqwBi" id="Kg" role="3clFbG">
+            <node concept="37vLTw" id="Kh" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ki" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Kj" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Kk" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="JH" role="3cqZAp">
+          <node concept="2OqwBi" id="Kl" role="3clFbG">
+            <node concept="37vLTw" id="Km" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Kn" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Ko" role="37wK5m">
+                <property role="Xl_RC" value="line-break-before" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="JI" role="3cqZAp">
+          <node concept="2OqwBi" id="Kp" role="3cqZAk">
+            <node concept="37vLTw" id="Kq" role="2Oq$k0">
+              <ref role="3cqZAo" node="JJ" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Kr" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="J$" role="1B3o_S" />
+      <node concept="3uibUv" id="J_" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oF" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForLineBreakBlockStyle" />
+      <node concept="3clFbS" id="Ks" role="3clF47">
+        <node concept="3cpWs8" id="Kv" role="3cqZAp">
+          <node concept="3cpWsn" id="KC" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="KD" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="KE" role="33vP2m">
+              <node concept="1pGfFk" id="KF" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="KG" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="KH" role="37wK5m">
+                  <property role="Xl_RC" value="LineBreakBlockStyle" />
+                </node>
+                <node concept="11gdke" id="KI" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="KJ" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="KK" role="37wK5m">
+                  <property role="11gdj1" value="3d7163c90d7fc41aL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Kw" role="3cqZAp">
+          <node concept="2OqwBi" id="KL" role="3clFbG">
+            <node concept="37vLTw" id="KM" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="KN" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="KO" role="37wK5m" />
+              <node concept="3clFbT" id="KP" role="37wK5m" />
+              <node concept="3clFbT" id="KQ" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Kx" role="3cqZAp">
+          <node concept="1PaTwC" id="KR" role="1aUNEU">
+            <node concept="3oM_SD" id="KS" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="KT" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ky" role="3cqZAp">
+          <node concept="15s5l7" id="KU" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="KV" role="3clFbG">
+            <node concept="37vLTw" id="KW" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="KX" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="KY" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="KZ" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="L0" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Kz" role="3cqZAp">
+          <node concept="2OqwBi" id="L1" role="3clFbG">
+            <node concept="37vLTw" id="L2" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="L3" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="L4" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712594" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="K$" role="3cqZAp">
+          <node concept="2OqwBi" id="L5" role="3clFbG">
+            <node concept="37vLTw" id="L6" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="L7" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="L8" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="K_" role="3cqZAp">
+          <node concept="2OqwBi" id="L9" role="3clFbG">
+            <node concept="37vLTw" id="La" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Lb" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Lc" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Ld" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="KA" role="3cqZAp">
+          <node concept="2OqwBi" id="Le" role="3clFbG">
+            <node concept="37vLTw" id="Lf" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Lg" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Lh" role="37wK5m">
+                <property role="Xl_RC" value="line-break-block" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="KB" role="3cqZAp">
+          <node concept="2OqwBi" id="Li" role="3cqZAk">
+            <node concept="37vLTw" id="Lj" role="2Oq$k0">
+              <ref role="3cqZAo" node="KC" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Lk" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="Kt" role="1B3o_S" />
+      <node concept="3uibUv" id="Ku" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oG" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForLineBreakClosingStyle" />
+      <node concept="3clFbS" id="Ll" role="3clF47">
+        <node concept="3cpWs8" id="Lo" role="3cqZAp">
+          <node concept="3cpWsn" id="Lx" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Ly" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Lz" role="33vP2m">
+              <node concept="1pGfFk" id="L$" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="L_" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="LA" role="37wK5m">
+                  <property role="Xl_RC" value="LineBreakClosingStyle" />
+                </node>
+                <node concept="11gdke" id="LB" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="LC" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="LD" role="37wK5m">
+                  <property role="11gdj1" value="6c1be2f009b5c8f5L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Lp" role="3cqZAp">
+          <node concept="2OqwBi" id="LE" role="3clFbG">
+            <node concept="37vLTw" id="LF" role="2Oq$k0">
+              <ref role="3cqZAo" node="Lx" resolve="b" />
+            </node>
+            <node concept="liA8E" id="LG" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="LH" role="37wK5m" />
+              <node concept="3clFbT" id="LI" role="37wK5m" />
+              <node concept="3clFbT" id="LJ" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Lq" role="3cqZAp">
+          <node concept="1PaTwC" id="LK" role="1aUNEU">
+            <node concept="3oM_SD" id="LL" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="LM" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Lr" role="3cqZAp">
+          <node concept="15s5l7" id="LN" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
           <node concept="2OqwBi" id="LO" role="3clFbG">
             <node concept="37vLTw" id="LP" role="2Oq$k0">
-              <ref role="3cqZAo" node="Bi" resolve="b" />
+              <ref role="3cqZAo" node="Lx" resolve="b" />
             </node>
             <node concept="liA8E" id="LQ" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
               <node concept="11gdke" id="LR" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
@@ -8689,28 +8689,28 @@
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
               <node concept="11gdke" id="LT" role="37wK5m">
-                <property role="11gdj1" value="25de75efdcca5903L" />
+                <property role="11gdj1" value="25de75efdcc171b6L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Lk" role="3cqZAp">
+        <node concept="3clFbF" id="Ls" role="3cqZAp">
           <node concept="2OqwBi" id="LU" role="3clFbG">
             <node concept="37vLTw" id="LV" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
+              <ref role="3cqZAo" node="Lx" resolve="b" />
             </node>
             <node concept="liA8E" id="LW" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
               <node concept="Xl_RD" id="LX" role="37wK5m">
-                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030829244851" />
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712542" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Ll" role="3cqZAp">
+        <node concept="3clFbF" id="Lt" role="3cqZAp">
           <node concept="2OqwBi" id="LY" role="3clFbG">
             <node concept="37vLTw" id="LZ" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
+              <ref role="3cqZAo" node="Lx" resolve="b" />
             </node>
             <node concept="liA8E" id="M0" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
@@ -8720,817 +8720,2521 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Lm" role="3cqZAp">
+        <node concept="3clFbF" id="Lu" role="3cqZAp">
           <node concept="2OqwBi" id="M2" role="3clFbG">
-            <node concept="2OqwBi" id="M3" role="2Oq$k0">
-              <node concept="2OqwBi" id="M5" role="2Oq$k0">
-                <node concept="2OqwBi" id="M7" role="2Oq$k0">
-                  <node concept="37vLTw" id="M9" role="2Oq$k0">
-                    <ref role="3cqZAo" node="Lr" resolve="b" />
-                  </node>
-                  <node concept="liA8E" id="Ma" role="2OqNvi">
-                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
-                    <node concept="Xl_RD" id="Mb" role="37wK5m">
-                      <property role="Xl_RC" value="value" />
-                    </node>
-                    <node concept="11gdke" id="Mc" role="37wK5m">
-                      <property role="11gdj1" value="12044043b24L" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="M8" role="2OqNvi">
-                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
-                  <node concept="Rm8GO" id="Md" role="37wK5m">
-                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.STRING" resolve="STRING" />
-                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
-                  </node>
-                </node>
-              </node>
-              <node concept="liA8E" id="M6" role="2OqNvi">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="Me" role="37wK5m">
-                  <property role="Xl_RC" value="1238091709220" />
-                </node>
-              </node>
+            <node concept="37vLTw" id="M3" role="2Oq$k0">
+              <ref role="3cqZAo" node="Lx" resolve="b" />
             </node>
             <node concept="liA8E" id="M4" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Ln" role="3cqZAp">
-          <node concept="2OqwBi" id="Mf" role="3clFbG">
-            <node concept="2OqwBi" id="Mg" role="2Oq$k0">
-              <node concept="2OqwBi" id="Mi" role="2Oq$k0">
-                <node concept="2OqwBi" id="Mk" role="2Oq$k0">
-                  <node concept="37vLTw" id="Mm" role="2Oq$k0">
-                    <ref role="3cqZAo" node="Lr" resolve="b" />
-                  </node>
-                  <node concept="liA8E" id="Mn" role="2OqNvi">
-                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
-                    <node concept="Xl_RD" id="Mo" role="37wK5m">
-                      <property role="Xl_RC" value="hasNoValue" />
-                    </node>
-                    <node concept="11gdke" id="Mp" role="37wK5m">
-                      <property role="11gdj1" value="5216f017098e4f44L" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="Ml" role="2OqNvi">
-                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
-                  <node concept="Rm8GO" id="Mq" role="37wK5m">
-                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.BOOLEAN" resolve="BOOLEAN" />
-                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
-                  </node>
-                </node>
-              </node>
-              <node concept="liA8E" id="Mj" role="2OqNvi">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="Mr" role="37wK5m">
-                  <property role="Xl_RC" value="5915179142332960580" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="Mh" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Lo" role="3cqZAp">
-          <node concept="2OqwBi" id="Ms" role="3clFbG">
-            <node concept="2OqwBi" id="Mt" role="2Oq$k0">
-              <node concept="2OqwBi" id="Mv" role="2Oq$k0">
-                <node concept="2OqwBi" id="Mx" role="2Oq$k0">
-                  <node concept="2OqwBi" id="Mz" role="2Oq$k0">
-                    <node concept="2OqwBi" id="M_" role="2Oq$k0">
-                      <node concept="2OqwBi" id="MB" role="2Oq$k0">
-                        <node concept="37vLTw" id="MD" role="2Oq$k0">
-                          <ref role="3cqZAo" node="Lr" resolve="b" />
-                        </node>
-                        <node concept="liA8E" id="ME" role="2OqNvi">
-                          <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.aggregate(java.lang.String,long)" resolve="aggregate" />
-                          <node concept="Xl_RD" id="MF" role="37wK5m">
-                            <property role="Xl_RC" value="query" />
-                          </node>
-                          <node concept="11gdke" id="MG" role="37wK5m">
-                            <property role="11gdj1" value="11fe1c3d49fL" />
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="MC" role="2OqNvi">
-                        <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.target(long,long,long)" resolve="target" />
-                        <node concept="11gdke" id="MH" role="37wK5m">
-                          <property role="11gdj1" value="18bc659203a64e29L" />
-                        </node>
-                        <node concept="11gdke" id="MI" role="37wK5m">
-                          <property role="11gdj1" value="a83a7ff23bde13baL" />
-                        </node>
-                        <node concept="11gdke" id="MJ" role="37wK5m">
-                          <property role="11gdj1" value="11fe1c8b36cL" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="MA" role="2OqNvi">
-                      <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.optional(boolean)" resolve="optional" />
-                      <node concept="3clFbT" id="MK" role="37wK5m">
-                        <property role="3clFbU" value="true" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="M$" role="2OqNvi">
-                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.ordered(boolean)" resolve="ordered" />
-                    <node concept="3clFbT" id="ML" role="37wK5m">
-                      <property role="3clFbU" value="true" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="My" role="2OqNvi">
-                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.multiple(boolean)" resolve="multiple" />
-                  <node concept="3clFbT" id="MM" role="37wK5m" />
-                </node>
-              </node>
-              <node concept="liA8E" id="Mw" role="2OqNvi">
-                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="MN" role="37wK5m">
-                  <property role="Xl_RC" value="1236443321503" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="Mu" role="2OqNvi">
-              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.done()" resolve="done" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="Lp" role="3cqZAp">
-          <node concept="2OqwBi" id="MO" role="3clFbG">
-            <node concept="37vLTw" id="MP" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
-            </node>
-            <node concept="liA8E" id="MQ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="MR" role="37wK5m">
+              <node concept="Rm8GO" id="M5" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="MS" role="37wK5m">
+              <node concept="Rm8GO" id="M6" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="Lq" role="3cqZAp">
-          <node concept="2OqwBi" id="MT" role="3cqZAk">
-            <node concept="37vLTw" id="MU" role="2Oq$k0">
-              <ref role="3cqZAo" node="Lr" resolve="b" />
+        <node concept="3clFbF" id="Lv" role="3cqZAp">
+          <node concept="2OqwBi" id="M7" role="3clFbG">
+            <node concept="37vLTw" id="M8" role="2Oq$k0">
+              <ref role="3cqZAo" node="Lx" resolve="b" />
             </node>
-            <node concept="liA8E" id="MV" role="2OqNvi">
+            <node concept="liA8E" id="M9" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Ma" role="37wK5m">
+                <property role="Xl_RC" value="line-break-closing" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Lw" role="3cqZAp">
+          <node concept="2OqwBi" id="Mb" role="3cqZAk">
+            <node concept="37vLTw" id="Mc" role="2Oq$k0">
+              <ref role="3cqZAo" node="Lx" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Md" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="Ld" role="1B3o_S" />
-      <node concept="3uibUv" id="Le" role="3clF45">
+      <node concept="3Tm6S6" id="Lm" role="1B3o_S" />
+      <node concept="3uibUv" id="Ln" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="l2" role="jymVt">
+    <node concept="2YIFZL" id="oH" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForLineBreakGroupStyle" />
+      <node concept="3clFbS" id="Me" role="3clF47">
+        <node concept="3cpWs8" id="Mh" role="3cqZAp">
+          <node concept="3cpWsn" id="Mq" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Mr" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Ms" role="33vP2m">
+              <node concept="1pGfFk" id="Mt" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Mu" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Mv" role="37wK5m">
+                  <property role="Xl_RC" value="LineBreakGroupStyle" />
+                </node>
+                <node concept="11gdke" id="Mw" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Mx" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="My" role="37wK5m">
+                  <property role="11gdj1" value="5f299786b7576bd2L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Mi" role="3cqZAp">
+          <node concept="2OqwBi" id="Mz" role="3clFbG">
+            <node concept="37vLTw" id="M$" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="M_" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="MA" role="37wK5m" />
+              <node concept="3clFbT" id="MB" role="37wK5m" />
+              <node concept="3clFbT" id="MC" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Mj" role="3cqZAp">
+          <node concept="1PaTwC" id="MD" role="1aUNEU">
+            <node concept="3oM_SD" id="ME" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="MF" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.StringStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Mk" role="3cqZAp">
+          <node concept="15s5l7" id="MG" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="MH" role="3clFbG">
+            <node concept="37vLTw" id="MI" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="MJ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="MK" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="ML" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="MM" role="37wK5m">
+                <property role="11gdj1" value="40fb4a63f97611b3L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ml" role="3cqZAp">
+          <node concept="2OqwBi" id="MN" role="3clFbG">
+            <node concept="37vLTw" id="MO" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="MP" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="MQ" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696331" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Mm" role="3cqZAp">
+          <node concept="2OqwBi" id="MR" role="3clFbG">
+            <node concept="37vLTw" id="MS" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="MT" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="MU" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Mn" role="3cqZAp">
+          <node concept="2OqwBi" id="MV" role="3clFbG">
+            <node concept="37vLTw" id="MW" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="MX" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="MY" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="MZ" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Mo" role="3cqZAp">
+          <node concept="2OqwBi" id="N0" role="3clFbG">
+            <node concept="37vLTw" id="N1" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="N2" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="N3" role="37wK5m">
+                <property role="Xl_RC" value="line-break-group" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Mp" role="3cqZAp">
+          <node concept="2OqwBi" id="N4" role="3cqZAk">
+            <node concept="37vLTw" id="N5" role="2Oq$k0">
+              <ref role="3cqZAo" node="Mq" resolve="b" />
+            </node>
+            <node concept="liA8E" id="N6" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="Mf" role="1B3o_S" />
+      <node concept="3uibUv" id="Mg" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oI" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForMarginBottomStyle" />
+      <node concept="3clFbS" id="N7" role="3clF47">
+        <node concept="3cpWs8" id="Na" role="3cqZAp">
+          <node concept="3cpWsn" id="Nj" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Nk" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Nl" role="33vP2m">
+              <node concept="1pGfFk" id="Nm" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Nn" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="No" role="37wK5m">
+                  <property role="Xl_RC" value="MarginBottomStyle" />
+                </node>
+                <node concept="11gdke" id="Np" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Nq" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Nr" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcbff2efL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Nb" role="3cqZAp">
+          <node concept="2OqwBi" id="Ns" role="3clFbG">
+            <node concept="37vLTw" id="Nt" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Nu" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Nv" role="37wK5m" />
+              <node concept="3clFbT" id="Nw" role="37wK5m" />
+              <node concept="3clFbT" id="Nx" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Nc" role="3cqZAp">
+          <node concept="1PaTwC" id="Ny" role="1aUNEU">
+            <node concept="3oM_SD" id="Nz" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="N$" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Nd" role="3cqZAp">
+          <node concept="15s5l7" id="N_" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="NA" role="3clFbG">
+            <node concept="37vLTw" id="NB" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NC" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="ND" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="NE" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="NF" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ne" role="3cqZAp">
+          <node concept="2OqwBi" id="NG" role="3clFbG">
+            <node concept="37vLTw" id="NH" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NI" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="NJ" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299887" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Nf" role="3cqZAp">
+          <node concept="2OqwBi" id="NK" role="3clFbG">
+            <node concept="37vLTw" id="NL" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NM" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="NN" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ng" role="3cqZAp">
+          <node concept="2OqwBi" id="NO" role="3clFbG">
+            <node concept="37vLTw" id="NP" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NQ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="NR" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="NS" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Nh" role="3cqZAp">
+          <node concept="2OqwBi" id="NT" role="3clFbG">
+            <node concept="37vLTw" id="NU" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NV" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="NW" role="37wK5m">
+                <property role="Xl_RC" value="margin-bottom" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Ni" role="3cqZAp">
+          <node concept="2OqwBi" id="NX" role="3cqZAk">
+            <node concept="37vLTw" id="NY" role="2Oq$k0">
+              <ref role="3cqZAo" node="Nj" resolve="b" />
+            </node>
+            <node concept="liA8E" id="NZ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="N8" role="1B3o_S" />
+      <node concept="3uibUv" id="N9" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oJ" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForMarginLeftStyle" />
+      <node concept="3clFbS" id="O0" role="3clF47">
+        <node concept="3cpWs8" id="O3" role="3cqZAp">
+          <node concept="3cpWsn" id="Oc" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Od" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Oe" role="33vP2m">
+              <node concept="1pGfFk" id="Of" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Og" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Oh" role="37wK5m">
+                  <property role="Xl_RC" value="MarginLeftStyle" />
+                </node>
+                <node concept="11gdke" id="Oi" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Oj" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Ok" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcbfefddL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="O4" role="3cqZAp">
+          <node concept="2OqwBi" id="Ol" role="3clFbG">
+            <node concept="37vLTw" id="Om" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="On" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Oo" role="37wK5m" />
+              <node concept="3clFbT" id="Op" role="37wK5m" />
+              <node concept="3clFbT" id="Oq" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="O5" role="3cqZAp">
+          <node concept="1PaTwC" id="Or" role="1aUNEU">
+            <node concept="3oM_SD" id="Os" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="Ot" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="O6" role="3cqZAp">
+          <node concept="15s5l7" id="Ou" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Ov" role="3clFbG">
+            <node concept="37vLTw" id="Ow" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ox" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Oy" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Oz" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="O$" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="O7" role="3cqZAp">
+          <node concept="2OqwBi" id="O_" role="3clFbG">
+            <node concept="37vLTw" id="OA" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="OB" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="OC" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294299101" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="O8" role="3cqZAp">
+          <node concept="2OqwBi" id="OD" role="3clFbG">
+            <node concept="37vLTw" id="OE" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="OF" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="OG" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="O9" role="3cqZAp">
+          <node concept="2OqwBi" id="OH" role="3clFbG">
+            <node concept="37vLTw" id="OI" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="OJ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="OK" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="OL" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Oa" role="3cqZAp">
+          <node concept="2OqwBi" id="OM" role="3clFbG">
+            <node concept="37vLTw" id="ON" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="OO" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="OP" role="37wK5m">
+                <property role="Xl_RC" value="margin-left" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Ob" role="3cqZAp">
+          <node concept="2OqwBi" id="OQ" role="3cqZAk">
+            <node concept="37vLTw" id="OR" role="2Oq$k0">
+              <ref role="3cqZAo" node="Oc" resolve="b" />
+            </node>
+            <node concept="liA8E" id="OS" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="O1" role="1B3o_S" />
+      <node concept="3uibUv" id="O2" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oK" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForMarginRightStyle" />
+      <node concept="3clFbS" id="OT" role="3clF47">
+        <node concept="3cpWs8" id="OW" role="3cqZAp">
+          <node concept="3cpWsn" id="P5" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="P6" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="P7" role="33vP2m">
+              <node concept="1pGfFk" id="P8" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="P9" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Pa" role="37wK5m">
+                  <property role="Xl_RC" value="MarginRightStyle" />
+                </node>
+                <node concept="11gdke" id="Pb" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Pc" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Pd" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcbff5cbL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="OX" role="3cqZAp">
+          <node concept="2OqwBi" id="Pe" role="3clFbG">
+            <node concept="37vLTw" id="Pf" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Pg" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Ph" role="37wK5m" />
+              <node concept="3clFbT" id="Pi" role="37wK5m" />
+              <node concept="3clFbT" id="Pj" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="OY" role="3cqZAp">
+          <node concept="1PaTwC" id="Pk" role="1aUNEU">
+            <node concept="3oM_SD" id="Pl" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="Pm" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="OZ" role="3cqZAp">
+          <node concept="15s5l7" id="Pn" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Po" role="3clFbG">
+            <node concept="37vLTw" id="Pp" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Pq" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Pr" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Ps" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Pt" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="P0" role="3cqZAp">
+          <node concept="2OqwBi" id="Pu" role="3clFbG">
+            <node concept="37vLTw" id="Pv" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Pw" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Px" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294300619" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="P1" role="3cqZAp">
+          <node concept="2OqwBi" id="Py" role="3clFbG">
+            <node concept="37vLTw" id="Pz" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="P$" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="P_" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="P2" role="3cqZAp">
+          <node concept="2OqwBi" id="PA" role="3clFbG">
+            <node concept="37vLTw" id="PB" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="PC" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="PD" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="PE" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="P3" role="3cqZAp">
+          <node concept="2OqwBi" id="PF" role="3clFbG">
+            <node concept="37vLTw" id="PG" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="PH" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="PI" role="37wK5m">
+                <property role="Xl_RC" value="margin-right" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="P4" role="3cqZAp">
+          <node concept="2OqwBi" id="PJ" role="3cqZAk">
+            <node concept="37vLTw" id="PK" role="2Oq$k0">
+              <ref role="3cqZAo" node="P5" resolve="b" />
+            </node>
+            <node concept="liA8E" id="PL" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="OU" role="1B3o_S" />
+      <node concept="3uibUv" id="OV" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oL" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForMarginStyle" />
+      <node concept="3clFbS" id="PM" role="3clF47">
+        <node concept="3cpWs8" id="PP" role="3cqZAp">
+          <node concept="3cpWsn" id="PY" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="PZ" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Q0" role="33vP2m">
+              <node concept="1pGfFk" id="Q1" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Q2" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Q3" role="37wK5m">
+                  <property role="Xl_RC" value="MarginStyle" />
+                </node>
+                <node concept="11gdke" id="Q4" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Q5" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Q6" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcc5d62fL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PQ" role="3cqZAp">
+          <node concept="2OqwBi" id="Q7" role="3clFbG">
+            <node concept="37vLTw" id="Q8" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Q9" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Qa" role="37wK5m" />
+              <node concept="3clFbT" id="Qb" role="37wK5m" />
+              <node concept="3clFbT" id="Qc" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="PR" role="3cqZAp">
+          <node concept="1PaTwC" id="Qd" role="1aUNEU">
+            <node concept="3oM_SD" id="Qe" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="Qf" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PS" role="3cqZAp">
+          <node concept="15s5l7" id="Qg" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Qh" role="3clFbG">
+            <node concept="37vLTw" id="Qi" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Qj" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Qk" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Ql" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Qm" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PT" role="3cqZAp">
+          <node concept="2OqwBi" id="Qn" role="3clFbG">
+            <node concept="37vLTw" id="Qo" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Qp" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Qq" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685743" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PU" role="3cqZAp">
+          <node concept="2OqwBi" id="Qr" role="3clFbG">
+            <node concept="37vLTw" id="Qs" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Qt" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Qu" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PV" role="3cqZAp">
+          <node concept="2OqwBi" id="Qv" role="3clFbG">
+            <node concept="37vLTw" id="Qw" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Qx" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Qy" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Qz" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="PW" role="3cqZAp">
+          <node concept="2OqwBi" id="Q$" role="3clFbG">
+            <node concept="37vLTw" id="Q_" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="QA" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="QB" role="37wK5m">
+                <property role="Xl_RC" value="margin" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="PX" role="3cqZAp">
+          <node concept="2OqwBi" id="QC" role="3cqZAk">
+            <node concept="37vLTw" id="QD" role="2Oq$k0">
+              <ref role="3cqZAo" node="PY" resolve="b" />
+            </node>
+            <node concept="liA8E" id="QE" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="PN" role="1B3o_S" />
+      <node concept="3uibUv" id="PO" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oM" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForMarginTopStyle" />
+      <node concept="3clFbS" id="QF" role="3clF47">
+        <node concept="3cpWs8" id="QI" role="3cqZAp">
+          <node concept="3cpWsn" id="QR" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="QS" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="QT" role="33vP2m">
+              <node concept="1pGfFk" id="QU" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="QV" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="QW" role="37wK5m">
+                  <property role="Xl_RC" value="MarginTopStyle" />
+                </node>
+                <node concept="11gdke" id="QX" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="QY" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="QZ" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcbf403dL" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QJ" role="3cqZAp">
+          <node concept="2OqwBi" id="R0" role="3clFbG">
+            <node concept="37vLTw" id="R1" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="R2" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="R3" role="37wK5m" />
+              <node concept="3clFbT" id="R4" role="37wK5m" />
+              <node concept="3clFbT" id="R5" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="QK" role="3cqZAp">
+          <node concept="1PaTwC" id="R6" role="1aUNEU">
+            <node concept="3oM_SD" id="R7" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="R8" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QL" role="3cqZAp">
+          <node concept="15s5l7" id="R9" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="Ra" role="3clFbG">
+            <node concept="37vLTw" id="Rb" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Rc" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="Rd" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="Re" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="Rf" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcbe511aL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QM" role="3cqZAp">
+          <node concept="2OqwBi" id="Rg" role="3clFbG">
+            <node concept="37vLTw" id="Rh" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ri" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Rj" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294254141" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QN" role="3cqZAp">
+          <node concept="2OqwBi" id="Rk" role="3clFbG">
+            <node concept="37vLTw" id="Rl" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Rm" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Rn" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QO" role="3cqZAp">
+          <node concept="2OqwBi" id="Ro" role="3clFbG">
+            <node concept="37vLTw" id="Rp" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Rq" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Rr" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Rs" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QP" role="3cqZAp">
+          <node concept="2OqwBi" id="Rt" role="3clFbG">
+            <node concept="37vLTw" id="Ru" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Rv" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Rw" role="37wK5m">
+                <property role="Xl_RC" value="margin-top" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="QQ" role="3cqZAp">
+          <node concept="2OqwBi" id="Rx" role="3cqZAk">
+            <node concept="37vLTw" id="Ry" role="2Oq$k0">
+              <ref role="3cqZAo" node="QR" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Rz" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="QG" role="1B3o_S" />
+      <node concept="3uibUv" id="QH" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oN" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForOverflowXStyle" />
+      <node concept="3clFbS" id="R$" role="3clF47">
+        <node concept="3cpWs8" id="RB" role="3cqZAp">
+          <node concept="3cpWsn" id="RK" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="RL" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="RM" role="33vP2m">
+              <node concept="1pGfFk" id="RN" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="RO" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="RP" role="37wK5m">
+                  <property role="Xl_RC" value="OverflowXStyle" />
+                </node>
+                <node concept="11gdke" id="RQ" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="RR" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="RS" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcc5d0c5L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RC" role="3cqZAp">
+          <node concept="2OqwBi" id="RT" role="3clFbG">
+            <node concept="37vLTw" id="RU" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="RV" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="RW" role="37wK5m" />
+              <node concept="3clFbT" id="RX" role="37wK5m" />
+              <node concept="3clFbT" id="RY" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="RD" role="3cqZAp">
+          <node concept="1PaTwC" id="RZ" role="1aUNEU">
+            <node concept="3oM_SD" id="S0" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="S1" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RE" role="3cqZAp">
+          <node concept="15s5l7" id="S2" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="S3" role="3clFbG">
+            <node concept="37vLTw" id="S4" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="S5" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="S6" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="S7" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="S8" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RF" role="3cqZAp">
+          <node concept="2OqwBi" id="S9" role="3clFbG">
+            <node concept="37vLTw" id="Sa" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Sb" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="Sc" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294684357" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RG" role="3cqZAp">
+          <node concept="2OqwBi" id="Sd" role="3clFbG">
+            <node concept="37vLTw" id="Se" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Sf" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="Sg" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RH" role="3cqZAp">
+          <node concept="2OqwBi" id="Sh" role="3clFbG">
+            <node concept="37vLTw" id="Si" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Sj" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Sk" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Sl" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="RI" role="3cqZAp">
+          <node concept="2OqwBi" id="Sm" role="3clFbG">
+            <node concept="37vLTw" id="Sn" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="So" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Sp" role="37wK5m">
+                <property role="Xl_RC" value="overflow-x" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="RJ" role="3cqZAp">
+          <node concept="2OqwBi" id="Sq" role="3cqZAk">
+            <node concept="37vLTw" id="Sr" role="2Oq$k0">
+              <ref role="3cqZAo" node="RK" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ss" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="R_" role="1B3o_S" />
+      <node concept="3uibUv" id="RA" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oO" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForOverflowYStyle" />
+      <node concept="3clFbS" id="St" role="3clF47">
+        <node concept="3cpWs8" id="Sw" role="3cqZAp">
+          <node concept="3cpWsn" id="SD" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="SE" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="SF" role="33vP2m">
+              <node concept="1pGfFk" id="SG" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="SH" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="SI" role="37wK5m">
+                  <property role="Xl_RC" value="OverflowYStyle" />
+                </node>
+                <node concept="11gdke" id="SJ" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="SK" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="SL" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcc5d396L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Sx" role="3cqZAp">
+          <node concept="2OqwBi" id="SM" role="3clFbG">
+            <node concept="37vLTw" id="SN" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="SO" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="SP" role="37wK5m" />
+              <node concept="3clFbT" id="SQ" role="37wK5m" />
+              <node concept="3clFbT" id="SR" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Sy" role="3cqZAp">
+          <node concept="1PaTwC" id="SS" role="1aUNEU">
+            <node concept="3oM_SD" id="ST" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="SU" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Sz" role="3cqZAp">
+          <node concept="15s5l7" id="SV" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="SW" role="3clFbG">
+            <node concept="37vLTw" id="SX" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="SY" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="SZ" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="T0" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="T1" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="S$" role="3cqZAp">
+          <node concept="2OqwBi" id="T2" role="3clFbG">
+            <node concept="37vLTw" id="T3" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="T4" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="T5" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294685078" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="S_" role="3cqZAp">
+          <node concept="2OqwBi" id="T6" role="3clFbG">
+            <node concept="37vLTw" id="T7" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="T8" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="T9" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="SA" role="3cqZAp">
+          <node concept="2OqwBi" id="Ta" role="3clFbG">
+            <node concept="37vLTw" id="Tb" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Tc" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="Td" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="Te" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="SB" role="3cqZAp">
+          <node concept="2OqwBi" id="Tf" role="3clFbG">
+            <node concept="37vLTw" id="Tg" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Th" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Ti" role="37wK5m">
+                <property role="Xl_RC" value="overflow-y" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="SC" role="3cqZAp">
+          <node concept="2OqwBi" id="Tj" role="3cqZAk">
+            <node concept="37vLTw" id="Tk" role="2Oq$k0">
+              <ref role="3cqZAo" node="SD" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Tl" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="Su" role="1B3o_S" />
+      <node concept="3uibUv" id="Sv" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oP" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForPushXStyle" />
+      <node concept="3clFbS" id="Tm" role="3clF47">
+        <node concept="3cpWs8" id="Tp" role="3cqZAp">
+          <node concept="3cpWsn" id="Ty" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Tz" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="T$" role="33vP2m">
+              <node concept="1pGfFk" id="T_" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="TA" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="TB" role="37wK5m">
+                  <property role="Xl_RC" value="PushXStyle" />
+                </node>
+                <node concept="11gdke" id="TC" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="TD" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="TE" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcc1a913L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Tq" role="3cqZAp">
+          <node concept="2OqwBi" id="TF" role="3clFbG">
+            <node concept="37vLTw" id="TG" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="TH" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="TI" role="37wK5m" />
+              <node concept="3clFbT" id="TJ" role="37wK5m" />
+              <node concept="3clFbT" id="TK" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Tr" role="3cqZAp">
+          <node concept="1PaTwC" id="TL" role="1aUNEU">
+            <node concept="3oM_SD" id="TM" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="TN" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ts" role="3cqZAp">
+          <node concept="15s5l7" id="TO" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="TP" role="3clFbG">
+            <node concept="37vLTw" id="TQ" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="TR" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="TS" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="TT" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="TU" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Tt" role="3cqZAp">
+          <node concept="2OqwBi" id="TV" role="3clFbG">
+            <node concept="37vLTw" id="TW" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="TX" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="TY" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412051" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Tu" role="3cqZAp">
+          <node concept="2OqwBi" id="TZ" role="3clFbG">
+            <node concept="37vLTw" id="U0" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="U1" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="U2" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Tv" role="3cqZAp">
+          <node concept="2OqwBi" id="U3" role="3clFbG">
+            <node concept="37vLTw" id="U4" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="U5" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="U6" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="U7" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Tw" role="3cqZAp">
+          <node concept="2OqwBi" id="U8" role="3clFbG">
+            <node concept="37vLTw" id="U9" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ua" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="Ub" role="37wK5m">
+                <property role="Xl_RC" value="push-x" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Tx" role="3cqZAp">
+          <node concept="2OqwBi" id="Uc" role="3cqZAk">
+            <node concept="37vLTw" id="Ud" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ty" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Ue" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="Tn" role="1B3o_S" />
+      <node concept="3uibUv" id="To" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oQ" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForPushYStyle" />
+      <node concept="3clFbS" id="Uf" role="3clF47">
+        <node concept="3cpWs8" id="Ui" role="3cqZAp">
+          <node concept="3cpWsn" id="Ur" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Us" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Ut" role="33vP2m">
+              <node concept="1pGfFk" id="Uu" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Uv" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Uw" role="37wK5m">
+                  <property role="Xl_RC" value="PushYStyle" />
+                </node>
+                <node concept="11gdke" id="Ux" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Uy" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Uz" role="37wK5m">
+                  <property role="11gdj1" value="25de75efdcc1aba4L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Uj" role="3cqZAp">
+          <node concept="2OqwBi" id="U$" role="3clFbG">
+            <node concept="37vLTw" id="U_" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="UA" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="UB" role="37wK5m" />
+              <node concept="3clFbT" id="UC" role="37wK5m" />
+              <node concept="3clFbT" id="UD" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Uk" role="3cqZAp">
+          <node concept="1PaTwC" id="UE" role="1aUNEU">
+            <node concept="3oM_SD" id="UF" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="UG" role="1PaTwD">
+              <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.BooleanStyle" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ul" role="3cqZAp">
+          <node concept="15s5l7" id="UH" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="UI" role="3clFbG">
+            <node concept="37vLTw" id="UJ" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="UK" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="UL" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="UM" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="UN" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcc171b6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Um" role="3cqZAp">
+          <node concept="2OqwBi" id="UO" role="3clFbG">
+            <node concept="37vLTw" id="UP" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="UQ" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="UR" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/2728748097294412708" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Un" role="3cqZAp">
+          <node concept="2OqwBi" id="US" role="3clFbG">
+            <node concept="37vLTw" id="UT" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="UU" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="UV" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Uo" role="3cqZAp">
+          <node concept="2OqwBi" id="UW" role="3clFbG">
+            <node concept="37vLTw" id="UX" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="UY" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="UZ" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="V0" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Up" role="3cqZAp">
+          <node concept="2OqwBi" id="V1" role="3clFbG">
+            <node concept="37vLTw" id="V2" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="V3" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
+              <node concept="Xl_RD" id="V4" role="37wK5m">
+                <property role="Xl_RC" value="push-y" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Uq" role="3cqZAp">
+          <node concept="2OqwBi" id="V5" role="3cqZAk">
+            <node concept="37vLTw" id="V6" role="2Oq$k0">
+              <ref role="3cqZAo" node="Ur" resolve="b" />
+            </node>
+            <node concept="liA8E" id="V7" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="Ug" role="1B3o_S" />
+      <node concept="3uibUv" id="Uh" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oR" role="jymVt">
+      <property role="od$2w" value="false" />
+      <property role="DiZV1" value="false" />
+      <property role="2aFKle" value="false" />
+      <property role="TrG5h" value="createDescriptorForStringStyle" />
+      <node concept="3clFbS" id="V8" role="3clF47">
+        <node concept="3cpWs8" id="Vb" role="3cqZAp">
+          <node concept="3cpWsn" id="Vn" role="3cpWs9">
+            <property role="TrG5h" value="b" />
+            <node concept="3uibUv" id="Vo" role="1tU5fm">
+              <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
+            </node>
+            <node concept="2ShNRf" id="Vp" role="33vP2m">
+              <node concept="1pGfFk" id="Vq" role="2ShVmc">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
+                <node concept="Xl_RD" id="Vr" role="37wK5m">
+                  <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
+                </node>
+                <node concept="Xl_RD" id="Vs" role="37wK5m">
+                  <property role="Xl_RC" value="StringStyle" />
+                </node>
+                <node concept="11gdke" id="Vt" role="37wK5m">
+                  <property role="11gdj1" value="1919c723b60b4592L" />
+                </node>
+                <node concept="11gdke" id="Vu" role="37wK5m">
+                  <property role="11gdj1" value="93189ce96d91da44L" />
+                </node>
+                <node concept="11gdke" id="Vv" role="37wK5m">
+                  <property role="11gdj1" value="40fb4a63f97611b3L" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vc" role="3cqZAp">
+          <node concept="2OqwBi" id="Vw" role="3clFbG">
+            <node concept="37vLTw" id="Vx" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="Vy" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
+              <node concept="3clFbT" id="Vz" role="37wK5m" />
+              <node concept="3clFbT" id="V$" role="37wK5m">
+                <property role="3clFbU" value="true" />
+              </node>
+              <node concept="3clFbT" id="V_" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="Vd" role="3cqZAp">
+          <node concept="1PaTwC" id="VA" role="1aUNEU">
+            <node concept="3oM_SD" id="VB" role="1PaTwD">
+              <property role="3oM_SC" value="extends:" />
+            </node>
+            <node concept="3oM_SD" id="VC" role="1PaTwD">
+              <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.StyleClassItem" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Ve" role="3cqZAp">
+          <node concept="15s5l7" id="VD" role="lGtFl">
+            <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
+            <property role="huDt6" value="Error: wrong number of parameters" />
+          </node>
+          <node concept="2OqwBi" id="VE" role="3clFbG">
+            <node concept="37vLTw" id="VF" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="VG" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
+              <node concept="11gdke" id="VH" role="37wK5m">
+                <property role="11gdj1" value="18bc659203a64e29L" />
+              </node>
+              <node concept="11gdke" id="VI" role="37wK5m">
+                <property role="11gdj1" value="a83a7ff23bde13baL" />
+              </node>
+              <node concept="11gdke" id="VJ" role="37wK5m">
+                <property role="11gdj1" value="1143b191dc6L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vf" role="3cqZAp">
+          <node concept="2OqwBi" id="VK" role="3clFbG">
+            <node concept="37vLTw" id="VL" role="2Oq$k0">
+              <ref role="3cqZAo" node="GL" resolve="b" />
+            </node>
+            <node concept="liA8E" id="VM" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.parent(long,long,long)" resolve="parent" />
+              <node concept="11gdke" id="VN" role="37wK5m">
+                <property role="11gdj1" value="1919c723b60b4592L" />
+              </node>
+              <node concept="11gdke" id="VO" role="37wK5m">
+                <property role="11gdj1" value="93189ce96d91da44L" />
+              </node>
+              <node concept="11gdke" id="VP" role="37wK5m">
+                <property role="11gdj1" value="25de75efdcca5903L" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vg" role="3cqZAp">
+          <node concept="2OqwBi" id="VQ" role="3clFbG">
+            <node concept="37vLTw" id="VR" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="VS" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
+              <node concept="Xl_RD" id="VT" role="37wK5m">
+                <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4682418030829244851" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vh" role="3cqZAp">
+          <node concept="2OqwBi" id="VU" role="3clFbG">
+            <node concept="37vLTw" id="VV" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="VW" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
+              <node concept="3cmrfG" id="VX" role="37wK5m">
+                <property role="3cmrfH" value="3" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vi" role="3cqZAp">
+          <node concept="2OqwBi" id="VY" role="3clFbG">
+            <node concept="2OqwBi" id="VZ" role="2Oq$k0">
+              <node concept="2OqwBi" id="W1" role="2Oq$k0">
+                <node concept="2OqwBi" id="W3" role="2Oq$k0">
+                  <node concept="37vLTw" id="W5" role="2Oq$k0">
+                    <ref role="3cqZAo" node="Vn" resolve="b" />
+                  </node>
+                  <node concept="liA8E" id="W6" role="2OqNvi">
+                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
+                    <node concept="Xl_RD" id="W7" role="37wK5m">
+                      <property role="Xl_RC" value="value" />
+                    </node>
+                    <node concept="11gdke" id="W8" role="37wK5m">
+                      <property role="11gdj1" value="12044043b24L" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="W4" role="2OqNvi">
+                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
+                  <node concept="Rm8GO" id="W9" role="37wK5m">
+                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.STRING" resolve="STRING" />
+                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="W2" role="2OqNvi">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
+                <node concept="Xl_RD" id="Wa" role="37wK5m">
+                  <property role="Xl_RC" value="1238091709220" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="W0" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vj" role="3cqZAp">
+          <node concept="2OqwBi" id="Wb" role="3clFbG">
+            <node concept="2OqwBi" id="Wc" role="2Oq$k0">
+              <node concept="2OqwBi" id="We" role="2Oq$k0">
+                <node concept="2OqwBi" id="Wg" role="2Oq$k0">
+                  <node concept="37vLTw" id="Wi" role="2Oq$k0">
+                    <ref role="3cqZAo" node="Vn" resolve="b" />
+                  </node>
+                  <node concept="liA8E" id="Wj" role="2OqNvi">
+                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.property(java.lang.String,long)" resolve="property" />
+                    <node concept="Xl_RD" id="Wk" role="37wK5m">
+                      <property role="Xl_RC" value="hasNoValue" />
+                    </node>
+                    <node concept="11gdke" id="Wl" role="37wK5m">
+                      <property role="11gdj1" value="5216f017098e4f44L" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="Wh" role="2OqNvi">
+                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.type(jetbrains.mps.smodel.adapter.ids.STypeId)" resolve="type" />
+                  <node concept="Rm8GO" id="Wm" role="37wK5m">
+                    <ref role="Rm8GQ" to="e8bb:~PrimitiveTypeId.BOOLEAN" resolve="BOOLEAN" />
+                    <ref role="1Px2BO" to="e8bb:~PrimitiveTypeId" resolve="PrimitiveTypeId" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="Wf" role="2OqNvi">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.origin(java.lang.String)" resolve="origin" />
+                <node concept="Xl_RD" id="Wn" role="37wK5m">
+                  <property role="Xl_RC" value="5915179142332960580" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="Wd" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$PropertyBuilder.done()" resolve="done" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vk" role="3cqZAp">
+          <node concept="2OqwBi" id="Wo" role="3clFbG">
+            <node concept="2OqwBi" id="Wp" role="2Oq$k0">
+              <node concept="2OqwBi" id="Wr" role="2Oq$k0">
+                <node concept="2OqwBi" id="Wt" role="2Oq$k0">
+                  <node concept="2OqwBi" id="Wv" role="2Oq$k0">
+                    <node concept="2OqwBi" id="Wx" role="2Oq$k0">
+                      <node concept="2OqwBi" id="Wz" role="2Oq$k0">
+                        <node concept="37vLTw" id="W_" role="2Oq$k0">
+                          <ref role="3cqZAo" node="Vn" resolve="b" />
+                        </node>
+                        <node concept="liA8E" id="WA" role="2OqNvi">
+                          <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.aggregate(java.lang.String,long)" resolve="aggregate" />
+                          <node concept="Xl_RD" id="WB" role="37wK5m">
+                            <property role="Xl_RC" value="query" />
+                          </node>
+                          <node concept="11gdke" id="WC" role="37wK5m">
+                            <property role="11gdj1" value="11fe1c3d49fL" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="W$" role="2OqNvi">
+                        <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.target(long,long,long)" resolve="target" />
+                        <node concept="11gdke" id="WD" role="37wK5m">
+                          <property role="11gdj1" value="18bc659203a64e29L" />
+                        </node>
+                        <node concept="11gdke" id="WE" role="37wK5m">
+                          <property role="11gdj1" value="a83a7ff23bde13baL" />
+                        </node>
+                        <node concept="11gdke" id="WF" role="37wK5m">
+                          <property role="11gdj1" value="11fe1c8b36cL" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="Wy" role="2OqNvi">
+                      <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.optional(boolean)" resolve="optional" />
+                      <node concept="3clFbT" id="WG" role="37wK5m">
+                        <property role="3clFbU" value="true" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="Ww" role="2OqNvi">
+                    <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.ordered(boolean)" resolve="ordered" />
+                    <node concept="3clFbT" id="WH" role="37wK5m">
+                      <property role="3clFbU" value="true" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="Wu" role="2OqNvi">
+                  <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.multiple(boolean)" resolve="multiple" />
+                  <node concept="3clFbT" id="WI" role="37wK5m" />
+                </node>
+              </node>
+              <node concept="liA8E" id="Ws" role="2OqNvi">
+                <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.origin(java.lang.String)" resolve="origin" />
+                <node concept="Xl_RD" id="WJ" role="37wK5m">
+                  <property role="Xl_RC" value="1236443321503" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="Wq" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.done()" resolve="done" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="Vl" role="3cqZAp">
+          <node concept="2OqwBi" id="WK" role="3clFbG">
+            <node concept="37vLTw" id="WL" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="WM" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
+              <node concept="Rm8GO" id="WN" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
+                <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
+              </node>
+              <node concept="Rm8GO" id="WO" role="37wK5m">
+                <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
+                <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="Vm" role="3cqZAp">
+          <node concept="2OqwBi" id="WP" role="3cqZAk">
+            <node concept="37vLTw" id="WQ" role="2Oq$k0">
+              <ref role="3cqZAo" node="Vn" resolve="b" />
+            </node>
+            <node concept="liA8E" id="WR" role="2OqNvi">
+              <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="V9" role="1B3o_S" />
+      <node concept="3uibUv" id="Va" role="3clF45">
+        <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="oS" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForTopDownLayoutCell" />
-      <node concept="3clFbS" id="MW" role="3clF47">
-        <node concept="3cpWs8" id="MZ" role="3cqZAp">
-          <node concept="3cpWsn" id="N8" role="3cpWs9">
+      <node concept="3clFbS" id="WS" role="3clF47">
+        <node concept="3cpWs8" id="WV" role="3cqZAp">
+          <node concept="3cpWsn" id="X4" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="N9" role="1tU5fm">
+            <node concept="3uibUv" id="X5" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="Na" role="33vP2m">
-              <node concept="1pGfFk" id="Nb" role="2ShVmc">
+            <node concept="2ShNRf" id="X6" role="33vP2m">
+              <node concept="1pGfFk" id="X7" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Nc" role="37wK5m">
+                <node concept="Xl_RD" id="X8" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="Nd" role="37wK5m">
+                <node concept="Xl_RD" id="X9" role="37wK5m">
                   <property role="Xl_RC" value="TopDownLayoutCell" />
                 </node>
-                <node concept="11gdke" id="Ne" role="37wK5m">
+                <node concept="11gdke" id="Xa" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="Nf" role="37wK5m">
+                <node concept="11gdke" id="Xb" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Ng" role="37wK5m">
+                <node concept="11gdke" id="Xc" role="37wK5m">
                   <property role="11gdj1" value="39b948842e6e7925L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N0" role="3cqZAp">
-          <node concept="2OqwBi" id="Nh" role="3clFbG">
-            <node concept="37vLTw" id="Ni" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3clFbF" id="WW" role="3cqZAp">
+          <node concept="2OqwBi" id="Xd" role="3clFbG">
+            <node concept="37vLTw" id="Xe" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="Nj" role="2OqNvi">
+            <node concept="liA8E" id="Xf" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Nk" role="37wK5m" />
-              <node concept="3clFbT" id="Nl" role="37wK5m" />
-              <node concept="3clFbT" id="Nm" role="37wK5m" />
+              <node concept="3clFbT" id="Xg" role="37wK5m" />
+              <node concept="3clFbT" id="Xh" role="37wK5m" />
+              <node concept="3clFbT" id="Xi" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="N1" role="3cqZAp">
-          <node concept="1PaTwC" id="Nn" role="1aUNEU">
-            <node concept="3oM_SD" id="No" role="1PaTwD">
+        <node concept="3SKdUt" id="WX" role="3cqZAp">
+          <node concept="1PaTwC" id="Xj" role="1aUNEU">
+            <node concept="3oM_SD" id="Xk" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="Np" role="1PaTwD">
+            <node concept="3oM_SD" id="Xl" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.EditorCellModel" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N2" role="3cqZAp">
-          <node concept="15s5l7" id="Nq" role="lGtFl">
+        <node concept="3clFbF" id="WY" role="3cqZAp">
+          <node concept="15s5l7" id="Xm" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="Nr" role="3clFbG">
-            <node concept="37vLTw" id="Ns" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+          <node concept="2OqwBi" id="Xn" role="3clFbG">
+            <node concept="37vLTw" id="Xo" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="Nt" role="2OqNvi">
+            <node concept="liA8E" id="Xp" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Nu" role="37wK5m">
+              <node concept="11gdke" id="Xq" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="Nv" role="37wK5m">
+              <node concept="11gdke" id="Xr" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="Nw" role="37wK5m">
+              <node concept="11gdke" id="Xs" role="37wK5m">
                 <property role="11gdj1" value="f9eafb9a39L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N3" role="3cqZAp">
-          <node concept="2OqwBi" id="Nx" role="3clFbG">
-            <node concept="37vLTw" id="Ny" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3clFbF" id="WZ" role="3cqZAp">
+          <node concept="2OqwBi" id="Xt" role="3clFbG">
+            <node concept="37vLTw" id="Xu" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="Nz" role="2OqNvi">
+            <node concept="liA8E" id="Xv" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="N$" role="37wK5m">
+              <node concept="Xl_RD" id="Xw" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/4159435463405238565" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N4" role="3cqZAp">
-          <node concept="2OqwBi" id="N_" role="3clFbG">
-            <node concept="37vLTw" id="NA" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3clFbF" id="X0" role="3cqZAp">
+          <node concept="2OqwBi" id="Xx" role="3clFbG">
+            <node concept="37vLTw" id="Xy" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="NB" role="2OqNvi">
+            <node concept="liA8E" id="Xz" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="NC" role="37wK5m">
+              <node concept="3cmrfG" id="X$" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N5" role="3cqZAp">
-          <node concept="2OqwBi" id="ND" role="3clFbG">
-            <node concept="2OqwBi" id="NE" role="2Oq$k0">
-              <node concept="2OqwBi" id="NG" role="2Oq$k0">
-                <node concept="2OqwBi" id="NI" role="2Oq$k0">
-                  <node concept="2OqwBi" id="NK" role="2Oq$k0">
-                    <node concept="2OqwBi" id="NM" role="2Oq$k0">
-                      <node concept="2OqwBi" id="NO" role="2Oq$k0">
-                        <node concept="37vLTw" id="NQ" role="2Oq$k0">
-                          <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3clFbF" id="X1" role="3cqZAp">
+          <node concept="2OqwBi" id="X_" role="3clFbG">
+            <node concept="2OqwBi" id="XA" role="2Oq$k0">
+              <node concept="2OqwBi" id="XC" role="2Oq$k0">
+                <node concept="2OqwBi" id="XE" role="2Oq$k0">
+                  <node concept="2OqwBi" id="XG" role="2Oq$k0">
+                    <node concept="2OqwBi" id="XI" role="2Oq$k0">
+                      <node concept="2OqwBi" id="XK" role="2Oq$k0">
+                        <node concept="37vLTw" id="XM" role="2Oq$k0">
+                          <ref role="3cqZAo" node="X4" resolve="b" />
                         </node>
-                        <node concept="liA8E" id="NR" role="2OqNvi">
+                        <node concept="liA8E" id="XN" role="2OqNvi">
                           <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.aggregate(java.lang.String,long)" resolve="aggregate" />
-                          <node concept="Xl_RD" id="NS" role="37wK5m">
+                          <node concept="Xl_RD" id="XO" role="37wK5m">
                             <property role="Xl_RC" value="childCell" />
                           </node>
-                          <node concept="11gdke" id="NT" role="37wK5m">
+                          <node concept="11gdke" id="XP" role="37wK5m">
                             <property role="11gdj1" value="39b948842e6e7926L" />
                           </node>
                         </node>
                       </node>
-                      <node concept="liA8E" id="NP" role="2OqNvi">
+                      <node concept="liA8E" id="XL" role="2OqNvi">
                         <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.target(long,long,long)" resolve="target" />
-                        <node concept="11gdke" id="NU" role="37wK5m">
+                        <node concept="11gdke" id="XQ" role="37wK5m">
                           <property role="11gdj1" value="18bc659203a64e29L" />
                         </node>
-                        <node concept="11gdke" id="NV" role="37wK5m">
+                        <node concept="11gdke" id="XR" role="37wK5m">
                           <property role="11gdj1" value="a83a7ff23bde13baL" />
                         </node>
-                        <node concept="11gdke" id="NW" role="37wK5m">
+                        <node concept="11gdke" id="XS" role="37wK5m">
                           <property role="11gdj1" value="f9eafb9a39L" />
                         </node>
                       </node>
                     </node>
-                    <node concept="liA8E" id="NN" role="2OqNvi">
+                    <node concept="liA8E" id="XJ" role="2OqNvi">
                       <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.optional(boolean)" resolve="optional" />
-                      <node concept="3clFbT" id="NX" role="37wK5m" />
+                      <node concept="3clFbT" id="XT" role="37wK5m" />
                     </node>
                   </node>
-                  <node concept="liA8E" id="NL" role="2OqNvi">
+                  <node concept="liA8E" id="XH" role="2OqNvi">
                     <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.ordered(boolean)" resolve="ordered" />
-                    <node concept="3clFbT" id="NY" role="37wK5m">
+                    <node concept="3clFbT" id="XU" role="37wK5m">
                       <property role="3clFbU" value="true" />
                     </node>
                   </node>
                 </node>
-                <node concept="liA8E" id="NJ" role="2OqNvi">
+                <node concept="liA8E" id="XF" role="2OqNvi">
                   <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.multiple(boolean)" resolve="multiple" />
-                  <node concept="3clFbT" id="NZ" role="37wK5m" />
+                  <node concept="3clFbT" id="XV" role="37wK5m" />
                 </node>
               </node>
-              <node concept="liA8E" id="NH" role="2OqNvi">
+              <node concept="liA8E" id="XD" role="2OqNvi">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.origin(java.lang.String)" resolve="origin" />
-                <node concept="Xl_RD" id="O0" role="37wK5m">
+                <node concept="Xl_RD" id="XW" role="37wK5m">
                   <property role="Xl_RC" value="4159435463405238566" />
                 </node>
               </node>
             </node>
-            <node concept="liA8E" id="NF" role="2OqNvi">
+            <node concept="liA8E" id="XB" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2$AggregationLinkBuilder.done()" resolve="done" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="N6" role="3cqZAp">
-          <node concept="2OqwBi" id="O1" role="3clFbG">
-            <node concept="37vLTw" id="O2" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3clFbF" id="X2" role="3cqZAp">
+          <node concept="2OqwBi" id="XX" role="3clFbG">
+            <node concept="37vLTw" id="XY" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="O3" role="2OqNvi">
+            <node concept="liA8E" id="XZ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="O4" role="37wK5m">
+              <node concept="Xl_RD" id="Y0" role="37wK5m">
                 <property role="Xl_RC" value="topDownLayout" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="N7" role="3cqZAp">
-          <node concept="2OqwBi" id="O5" role="3cqZAk">
-            <node concept="37vLTw" id="O6" role="2Oq$k0">
-              <ref role="3cqZAo" node="N8" resolve="b" />
+        <node concept="3cpWs6" id="X3" role="3cqZAp">
+          <node concept="2OqwBi" id="Y1" role="3cqZAk">
+            <node concept="37vLTw" id="Y2" role="2Oq$k0">
+              <ref role="3cqZAo" node="X4" resolve="b" />
             </node>
-            <node concept="liA8E" id="O7" role="2OqNvi">
+            <node concept="liA8E" id="Y3" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="MX" role="1B3o_S" />
-      <node concept="3uibUv" id="MY" role="3clF45">
+      <node concept="3Tm6S6" id="WT" role="1B3o_S" />
+      <node concept="3uibUv" id="WU" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="l3" role="jymVt">
+    <node concept="2YIFZL" id="oT" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForVerticalLineCell" />
-      <node concept="3clFbS" id="O8" role="3clF47">
-        <node concept="3cpWs8" id="Ob" role="3cqZAp">
-          <node concept="3cpWsn" id="Oj" role="3cpWs9">
+      <node concept="3clFbS" id="Y4" role="3clF47">
+        <node concept="3cpWs8" id="Y7" role="3cqZAp">
+          <node concept="3cpWsn" id="Yf" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Ok" role="1tU5fm">
+            <node concept="3uibUv" id="Yg" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="Ol" role="33vP2m">
-              <node concept="1pGfFk" id="Om" role="2ShVmc">
+            <node concept="2ShNRf" id="Yh" role="33vP2m">
+              <node concept="1pGfFk" id="Yi" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="On" role="37wK5m">
+                <node concept="Xl_RD" id="Yj" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="Oo" role="37wK5m">
+                <node concept="Xl_RD" id="Yk" role="37wK5m">
                   <property role="Xl_RC" value="VerticalLineCell" />
                 </node>
-                <node concept="11gdke" id="Op" role="37wK5m">
+                <node concept="11gdke" id="Yl" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="Oq" role="37wK5m">
+                <node concept="11gdke" id="Ym" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Or" role="37wK5m">
+                <node concept="11gdke" id="Yn" role="37wK5m">
                   <property role="11gdj1" value="7340685eed24f434L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Oc" role="3cqZAp">
-          <node concept="2OqwBi" id="Os" role="3clFbG">
-            <node concept="37vLTw" id="Ot" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+        <node concept="3clFbF" id="Y8" role="3cqZAp">
+          <node concept="2OqwBi" id="Yo" role="3clFbG">
+            <node concept="37vLTw" id="Yp" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="Ou" role="2OqNvi">
+            <node concept="liA8E" id="Yq" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Ov" role="37wK5m" />
-              <node concept="3clFbT" id="Ow" role="37wK5m" />
-              <node concept="3clFbT" id="Ox" role="37wK5m" />
+              <node concept="3clFbT" id="Yr" role="37wK5m" />
+              <node concept="3clFbT" id="Ys" role="37wK5m" />
+              <node concept="3clFbT" id="Yt" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="Od" role="3cqZAp">
-          <node concept="1PaTwC" id="Oy" role="1aUNEU">
-            <node concept="3oM_SD" id="Oz" role="1PaTwD">
+        <node concept="3SKdUt" id="Y9" role="3cqZAp">
+          <node concept="1PaTwC" id="Yu" role="1aUNEU">
+            <node concept="3oM_SD" id="Yv" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="O$" role="1PaTwD">
+            <node concept="3oM_SD" id="Yw" role="1PaTwD">
               <property role="3oM_SC" value="jetbrains.mps.lang.editor.structure.EditorCellModel" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Oe" role="3cqZAp">
-          <node concept="15s5l7" id="O_" role="lGtFl">
+        <node concept="3clFbF" id="Ya" role="3cqZAp">
+          <node concept="15s5l7" id="Yx" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="OA" role="3clFbG">
-            <node concept="37vLTw" id="OB" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+          <node concept="2OqwBi" id="Yy" role="3clFbG">
+            <node concept="37vLTw" id="Yz" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="OC" role="2OqNvi">
+            <node concept="liA8E" id="Y$" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="OD" role="37wK5m">
+              <node concept="11gdke" id="Y_" role="37wK5m">
                 <property role="11gdj1" value="18bc659203a64e29L" />
               </node>
-              <node concept="11gdke" id="OE" role="37wK5m">
+              <node concept="11gdke" id="YA" role="37wK5m">
                 <property role="11gdj1" value="a83a7ff23bde13baL" />
               </node>
-              <node concept="11gdke" id="OF" role="37wK5m">
+              <node concept="11gdke" id="YB" role="37wK5m">
                 <property role="11gdj1" value="f9eafb9a39L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Of" role="3cqZAp">
-          <node concept="2OqwBi" id="OG" role="3clFbG">
-            <node concept="37vLTw" id="OH" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+        <node concept="3clFbF" id="Yb" role="3cqZAp">
+          <node concept="2OqwBi" id="YC" role="3clFbG">
+            <node concept="37vLTw" id="YD" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="OI" role="2OqNvi">
+            <node concept="liA8E" id="YE" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="OJ" role="37wK5m">
+              <node concept="Xl_RD" id="YF" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786031156" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Og" role="3cqZAp">
-          <node concept="2OqwBi" id="OK" role="3clFbG">
-            <node concept="37vLTw" id="OL" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+        <node concept="3clFbF" id="Yc" role="3cqZAp">
+          <node concept="2OqwBi" id="YG" role="3clFbG">
+            <node concept="37vLTw" id="YH" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="OM" role="2OqNvi">
+            <node concept="liA8E" id="YI" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="ON" role="37wK5m">
+              <node concept="3cmrfG" id="YJ" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="Oh" role="3cqZAp">
-          <node concept="2OqwBi" id="OO" role="3clFbG">
-            <node concept="37vLTw" id="OP" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+        <node concept="3clFbF" id="Yd" role="3cqZAp">
+          <node concept="2OqwBi" id="YK" role="3clFbG">
+            <node concept="37vLTw" id="YL" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="OQ" role="2OqNvi">
+            <node concept="liA8E" id="YM" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="OR" role="37wK5m">
+              <node concept="Xl_RD" id="YN" role="37wK5m">
                 <property role="Xl_RC" value="vertical-line" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="Oi" role="3cqZAp">
-          <node concept="2OqwBi" id="OS" role="3cqZAk">
-            <node concept="37vLTw" id="OT" role="2Oq$k0">
-              <ref role="3cqZAo" node="Oj" resolve="b" />
+        <node concept="3cpWs6" id="Ye" role="3cqZAp">
+          <node concept="2OqwBi" id="YO" role="3cqZAk">
+            <node concept="37vLTw" id="YP" role="2Oq$k0">
+              <ref role="3cqZAo" node="Yf" resolve="b" />
             </node>
-            <node concept="liA8E" id="OU" role="2OqNvi">
+            <node concept="liA8E" id="YQ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="O9" role="1B3o_S" />
-      <node concept="3uibUv" id="Oa" role="3clF45">
+      <node concept="3Tm6S6" id="Y5" role="1B3o_S" />
+      <node concept="3uibUv" id="Y6" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="l4" role="jymVt">
+    <node concept="2YIFZL" id="oU" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForVerticalLineColorStyle" />
-      <node concept="3clFbS" id="OV" role="3clF47">
-        <node concept="3cpWs8" id="OY" role="3cqZAp">
-          <node concept="3cpWsn" id="P7" role="3cpWs9">
+      <node concept="3clFbS" id="YR" role="3clF47">
+        <node concept="3cpWs8" id="YU" role="3cqZAp">
+          <node concept="3cpWsn" id="Z3" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="P8" role="1tU5fm">
+            <node concept="3uibUv" id="Z4" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="P9" role="33vP2m">
-              <node concept="1pGfFk" id="Pa" role="2ShVmc">
+            <node concept="2ShNRf" id="Z5" role="33vP2m">
+              <node concept="1pGfFk" id="Z6" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Pb" role="37wK5m">
+                <node concept="Xl_RD" id="Z7" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="Pc" role="37wK5m">
+                <node concept="Xl_RD" id="Z8" role="37wK5m">
                   <property role="Xl_RC" value="VerticalLineColorStyle" />
                 </node>
-                <node concept="11gdke" id="Pd" role="37wK5m">
+                <node concept="11gdke" id="Z9" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="Pe" role="37wK5m">
+                <node concept="11gdke" id="Za" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Pf" role="37wK5m">
+                <node concept="11gdke" id="Zb" role="37wK5m">
                   <property role="11gdj1" value="7340685eed2c7d25L" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="OZ" role="3cqZAp">
-          <node concept="2OqwBi" id="Pg" role="3clFbG">
-            <node concept="37vLTw" id="Ph" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3clFbF" id="YV" role="3cqZAp">
+          <node concept="2OqwBi" id="Zc" role="3clFbG">
+            <node concept="37vLTw" id="Zd" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="Pi" role="2OqNvi">
+            <node concept="liA8E" id="Ze" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Pj" role="37wK5m" />
-              <node concept="3clFbT" id="Pk" role="37wK5m" />
-              <node concept="3clFbT" id="Pl" role="37wK5m" />
+              <node concept="3clFbT" id="Zf" role="37wK5m" />
+              <node concept="3clFbT" id="Zg" role="37wK5m" />
+              <node concept="3clFbT" id="Zh" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="P0" role="3cqZAp">
-          <node concept="1PaTwC" id="Pm" role="1aUNEU">
-            <node concept="3oM_SD" id="Pn" role="1PaTwD">
+        <node concept="3SKdUt" id="YW" role="3cqZAp">
+          <node concept="1PaTwC" id="Zi" role="1aUNEU">
+            <node concept="3oM_SD" id="Zj" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="Po" role="1PaTwD">
+            <node concept="3oM_SD" id="Zk" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.ColorStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="P1" role="3cqZAp">
-          <node concept="15s5l7" id="Pp" role="lGtFl">
+        <node concept="3clFbF" id="YX" role="3cqZAp">
+          <node concept="15s5l7" id="Zl" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="Pq" role="3clFbG">
-            <node concept="37vLTw" id="Pr" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+          <node concept="2OqwBi" id="Zm" role="3clFbG">
+            <node concept="37vLTw" id="Zn" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="Ps" role="2OqNvi">
+            <node concept="liA8E" id="Zo" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Pt" role="37wK5m">
+              <node concept="11gdke" id="Zp" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="Pu" role="37wK5m">
+              <node concept="11gdke" id="Zq" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="Pv" role="37wK5m">
+              <node concept="11gdke" id="Zr" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcc5ffc1L" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="P2" role="3cqZAp">
-          <node concept="2OqwBi" id="Pw" role="3clFbG">
-            <node concept="37vLTw" id="Px" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3clFbF" id="YY" role="3cqZAp">
+          <node concept="2OqwBi" id="Zs" role="3clFbG">
+            <node concept="37vLTw" id="Zt" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="Py" role="2OqNvi">
+            <node concept="liA8E" id="Zu" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Pz" role="37wK5m">
+              <node concept="Xl_RD" id="Zv" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786524965" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="P3" role="3cqZAp">
-          <node concept="2OqwBi" id="P$" role="3clFbG">
-            <node concept="37vLTw" id="P_" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3clFbF" id="YZ" role="3cqZAp">
+          <node concept="2OqwBi" id="Zw" role="3clFbG">
+            <node concept="37vLTw" id="Zx" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="PA" role="2OqNvi">
+            <node concept="liA8E" id="Zy" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="PB" role="37wK5m">
+              <node concept="3cmrfG" id="Zz" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="P4" role="3cqZAp">
-          <node concept="2OqwBi" id="PC" role="3clFbG">
-            <node concept="37vLTw" id="PD" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3clFbF" id="Z0" role="3cqZAp">
+          <node concept="2OqwBi" id="Z$" role="3clFbG">
+            <node concept="37vLTw" id="Z_" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="PE" role="2OqNvi">
+            <node concept="liA8E" id="ZA" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="PF" role="37wK5m">
+              <node concept="Rm8GO" id="ZB" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="PG" role="37wK5m">
+              <node concept="Rm8GO" id="ZC" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="P5" role="3cqZAp">
-          <node concept="2OqwBi" id="PH" role="3clFbG">
-            <node concept="37vLTw" id="PI" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3clFbF" id="Z1" role="3cqZAp">
+          <node concept="2OqwBi" id="ZD" role="3clFbG">
+            <node concept="37vLTw" id="ZE" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="PJ" role="2OqNvi">
+            <node concept="liA8E" id="ZF" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="PK" role="37wK5m">
+              <node concept="Xl_RD" id="ZG" role="37wK5m">
                 <property role="Xl_RC" value="vertical-line-color" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="P6" role="3cqZAp">
-          <node concept="2OqwBi" id="PL" role="3cqZAk">
-            <node concept="37vLTw" id="PM" role="2Oq$k0">
-              <ref role="3cqZAo" node="P7" resolve="b" />
+        <node concept="3cpWs6" id="Z2" role="3cqZAp">
+          <node concept="2OqwBi" id="ZH" role="3cqZAk">
+            <node concept="37vLTw" id="ZI" role="2Oq$k0">
+              <ref role="3cqZAo" node="Z3" resolve="b" />
             </node>
-            <node concept="liA8E" id="PN" role="2OqNvi">
+            <node concept="liA8E" id="ZJ" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="OW" role="1B3o_S" />
-      <node concept="3uibUv" id="OX" role="3clF45">
+      <node concept="3Tm6S6" id="YS" role="1B3o_S" />
+      <node concept="3uibUv" id="YT" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>
-    <node concept="2YIFZL" id="l5" role="jymVt">
+    <node concept="2YIFZL" id="oV" role="jymVt">
       <property role="od$2w" value="false" />
       <property role="DiZV1" value="false" />
       <property role="2aFKle" value="false" />
       <property role="TrG5h" value="createDescriptorForVerticalLineWidthStyle" />
-      <node concept="3clFbS" id="PO" role="3clF47">
-        <node concept="3cpWs8" id="PR" role="3cqZAp">
-          <node concept="3cpWsn" id="Q0" role="3cpWs9">
+      <node concept="3clFbS" id="ZK" role="3clF47">
+        <node concept="3cpWs8" id="ZN" role="3cqZAp">
+          <node concept="3cpWsn" id="ZW" role="3cpWs9">
             <property role="TrG5h" value="b" />
-            <node concept="3uibUv" id="Q1" role="1tU5fm">
+            <node concept="3uibUv" id="ZX" role="1tU5fm">
               <ref role="3uigEE" to="bzg8:~ConceptDescriptorBuilder2" resolve="ConceptDescriptorBuilder2" />
             </node>
-            <node concept="2ShNRf" id="Q2" role="33vP2m">
-              <node concept="1pGfFk" id="Q3" role="2ShVmc">
+            <node concept="2ShNRf" id="ZY" role="33vP2m">
+              <node concept="1pGfFk" id="ZZ" role="2ShVmc">
                 <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.&lt;init&gt;(java.lang.String,java.lang.String,long,long,long)" resolve="ConceptDescriptorBuilder2" />
-                <node concept="Xl_RD" id="Q4" role="37wK5m">
+                <node concept="Xl_RD" id="100" role="37wK5m">
                   <property role="Xl_RC" value="de.itemis.mps.editor.celllayout" />
                 </node>
-                <node concept="Xl_RD" id="Q5" role="37wK5m">
+                <node concept="Xl_RD" id="101" role="37wK5m">
                   <property role="Xl_RC" value="VerticalLineWidthStyle" />
                 </node>
-                <node concept="11gdke" id="Q6" role="37wK5m">
+                <node concept="11gdke" id="102" role="37wK5m">
                   <property role="11gdj1" value="1919c723b60b4592L" />
                 </node>
-                <node concept="11gdke" id="Q7" role="37wK5m">
+                <node concept="11gdke" id="103" role="37wK5m">
                   <property role="11gdj1" value="93189ce96d91da44L" />
                 </node>
-                <node concept="11gdke" id="Q8" role="37wK5m">
+                <node concept="11gdke" id="104" role="37wK5m">
                   <property role="11gdj1" value="7340685eed2c5dceL" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PS" role="3cqZAp">
-          <node concept="2OqwBi" id="Q9" role="3clFbG">
-            <node concept="37vLTw" id="Qa" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3clFbF" id="ZO" role="3cqZAp">
+          <node concept="2OqwBi" id="105" role="3clFbG">
+            <node concept="37vLTw" id="106" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Qb" role="2OqNvi">
+            <node concept="liA8E" id="107" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.class_(boolean,boolean,boolean)" resolve="class_" />
-              <node concept="3clFbT" id="Qc" role="37wK5m" />
-              <node concept="3clFbT" id="Qd" role="37wK5m" />
-              <node concept="3clFbT" id="Qe" role="37wK5m" />
+              <node concept="3clFbT" id="108" role="37wK5m" />
+              <node concept="3clFbT" id="109" role="37wK5m" />
+              <node concept="3clFbT" id="10a" role="37wK5m" />
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="PT" role="3cqZAp">
-          <node concept="1PaTwC" id="Qf" role="1aUNEU">
-            <node concept="3oM_SD" id="Qg" role="1PaTwD">
+        <node concept="3SKdUt" id="ZP" role="3cqZAp">
+          <node concept="1PaTwC" id="10b" role="1aUNEU">
+            <node concept="3oM_SD" id="10c" role="1PaTwD">
               <property role="3oM_SC" value="extends:" />
             </node>
-            <node concept="3oM_SD" id="Qh" role="1PaTwD">
+            <node concept="3oM_SD" id="10d" role="1PaTwD">
               <property role="3oM_SC" value="de.itemis.mps.editor.celllayout.structure.IntegerStyle" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PU" role="3cqZAp">
-          <node concept="15s5l7" id="Qi" role="lGtFl">
+        <node concept="3clFbF" id="ZQ" role="3cqZAp">
+          <node concept="15s5l7" id="10e" role="lGtFl">
             <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: wrong number of parameters&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5948132024743462708]&quot;;" />
             <property role="huDt6" value="Error: wrong number of parameters" />
           </node>
-          <node concept="2OqwBi" id="Qj" role="3clFbG">
-            <node concept="37vLTw" id="Qk" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+          <node concept="2OqwBi" id="10f" role="3clFbG">
+            <node concept="37vLTw" id="10g" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Ql" role="2OqNvi">
+            <node concept="liA8E" id="10h" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.super_(long,long,long)" resolve="super_" />
-              <node concept="11gdke" id="Qm" role="37wK5m">
+              <node concept="11gdke" id="10i" role="37wK5m">
                 <property role="11gdj1" value="1919c723b60b4592L" />
               </node>
-              <node concept="11gdke" id="Qn" role="37wK5m">
+              <node concept="11gdke" id="10j" role="37wK5m">
                 <property role="11gdj1" value="93189ce96d91da44L" />
               </node>
-              <node concept="11gdke" id="Qo" role="37wK5m">
+              <node concept="11gdke" id="10k" role="37wK5m">
                 <property role="11gdj1" value="25de75efdcbe511aL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PV" role="3cqZAp">
-          <node concept="2OqwBi" id="Qp" role="3clFbG">
-            <node concept="37vLTw" id="Qq" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3clFbF" id="ZR" role="3cqZAp">
+          <node concept="2OqwBi" id="10l" role="3clFbG">
+            <node concept="37vLTw" id="10m" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Qr" role="2OqNvi">
+            <node concept="liA8E" id="10n" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.origin(java.lang.String)" resolve="origin" />
-              <node concept="Xl_RD" id="Qs" role="37wK5m">
+              <node concept="Xl_RD" id="10o" role="37wK5m">
                 <property role="Xl_RC" value="r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/8304752469786516942" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PW" role="3cqZAp">
-          <node concept="2OqwBi" id="Qt" role="3clFbG">
-            <node concept="37vLTw" id="Qu" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3clFbF" id="ZS" role="3cqZAp">
+          <node concept="2OqwBi" id="10p" role="3clFbG">
+            <node concept="37vLTw" id="10q" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Qv" role="2OqNvi">
+            <node concept="liA8E" id="10r" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.version(int)" resolve="version" />
-              <node concept="3cmrfG" id="Qw" role="37wK5m">
+              <node concept="3cmrfG" id="10s" role="37wK5m">
                 <property role="3cmrfH" value="3" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PX" role="3cqZAp">
-          <node concept="2OqwBi" id="Qx" role="3clFbG">
-            <node concept="37vLTw" id="Qy" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3clFbF" id="ZT" role="3cqZAp">
+          <node concept="2OqwBi" id="10t" role="3clFbG">
+            <node concept="37vLTw" id="10u" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="Qz" role="2OqNvi">
+            <node concept="liA8E" id="10v" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.kind(jetbrains.mps.smodel.runtime.ConceptKind,jetbrains.mps.smodel.runtime.StaticScope)" resolve="kind" />
-              <node concept="Rm8GO" id="Q$" role="37wK5m">
+              <node concept="Rm8GO" id="10w" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~ConceptKind" resolve="ConceptKind" />
                 <ref role="Rm8GQ" to="ze1i:~ConceptKind.IMPLEMENTATION" resolve="IMPLEMENTATION" />
               </node>
-              <node concept="Rm8GO" id="Q_" role="37wK5m">
+              <node concept="Rm8GO" id="10x" role="37wK5m">
                 <ref role="1Px2BO" to="ze1i:~StaticScope" resolve="StaticScope" />
                 <ref role="Rm8GQ" to="ze1i:~StaticScope.GLOBAL" resolve="GLOBAL" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="PY" role="3cqZAp">
-          <node concept="2OqwBi" id="QA" role="3clFbG">
-            <node concept="37vLTw" id="QB" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3clFbF" id="ZU" role="3cqZAp">
+          <node concept="2OqwBi" id="10y" role="3clFbG">
+            <node concept="37vLTw" id="10z" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="QC" role="2OqNvi">
+            <node concept="liA8E" id="10$" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.alias(java.lang.String)" resolve="alias" />
-              <node concept="Xl_RD" id="QD" role="37wK5m">
+              <node concept="Xl_RD" id="10_" role="37wK5m">
                 <property role="Xl_RC" value="vertical-line-width" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="PZ" role="3cqZAp">
-          <node concept="2OqwBi" id="QE" role="3cqZAk">
-            <node concept="37vLTw" id="QF" role="2Oq$k0">
-              <ref role="3cqZAo" node="Q0" resolve="b" />
+        <node concept="3cpWs6" id="ZV" role="3cqZAp">
+          <node concept="2OqwBi" id="10A" role="3cqZAk">
+            <node concept="37vLTw" id="10B" role="2Oq$k0">
+              <ref role="3cqZAo" node="ZW" resolve="b" />
             </node>
-            <node concept="liA8E" id="QG" role="2OqNvi">
+            <node concept="liA8E" id="10C" role="2OqNvi">
               <ref role="37wK5l" to="bzg8:~ConceptDescriptorBuilder2.create()" resolve="create" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="PP" role="1B3o_S" />
-      <node concept="3uibUv" id="PQ" role="3clF45">
+      <node concept="3Tm6S6" id="ZL" role="1B3o_S" />
+      <node concept="3uibUv" id="ZM" role="3clF45">
         <ref role="3uigEE" to="ze1i:~ConceptDescriptor" resolve="ConceptDescriptor" />
       </node>
     </node>

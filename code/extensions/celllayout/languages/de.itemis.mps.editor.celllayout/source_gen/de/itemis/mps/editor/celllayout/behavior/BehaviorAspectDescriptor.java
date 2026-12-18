@@ -32,14 +32,20 @@ public final class BehaviorAspectDescriptor extends BaseBehaviorAspectDescriptor
   private final BHDescriptor myBorderColorStyle__BehaviorDescriptor = new BorderColorStyle__BehaviorDescriptor();
   private final BHDescriptor myIUserDefinedStyle__BehaviorDescriptor = new IUserDefinedStyle__BehaviorDescriptor();
   private final BHDescriptor myTopDownLayoutCell__BehaviorDescriptor = new TopDownLayoutCell__BehaviorDescriptor();
+  private final BHDescriptor myLineBreakBlockStyle__BehaviorDescriptor = new LineBreakBlockStyle__BehaviorDescriptor();
   private final BHDescriptor myHorizontalLineCell__BehaviorDescriptor = new HorizontalLineCell__BehaviorDescriptor();
   private final BHDescriptor myHorzontalLineWidthStyle__BehaviorDescriptor = new HorzontalLineWidthStyle__BehaviorDescriptor();
   private final BHDescriptor myHorizontalLineColorStyle__BehaviorDescriptor = new HorizontalLineColorStyle__BehaviorDescriptor();
   private final BHDescriptor myFontFamilyStyle__BehaviorDescriptor = new FontFamilyStyle__BehaviorDescriptor();
+  private final BHDescriptor myLineBreakGroupStyle__BehaviorDescriptor = new LineBreakGroupStyle__BehaviorDescriptor();
+  private final BHDescriptor myLineBreakClosingStyle__BehaviorDescriptor = new LineBreakClosingStyle__BehaviorDescriptor();
+  private final BHDescriptor myAlignGroupStyle__BehaviorDescriptor = new AlignGroupStyle__BehaviorDescriptor();
   private final BHDescriptor myFullWidthRootStyle__BehaviorDescriptor = new FullWidthRootStyle__BehaviorDescriptor();
+  private final BHDescriptor myLineBreakAfterStyle__BehaviorDescriptor = new LineBreakAfterStyle__BehaviorDescriptor();
   private final BHDescriptor myVerticalLineCell__BehaviorDescriptor = new VerticalLineCell__BehaviorDescriptor();
   private final BHDescriptor myVerticalLineWidthStyle__BehaviorDescriptor = new VerticalLineWidthStyle__BehaviorDescriptor();
   private final BHDescriptor myVerticalLineColorStyle__BehaviorDescriptor = new VerticalLineColorStyle__BehaviorDescriptor();
+  private final BHDescriptor myLineBreakBeforeStyle__BehaviorDescriptor = new LineBreakBeforeStyle__BehaviorDescriptor();
   private final BHDescriptor myGridLayoutFlattenStyle__BehaviorDescriptor = new GridLayoutFlattenStyle__BehaviorDescriptor();
 
   public BehaviorAspectDescriptor() {
@@ -50,66 +56,78 @@ public final class BehaviorAspectDescriptor extends BaseBehaviorAspectDescriptor
     SAbstractConcept cncpt = concept;
     switch (conceptIndex.index(cncpt)) {
       case 0:
-        return myBooleanStyle__BehaviorDescriptor;
+        return myAlignGroupStyle__BehaviorDescriptor;
       case 1:
-        return myBorderColorStyle__BehaviorDescriptor;
+        return myBooleanStyle__BehaviorDescriptor;
       case 2:
-        return myBorderSizeStyle__BehaviorDescriptor;
+        return myBorderColorStyle__BehaviorDescriptor;
       case 3:
-        return myColorStyle__BehaviorDescriptor;
+        return myBorderSizeStyle__BehaviorDescriptor;
       case 4:
-        return myFontFamilyStyle__BehaviorDescriptor;
+        return myColorStyle__BehaviorDescriptor;
       case 5:
-        return myFullWidthRootStyle__BehaviorDescriptor;
+        return myFontFamilyStyle__BehaviorDescriptor;
       case 6:
-        return myGridLayoutColumnSpanStyle__BehaviorDescriptor;
+        return myFullWidthRootStyle__BehaviorDescriptor;
       case 7:
-        return myGridLayoutFlattenStyle__BehaviorDescriptor;
+        return myGridLayoutColumnSpanStyle__BehaviorDescriptor;
       case 8:
-        return myGridLayoutRowSpanStyle__BehaviorDescriptor;
+        return myGridLayoutFlattenStyle__BehaviorDescriptor;
       case 9:
-        return myGrowXStyle__BehaviorDescriptor;
+        return myGridLayoutRowSpanStyle__BehaviorDescriptor;
       case 10:
-        return myGrowYStyle__BehaviorDescriptor;
+        return myGrowXStyle__BehaviorDescriptor;
       case 11:
-        return myHorizontalLineCell__BehaviorDescriptor;
+        return myGrowYStyle__BehaviorDescriptor;
       case 12:
-        return myHorizontalLineColorStyle__BehaviorDescriptor;
+        return myHorizontalLineCell__BehaviorDescriptor;
       case 13:
-        return myHorzontalLineWidthStyle__BehaviorDescriptor;
+        return myHorizontalLineColorStyle__BehaviorDescriptor;
       case 14:
-        return myIUserDefinedStyle__BehaviorDescriptor;
+        return myHorzontalLineWidthStyle__BehaviorDescriptor;
       case 15:
-        return myIntegerStyle__BehaviorDescriptor;
+        return myIUserDefinedStyle__BehaviorDescriptor;
       case 16:
-        return myMarginBottomStyle__BehaviorDescriptor;
+        return myIntegerStyle__BehaviorDescriptor;
       case 17:
-        return myMarginLeftStyle__BehaviorDescriptor;
+        return myLineBreakAfterStyle__BehaviorDescriptor;
       case 18:
-        return myMarginRightStyle__BehaviorDescriptor;
+        return myLineBreakBeforeStyle__BehaviorDescriptor;
       case 19:
-        return myMarginStyle__BehaviorDescriptor;
+        return myLineBreakBlockStyle__BehaviorDescriptor;
       case 20:
-        return myMarginTopStyle__BehaviorDescriptor;
+        return myLineBreakClosingStyle__BehaviorDescriptor;
       case 21:
-        return myOverflowXStyle__BehaviorDescriptor;
+        return myLineBreakGroupStyle__BehaviorDescriptor;
       case 22:
-        return myOverflowYStyle__BehaviorDescriptor;
+        return myMarginBottomStyle__BehaviorDescriptor;
       case 23:
-        return myPushXStyle__BehaviorDescriptor;
+        return myMarginLeftStyle__BehaviorDescriptor;
       case 24:
-        return myPushYStyle__BehaviorDescriptor;
+        return myMarginRightStyle__BehaviorDescriptor;
       case 25:
-        return myTopDownLayoutCell__BehaviorDescriptor;
+        return myMarginStyle__BehaviorDescriptor;
       case 26:
-        return myVerticalLineCell__BehaviorDescriptor;
+        return myMarginTopStyle__BehaviorDescriptor;
       case 27:
-        return myVerticalLineColorStyle__BehaviorDescriptor;
+        return myOverflowXStyle__BehaviorDescriptor;
       case 28:
+        return myOverflowYStyle__BehaviorDescriptor;
+      case 29:
+        return myPushXStyle__BehaviorDescriptor;
+      case 30:
+        return myPushYStyle__BehaviorDescriptor;
+      case 31:
+        return myTopDownLayoutCell__BehaviorDescriptor;
+      case 32:
+        return myVerticalLineCell__BehaviorDescriptor;
+      case 33:
+        return myVerticalLineColorStyle__BehaviorDescriptor;
+      case 34:
         return myVerticalLineWidthStyle__BehaviorDescriptor;
       default:
     }
     return null;
   }
-  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc69d0aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5fd29L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5ffc1L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f976e66fL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6f05f4f4cf139226L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0xeb2d4ed9360cf67L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7ce91e010a31c676L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0xeb2d4ed9360d1faL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a291L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a610L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96e2513L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96ff51bL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96ff51aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcca5903L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbe511aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbff2efL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbfefddL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbff5cbL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d62fL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbf403dL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d0c5L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d396L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a913L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1aba4L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x39b948842e6e7925L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed24f434L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed2c7d25L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed2c5dceL)).seal();
+  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6e881d87ecc1bf37L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc69d0aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5fd29L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5ffc1L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f976e66fL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6f05f4f4cf139226L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0xeb2d4ed9360cf67L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7ce91e010a31c676L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0xeb2d4ed9360d1faL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a291L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a610L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96e2513L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96ff51bL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f96ff51aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcca5903L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbe511aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x711ebff9d7b68641L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x74f7b579e757c188L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x3d7163c90d7fc41aL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6c1be2f009b5c8f5L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x5f299786b7576bd2L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbff2efL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbfefddL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbff5cbL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d62fL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcbf403dL), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d0c5L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc5d396L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1a913L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc1aba4L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x39b948842e6e7925L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed24f434L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed2c7d25L), MetaIdFactory.conceptId(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x7340685eed2c5dceL)).seal();
 }

@@ -13,8 +13,9 @@ public final class LanguageConceptSwitch {
   public static final int TestCase_BordersInGrid = 1;
   public static final int TestCase_DoNotGrow_orizontalInGrid = 2;
   public static final int TestCase_GridLayoutFlatten = 3;
-  public static final int TestCase_MixedVerticalAndIndent = 4;
-  public static final int TestCase_ShrinkHorizontalLine = 5;
+  public static final int TestCase_LineBreakGroups = 4;
+  public static final int TestCase_MixedVerticalAndIndent = 5;
+  public static final int TestCase_ShrinkHorizontalLine = 6;
 
   public LanguageConceptSwitch() {
     LanguageConceptIndexBuilder builder = new LanguageConceptIndexBuilder(0xe0fad6e1a8d04af5L, 0x9a4001cc391c0908L);
@@ -22,6 +23,7 @@ public final class LanguageConceptSwitch {
     builder.put(0x6d5800d7fda2dd6L, TestCase_BordersInGrid);
     builder.put(0x6d5800d7fc4b8fcL, TestCase_DoNotGrow_orizontalInGrid);
     builder.put(0x2146e77099bbd12fL, TestCase_GridLayoutFlatten);
+    builder.put(0x70f915704d22c9e5L, TestCase_LineBreakGroups);
     builder.put(0x3d8b4ccd85ec9012L, TestCase_MixedVerticalAndIndent);
     builder.put(0x16571367802342bbL, TestCase_ShrinkHorizontalLine);
     myIndex = builder.seal();

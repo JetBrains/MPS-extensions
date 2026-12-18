@@ -15,6 +15,7 @@ import jetbrains.mps.smodel.runtime.StaticScope;
 import jetbrains.mps.smodel.adapter.ids.PrimitiveTypeId;
 
 public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
+  /*package*/ final ConceptDescriptor myConceptAlignGroupStyle = createDescriptorForAlignGroupStyle();
   /*package*/ final ConceptDescriptor myConceptBooleanStyle = createDescriptorForBooleanStyle();
   /*package*/ final ConceptDescriptor myConceptBorderColorStyle = createDescriptorForBorderColorStyle();
   /*package*/ final ConceptDescriptor myConceptBorderSizeStyle = createDescriptorForBorderSizeStyle();
@@ -32,6 +33,11 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptHorzontalLineWidthStyle = createDescriptorForHorzontalLineWidthStyle();
   /*package*/ final ConceptDescriptor myConceptIUserDefinedStyle = createDescriptorForIUserDefinedStyle();
   /*package*/ final ConceptDescriptor myConceptIntegerStyle = createDescriptorForIntegerStyle();
+  /*package*/ final ConceptDescriptor myConceptLineBreakAfterStyle = createDescriptorForLineBreakAfterStyle();
+  /*package*/ final ConceptDescriptor myConceptLineBreakBeforeStyle = createDescriptorForLineBreakBeforeStyle();
+  /*package*/ final ConceptDescriptor myConceptLineBreakBlockStyle = createDescriptorForLineBreakBlockStyle();
+  /*package*/ final ConceptDescriptor myConceptLineBreakClosingStyle = createDescriptorForLineBreakClosingStyle();
+  /*package*/ final ConceptDescriptor myConceptLineBreakGroupStyle = createDescriptorForLineBreakGroupStyle();
   /*package*/ final ConceptDescriptor myConceptMarginBottomStyle = createDescriptorForMarginBottomStyle();
   /*package*/ final ConceptDescriptor myConceptMarginLeftStyle = createDescriptorForMarginLeftStyle();
   /*package*/ final ConceptDescriptor myConceptMarginRightStyle = createDescriptorForMarginRightStyle();
@@ -61,13 +67,15 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptBooleanStyle, myConceptBorderColorStyle, myConceptBorderSizeStyle, myConceptColorStyle, myConceptFontFamilyStyle, myConceptFullWidthRootStyle, myConceptGridLayoutColumnSpanStyle, myConceptGridLayoutFlattenStyle, myConceptGridLayoutRowSpanStyle, myConceptGridLayoutWithFlattenSupport, myConceptGrowXStyle, myConceptGrowYStyle, myConceptHorizontalLineCell, myConceptHorizontalLineColorStyle, myConceptHorzontalLineWidthStyle, myConceptIUserDefinedStyle, myConceptIntegerStyle, myConceptMarginBottomStyle, myConceptMarginLeftStyle, myConceptMarginRightStyle, myConceptMarginStyle, myConceptMarginTopStyle, myConceptOverflowXStyle, myConceptOverflowYStyle, myConceptPushXStyle, myConceptPushYStyle, myConceptStringStyle, myConceptTopDownLayoutCell, myConceptVerticalLineCell, myConceptVerticalLineColorStyle, myConceptVerticalLineWidthStyle);
+    return Arrays.asList(myConceptAlignGroupStyle, myConceptBooleanStyle, myConceptBorderColorStyle, myConceptBorderSizeStyle, myConceptColorStyle, myConceptFontFamilyStyle, myConceptFullWidthRootStyle, myConceptGridLayoutColumnSpanStyle, myConceptGridLayoutFlattenStyle, myConceptGridLayoutRowSpanStyle, myConceptGridLayoutWithFlattenSupport, myConceptGrowXStyle, myConceptGrowYStyle, myConceptHorizontalLineCell, myConceptHorizontalLineColorStyle, myConceptHorzontalLineWidthStyle, myConceptIUserDefinedStyle, myConceptIntegerStyle, myConceptLineBreakAfterStyle, myConceptLineBreakBeforeStyle, myConceptLineBreakBlockStyle, myConceptLineBreakClosingStyle, myConceptLineBreakGroupStyle, myConceptMarginBottomStyle, myConceptMarginLeftStyle, myConceptMarginRightStyle, myConceptMarginStyle, myConceptMarginTopStyle, myConceptOverflowXStyle, myConceptOverflowYStyle, myConceptPushXStyle, myConceptPushYStyle, myConceptStringStyle, myConceptTopDownLayoutCell, myConceptVerticalLineCell, myConceptVerticalLineColorStyle, myConceptVerticalLineWidthStyle);
   }
 
   @Override
   @Nullable
   public ConceptDescriptor getDescriptor(SConceptId id) {
     switch (myIndexSwitch.index(id)) {
+      case LanguageConceptSwitch.AlignGroupStyle:
+        return myConceptAlignGroupStyle;
       case LanguageConceptSwitch.BooleanStyle:
         return myConceptBooleanStyle;
       case LanguageConceptSwitch.BorderColorStyle:
@@ -102,6 +110,16 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptIUserDefinedStyle;
       case LanguageConceptSwitch.IntegerStyle:
         return myConceptIntegerStyle;
+      case LanguageConceptSwitch.LineBreakAfterStyle:
+        return myConceptLineBreakAfterStyle;
+      case LanguageConceptSwitch.LineBreakBeforeStyle:
+        return myConceptLineBreakBeforeStyle;
+      case LanguageConceptSwitch.LineBreakBlockStyle:
+        return myConceptLineBreakBlockStyle;
+      case LanguageConceptSwitch.LineBreakClosingStyle:
+        return myConceptLineBreakClosingStyle;
+      case LanguageConceptSwitch.LineBreakGroupStyle:
+        return myConceptLineBreakGroupStyle;
       case LanguageConceptSwitch.MarginBottomStyle:
         return myConceptMarginBottomStyle;
       case LanguageConceptSwitch.MarginLeftStyle:
@@ -140,6 +158,17 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     return myIndexSwitch.index(c);
   }
 
+  private static ConceptDescriptor createDescriptorForAlignGroupStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "AlignGroupStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6e881d87ecc1bf37L);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.StringStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f97611b3L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696563");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("align-group");
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForBooleanStyle() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "BooleanStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L);
     b.class_(false, true, false);
@@ -321,6 +350,61 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.property("value", 0x11c55be37a1L).type(PrimitiveTypeId.INTEGER).origin("1221209241505").done();
     b.aggregate("query", 0x11c4d20cb88L).target(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0x11c4caca3eeL).optional(true).ordered(true).multiple(false).origin("1221064706952").done();
     b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForLineBreakAfterStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "LineBreakAfterStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x711ebff9d7b68641L);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.BooleanStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712491");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("line-break-after");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForLineBreakBeforeStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "LineBreakBeforeStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x74f7b579e757c188L);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.BooleanStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712441");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("line-break-before");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForLineBreakBlockStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "LineBreakBlockStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x3d7163c90d7fc41aL);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.BooleanStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712594");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("line-break-block");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForLineBreakClosingStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "LineBreakClosingStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x6c1be2f009b5c8f5L);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.BooleanStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x25de75efdcc171b6L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887712542");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("line-break-closing");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForLineBreakGroupStyle() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("de.itemis.mps.editor.celllayout", "LineBreakGroupStyle", 0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x5f299786b7576bd2L);
+    b.class_(false, false, false);
+    // extends: de.itemis.mps.editor.celllayout.structure.StringStyle
+    b.super_(0x1919c723b60b4592L, 0x93189ce96d91da44L, 0x40fb4a63f97611b3L);
+    b.origin("r:bb8c05bc-4758-44fe-b1ab-f9faa5a73d31(de.itemis.mps.editor.celllayout.structure)/6153654780887696331");
+    b.version(3);
+    b.kind(ConceptKind.IMPLEMENTATION, StaticScope.GLOBAL);
+    b.alias("line-break-group");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForMarginBottomStyle() {

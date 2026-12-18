@@ -56,10 +56,14 @@ public class GridElement {
     extendHeight(ascent, descent);
   }
 
+  /**
+   * The width a cell needs beyond its columns goes to those of its columns that grow, or else to all of them; if it spans
+   * the rest of its row, such as a comment above a row, only to the last one, so that the columns it shares with the other
+   * rows keep their widths.
+   */
   public void extendWidth(int width) {
     int delta = width - getWidth();
     if (delta > 0) {
-      int singleDelta = delta / getColumnSpan();
       List<Integer> columnsToGrow = ListSequence.fromList(new ArrayList<Integer>());
       List<Integer> spannedColumns = ListSequence.fromList(new ArrayList<Integer>());
       for (int i = getColumnIndex(); i <= getMaxColumnIndex(); i++) {
@@ -69,7 +73,7 @@ public class GridElement {
         }
       }
       if (ListSequence.fromList(columnsToGrow).isEmpty()) {
-        columnsToGrow = spannedColumns;
+        columnsToGrow = ((myLayoutable != null && myLayoutable.getColumnSpan() < 0 ? ListSequence.fromListAndArray(new ArrayList<Integer>(), ListSequence.fromList(spannedColumns).last()) : spannedColumns));
       }
       if (ListSequence.fromList(columnsToGrow).isNotEmpty()) {
         extendColumns(columnsToGrow, delta);

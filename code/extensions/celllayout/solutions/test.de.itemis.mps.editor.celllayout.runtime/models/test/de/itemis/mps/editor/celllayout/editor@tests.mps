@@ -4417,6 +4417,11 @@
             <ref role="37wK5l" node="6$kPR3bDOdR" resolve="textLeft" />
           </node>
         </node>
+        <node concept="3_1$Yv" id="2bkPmS6Jvke" role="3_9lra">
+          <node concept="Xl_RD" id="2bkPmS6Jvkf" role="3_1BAH">
+            <property role="Xl_RC" value="6.1, in a horizontal collection in the flattened vertical collection, should start in the column of 1.1" />
+          </node>
+        </node>
       </node>
       <node concept="3vlDli" id="5lAb6HOWM3m" role="3cqZAp">
         <node concept="2OqwBi" id="5lAb6HOWM3p" role="3tpDZA">
@@ -4445,6 +4450,11 @@
             <ref role="37wK5l" node="6$kPR3bDOdR" resolve="textLeft" />
           </node>
         </node>
+        <node concept="3_1$Yv" id="2bkPmS6JGoz" role="3_9lra">
+          <node concept="Xl_RD" id="2bkPmS6JGo$" role="3_1BAH">
+            <property role="Xl_RC" value="6.2, in a horizontal collection in the flattened vertical collection, should start in the column of 1.2" />
+          </node>
+        </node>
       </node>
       <node concept="3vlDli" id="5lAb6HOWM3F" role="3cqZAp">
         <node concept="2OqwBi" id="5lAb6HOWM3I" role="3tpDZA">
@@ -4471,6 +4481,11 @@
           </node>
           <node concept="AQDAd" id="5lAb6HOWM3Z" role="2OqNvi">
             <ref role="37wK5l" node="6$kPR3bDOdR" resolve="textLeft" />
+          </node>
+        </node>
+        <node concept="3_1$Yv" id="2bkPmS6JTtw" role="3_9lra">
+          <node concept="Xl_RD" id="2bkPmS6JTtx" role="3_1BAH">
+            <property role="Xl_RC" value="6.3, in a horizontal collection in the flattened vertical collection, should start in the column of 1.3" />
           </node>
         </node>
       </node>

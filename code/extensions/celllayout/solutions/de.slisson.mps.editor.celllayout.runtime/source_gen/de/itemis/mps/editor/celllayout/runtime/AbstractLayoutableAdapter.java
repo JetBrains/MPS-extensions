@@ -4,25 +4,24 @@ package de.itemis.mps.editor.celllayout.runtime;
 
 import de.itemis.mps.editor.celllayout.layout.AbstractLayoutable;
 import de.itemis.mps.editor.celllayout.layout.ILayoutable;
+import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxListener;
 import jetbrains.mps.openapi.editor.style.StyleAttribute;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import java.util.List;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import de.itemis.mps.editor.celllayout.boxmodel.EditorCellBoxModel;
 import jetbrains.mps.nodeEditor.cellLayout.PunctuationUtil;
-import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxListener;
 import org.jetbrains.annotations.Nullable;
 import de.itemis.mps.editor.celllayout.layout.ILayoutableContainer;
 import de.itemis.mps.editor.celllayout.boxmodel.Size;
 import de.itemis.mps.editor.celllayout.boxmodel.BoxModel;
 import org.jetbrains.annotations.NotNull;
 import de.itemis.mps.editor.celllayout.boxmodel.LayoutBoxExtensions;
-import de.itemis.mps.editor.celllayout.boxmodel.DefaultBoxModel;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import de.itemis.mps.editor.celllayout.styles.editor.LayoutStylesUtil;
 import jetbrains.mps.openapi.editor.TextBuilder;
 
-public abstract class AbstractLayoutableAdapter extends AbstractLayoutable implements ILayoutable, IEditorCellBasedLayoutable {
+public abstract class AbstractLayoutableAdapter extends AbstractLayoutable implements ILayoutable, IEditorCellBasedLayoutable, LayoutBoxListener {
   private static final StyleAttribute<Integer> GRID_LAYOUT_ROW_SPAN = StyleAttributes.getInstance().<Integer>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grid-layout-row-span");
   private static final StyleAttribute<Boolean> GROW_Y = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grow-y");
   private static final StyleAttribute<Boolean> GROW_X = StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_grow-x");
@@ -64,42 +63,44 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
   private boolean myIsBaselineCell;
   private int myColumnSpan;
   private int myRowSpan;
-  private CachingValue<Boolean> myIsGrowX = new CachingValue<Boolean>() {
-    protected Boolean calculate() {
-      return calcIsGrowX();
-    }
-  };
-  private CachingValue<Boolean> myIsGrowY = new CachingValue<Boolean>() {
-    protected Boolean calculate() {
-      return calcIsGrowY();
-    }
-  };
+  /**
+   * Computed on the first request after a sync, null before 
+   */
+  private Boolean myIsGrowX;
+  private Boolean myIsGrowY;
 
   public AbstractLayoutableAdapter(EditorCell cell) {
     myCell = cell;
     myBoxModel = EditorCellBoxModel.getInstance(cell);
     myHasPunctuationLeft = PunctuationUtil.hasPunctuationLeft(cell);
     myHasPunctuationRight = PunctuationUtil.hasPunctuationRight(cell);
-    myBoxModel.getMarginBox().setListener(new LayoutBoxListener() {
-      public void xChanged(int delta) {
-        recordModification();
-      }
-      public void yChanged(int delta) {
-        recordModification();
-      }
-      public void widthChanged(int delta) {
-        myResized = true;
-        recordModification();
-      }
-      public void heightChanged(int delta) {
-        myResized = true;
-        recordModification();
-      }
-      public void descentChanged(int delta) {
-        myResized = true;
-        recordModification();
-      }
-    });
+    myBoxModel.getMarginBox().setListener(this);
+  }
+  /**
+   * The adapter listens to the margin box of its box model itself, rather than through an object of its own per cell.
+   */
+  @Override
+  public void xChanged(int delta) {
+    recordModification();
+  }
+  @Override
+  public void yChanged(int delta) {
+    recordModification();
+  }
+  @Override
+  public void widthChanged(int delta) {
+    myResized = true;
+    recordModification();
+  }
+  @Override
+  public void heightChanged(int delta) {
+    myResized = true;
+    recordModification();
+  }
+  @Override
+  public void descentChanged(int delta) {
+    myResized = true;
+    recordModification();
   }
 
   @Override
@@ -223,7 +224,7 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
       myBoxModel.readSync();
     } else {
-      DefaultBoxModel old = myBoxModel.clone();
+      EditorCellBoxModel old = myBoxModel.clone();
       myBoxModel.readSync();
       if (!(myBoxModel.equals(old))) {
         setChanged(true);
@@ -250,8 +251,8 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
     myColumnSpan = calcColumnSpan();
     myRowSpan = calcRowSpan();
     myIsBaselineCell = calcBaseLineCell();
-    myIsGrowX.invalidate();
-    myIsGrowY.invalidate();
+    myIsGrowX = null;
+    myIsGrowY = null;
 
     myHasIndent = null;
     mySynchronized = true;
@@ -314,7 +315,10 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public boolean isGrowX() {
-    return myIsGrowX.getValue();
+    if (myIsGrowX == null) {
+      myIsGrowX = calcIsGrowX();
+    }
+    return myIsGrowX;
   }
 
   protected boolean calcIsGrowX() {
@@ -323,7 +327,10 @@ public abstract class AbstractLayoutableAdapter extends AbstractLayoutable imple
 
   @Override
   public boolean isGrowY() {
-    return myIsGrowY.getValue();
+    if (myIsGrowY == null) {
+      myIsGrowY = calcIsGrowY();
+    }
+    return myIsGrowY;
   }
 
   protected boolean calcIsGrowY() {

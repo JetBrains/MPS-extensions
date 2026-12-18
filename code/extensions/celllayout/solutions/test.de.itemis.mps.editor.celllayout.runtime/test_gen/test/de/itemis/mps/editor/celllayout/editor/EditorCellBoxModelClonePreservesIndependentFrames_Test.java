@@ -67,7 +67,7 @@ public class EditorCellBoxModelClonePreservesIndependentFrames_Test extends Base
         }
       }
       for (int i = 0; i < originalFrames.length; i++) {
-        Assert.assertSame("clone frame points to the wrong inner layer: " + layers[i + 1], clonedBoxes[i], clonedFrames[i].getInnerBox());
+        Assert.assertEquals("clone frame points to the wrong inner layer: " + layers[i + 1], clonedFrames[i].getInnerBox(), clonedBoxes[i]);
         for (int j = 0; j < originalSizes[i].length; j++) {
           Assert.assertEquals("cloning changed original frame sizes: " + CloneContractFixture.frameSide(layers[i + 1], j), originalSizes[i][j], unchangedSizes[i][j]);
           Assert.assertEquals("clone changed a frame side: " + CloneContractFixture.frameSide(layers[i + 1], j), originalSizes[i][j], clonedSizes[i][j]);

@@ -14,13 +14,13 @@ import de.itemis.mps.editor.celllayout.layout.ILayoutable;
 import org.jetbrains.annotations.NotNull;
 import de.itemis.mps.editor.celllayout.layout.ILayouter;
 import java.util.Map;
-import java.util.TreeMap;
 import de.itemis.mps.editor.celllayout.layout.ColumnAlignment;
 import jetbrains.mps.editor.runtime.style.DefaultBaseLine;
 import de.itemis.mps.editor.celllayout.boxmodel.Bounds;
-import jetbrains.mps.internal.collections.runtime.MapSequence;
 import org.jetbrains.annotations.Nullable;
 import de.itemis.mps.editor.celllayout.layout.IndentLayout;
+import jetbrains.mps.internal.collections.runtime.MapSequence;
+import java.util.TreeMap;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
@@ -71,11 +71,14 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   private List<ILayoutable> myChildren = null;
   @NotNull
   private ILayouter myLayouter;
-  private SizeCache myPreferredInnerSizeCache = new SizeCache();
-  private SizeCache myMinInnerSizeCache = new SizeCache();
-  private SizeCache myMaxInnerSizeCache = new SizeCache();
-  private Map<Size, Integer> myInnerAscentCache = new TreeMap<Size, Integer>();
-  private Map<Size, ColumnAlignment.Row> myFirstLineAlignRows = new TreeMap<Size, ColumnAlignment.Row>(SIZE_COMPARATOR);
+  /**
+   * The caches are created when they get their first value and dropped when they are cleared: most containers never keep one (see cachesSizes). 
+   */
+  private SizeCache myPreferredInnerSizeCache;
+  private SizeCache myMinInnerSizeCache;
+  private SizeCache myMaxInnerSizeCache;
+  private Map<Size, Integer> myInnerAscentCache;
+  private Map<Size, ColumnAlignment.Row> myFirstLineAlignRows;
   private int myCellGap = 0;
   private boolean myIsFlattenInGrid;
   private DefaultBaseLine myDefaultBaseLine = DefaultBaseLine.FIRST;
@@ -90,17 +93,17 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
 
   public void clearCaches() {
     clearSizeCaches();
-    MapSequence.fromMap(myFirstLineAlignRows).clear();
+    myFirstLineAlignRows = null;
   }
   /**
    * Clears the caches that depend on the align padding of the container. The row of its first line doesn't: it is
    * computed for any padding.
    */
   private void clearSizeCaches() {
-    myPreferredInnerSizeCache.clear();
-    myMinInnerSizeCache.clear();
-    myMaxInnerSizeCache.clear();
-    MapSequence.fromMap(myInnerAscentCache).clear();
+    myPreferredInnerSizeCache = null;
+    myMinInnerSizeCache = null;
+    myMaxInnerSizeCache = null;
+    myInnerAscentCache = null;
     myLastLayoutBounds = null;
   }
 
@@ -117,11 +120,14 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     if (!(getLayouter() instanceof IndentLayout)) {
       return null;
     }
-    if (CACHE_ENABLED && MapSequence.fromMap(myFirstLineAlignRows).containsKey(sizeConstraint)) {
+    if (myFirstLineAlignRows != null && MapSequence.fromMap(myFirstLineAlignRows).containsKey(sizeConstraint)) {
       return MapSequence.fromMap(myFirstLineAlignRows).get(sizeConstraint);
     }
     ColumnAlignment.Row row = ((IndentLayout) getLayouter()).getFirstLineAlignRow(this, sizeConstraint);
     if (CACHE_ENABLED) {
+      if (myFirstLineAlignRows == null) {
+        myFirstLineAlignRows = new TreeMap<Size, ColumnAlignment.Row>(SIZE_COMPARATOR);
+      }
       MapSequence.fromMap(myFirstLineAlignRows).put(sizeConstraint, row);
     }
     return row;
@@ -294,10 +300,15 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   @Override
   public int getAscent(@NotNull Size sizeConstraint) {
     Size innerSizeConstraint = toInnerSize(sizeConstraint);
-    Integer ascent = MapSequence.fromMap(myInnerAscentCache).get(innerSizeConstraint);
+    Integer ascent = ((myInnerAscentCache != null ? MapSequence.fromMap(myInnerAscentCache).get(innerSizeConstraint) : null));
     if (ascent == null) {
       ascent = calcInnerAscent(innerSizeConstraint);
-      MapSequence.fromMap(myInnerAscentCache).put(innerSizeConstraint, ascent);
+      if (cachesSizes()) {
+        if (myInnerAscentCache == null) {
+          myInnerAscentCache = new TreeMap<Size, Integer>();
+        }
+        MapSequence.fromMap(myInnerAscentCache).put(innerSizeConstraint, ascent);
+      }
     }
     return ascent + getTotalGapTop();
   }
@@ -311,18 +322,10 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   @Override
   public Size getPreferredSize(@NotNull Size sizeConstraint) {
     Size innerSizeConstraint = toInnerSize(sizeConstraint);
-    Size prefInnerSize = null;
-    if (CACHE_ENABLED) {
-      prefInnerSize = myPreferredInnerSizeCache.get(innerSizeConstraint.deriveHeight(Size.UNLIMITED));
-      if (prefInnerSize == null) {
-        prefInnerSize = guessSizeFromCachedValues(innerSizeConstraint, myPreferredInnerSizeCache);
-      }
-    }
+    Size prefInnerSize = getCachedSize(myPreferredInnerSizeCache, innerSizeConstraint);
     if (prefInnerSize == null) {
       prefInnerSize = calcPreferredInnerSize(innerSizeConstraint);
-      if (CACHE_ENABLED) {
-        myPreferredInnerSizeCache.put(innerSizeConstraint.deriveHeight(Size.UNLIMITED), prefInnerSize);
-      }
+      myPreferredInnerSizeCache = cacheSize(myPreferredInnerSizeCache, innerSizeConstraint, prefInnerSize);
     }
     return toOuterSize(prefInnerSize);
   }
@@ -336,18 +339,10 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   @Override
   public Size getMinSize(@NotNull Size sizeConstraint) {
     Size innerSizeConstraint = toInnerSize(sizeConstraint);
-    Size minInnerSize = null;
-    if (CACHE_ENABLED) {
-      minInnerSize = myMinInnerSizeCache.get(innerSizeConstraint.deriveHeight(Size.UNLIMITED));
-      if (minInnerSize == null) {
-        minInnerSize = guessSizeFromCachedValues(innerSizeConstraint, myMinInnerSizeCache);
-      }
-    }
+    Size minInnerSize = getCachedSize(myMinInnerSizeCache, innerSizeConstraint);
     if (minInnerSize == null) {
       minInnerSize = calcMinSize(innerSizeConstraint);
-      if (CACHE_ENABLED) {
-        myMinInnerSizeCache.put(innerSizeConstraint.deriveHeight(Size.UNLIMITED), minInnerSize);
-      }
+      myMinInnerSizeCache = cacheSize(myMinInnerSizeCache, innerSizeConstraint, minInnerSize);
     }
     return toOuterSize(minInnerSize);
   }
@@ -361,18 +356,10 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   @Override
   public Size getMaxSize(@NotNull Size sizeConstraint) {
     Size innerSizeConstraint = toInnerSize(sizeConstraint);
-    Size maxInnerSize = null;
-    if (CACHE_ENABLED) {
-      maxInnerSize = myMaxInnerSizeCache.get(innerSizeConstraint.deriveHeight(Size.UNLIMITED));
-      if (maxInnerSize == null) {
-        maxInnerSize = guessSizeFromCachedValues(innerSizeConstraint, myMaxInnerSizeCache);
-      }
-    }
+    Size maxInnerSize = getCachedSize(myMaxInnerSizeCache, innerSizeConstraint);
     if (maxInnerSize == null) {
       maxInnerSize = calcMaxSize(innerSizeConstraint);
-      if (CACHE_ENABLED) {
-        myMaxInnerSizeCache.put(innerSizeConstraint.deriveHeight(Size.UNLIMITED), maxInnerSize);
-      }
+      myMaxInnerSizeCache = cacheSize(myMaxInnerSizeCache, innerSizeConstraint, maxInnerSize);
     }
     return toOuterSize(maxInnerSize);
   }
@@ -410,6 +397,33 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     });
 
     return result.value;
+  }
+  @Nullable
+  private Size getCachedSize(@Nullable SizeCache cache, Size innerSizeConstraint) {
+    if (cache == null) {
+      return null;
+    }
+    Size size = cache.get(innerSizeConstraint.deriveHeight(Size.UNLIMITED));
+    return (size != null ? size : guessSizeFromCachedValues(innerSizeConstraint, cache));
+  }
+  /**
+   * Puts the size into the cache, which it creates if there is none yet, and returns the cache.
+   */
+  @Nullable
+  private SizeCache cacheSize(@Nullable SizeCache cache, Size innerSizeConstraint, Size size) {
+    if (!(CACHE_ENABLED && cachesSizes())) {
+      return cache;
+    }
+    SizeCache result = ((cache != null ? cache : new SizeCache()));
+    result.put(innerSizeConstraint.deriveHeight(Size.UNLIMITED), size);
+    return result;
+  }
+  /**
+   * Whether the container keeps its sizes. One that an enclosing indent layout lays out on its own lines has none to keep:
+   * its indent layout answers 0 without measuring anything.
+   */
+  private boolean cachesSizes() {
+    return !(getLayouter() instanceof IndentLayout) || IndentLayout.getEnclosingLayout(this) == null;
   }
 
   @Override
@@ -481,7 +495,7 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
     }
     if (ListSequence.fromList(getChildren()).count() > 0) {
       ILayoutable child = (left ? ListSequence.fromList(getChildren()).first() : ListSequence.fromList(getChildren()).last());
-      if (check_z1h9za_a1a1a99(as_z1h9za_a0a1a1a001(child, AbstractLayoutableAdapter.class), left)) {
+      if (check_z1h9za_a1a1a201(as_z1h9za_a0a1a1a301(child, AbstractLayoutableAdapter.class), left)) {
         return true;
       }
     }
@@ -547,13 +561,13 @@ public class LayoutableCollectionAdapter extends AbstractLayoutableAdapter imple
   public TextBuilder toText() {
     return myLayouter.toText(this);
   }
-  private static boolean check_z1h9za_a1a1a99(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
+  private static boolean check_z1h9za_a1a1a201(AbstractLayoutableAdapter checkedDotOperand, Boolean left) {
     if (null != checkedDotOperand) {
       return checkedDotOperand.hasBorder(left);
     }
     return false;
   }
-  private static <T> T as_z1h9za_a0a1a1a001(Object o, Class<T> type) {
+  private static <T> T as_z1h9za_a0a1a1a301(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

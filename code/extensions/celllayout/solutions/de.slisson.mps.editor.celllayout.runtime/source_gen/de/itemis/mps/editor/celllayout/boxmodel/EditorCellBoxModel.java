@@ -6,13 +6,28 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Basic;
 import de.itemis.mps.editor.celllayout.styles.editor.LayoutStylesUtil;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
+import java.util.Arrays;
+import java.util.Objects;
 
-public class EditorCellBoxModel extends DefaultBoxModel implements BoxModel {
+public class EditorCellBoxModel implements BoxModel {
   private static final String USER_OBJECT_KEY = "EditorCellBoxModel";
   public static final int BRACKET_WIDTH = 7;
+  /**
+   * The boxes from the inside out. Each box but the content box is a frame around the box before it. 
+   */
+  private static final int CONTENT = 0;
+  private static final int PADDING = 1;
+  private static final int ADDITIONAL_PADDING = 2;
+  private static final int BRACKETS = 3;
+  private static final int BORDER = 4;
+  private static final int MARGIN = 5;
+  private static final int LEFT = 0;
+  private static final int RIGHT = 1;
+  private static final int TOP = 2;
+  private static final int BOTTOM = 3;
 
   public static EditorCellBoxModel getInstance(EditorCell cell) {
-    EditorCellBoxModel box = as_rhf012_a0a0a3(cell.getUserObject(USER_OBJECT_KEY), EditorCellBoxModel.class);
+    EditorCellBoxModel box = as_rhf012_a0a0a31(cell.getUserObject(USER_OBJECT_KEY), EditorCellBoxModel.class);
     if (box == null) {
       box = new EditorCellBoxModel(cell);
       cell.putUserObject(USER_OBJECT_KEY, box);
@@ -26,110 +41,287 @@ public class EditorCellBoxModel extends DefaultBoxModel implements BoxModel {
     }
   }
 
-  protected LayoutBoxFrame myBracketsBox;
-  protected LayoutBoxFrame myAdditionalPadding;
   protected EditorCell myEditorCell;
+  /**
+   * The content box. Every other box is computed from it and the frame sizes, so that a cell keeps no box objects. 
+   */
+  private int myX;
+  private int myY;
+  private int myWidth;
+  private int myHeight;
+  private int myDescent;
+  /**
+   * Four sides per frame, or null while all of them are 0, as in most cells 
+   */
+  private int[] myFrameSizes;
+  private LayoutBoxListener myListener;
 
   public EditorCellBoxModel(EditorCell editorCell) {
     myEditorCell = editorCell;
-    myContentBox = new DefaultLayoutBox();
-    myPaddingBox = new CalcOnWriteFrame(myContentBox);
-    myAdditionalPadding = new CalcOnWriteFrame(myPaddingBox);
-    myBracketsBox = new CalcOnWriteFrame(myAdditionalPadding);
-    myBorderBox = new CalcOnWriteFrame(myBracketsBox);
-    myMarginBox = new CalcOnWriteFrame(myBorderBox);
-
     readSync();
   }
 
   @Override
-  protected void init() {
+  public LayoutBox getContentBox() {
+    return new Box(this, CONTENT);
+  }
+
+  @Override
+  public LayoutBoxFrame getPaddingBox() {
+    return new Frame(this, PADDING);
   }
 
   public LayoutBoxFrame getAdditionalPadding() {
-    return myAdditionalPadding;
+    return new Frame(this, ADDITIONAL_PADDING);
   }
 
   public LayoutBoxFrame getBracketsBox() {
-    return myBracketsBox;
+    return new Frame(this, BRACKETS);
+  }
+
+  @Override
+  public LayoutBoxFrame getBorderBox() {
+    return new Frame(this, BORDER);
+  }
+
+  @Override
+  public LayoutBoxFrame getMarginBox() {
+    return new Frame(this, MARGIN);
   }
 
   public void readSync() {
     boolean bracketsEnabled = (myEditorCell instanceof EditorCell_Basic ? ((EditorCell_Basic) myEditorCell).isDrawBrackets() : false);
-    myBracketsBox.setLeftSize((bracketsEnabled ? BRACKET_WIDTH : 0));
-    myBracketsBox.setRightSize((bracketsEnabled ? BRACKET_WIDTH : 0));
+    setFrameSize(BRACKETS, LEFT, (bracketsEnabled ? BRACKET_WIDTH : 0));
+    setFrameSize(BRACKETS, RIGHT, (bracketsEnabled ? BRACKET_WIDTH : 0));
 
-    int leftPad = myEditorCell.getLeftGap() - getAdditionalPadding().getLeftSize();
-    int rightPad = myEditorCell.getRightGap() - getAdditionalPadding().getRightSize();
+    int leftPad = myEditorCell.getLeftGap() - getFrameSize(ADDITIONAL_PADDING, LEFT);
+    int rightPad = myEditorCell.getRightGap() - getFrameSize(ADDITIONAL_PADDING, RIGHT);
     if (leftPad < 0) {
-      LayoutBoxFrameExtensions.addLeftSize(getAdditionalPadding(), leftPad);
+      setFrameSize(ADDITIONAL_PADDING, LEFT, getFrameSize(ADDITIONAL_PADDING, LEFT) + leftPad);
       leftPad = 0;
     }
     if (rightPad < 0) {
-      LayoutBoxFrameExtensions.addRightSize(getAdditionalPadding(), rightPad);
+      setFrameSize(ADDITIONAL_PADDING, RIGHT, getFrameSize(ADDITIONAL_PADDING, RIGHT) + rightPad);
       rightPad = 0;
     }
-    getPaddingBox().setLeftSize(leftPad);
-    getPaddingBox().setRightSize(rightPad);
+    setFrameSize(PADDING, LEFT, leftPad);
+    setFrameSize(PADDING, RIGHT, rightPad);
 
     int width = myEditorCell.getWidth();
     int height = myEditorCell.getHeight();
-    if (width < LayoutBoxExtensions.getTotalFrameSizeHorizontal(getBorderBox().getInnerBox())) {
-      getAdditionalPadding().setLeftSize(0);
-      getAdditionalPadding().setRightSize(0);
+    if (width < getTotalFrameSize(BRACKETS, LEFT) + getTotalFrameSize(BRACKETS, RIGHT)) {
+      setFrameSize(ADDITIONAL_PADDING, LEFT, 0);
+      setFrameSize(ADDITIONAL_PADDING, RIGHT, 0);
     }
-    if (height < LayoutBoxExtensions.getTotalFrameSizeVertical(getBorderBox().getInnerBox())) {
-      getAdditionalPadding().setTopSize(0);
-      getAdditionalPadding().setBottomSize(0);
+    if (height < getTotalFrameSize(BRACKETS, TOP) + getTotalFrameSize(BRACKETS, BOTTOM)) {
+      setFrameSize(ADDITIONAL_PADDING, TOP, 0);
+      setFrameSize(ADDITIONAL_PADDING, BOTTOM, 0);
     }
-    width = Math.max(width, LayoutBoxExtensions.getTotalFrameSizeHorizontal(getBorderBox().getInnerBox()));
-    height = Math.max(height, LayoutBoxExtensions.getTotalFrameSizeVertical(getBorderBox().getInnerBox()));
-    getBorderBox().getInnerBox().setSize(width, height);
+    setWidth(BRACKETS, Math.max(width, getTotalFrameSize(BRACKETS, LEFT) + getTotalFrameSize(BRACKETS, RIGHT)));
+    setHeight(BRACKETS, Math.max(height, getTotalFrameSize(BRACKETS, TOP) + getTotalFrameSize(BRACKETS, BOTTOM)));
 
-    getBorderBox().getInnerBox().setX(myEditorCell.getX());
-    getBorderBox().getInnerBox().setY(myEditorCell.getY());
-    getBorderBox().getInnerBox().setAscent(myEditorCell.getAscent());
+    setX(BRACKETS, myEditorCell.getX());
+    setY(BRACKETS, myEditorCell.getY());
+    setAscent(BRACKETS, myEditorCell.getAscent());
 
     // The default behavior of MPS is not to reserve any space for the border and let it overlap
     // That's why we let them overlap here by one pixel.
-    getBorderBox().setLeftSize(Math.max(0, LayoutStylesUtil.getLeftBorderSize(myEditorCell) - 1));
-    getBorderBox().setRightSize(Math.max(0, LayoutStylesUtil.getRightBorderSize(myEditorCell) - 1));
-    getBorderBox().setTopSize(Math.max(0, LayoutStylesUtil.getTopBorderSize(myEditorCell) - 1));
-    getBorderBox().setBottomSize(Math.max(0, LayoutStylesUtil.getBottomBorderSize(myEditorCell) - 1));
+    setFrameSize(BORDER, LEFT, Math.max(0, LayoutStylesUtil.getLeftBorderSize(myEditorCell) - 1));
+    setFrameSize(BORDER, RIGHT, Math.max(0, LayoutStylesUtil.getRightBorderSize(myEditorCell) - 1));
+    setFrameSize(BORDER, TOP, Math.max(0, LayoutStylesUtil.getTopBorderSize(myEditorCell) - 1));
+    setFrameSize(BORDER, BOTTOM, Math.max(0, LayoutStylesUtil.getBottomBorderSize(myEditorCell) - 1));
   }
 
   public void readSyncPosition() {
-    getBorderBox().getInnerBox().setX(myEditorCell.getX());
-    getBorderBox().getInnerBox().setY(myEditorCell.getY());
+    setX(BRACKETS, myEditorCell.getX());
+    setY(BRACKETS, myEditorCell.getY());
   }
 
   public void writeSync(boolean useMove) {
-    myEditorCell.setLeftGap(getPaddingBox().getLeftSize() + getAdditionalPadding().getLeftSize());
-    myEditorCell.setRightGap(getPaddingBox().getRightSize() + getAdditionalPadding().getRightSize());
-    myEditorCell.setWidth(getBorderBox().getInnerBox().getWidth());
-    myEditorCell.setHeight(getBorderBox().getInnerBox().getHeight());
+    myEditorCell.setLeftGap(getFrameSize(PADDING, LEFT) + getFrameSize(ADDITIONAL_PADDING, LEFT));
+    myEditorCell.setRightGap(getFrameSize(PADDING, RIGHT) + getFrameSize(ADDITIONAL_PADDING, RIGHT));
+    myEditorCell.setWidth(getWidth(BRACKETS));
+    myEditorCell.setHeight(getHeight(BRACKETS));
     if (useMove) {
-      myEditorCell.moveTo(getBorderBox().getInnerBox().getX(), getBorderBox().getInnerBox().getY());
+      myEditorCell.moveTo(getX(BRACKETS), getY(BRACKETS));
     } else {
-      myEditorCell.setX(getBorderBox().getInnerBox().getX());
-      myEditorCell.setY(getBorderBox().getInnerBox().getY());
+      myEditorCell.setX(getX(BRACKETS));
+      myEditorCell.setY(getY(BRACKETS));
     }
     if (myEditorCell instanceof EditorCell_Collection) {
-      ((EditorCell_Collection) myEditorCell).setAscent(getBorderBox().getInnerBox().getAscent());
-      ((EditorCell_Collection) myEditorCell).setDescent(getBorderBox().getInnerBox().getDescent());
+      ((EditorCell_Collection) myEditorCell).setAscent(getAscent(BRACKETS));
+      ((EditorCell_Collection) myEditorCell).setDescent(getDescent(BRACKETS));
     }
   }
 
+  private int getFrameSize(int box, int side) {
+    return ((myFrameSizes == null ? 0 : myFrameSizes[4 * (box - 1) + side]));
+  }
+
+  private int getTotalFrameSize(int box, int side) {
+    // The sizes of the frames up to the box on one side
+    if (myFrameSizes == null) {
+      return 0;
+    }
+    int total = 0;
+    for (int frame = PADDING; frame <= box; frame++) {
+      total += myFrameSizes[4 * (frame - 1) + side];
+    }
+    return total;
+  }
+
+  private void setFrameSize(int box, int side, int size) {
+    if (size < 0) {
+      throw new IllegalArgumentException(size + " < 0");
+    }
+    int delta = size - getFrameSize(box, side);
+    if (delta == 0) {
+      return;
+    }
+    if (myFrameSizes == null) {
+      myFrameSizes = new int[4 * MARGIN];
+    }
+    myFrameSizes[4 * (box - 1) + side] = size;
+    if (size == 0 && areAllZero(myFrameSizes)) {
+      myFrameSizes = null;
+    }
+    if (myListener == null) {
+      return;
+    }
+    if (side == LEFT) {
+      myListener.xChanged(-delta);
+      myListener.widthChanged(delta);
+    } else if (side == RIGHT) {
+      myListener.widthChanged(delta);
+    } else if (side == TOP) {
+      myListener.yChanged(-delta);
+      myListener.heightChanged(delta);
+    } else {
+      myListener.heightChanged(delta);
+      myListener.descentChanged(delta);
+    }
+  }
+
+  private static boolean areAllZero(int[] values) {
+    for (int i = 0; i < values.length; i++) {
+      if (values[i] != 0) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  private int getX(int box) {
+    return myX - getTotalFrameSize(box, LEFT);
+  }
+
+  private int getY(int box) {
+    return myY - getTotalFrameSize(box, TOP);
+  }
+
+  private int getWidth(int box) {
+    return myWidth + getTotalFrameSize(box, LEFT) + getTotalFrameSize(box, RIGHT);
+  }
+
+  private int getHeight(int box) {
+    return myHeight + getTotalFrameSize(box, TOP) + getTotalFrameSize(box, BOTTOM);
+  }
+
+  private int getDescent(int box) {
+    return myDescent + getTotalFrameSize(box, BOTTOM);
+  }
+
+  private int getAscent(int box) {
+    return getHeight(box) - getDescent(box);
+  }
+
+  private void setX(int box, int x) {
+    int delta = x + getTotalFrameSize(box, LEFT) - myX;
+    if (delta == 0) {
+      return;
+    }
+    myX += delta;
+    if (myListener != null) {
+      myListener.xChanged(delta);
+    }
+  }
+
+  private void setY(int box, int y) {
+    int delta = y + getTotalFrameSize(box, TOP) - myY;
+    if (delta == 0) {
+      return;
+    }
+    myY += delta;
+    if (myListener != null) {
+      myListener.yChanged(delta);
+    }
+  }
+
+  private void setWidth(int box, int width) {
+    int contentWidth = width - getTotalFrameSize(box, LEFT) - getTotalFrameSize(box, RIGHT);
+    if (width < 0 || contentWidth < 0) {
+      throw new IllegalArgumentException(((width < 0 ? width : contentWidth)) + " < 0");
+    }
+    int delta = contentWidth - myWidth;
+    if (delta == 0) {
+      return;
+    }
+    myWidth = contentWidth;
+    if (myListener != null) {
+      myListener.widthChanged(delta);
+    }
+  }
+
+  private void setHeight(int box, int height) {
+    int contentHeight = height - getTotalFrameSize(box, TOP) - getTotalFrameSize(box, BOTTOM);
+    if (height < 0 || contentHeight < 0) {
+      throw new IllegalArgumentException(((height < 0 ? height : contentHeight)) + " < 0");
+    }
+    int delta = contentHeight - myHeight;
+    if (delta == 0) {
+      return;
+    }
+    myHeight = contentHeight;
+    if (myListener != null) {
+      myListener.heightChanged(delta);
+    }
+  }
+
+  private void setDescent(int box, int descent) {
+    setContentDescent(descent - getTotalFrameSize(box, BOTTOM));
+  }
+
+  private void setAscent(int box, int ascent) {
+    setContentDescent(myHeight - (ascent - getTotalFrameSize(box, TOP)));
+  }
+
+  private void setContentDescent(int descent) {
+    int delta = descent - myDescent;
+    if (delta == 0) {
+      return;
+    }
+    myDescent = descent;
+    if (myListener != null) {
+      myListener.descentChanged(delta);
+    }
+  }
+
+  private static LayoutBox getBox(EditorCellBoxModel model, int box) {
+    return ((box == CONTENT ? new Box(model, box) : new Frame(model, box)));
+  }
+
   @Override
-  public DefaultBoxModel clone() {
-    EditorCellBoxModel clone = ((EditorCellBoxModel) super.clone());
-    clone.myMarginBox = myMarginBox.clone();
-    clone.myBorderBox = ((LayoutBoxFrame) clone.myMarginBox.getInnerBox());
-    clone.myBracketsBox = ((LayoutBoxFrame) clone.myBorderBox.getInnerBox());
-    clone.myAdditionalPadding = ((LayoutBoxFrame) clone.myBracketsBox.getInnerBox());
-    clone.myPaddingBox = ((LayoutBoxFrame) clone.myAdditionalPadding.getInnerBox());
-    clone.myContentBox = clone.myPaddingBox.getInnerBox();
-    return clone;
+  public EditorCellBoxModel clone() {
+    try {
+      EditorCellBoxModel clone = ((EditorCellBoxModel) super.clone());
+      clone.myListener = null;
+      if (myFrameSizes != null) {
+        clone.myFrameSizes = Arrays.copyOf(myFrameSizes, myFrameSizes.length);
+      }
+      return clone;
+    } catch (CloneNotSupportedException e) {
+      throw new RuntimeException(e);
+    }
   }
 
   @Override
@@ -142,24 +334,161 @@ public class EditorCellBoxModel extends DefaultBoxModel implements BoxModel {
     }
 
     EditorCellBoxModel that = (EditorCellBoxModel) o;
-    if ((myMarginBox != null ? !(myMarginBox.equals(that.myMarginBox)) : that.myMarginBox != null)) {
-      return false;
-    }
-    if ((myEditorCell != null ? !(myEditorCell.equals(that.myEditorCell)) : that.myEditorCell != null)) {
-      return false;
-    }
-
-    return true;
+    return myX == that.myX && myY == that.myY && myWidth == that.myWidth && myHeight == that.myHeight && myDescent == that.myDescent && Arrays.equals(myFrameSizes, that.myFrameSizes) && Objects.equals(myEditorCell, that.myEditorCell);
   }
 
   @Override
   public int hashCode() {
-    int result = 0;
-    result = 31 * result + ((myMarginBox != null ? ((Object) myMarginBox).hashCode() : 0));
-    result = 31 * result + ((myEditorCell != null ? ((Object) myEditorCell).hashCode() : 0));
+    int result = myX;
+    result = 31 * result + myY;
+    result = 31 * result + myWidth;
+    result = 31 * result + myHeight;
+    result = 31 * result + myDescent;
+    result = 31 * result + Arrays.hashCode(myFrameSizes);
+    result = 31 * result + Objects.hashCode(myEditorCell);
     return result;
   }
-  private static <T> T as_rhf012_a0a0a3(Object o, Class<T> type) {
+
+  /**
+   * A box of the model, which it reads and writes. It is created on each request: keeping the boxes would cost a cell more than the model itself. 
+   */
+  private static class Box extends AbstractLayoutBox {
+    protected final EditorCellBoxModel myModel;
+    protected final int myBox;
+
+    public Box(EditorCellBoxModel model, int box) {
+      myModel = model;
+      myBox = box;
+    }
+
+    @Override
+    public int getX() {
+      return myModel.getX(myBox);
+    }
+    @Override
+    public int getY() {
+      return myModel.getY(myBox);
+    }
+    @Override
+    public int getWidth() {
+      return myModel.getWidth(myBox);
+    }
+    @Override
+    public int getHeight() {
+      return myModel.getHeight(myBox);
+    }
+    @Override
+    public int getAscent() {
+      return myModel.getAscent(myBox);
+    }
+    @Override
+    public int getDescent() {
+      return myModel.getDescent(myBox);
+    }
+    @Override
+    public void setX(int x) {
+      myModel.setX(myBox, x);
+    }
+    @Override
+    public void setY(int y) {
+      myModel.setY(myBox, y);
+    }
+    @Override
+    public void setWidth(int width) {
+      myModel.setWidth(myBox, width);
+    }
+    @Override
+    public void setHeight(int height) {
+      myModel.setHeight(myBox, height);
+    }
+    @Override
+    public void setAscent(int ascent) {
+      myModel.setAscent(myBox, ascent);
+    }
+    @Override
+    public void setDescent(int descent) {
+      myModel.setDescent(myBox, descent);
+    }
+    @Override
+    public void setListener(LayoutBoxListener listener) {
+      if (myBox != MARGIN) {
+        throw new UnsupportedOperationException("Only the margin box has a listener");
+      }
+      myModel.myListener = listener;
+    }
+    @Override
+    public Box clone() {
+      return new Box(myModel.clone(), myBox);
+    }
+    @Override
+    public boolean equals(Object o) {
+      // The same box of the same model
+      return o instanceof Box && ((Box) o).myModel == myModel && ((Box) o).myBox == myBox;
+    }
+    @Override
+    public int hashCode() {
+      return 31 * System.identityHashCode(myModel) + myBox;
+    }
+  }
+
+  private static class Frame extends Box implements LayoutBoxFrame {
+    public Frame(EditorCellBoxModel model, int box) {
+      super(model, box);
+    }
+
+    @Override
+    public int getLeftSize() {
+      return myModel.getFrameSize(myBox, LEFT);
+    }
+    @Override
+    public int getRightSize() {
+      return myModel.getFrameSize(myBox, RIGHT);
+    }
+    @Override
+    public int getTopSize() {
+      return myModel.getFrameSize(myBox, TOP);
+    }
+    @Override
+    public int getBottomSize() {
+      return myModel.getFrameSize(myBox, BOTTOM);
+    }
+    @Override
+    public void setLeftSize(int size) {
+      myModel.setFrameSize(myBox, LEFT, size);
+    }
+    @Override
+    public void setRightSize(int size) {
+      myModel.setFrameSize(myBox, RIGHT, size);
+    }
+    @Override
+    public void setTopSize(int size) {
+      myModel.setFrameSize(myBox, TOP, size);
+    }
+    @Override
+    public void setBottomSize(int size) {
+      myModel.setFrameSize(myBox, BOTTOM, size);
+    }
+    @Override
+    public void setFrameSize(int size) {
+      setLeftSize(size);
+      setRightSize(size);
+      setTopSize(size);
+      setBottomSize(size);
+    }
+    @Override
+    public LayoutBox getInnerBox() {
+      return EditorCellBoxModel.getBox(myModel, myBox - 1);
+    }
+    @Override
+    public void setInnerBox(LayoutBox box) {
+      throw new UnsupportedOperationException("The boxes of a cell are fixed");
+    }
+    @Override
+    public Frame clone() {
+      return new Frame(myModel.clone(), myBox);
+    }
+  }
+  private static <T> T as_rhf012_a0a0a31(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 }

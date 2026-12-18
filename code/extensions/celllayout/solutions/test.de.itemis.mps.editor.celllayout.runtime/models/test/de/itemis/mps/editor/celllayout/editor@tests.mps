@@ -8868,7 +8868,7 @@
       <property role="TrG5h" value="getFirstLineAlignRow" />
       <node concept="3Tm1VV" id="2bkPmS25idy" role="1B3o_S" />
       <node concept="3uibUv" id="2bkPmS25idz" role="3clF45">
-        <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="Row" />
+        <ref role="3uigEE" to="xggr:2jwXzmkq9_F" resolve="ColumnAlignment.Row" />
       </node>
       <node concept="37vLTG" id="2bkPmS25id$" role="3clF46">
         <property role="TrG5h" value="limit" />

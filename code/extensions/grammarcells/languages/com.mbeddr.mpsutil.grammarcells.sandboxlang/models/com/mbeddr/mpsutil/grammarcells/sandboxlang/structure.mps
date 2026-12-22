@@ -1028,5 +1028,46 @@
     <property role="TrG5h" value="TEST_InvertedFlag" />
     <ref role="1TJDcQ" node="4JqtTEfgLJB" resolve="TEST_FlagNextToChild" />
   </node>
+  <node concept="1TIwiD" id="4OX3Fqg8wLI">
+    <property role="EcuMT" value="5565620891764788334" />
+    <property role="TrG5h" value="TEST_OptionalPropertyNextToChild" />
+    <property role="R4oN_" value="optional property right of a single child" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="4OX3Fqg8wLK" role="1TKVEl">
+      <property role="IQ2nx" value="5565620891764788336" />
+      <property role="TrG5h" value="intProperty" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyj" id="4OX3Fqg8wLL" role="1TKVEi">
+      <property role="IQ2ns" value="5565620891764788337" />
+      <property role="20kJfa" value="expr" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="6oKG1kMxn8A" resolve="IExpression" />
+    </node>
+    <node concept="PrWs8" id="4OX3Fqg8wLM" role="PzmwI">
+      <ref role="PrY4T" node="1x69AmkdYA2" resolve="IStatement" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="4OX3Fqg8wLJ">
+    <property role="EcuMT" value="5565620891764788335" />
+    <property role="TrG5h" value="TEST_OptionalPropertyNextToChildList" />
+    <property role="R4oN_" value="optional property right of a child list" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="4OX3Fqg8wLN" role="1TKVEl">
+      <property role="IQ2nx" value="5565620891764788339" />
+      <property role="TrG5h" value="intProperty" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyj" id="4OX3Fqg8wLO" role="1TKVEi">
+      <property role="IQ2ns" value="5565620891764788340" />
+      <property role="20kJfa" value="exprs" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="6oKG1kMxn8A" resolve="IExpression" />
+    </node>
+    <node concept="PrWs8" id="4OX3Fqg8wLP" role="PzmwI">
+      <ref role="PrY4T" node="1x69AmkdYA2" resolve="IStatement" />
+    </node>
+  </node>
 </model>
 

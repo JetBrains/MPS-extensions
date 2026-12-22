@@ -17,6 +17,7 @@ Semantic Versioning and the changes are simply documented in reverse chronologic
 - `com.mbeddr.doc.aspect`: Various improvements to the documentation tool window. It is now called "Language Documentation" to avoid a conflict with the "Documentation" tool window of MPS, follows the selection and the open editors more reliably, no longer reacts to other projects, keeps the selected tab, and opens links on Ctrl/Cmd+click.
 
 ## Added
+
 - `com.mbeddr.doc.aspect`: Public wrapper method `getDocumentationForConcept` is added to `DocumentationAspectHelper`
 
 # November 2026

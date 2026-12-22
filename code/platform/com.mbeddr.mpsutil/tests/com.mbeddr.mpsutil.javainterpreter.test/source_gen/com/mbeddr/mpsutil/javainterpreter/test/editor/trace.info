@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:8a5339ba-74c3-432a-af00-eb2b8a4fc7e4(com.mbeddr.mpsutil.javainterpreter.test.editor)/2216436276257470848">
     <file name="AbstractJavaEvaluation_Editor.java">
-      <node id="2216436276257470848" at="11,79,12,88" concept="6" />
+      <node id="2216436276257470848" at="11,79,12,86" concept="6" />
       <node id="2216436276257470848" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="2216436276257470848" at="11,79,12,88" />
+      <scope id="2216436276257470848" at="11,79,12,86" />
       <scope id="2216436276257470848" at="11,0,14,0">
         <var name="editorContext" id="2216436276257470848" />
         <var name="node" id="2216436276257470848" />
       </scope>
       <unit id="2216436276257470848" at="10,0,15,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_Editor" />
     </file>
-    <file name="AbstractJavaEvaluation_EditorBuilder_a.java">
-      <node id="2216436276257470848" at="35,102,36,19" concept="8" />
+    <file name="AbstractJavaEvaluation_EditorBuilder.java">
+      <node id="2216436276257470848" at="35,100,36,19" concept="8" />
       <node id="2216436276257470848" at="36,19,37,18" concept="1" />
       <node id="2216436276257470848" at="42,26,43,18" concept="6" />
       <node id="2216436276257470848" at="46,39,47,32" concept="6" />
@@ -88,7 +88,7 @@
       <node id="2216436276257470848" at="108,87,111,7" concept="3" />
       <node id="2216436276257470848" at="111,7,114,7" concept="3" />
       <node id="2216436276257470848" at="130,0,133,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="2216436276257470848" at="35,0,39,0" concept="0" trace="AbstractJavaEvaluation_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="2216436276257470848" at="35,0,39,0" concept="0" trace="AbstractJavaEvaluation_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="2216436276257470848" at="79,0,83,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2216436276257470848" at="87,0,91,0" concept="0" trace="expressionSingleRoleHandler_m42qna_b0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="2216436276257470848" at="40,0,45,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -108,7 +108,7 @@
       <scope id="2216436276257470848" at="112,42,113,51" />
       <scope id="2216436276257470848" at="126,17,127,42" />
       <scope id="2216436276257470848" at="130,40,131,31" />
-      <scope id="2216436276257470848" at="35,102,37,18" />
+      <scope id="2216436276257470848" at="35,100,37,18" />
       <scope id="2216436276257470848" at="79,40,81,33">
         <var name="provider" id="2216436276257470848" />
       </scope>
@@ -164,24 +164,24 @@
       <scope id="7019451652828663848" at="69,0,79,0" />
       <scope id="2216436276257470848" at="117,44,128,7" />
       <scope id="2216436276257470848" at="116,0,130,0" />
-      <unit id="2216436276257470848" at="143,0,146,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder_a$LINKS" />
-      <unit id="2216436276257470848" at="83,0,134,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder_a$expressionSingleRoleHandler_m42qna_b0a" />
-      <unit id="2216436276257470848" at="31,0,147,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder_a" />
+      <unit id="2216436276257470848" at="143,0,146,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder$LINKS" />
+      <unit id="2216436276257470848" at="83,0,134,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder$expressionSingleRoleHandler_m42qna_b0a" />
+      <unit id="2216436276257470848" at="31,0,147,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.AbstractJavaEvaluation_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8a5339ba-74c3-432a-af00-eb2b8a4fc7e4(com.mbeddr.mpsutil.javainterpreter.test.editor)/2216436276257648263">
     <file name="JavaStatementListEvaluation_Editor.java">
-      <node id="2216436276257648263" at="11,79,12,93" concept="6" />
+      <node id="2216436276257648263" at="11,79,12,91" concept="6" />
       <node id="2216436276257648263" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="2216436276257648263" at="11,79,12,93" />
+      <scope id="2216436276257648263" at="11,79,12,91" />
       <scope id="2216436276257648263" at="11,0,14,0">
         <var name="editorContext" id="2216436276257648263" />
         <var name="node" id="2216436276257648263" />
       </scope>
       <unit id="2216436276257648263" at="10,0,15,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_Editor" />
     </file>
-    <file name="JavaStatementListEvaluation_EditorBuilder_a.java">
-      <node id="2216436276257648263" at="35,107,36,19" concept="8" />
+    <file name="JavaStatementListEvaluation_EditorBuilder.java">
+      <node id="2216436276257648263" at="35,105,36,19" concept="8" />
       <node id="2216436276257648263" at="36,19,37,18" concept="1" />
       <node id="2216436276257648263" at="42,26,43,18" concept="6" />
       <node id="2216436276257648263" at="46,39,47,32" concept="6" />
@@ -242,7 +242,7 @@
       <node id="2216436276257648263" at="116,87,119,7" concept="3" />
       <node id="2216436276257648263" at="119,7,122,7" concept="3" />
       <node id="2216436276257648263" at="138,0,141,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="2216436276257648263" at="35,0,39,0" concept="0" trace="JavaStatementListEvaluation_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="2216436276257648263" at="35,0,39,0" concept="0" trace="JavaStatementListEvaluation_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="2216436276257648263" at="87,0,91,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2216436276257648263" at="95,0,99,0" concept="0" trace="expressionSingleRoleHandler_cl3ufm_b1a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="2216436276257648263" at="40,0,45,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -262,7 +262,7 @@
       <scope id="2216436276257648263" at="120,42,121,51" />
       <scope id="2216436276257648263" at="134,17,135,42" />
       <scope id="2216436276257648263" at="138,40,139,31" />
-      <scope id="2216436276257648263" at="35,107,37,18" />
+      <scope id="2216436276257648263" at="35,105,37,18" />
       <scope id="2216436276257648263" at="87,40,89,33">
         <var name="provider" id="2216436276257648263" />
       </scope>
@@ -318,9 +318,9 @@
       <scope id="2216436276257648298" at="77,0,87,0" />
       <scope id="2216436276257648263" at="125,44,136,7" />
       <scope id="2216436276257648263" at="124,0,138,0" />
-      <unit id="2216436276257648263" at="143,0,146,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder_a$LINKS" />
-      <unit id="2216436276257648263" at="91,0,142,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder_a$expressionSingleRoleHandler_cl3ufm_b1a" />
-      <unit id="2216436276257648263" at="31,0,147,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder_a" />
+      <unit id="2216436276257648263" at="143,0,146,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder$LINKS" />
+      <unit id="2216436276257648263" at="91,0,142,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder$expressionSingleRoleHandler_cl3ufm_b1a" />
+      <unit id="2216436276257648263" at="31,0,147,0" name="com.mbeddr.mpsutil.javainterpreter.test.editor.JavaStatementListEvaluation_EditorBuilder" />
     </file>
   </root>
 </debug-info>

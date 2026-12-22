@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MyConceptWithCalculatedValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MyConceptWithCalculatedValue_EditorBuilder_a(editorContext, node).createCell();
+    return new MyConceptWithCalculatedValue_EditorBuilder(editorContext, node).createCell();
   }
 }

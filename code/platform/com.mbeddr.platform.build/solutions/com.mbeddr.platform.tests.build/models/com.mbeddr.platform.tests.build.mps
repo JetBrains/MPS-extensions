@@ -58,6 +58,10 @@
         <child id="8618885170173601778" name="tail" index="2Ry0An" />
       </concept>
       <concept id="6647099934206700647" name="jetbrains.mps.build.structure.BuildJavaPlugin" flags="ng" index="10PD9b" />
+      <concept id="7181125477683417252" name="jetbrains.mps.build.structure.BuildExternalLayoutDependency" flags="ng" index="13uUGR">
+        <reference id="7181125477683417255" name="layout" index="13uUGO" />
+        <child id="7181125477683417254" name="artifacts" index="13uUGP" />
+      </concept>
       <concept id="7389400916848050060" name="jetbrains.mps.build.structure.BuildLayout_NamedContainer" flags="ng" index="3981dR">
         <child id="4380385936562148502" name="containerName" index="Nbhlr" />
       </concept>
@@ -254,6 +258,12 @@
     <node concept="2sgV4H" id="7eF9rfAnzUL" role="1l3spa">
       <ref role="1l3spb" to="ffeo:3IKDaVZmzS6" resolve="mps" />
       <node concept="398BVA" id="7eF9rfAnzUM" role="2JcizS">
+        <ref role="398BVh" node="7eF9rfAnzTR" resolve="mps.home" />
+      </node>
+    </node>
+    <node concept="13uUGR" id="3d6LUEXzjeg" role="1l3spa">
+      <ref role="13uUGO" to="ffeo:6eCuTcwOnJO" resolve="IDEA" />
+      <node concept="398BVA" id="3d6LUEXzjlJ" role="13uUGP">
         <ref role="398BVh" node="7eF9rfAnzTR" resolve="mps.home" />
       </node>
     </node>
@@ -3850,81 +3860,6 @@
             </node>
           </node>
           <node concept="3qWCbU" id="E0fxGqltpC" role="3LXTna">
-            <property role="3qWCbO" value="icons/**, resources/**" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1E1JtD" id="E0fxGqluDq" role="3989C9">
-      <property role="BnDLt" value="true" />
-      <property role="TrG5h" value="com.mbeddr.mpsutil.logicalChild.sandbox" />
-      <property role="3LESm3" value="286e2375-00e3-4042-b083-84873dd623be" />
-      <node concept="398BVA" id="E0fxGqluDt" role="3LF7KH">
-        <ref role="398BVh" node="E0fxGqls7k" resolve="mbeddr.mpsutil" />
-        <node concept="2Ry0Ak" id="E0fxGqluDx" role="iGT6I">
-          <property role="2Ry0Am" value="languages" />
-          <node concept="2Ry0Ak" id="E0fxGqluD$" role="2Ry0An">
-            <property role="2Ry0Am" value="com.mbeddr.mpsutil.logicalChild.sandbox" />
-            <node concept="2Ry0Ak" id="E0fxGqluDB" role="2Ry0An">
-              <property role="2Ry0Am" value="com.mbeddr.mpsutil.logicalChild.sandbox.mpl" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="E0fxGqluET" role="3bR37C">
-        <node concept="3bR9La" id="E0fxGqluEU" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
-        </node>
-      </node>
-      <node concept="1SiIV0" id="E0fxGqluEV" role="3bR37C">
-        <node concept="3bR9La" id="E0fxGqluEW" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
-        </node>
-      </node>
-      <node concept="1SiIV0" id="E0fxGqluEX" role="3bR37C">
-        <node concept="3bR9La" id="E0fxGqluEY" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
-        </node>
-      </node>
-      <node concept="1BupzO" id="E0fxGqluFa" role="3bR31x">
-        <property role="3ZfqAx" value="models" />
-        <property role="1Hdu6h" value="true" />
-        <property role="1HemKv" value="true" />
-        <node concept="3LXTmp" id="E0fxGqluFb" role="1HemKq">
-          <node concept="398BVA" id="E0fxGqluEZ" role="3LXTmr">
-            <ref role="398BVh" node="E0fxGqls7k" resolve="mbeddr.mpsutil" />
-            <node concept="2Ry0Ak" id="E0fxGqluF0" role="iGT6I">
-              <property role="2Ry0Am" value="languages" />
-              <node concept="2Ry0Ak" id="E0fxGqluF1" role="2Ry0An">
-                <property role="2Ry0Am" value="com.mbeddr.mpsutil.logicalChild.sandbox" />
-                <node concept="2Ry0Ak" id="E0fxGqluF2" role="2Ry0An">
-                  <property role="2Ry0Am" value="models" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3qWCbU" id="E0fxGqluFc" role="3LXTna">
-            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="E0fxGqluFd" role="3bR37C">
-        <node concept="1Busua" id="E0fxGqluFe" role="1SiIV1">
-          <ref role="1Busuk" to="al5i:3lcj7hzsmpl" resolve="com.mbeddr.mpsutil.logicalChild" />
-        </node>
-      </node>
-      <node concept="3rtmxn" id="E0fxGqluGy" role="3bR31x">
-        <node concept="3LXTmp" id="E0fxGqluGz" role="3rtmxm">
-          <node concept="398BVA" id="E0fxGqluG$" role="3LXTmr">
-            <ref role="398BVh" node="E0fxGqls7k" resolve="mbeddr.mpsutil" />
-            <node concept="2Ry0Ak" id="E0fxGqluG_" role="iGT6I">
-              <property role="2Ry0Am" value="languages" />
-              <node concept="2Ry0Ak" id="E0fxGqluGA" role="2Ry0An">
-                <property role="2Ry0Am" value="com.mbeddr.mpsutil.logicalChild.sandbox" />
-              </node>
-            </node>
-          </node>
-          <node concept="3qWCbU" id="E0fxGqluGC" role="3LXTna">
             <property role="3qWCbO" value="icons/**, resources/**" />
           </node>
         </node>

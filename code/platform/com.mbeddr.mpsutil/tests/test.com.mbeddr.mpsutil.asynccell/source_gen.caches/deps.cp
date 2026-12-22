@@ -15,7 +15,7 @@
   <uses module="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" kind="dp" />
   <uses module="0381a253-2986-4e29-bd38-bdda504095e5(com.mbeddr.mpsutil.asynccell)" kind="dp" />
   <uses module="52b81ac7-93fd-4e9e-b972-4995882da6d4(jetbrains.mps.baseLanguage.references.runtime)" kind="rt" />
-  <uses module="63b449db-0918-4a4a-a891-2c430ab133e4(org.junit.junit5)" kind="rt+dp" />
+  <uses module="63b449db-0918-4a4a-a891-2c430ab133e4(org.junit.junit5)" kind="rt" />
   <uses module="9414e29c-0c8d-4bc7-b251-f312597fb993(org.mockito)" kind="dp" />
 </dependenciesRoot>
 

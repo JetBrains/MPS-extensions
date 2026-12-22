@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TestAssessmentResult_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestAssessmentResult_EditorBuilder_a(editorContext, node).createCell();
+    return new TestAssessmentResult_EditorBuilder(editorContext, node).createCell();
   }
 }

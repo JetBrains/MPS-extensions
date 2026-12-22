@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:6d0d00e1-cb29-4a61-a457-d8fa4d30b263(test.assessments.testlang.editor)/7476027418010420434">
     <file name="TestAssessmentQuery_Editor.java">
-      <node id="7476027418010420434" at="11,79,12,85" concept="6" />
+      <node id="7476027418010420434" at="11,79,12,83" concept="6" />
       <node id="7476027418010420434" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7476027418010420434" at="11,79,12,85" />
+      <scope id="7476027418010420434" at="11,79,12,83" />
       <scope id="7476027418010420434" at="11,0,14,0">
         <var name="editorContext" id="7476027418010420434" />
         <var name="node" id="7476027418010420434" />
       </scope>
       <unit id="7476027418010420434" at="10,0,15,0" name="test.assessments.testlang.editor.TestAssessmentQuery_Editor" />
     </file>
-    <file name="TestAssessmentQuery_EditorBuilder_a.java">
-      <node id="7476027418010420434" at="33,99,34,19" concept="8" />
+    <file name="TestAssessmentQuery_EditorBuilder.java">
+      <node id="7476027418010420434" at="33,97,34,19" concept="8" />
       <node id="7476027418010420434" at="34,19,35,18" concept="1" />
       <node id="7476027418010420434" at="40,26,41,18" concept="6" />
       <node id="7476027418010420434" at="44,39,45,32" concept="6" />
@@ -138,7 +138,7 @@
       <node id="7476027418010420434" at="185,0,188,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="7476027418010420434" at="188,0,191,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="7476027418010420434" at="232,96,235,9" concept="3" />
-      <node id="7476027418010420434" at="33,0,37,0" concept="0" trace="TestAssessmentQuery_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7476027418010420434" at="33,0,37,0" concept="0" trace="TestAssessmentQuery_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7476027418010420443" at="60,0,64,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7476027418010420434" at="89,0,93,0" concept="0" trace="resultsToReturnListHandler_ucs0lo_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7476027418010420434" at="94,0,98,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -184,7 +184,7 @@
       <scope id="7476027418010420434" at="188,48,189,47" />
       <scope id="7476027418010420434" at="206,17,207,42" />
       <scope id="7476027418010420434" at="233,34,234,91" />
-      <scope id="7476027418010420434" at="33,99,35,18" />
+      <scope id="7476027418010420434" at="33,97,35,18" />
       <scope id="7476027418010420443" at="60,42,62,22">
         <var name="editorCell" id="7476027418010420443" />
       </scope>
@@ -285,26 +285,26 @@
         <var name="elementNode" id="7476027418010420434" />
         <var name="isEmptyCell" id="7476027418010420434" />
       </scope>
-      <unit id="7476027418010420434" at="240,0,244,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder_a$LINKS" />
-      <unit id="7476027418010420434" at="245,0,249,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder_a$CONCEPTS" />
-      <unit id="7476027418010420434" at="85,0,152,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder_a$resultsToReturnListHandler_ucs0lo_c0" />
-      <unit id="7476027418010420434" at="172,0,239,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder_a$summariesToReturnListHandler_ucs0lo_e0" />
-      <unit id="7476027418010420434" at="29,0,250,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder_a" />
+      <unit id="7476027418010420434" at="240,0,244,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder$LINKS" />
+      <unit id="7476027418010420434" at="245,0,249,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder$CONCEPTS" />
+      <unit id="7476027418010420434" at="85,0,152,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder$resultsToReturnListHandler_ucs0lo_c0" />
+      <unit id="7476027418010420434" at="172,0,239,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder$summariesToReturnListHandler_ucs0lo_e0" />
+      <unit id="7476027418010420434" at="29,0,250,0" name="test.assessments.testlang.editor.TestAssessmentQuery_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:6d0d00e1-cb29-4a61-a457-d8fa4d30b263(test.assessments.testlang.editor)/7476027418010420493">
     <file name="TestAssessmentResult_Editor.java">
-      <node id="7476027418010420493" at="11,79,12,86" concept="6" />
+      <node id="7476027418010420493" at="11,79,12,84" concept="6" />
       <node id="7476027418010420493" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7476027418010420493" at="11,79,12,86" />
+      <scope id="7476027418010420493" at="11,79,12,84" />
       <scope id="7476027418010420493" at="11,0,14,0">
         <var name="editorContext" id="7476027418010420493" />
         <var name="node" id="7476027418010420493" />
       </scope>
       <unit id="7476027418010420493" at="10,0,15,0" name="test.assessments.testlang.editor.TestAssessmentResult_Editor" />
     </file>
-    <file name="TestAssessmentResult_EditorBuilder_a.java">
-      <node id="7476027418010420493" at="32,100,33,19" concept="8" />
+    <file name="TestAssessmentResult_EditorBuilder.java">
+      <node id="7476027418010420493" at="32,98,33,19" concept="8" />
       <node id="7476027418010420493" at="33,19,34,18" concept="1" />
       <node id="7476027418010420493" at="39,26,40,18" concept="6" />
       <node id="7476027418010420493" at="43,39,44,32" concept="6" />
@@ -358,7 +358,7 @@
       <node id="7476027418010420493" at="119,0,120,0" concept="7" trace="PropertyAttribute$Gb" />
       <node id="7476027418010420493" at="29,0,31,0" concept="2" trace="myNode" />
       <node id="7476027418010420493" at="43,0,46,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7476027418010420493" at="32,0,36,0" concept="0" trace="TestAssessmentResult_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7476027418010420493" at="32,0,36,0" concept="0" trace="TestAssessmentResult_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7476027418010420493" at="37,0,42,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7476027418010420508" at="75,208,80,24" concept="3" />
       <node id="7476027418010420532" at="102,208,107,24" concept="3" />
@@ -373,7 +373,7 @@
       <scope id="7476027418010420493" at="43,39,44,32" />
       <scope id="7476027418010420508" at="81,15,82,40" />
       <scope id="7476027418010420532" at="108,15,109,40" />
-      <scope id="7476027418010420493" at="32,100,34,18" />
+      <scope id="7476027418010420493" at="32,98,34,18" />
       <scope id="7476027418010420508" at="76,74,78,145">
         <var name="manager" id="7476027418010420508" />
       </scope>
@@ -414,24 +414,24 @@
       <scope id="7476027418010420532" at="91,41,110,5" />
       <scope id="7476027418010420508" at="64,0,85,0" />
       <scope id="7476027418010420532" at="91,0,112,0" />
-      <unit id="7476027418010420493" at="118,0,121,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder_a$CONCEPTS" />
-      <unit id="7476027418010420493" at="113,0,117,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder_a$PROPS" />
-      <unit id="7476027418010420493" at="28,0,122,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder_a" />
+      <unit id="7476027418010420493" at="118,0,121,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder$CONCEPTS" />
+      <unit id="7476027418010420493" at="113,0,117,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder$PROPS" />
+      <unit id="7476027418010420493" at="28,0,122,0" name="test.assessments.testlang.editor.TestAssessmentResult_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:6d0d00e1-cb29-4a61-a457-d8fa4d30b263(test.assessments.testlang.editor)/7476027418010509403">
     <file name="TestAssessmentSummary_Editor.java">
-      <node id="7476027418010509403" at="11,79,12,87" concept="6" />
+      <node id="7476027418010509403" at="11,79,12,85" concept="6" />
       <node id="7476027418010509403" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7476027418010509403" at="11,79,12,87" />
+      <scope id="7476027418010509403" at="11,79,12,85" />
       <scope id="7476027418010509403" at="11,0,14,0">
         <var name="editorContext" id="7476027418010509403" />
         <var name="node" id="7476027418010509403" />
       </scope>
       <unit id="7476027418010509403" at="10,0,15,0" name="test.assessments.testlang.editor.TestAssessmentSummary_Editor" />
     </file>
-    <file name="TestAssessmentSummary_EditorBuilder_a.java">
-      <node id="7476027418010509403" at="29,101,30,19" concept="8" />
+    <file name="TestAssessmentSummary_EditorBuilder.java">
+      <node id="7476027418010509403" at="29,99,30,19" concept="8" />
       <node id="7476027418010509403" at="30,19,31,18" concept="1" />
       <node id="7476027418010509403" at="36,26,37,18" concept="6" />
       <node id="7476027418010509403" at="40,39,41,30" concept="6" />
@@ -455,7 +455,7 @@
       <node id="7476027418010509403" at="73,0,74,0" concept="7" trace="PropertyAttribute$Gb" />
       <node id="7476027418010509403" at="26,0,28,0" concept="2" trace="myNode" />
       <node id="7476027418010509403" at="40,0,43,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7476027418010509403" at="29,0,33,0" concept="0" trace="TestAssessmentSummary_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7476027418010509403" at="29,0,33,0" concept="0" trace="TestAssessmentSummary_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7476027418010509403" at="34,0,39,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7476027418010509405" at="57,208,62,24" concept="3" />
       <node id="7476027418010509405" at="45,39,65,5" concept="9" />
@@ -463,7 +463,7 @@
       <scope id="7476027418010509403" at="36,26,37,18" />
       <scope id="7476027418010509403" at="40,39,41,30" />
       <scope id="7476027418010509405" at="63,15,64,40" />
-      <scope id="7476027418010509403" at="29,101,31,18" />
+      <scope id="7476027418010509403" at="29,99,31,18" />
       <scope id="7476027418010509405" at="58,74,60,145">
         <var name="manager" id="7476027418010509405" />
       </scope>
@@ -481,9 +481,9 @@
       </scope>
       <scope id="7476027418010509405" at="44,41,65,5" />
       <scope id="7476027418010509405" at="44,0,67,0" />
-      <unit id="7476027418010509403" at="68,0,71,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder_a$PROPS" />
-      <unit id="7476027418010509403" at="72,0,75,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder_a$CONCEPTS" />
-      <unit id="7476027418010509403" at="25,0,76,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder_a" />
+      <unit id="7476027418010509403" at="68,0,71,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder$PROPS" />
+      <unit id="7476027418010509403" at="72,0,75,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder$CONCEPTS" />
+      <unit id="7476027418010509403" at="25,0,76,0" name="test.assessments.testlang.editor.TestAssessmentSummary_EditorBuilder" />
     </file>
   </root>
 </debug-info>

@@ -15,17 +15,17 @@
   </root>
   <root nodeRef="r:df6ec2c5-8d06-4c02-8ef4-ee862fabaabd(test.ts.mpsutil.multilingual.editor.sandbox.editor)/4912572611775891284">
     <file name="TestMultilingualEditorConcept_Editor.java">
-      <node id="4912572611775891284" at="11,79,12,95" concept="5" />
+      <node id="4912572611775891284" at="11,79,12,93" concept="5" />
       <node id="4912572611775891284" at="11,0,14,0" concept="3" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4912572611775891284" at="11,79,12,95" />
+      <scope id="4912572611775891284" at="11,79,12,93" />
       <scope id="4912572611775891284" at="11,0,14,0">
         <var name="editorContext" id="4912572611775891284" />
         <var name="node" id="4912572611775891284" />
       </scope>
       <unit id="4912572611775891284" at="10,0,15,0" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_Editor" />
     </file>
-    <file name="TestMultilingualEditorConcept_EditorBuilder_a.java">
-      <node id="4912572611775891284" at="28,109,29,19" concept="7" />
+    <file name="TestMultilingualEditorConcept_EditorBuilder.java">
+      <node id="4912572611775891284" at="28,107,29,19" concept="7" />
       <node id="4912572611775891284" at="29,19,30,18" concept="1" />
       <node id="4912572611775891284" at="35,26,36,18" concept="5" />
       <node id="4912572611775891284" at="39,39,40,32" concept="5" />
@@ -57,7 +57,7 @@
       <node id="4912572611775891284" at="25,0,27,0" concept="2" trace="myNode" />
       <node id="4912572611775891284" at="39,0,42,0" concept="3" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4912572611775896718" at="54,0,57,0" concept="3" trace="getText#()Ljava/lang/String;" />
-      <node id="4912572611775891284" at="28,0,32,0" concept="0" trace="TestMultilingualEditorConcept_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4912572611775891284" at="28,0,32,0" concept="0" trace="TestMultilingualEditorConcept_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4912572611775891284" at="33,0,38,0" concept="3" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4912572611775896718" at="52,54,57,15" concept="4" />
       <node id="4912572611776069636" at="68,0,73,0" concept="3" trace="getText#()Ljava/lang/String;" />
@@ -68,7 +68,7 @@
       <scope id="4912572611775891284" at="35,26,36,18" />
       <scope id="4912572611775891284" at="39,39,40,32" />
       <scope id="4912572611775896718" at="54,31,55,231" />
-      <scope id="4912572611775891284" at="28,109,30,18" />
+      <scope id="4912572611775891284" at="28,107,30,18" />
       <scope id="4912572611775891284" at="39,0,42,0" />
       <scope id="4912572611775896718" at="54,0,57,0" />
       <scope id="4912572611776069636" at="68,31,71,216">
@@ -94,9 +94,9 @@
         <var name="style" id="4912572611776069636" />
       </scope>
       <scope id="4912572611776069636" at="66,0,82,0" />
-      <unit id="4912572611775896718" at="53,88,57,5" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder_a$1" />
-      <unit id="4912572611776069636" at="67,88,73,5" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder_a$2" />
-      <unit id="4912572611775891284" at="24,0,83,0" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder_a" />
+      <unit id="4912572611775896718" at="53,88,57,5" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder$1" />
+      <unit id="4912572611776069636" at="67,88,73,5" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder$2" />
+      <unit id="4912572611775891284" at="24,0,83,0" name="test.ts.mpsutil.multilingual.editor.sandbox.editor.TestMultilingualEditorConcept_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:df6ec2c5-8d06-4c02-8ef4-ee862fabaabd(test.ts.mpsutil.multilingual.editor.sandbox.editor)/4912572611775894971">

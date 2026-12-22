@@ -55,8 +55,8 @@ public class ModelMergerTestLang2_Test extends BaseTransformationTest {
     public void test_checkCorrectOrderInListMerge2() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        SModel modelR = TestUtil.makeTempModelFrom(getAnnotatedNode("testSource"));
-        SModel modelL = TestUtil.makeTempModelFrom(getAnnotatedNode("testDestination"));
+        SModel modelR = TestUtil.makeTempModelFrom(myProject, getAnnotatedNode("testSource"));
+        SModel modelL = TestUtil.makeTempModelFrom(myProject, getAnnotatedNode("testDestination"));
         SNodeId IdDestination = getAnnotatedNode("testDestination").getNodeId();
 
         SModel modelOut = ModelMergingRunner.run(TestUtil.modelMergeFrom(myProject, new SNodePointer("r:ad43588a-311a-46ff-a2ec-5f0fed1527d9(de.itemis.model.merge.test.plugin)", "3149713039105731378")), ((SModel) modelL), ((SModel) modelR));

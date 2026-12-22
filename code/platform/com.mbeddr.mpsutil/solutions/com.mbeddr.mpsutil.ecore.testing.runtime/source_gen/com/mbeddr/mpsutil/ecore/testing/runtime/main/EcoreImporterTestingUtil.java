@@ -64,7 +64,7 @@ public class EcoreImporterTestingUtil {
   }
 
   public List<NodeDifference> getDifferences(String ecoreFileName, SModel expectedModel) {
-    SModel importedModel = TemporaryModels.getInstance().create(true, TempModuleOptions.forDefaultModule());
+    SModel importedModel = TemporaryModels.getInstance().createReadOnly(TempModuleOptions.nonReloadableModule(expectedModel.getRepository()));
     EcoreTestingImporter testImporter = new EcoreTestingImporter(importedModel, ecoreFileName);
     testImporter.importEcoreModel();
     calculateDifferences(expectedModel, importedModel);

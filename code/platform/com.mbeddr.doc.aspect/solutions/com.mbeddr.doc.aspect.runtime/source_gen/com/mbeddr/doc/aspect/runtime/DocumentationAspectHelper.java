@@ -133,6 +133,21 @@ public class DocumentationAspectHelper {
     return (result.isEmpty() ? null : result.get());
   }
 
+
+  /**
+   * Returns the documentation node for the given concept, ignoring any
+   * ancestor's overrideChildren setting. Results are cached.
+   * Must be called inside a read action on the repository.
+   * 
+   * @param repository the repository used to look up documentation
+   * @param concept the concept to find documentation for
+   * @return the documentation node, or null if none is found
+   */
+  public static SNode getDocumentationForConcept(@NotNull final SRepository repository, @NotNull final SAbstractConcept concept) {
+    repository.getModelAccess().checkReadAccess();
+    return getDocForConceptCached(repository, concept, null);
+  }
+
   /**
    * Check if a given cache entry (i.e., a documentation node) is still valid.
    * 

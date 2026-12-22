@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NodeWithLogicalChildren_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NodeWithLogicalChildren_EditorBuilder_a(editorContext, node).createCell();
+    return new NodeWithLogicalChildren_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new NodeWithLogicalChildren_InspectorBuilder_a(editorContext, node).createCell();
+    return new NodeWithLogicalChildren_InspectorBuilder(editorContext, node).createCell();
   }
 }

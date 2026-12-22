@@ -96,7 +96,7 @@
           <greater-priority-mapping>
             <generator generatorUID="955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)" />
             <external-mapping>
-              <mapping-node modelUID="r:86e5b406-daab-41a3-9a8d-885e22836214(main@generator)" nodeID="9155712576884065731" />
+              <mapping-node modelUID="r:86e5b406-daab-41a3-9a8d-885e22836214(de.q60.mps.shadowmodels.transformation.generator.template.main@generator)" nodeID="9155712576884065731" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>
@@ -110,7 +110,7 @@
           <greater-priority-mapping>
             <generator generatorUID="955dd3a2-1de0-4112-a787-7f8bf705c64d(de.q60.mps.shadowmodels.transformation#6069004802150030167)" />
             <external-mapping>
-              <mapping-node modelUID="r:86e5b406-daab-41a3-9a8d-885e22836214(main@generator)" nodeID="6069004802150030168" />
+              <mapping-node modelUID="r:86e5b406-daab-41a3-9a8d-885e22836214(de.q60.mps.shadowmodels.transformation.generator.template.main@generator)" nodeID="6069004802150030168" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>

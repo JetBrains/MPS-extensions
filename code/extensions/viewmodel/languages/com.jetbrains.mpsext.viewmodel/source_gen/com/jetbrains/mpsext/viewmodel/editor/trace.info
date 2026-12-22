@@ -18,17 +18,17 @@
   </root>
   <root nodeRef="r:76a93383-9b61-40bb-b854-224a85e29067(com.jetbrains.mpsext.viewmodel.editor)/5871421566340150714">
     <file name="ViewModelDeclaration_Editor.java">
-      <node id="5871421566340150714" at="11,79,12,86" concept="6" />
+      <node id="5871421566340150714" at="11,79,12,84" concept="6" />
       <node id="5871421566340150714" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5871421566340150714" at="11,79,12,86" />
+      <scope id="5871421566340150714" at="11,79,12,84" />
       <scope id="5871421566340150714" at="11,0,14,0">
         <var name="editorContext" id="5871421566340150714" />
         <var name="node" id="5871421566340150714" />
       </scope>
       <unit id="5871421566340150714" at="10,0,15,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_Editor" />
     </file>
-    <file name="ViewModelDeclaration_EditorBuilder_a.java">
-      <node id="5871421566340150714" at="32,100,33,19" concept="9" />
+    <file name="ViewModelDeclaration_EditorBuilder.java">
+      <node id="5871421566340150714" at="32,98,33,19" concept="9" />
       <node id="5871421566340150714" at="33,19,34,18" concept="1" />
       <node id="5871421566340150714" at="39,26,40,18" concept="6" />
       <node id="5871421566340150714" at="43,39,44,32" concept="6" />
@@ -61,7 +61,7 @@
       <node id="5871421566340150714" at="89,0,90,0" concept="8" trace="PropertyAttribute$Gb" />
       <node id="5871421566340150714" at="29,0,31,0" concept="2" trace="myNode" />
       <node id="5871421566340150714" at="43,0,46,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5871421566340150714" at="32,0,36,0" concept="0" trace="ViewModelDeclaration_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5871421566340150714" at="32,0,36,0" concept="0" trace="ViewModelDeclaration_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5871421566340150714" at="37,0,42,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5871421566340150719" at="73,208,78,24" concept="3" />
       <node id="5871421566340150718" at="56,0,62,0" concept="4" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -71,7 +71,7 @@
       <scope id="5871421566340150714" at="39,26,40,18" />
       <scope id="5871421566340150714" at="43,39,44,32" />
       <scope id="5871421566340150719" at="79,15,80,40" />
-      <scope id="5871421566340150714" at="32,100,34,18" />
+      <scope id="5871421566340150714" at="32,98,34,18" />
       <scope id="5871421566340150719" at="74,74,76,145">
         <var name="manager" id="5871421566340150719" />
       </scope>
@@ -97,24 +97,24 @@
       </scope>
       <scope id="5871421566340150719" at="62,41,81,5" />
       <scope id="5871421566340150719" at="62,0,83,0" />
-      <unit id="5871421566340150714" at="84,0,87,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder_a$PROPS" />
-      <unit id="5871421566340150714" at="88,0,91,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder_a$CONCEPTS" />
-      <unit id="5871421566340150714" at="28,0,92,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder_a" />
+      <unit id="5871421566340150714" at="84,0,87,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder$PROPS" />
+      <unit id="5871421566340150714" at="88,0,91,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder$CONCEPTS" />
+      <unit id="5871421566340150714" at="28,0,92,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelDeclaration_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:76a93383-9b61-40bb-b854-224a85e29067(com.jetbrains.mpsext.viewmodel.editor)/5871421566340153310">
     <file name="ViewModelExpression_Editor.java">
-      <node id="5871421566340153310" at="11,79,12,85" concept="6" />
+      <node id="5871421566340153310" at="11,79,12,83" concept="6" />
       <node id="5871421566340153310" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5871421566340153310" at="11,79,12,85" />
+      <scope id="5871421566340153310" at="11,79,12,83" />
       <scope id="5871421566340153310" at="11,0,14,0">
         <var name="editorContext" id="5871421566340153310" />
         <var name="node" id="5871421566340153310" />
       </scope>
       <unit id="5871421566340153310" at="10,0,15,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_Editor" />
     </file>
-    <file name="ViewModelExpression_EditorBuilder_a.java">
-      <node id="5871421566340153310" at="40,99,41,19" concept="9" />
+    <file name="ViewModelExpression_EditorBuilder.java">
+      <node id="5871421566340153310" at="40,97,41,19" concept="9" />
       <node id="5871421566340153310" at="41,19,42,18" concept="1" />
       <node id="5871421566340153310" at="47,26,48,18" concept="6" />
       <node id="5871421566340153310" at="51,39,52,32" concept="6" />
@@ -186,7 +186,7 @@
       <node id="5871421566340153319" at="103,0,105,0" concept="2" trace="myNode" />
       <node id="5871421566340153310" at="51,0,54,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5871421566340153319" at="113,0,116,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5871421566340153310" at="40,0,44,0" concept="0" trace="ViewModelExpression_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5871421566340153310" at="40,0,44,0" concept="0" trace="ViewModelExpression_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5871421566340153310" at="88,0,92,5" concept="3" />
       <node id="5871421566340153310" at="45,0,50,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5871421566340153310" at="95,205,100,22" concept="3" />
@@ -206,7 +206,7 @@
       <scope id="5871421566340153319" at="113,41,114,32" />
       <scope id="5871421566340153319" at="119,28,120,20" />
       <scope id="5871421566340153321" at="140,17,141,42" />
-      <scope id="5871421566340153310" at="40,99,42,18" />
+      <scope id="5871421566340153310" at="40,97,42,18" />
       <scope id="5871421566340153310" at="89,40,91,48" />
       <scope id="5871421566340153310" at="96,73,98,145">
         <var name="manager" id="5871421566340153310" />
@@ -264,12 +264,12 @@
         <var name="referenceLink" id="5871421566340153310" />
       </scope>
       <scope id="5871421566340153310" at="74,0,102,0" />
-      <unit id="5871421566340153310" at="155,0,158,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a$LINKS" />
-      <unit id="5871421566340153310" at="164,0,167,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a$PROPS" />
-      <unit id="5871421566340153310" at="159,0,163,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a$CONCEPTS" />
-      <unit id="5871421566340153310" at="76,42,84,5" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a$1" />
-      <unit id="5871421566340153319" at="102,0,145,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a$Inline_Builder0" />
-      <unit id="5871421566340153310" at="36,0,168,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder_a" />
+      <unit id="5871421566340153310" at="155,0,158,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder$LINKS" />
+      <unit id="5871421566340153310" at="164,0,167,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder$PROPS" />
+      <unit id="5871421566340153310" at="159,0,163,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder$CONCEPTS" />
+      <unit id="5871421566340153310" at="76,42,84,5" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder$1" />
+      <unit id="5871421566340153319" at="102,0,145,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder$Inline_Builder0" />
+      <unit id="5871421566340153310" at="36,0,168,0" name="com.jetbrains.mpsext.viewmodel.editor.ViewModelExpression_EditorBuilder" />
     </file>
   </root>
 </debug-info>

@@ -19,17 +19,17 @@
   </root>
   <root nodeRef="r:1e8ae4a4-b257-48dc-adf5-d9247c76cd2b(com.mbeddr.mpsutil.logicalChild.sandbox.editor)/348029591531368709">
     <file name="RootConcept_Editor.java">
-      <node id="348029591531368709" at="11,79,12,77" concept="7" />
+      <node id="348029591531368709" at="11,79,12,75" concept="7" />
       <node id="348029591531368709" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="348029591531368709" at="11,79,12,77" />
+      <scope id="348029591531368709" at="11,79,12,75" />
       <scope id="348029591531368709" at="11,0,14,0">
         <var name="editorContext" id="348029591531368709" />
         <var name="node" id="348029591531368709" />
       </scope>
       <unit id="348029591531368709" at="10,0,15,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_Editor" />
     </file>
-    <file name="RootConcept_EditorBuilder_a.java">
-      <node id="348029591531368709" at="48,91,49,19" concept="10" />
+    <file name="RootConcept_EditorBuilder.java">
+      <node id="348029591531368709" at="48,89,49,19" concept="10" />
       <node id="348029591531368709" at="49,19,50,18" concept="2" />
       <node id="348029591531368709" at="55,26,56,18" concept="7" />
       <node id="348029591531368709" at="59,39,60,32" concept="7" />
@@ -152,7 +152,7 @@
       <node id="348029591531368709" at="192,0,195,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="348029591531368709" at="195,0,198,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="348029591531368709" at="239,96,242,9" concept="4" />
-      <node id="348029591531368709" at="48,0,52,0" concept="1" trace="RootConcept_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="348029591531368709" at="48,0,52,0" concept="1" trace="RootConcept_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="348029591531831559" at="85,0,89,0" concept="5" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="348029591531368709" at="183,0,187,0" concept="1" trace="childrenListHandler_aw3qer_a3a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="348029591531368709" at="188,0,192,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -191,7 +191,7 @@
       <scope id="348029591531368709" at="195,48,196,49" />
       <scope id="348029591531368709" at="213,17,214,42" />
       <scope id="348029591531368709" at="240,34,241,91" />
-      <scope id="348029591531368709" at="48,91,50,18" />
+      <scope id="348029591531368709" at="48,89,50,18" />
       <scope id="348029591531831559" at="85,42,87,22">
         <var name="editorCell" id="348029591531831559" />
       </scope>
@@ -293,21 +293,21 @@
         <var name="elementNode" id="348029591531368709" />
         <var name="isEmptyCell" id="348029591531368709" />
       </scope>
-      <unit id="348029591531368709" at="257,0,260,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder_a$LINKS" />
-      <unit id="348029591531368709" at="247,0,251,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder_a$PROPS" />
-      <unit id="348029591531368709" at="252,0,256,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder_a$CONCEPTS" />
-      <unit id="348029591531368709" at="179,0,246,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder_a$childrenListHandler_aw3qer_a3a" />
-      <unit id="348029591531368709" at="44,0,261,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder_a" />
+      <unit id="348029591531368709" at="257,0,260,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder$LINKS" />
+      <unit id="348029591531368709" at="247,0,251,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder$PROPS" />
+      <unit id="348029591531368709" at="252,0,256,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder$CONCEPTS" />
+      <unit id="348029591531368709" at="179,0,246,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder$childrenListHandler_aw3qer_a3a" />
+      <unit id="348029591531368709" at="44,0,261,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootConcept_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:1e8ae4a4-b257-48dc-adf5-d9247c76cd2b(com.mbeddr.mpsutil.logicalChild.sandbox.editor)/348029591532157899">
     <file name="NodeWithLogicalChildren_Editor.java">
-      <node id="348029591532157899" at="11,79,12,89" concept="7" />
-      <node id="348029591532157899" at="14,82,15,92" concept="7" />
+      <node id="348029591532157899" at="11,79,12,87" concept="7" />
+      <node id="348029591532157899" at="14,82,15,90" concept="7" />
       <node id="348029591532157899" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="348029591532157899" at="14,0,17,0" concept="5" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="348029591532157899" at="11,79,12,89" />
-      <scope id="348029591532157899" at="14,82,15,92" />
+      <scope id="348029591532157899" at="11,79,12,87" />
+      <scope id="348029591532157899" at="14,82,15,90" />
       <scope id="348029591532157899" at="11,0,14,0">
         <var name="editorContext" id="348029591532157899" />
         <var name="node" id="348029591532157899" />
@@ -318,8 +318,8 @@
       </scope>
       <unit id="348029591532157899" at="10,0,18,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_Editor" />
     </file>
-    <file name="NodeWithLogicalChildren_EditorBuilder_a.java">
-      <node id="348029591532157899" at="47,103,48,19" concept="10" />
+    <file name="NodeWithLogicalChildren_EditorBuilder.java">
+      <node id="348029591532157899" at="47,101,48,19" concept="10" />
       <node id="348029591532157899" at="48,19,49,18" concept="2" />
       <node id="348029591532157899" at="54,26,55,18" concept="7" />
       <node id="348029591532157899" at="58,39,59,32" concept="7" />
@@ -436,7 +436,7 @@
       <node id="348029591532157899" at="183,0,186,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="348029591532157899" at="186,0,189,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="348029591532157899" at="230,96,233,9" concept="4" />
-      <node id="348029591532157899" at="47,0,51,0" concept="1" trace="NodeWithLogicalChildren_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="348029591532157899" at="47,0,51,0" concept="1" trace="NodeWithLogicalChildren_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="348029591532157899" at="174,0,178,0" concept="1" trace="childrenListHandler_7fuogm_a3a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="348029591532157899" at="179,0,183,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="348029591532157899" at="212,97,216,9" concept="4" />
@@ -474,7 +474,7 @@
       <scope id="348029591532157899" at="186,48,187,39" />
       <scope id="348029591532157899" at="204,17,205,42" />
       <scope id="348029591532157899" at="231,34,232,91" />
-      <scope id="348029591532157899" at="47,103,49,18" />
+      <scope id="348029591532157899" at="47,101,49,18" />
       <scope id="348029591532157936" at="101,74,103,145">
         <var name="manager" id="348029591532157936" />
       </scope>
@@ -571,14 +571,14 @@
         <var name="elementNode" id="348029591532157899" />
         <var name="isEmptyCell" id="348029591532157899" />
       </scope>
-      <unit id="348029591532157899" at="248,0,251,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder_a$LINKS" />
-      <unit id="348029591532157899" at="238,0,242,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder_a$PROPS" />
-      <unit id="348029591532157899" at="243,0,247,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder_a$CONCEPTS" />
-      <unit id="348029591532157899" at="170,0,237,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder_a$childrenListHandler_7fuogm_a3a" />
-      <unit id="348029591532157899" at="43,0,252,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder_a" />
+      <unit id="348029591532157899" at="248,0,251,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder$LINKS" />
+      <unit id="348029591532157899" at="238,0,242,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder$PROPS" />
+      <unit id="348029591532157899" at="243,0,247,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder$CONCEPTS" />
+      <unit id="348029591532157899" at="170,0,237,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder$childrenListHandler_7fuogm_a3a" />
+      <unit id="348029591532157899" at="43,0,252,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_EditorBuilder" />
     </file>
-    <file name="NodeWithLogicalChildren_InspectorBuilder_a.java">
-      <node id="348029591532157899" at="21,106,22,19" concept="10" />
+    <file name="NodeWithLogicalChildren_InspectorBuilder.java">
+      <node id="348029591532157899" at="21,104,22,19" concept="10" />
       <node id="348029591532157899" at="22,19,23,18" concept="2" />
       <node id="348029591532157899" at="28,26,29,18" concept="7" />
       <node id="348029591532157899" at="32,39,33,32" concept="7" />
@@ -603,7 +603,7 @@
       <node id="3840528645009154047" at="60,44,61,22" concept="7" />
       <node id="348029591532157899" at="18,0,20,0" concept="3" trace="myNode" />
       <node id="348029591532157899" at="32,0,35,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="348029591532157899" at="21,0,25,0" concept="1" trace="NodeWithLogicalChildren_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="348029591532157899" at="21,0,25,0" concept="1" trace="NodeWithLogicalChildren_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="348029591532157899" at="26,0,31,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3840528645008899959" at="45,0,51,0" concept="5" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="348029591532157899" at="51,0,57,0" concept="5" trace="createCollection_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -611,7 +611,7 @@
       <node id="348029591532157899" at="36,0,45,0" concept="5" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="348029591532157899" at="28,26,29,18" />
       <scope id="348029591532157899" at="32,39,33,32" />
-      <scope id="348029591532157899" at="21,106,23,18" />
+      <scope id="348029591532157899" at="21,104,23,18" />
       <scope id="348029591532157899" at="32,0,35,0" />
       <scope id="348029591532157899" at="21,0,25,0">
         <var name="context" id="348029591532157899" />
@@ -635,22 +635,22 @@
         <var name="editorCell" id="348029591532157899" />
       </scope>
       <scope id="348029591532157899" at="36,0,45,0" />
-      <unit id="348029591532157899" at="17,0,64,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_InspectorBuilder_a" />
+      <unit id="348029591532157899" at="17,0,64,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.NodeWithLogicalChildren_InspectorBuilder" />
     </file>
   </root>
   <root nodeRef="r:1e8ae4a4-b257-48dc-adf5-d9247c76cd2b(com.mbeddr.mpsutil.logicalChild.sandbox.editor)/3840528645008704237">
     <file name="RootNodeWithReferenceToLogicalOwner_Editor.java">
-      <node id="3840528645008704237" at="11,79,12,101" concept="7" />
+      <node id="3840528645008704237" at="11,79,12,99" concept="7" />
       <node id="3840528645008704237" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3840528645008704237" at="11,79,12,101" />
+      <scope id="3840528645008704237" at="11,79,12,99" />
       <scope id="3840528645008704237" at="11,0,14,0">
         <var name="editorContext" id="3840528645008704237" />
         <var name="node" id="3840528645008704237" />
       </scope>
       <unit id="3840528645008704237" at="10,0,15,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_Editor" />
     </file>
-    <file name="RootNodeWithReferenceToLogicalOwner_EditorBuilder_a.java">
-      <node id="3840528645008704237" at="53,115,54,19" concept="10" />
+    <file name="RootNodeWithReferenceToLogicalOwner_EditorBuilder.java">
+      <node id="3840528645008704237" at="53,113,54,19" concept="10" />
       <node id="3840528645008704237" at="54,19,55,18" concept="2" />
       <node id="3840528645008704237" at="60,26,61,18" concept="7" />
       <node id="3840528645008704237" at="64,39,65,32" concept="7" />
@@ -830,7 +830,7 @@
       <node id="3840528645008704237" at="281,0,284,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="3840528645008704237" at="284,0,287,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="3840528645008704237" at="328,96,331,9" concept="4" />
-      <node id="3840528645008704237" at="53,0,57,0" concept="1" trace="RootNodeWithReferenceToLogicalOwner_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3840528645008704237" at="53,0,57,0" concept="1" trace="RootNodeWithReferenceToLogicalOwner_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3840528645008704237" at="185,0,189,5" concept="4" />
       <node id="3840528645008704237" at="272,0,276,0" concept="1" trace="childrenListHandler_95xcz7_a4a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3840528645008704237" at="277,0,281,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -884,7 +884,7 @@
       <scope id="3840528645008704237" at="284,48,285,39" />
       <scope id="3840528645008704237" at="302,17,303,42" />
       <scope id="3840528645008704237" at="329,34,330,91" />
-      <scope id="3840528645008704237" at="53,115,55,18" />
+      <scope id="3840528645008704237" at="53,113,55,18" />
       <scope id="3840528645008704277" at="109,74,111,145">
         <var name="manager" id="3840528645008704277" />
       </scope>
@@ -1032,13 +1032,13 @@
         <var name="referenceLink" id="3840528645008704237" />
       </scope>
       <scope id="3840528645008704237" at="171,0,199,0" />
-      <unit id="3840528645008704237" at="342,0,346,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$PROPS" />
-      <unit id="3840528645008704237" at="353,0,357,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$LINKS" />
-      <unit id="3840528645008704237" at="347,0,352,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$CONCEPTS" />
-      <unit id="3840528645008704237" at="173,42,181,5" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$1" />
-      <unit id="6777177275185267280" at="199,0,242,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$Inline_Builder0" />
-      <unit id="3840528645008704237" at="268,0,335,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a$childrenListHandler_95xcz7_a4a" />
-      <unit id="3840528645008704237" at="49,0,358,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder_a" />
+      <unit id="3840528645008704237" at="342,0,346,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$PROPS" />
+      <unit id="3840528645008704237" at="353,0,357,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$LINKS" />
+      <unit id="3840528645008704237" at="347,0,352,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$CONCEPTS" />
+      <unit id="3840528645008704237" at="173,42,181,5" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$1" />
+      <unit id="6777177275185267280" at="199,0,242,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$Inline_Builder0" />
+      <unit id="3840528645008704237" at="268,0,335,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder$childrenListHandler_95xcz7_a4a" />
+      <unit id="3840528645008704237" at="49,0,358,0" name="com.mbeddr.mpsutil.logicalChild.sandbox.editor.RootNodeWithReferenceToLogicalOwner_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:1e8ae4a4-b257-48dc-adf5-d9247c76cd2b(com.mbeddr.mpsutil.logicalChild.sandbox.editor)/3840528645009233123">

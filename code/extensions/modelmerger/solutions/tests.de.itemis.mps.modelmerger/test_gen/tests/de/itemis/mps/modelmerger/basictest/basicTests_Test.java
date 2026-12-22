@@ -10,9 +10,9 @@ import jetbrains.mps.lang.test.runtime.TestParametersCacheBuilder;
 import org.junit.jupiter.api.Test;
 import jetbrains.mps.lang.test.runtime.BaseTestBody;
 import jetbrains.mps.lang.test.runtime.TransformationTest;
+import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
 import org.jetbrains.mps.openapi.model.SModel;
 import jetbrains.mps.smodel.tempmodel.TemporaryModels;
-import jetbrains.mps.smodel.tempmodel.TempModuleOptions;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
@@ -58,8 +58,10 @@ public class basicTests_Test extends BaseTransformationTest {
     public void test_simpleModelMergeTest() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
+        TempModuleOptions tempModule = TempModuleOptions.nonReloadableModule(myProject.getRepository());
+
         // Set up source test model containing test root object
-        SModel testMdlSource = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+        SModel testMdlSource = TemporaryModels.getInstance().createEditable(false, tempModule);
         SModelOperations.addRootNode(testMdlSource, getAnnotatedNode("testSource"));
 
         // Store the current tSystem root + its node ID for later reference.
@@ -67,7 +69,7 @@ public class basicTests_Test extends BaseTransformationTest {
         SNodeId rootIdBeforeImport = sysBeforeImport.getNodeId();
 
         // Set up destination test model containing test root object
-        SModel testMdlDestination = TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule());
+        SModel testMdlDestination = TemporaryModels.getInstance().createEditable(false, tempModule);
         SModelOperations.addRootNode(testMdlDestination, getAnnotatedNode("testDestination"));
 
         // Initialize the identity calculator rules associated with this test case

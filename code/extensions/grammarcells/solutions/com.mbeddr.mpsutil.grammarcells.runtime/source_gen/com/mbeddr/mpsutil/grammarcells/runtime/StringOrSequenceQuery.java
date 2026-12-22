@@ -10,21 +10,22 @@ public abstract class StringOrSequenceQuery {
   protected abstract Object queryStringOrSequence();
 
   protected Iterable<String> querySequence() {
-    Object stringOrSequence = queryStringOrSequence();
-    if (stringOrSequence == null) {
-      return Sequence.fromIterable(Collections.<String>emptyList());
-    }
-    if (stringOrSequence instanceof String) {
-      return Sequence.<String>singleton(((String) stringOrSequence));
-    }
-    if (stringOrSequence instanceof Iterable) {
-      return ((Iterable) stringOrSequence);
-    }
-    return Sequence.fromIterable(Collections.<String>emptyList());
+    return StringOrSequenceQuery.toSequence(queryStringOrSequence());
   }
 
   public Iterable<String> query() {
-    return Sequence.fromIterable(querySequence()).where((it) -> (it != null && it.length() > 0));
+    return querySequence();
+  }
+
+  public static Iterable<String> toSequence(final Object stringOrSequence) {
+    Iterable<String> result = Sequence.fromIterable(Collections.<String>emptyList());
+    if (stringOrSequence instanceof String) {
+      result = Sequence.<String>singleton((String) stringOrSequence);
+    }
+    if (stringOrSequence instanceof Iterable) {
+      result = (Iterable<String>) stringOrSequence;
+    }
+    return Sequence.fromIterable(result).where((it) -> (it != null && it.length() > 0));
   }
 
 }

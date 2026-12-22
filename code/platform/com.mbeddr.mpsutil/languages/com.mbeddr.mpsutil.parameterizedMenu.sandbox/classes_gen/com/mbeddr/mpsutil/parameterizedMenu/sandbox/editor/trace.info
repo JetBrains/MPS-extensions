@@ -458,17 +458,17 @@
   </root>
   <root nodeRef="r:7df756c3-8e55-4fba-9746-029c89fd6fe2(com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor)/1847832089535814187">
     <file name="ParameterizedMenuManualTest_Editor.java">
-      <node id="1847832089535814187" at="11,79,12,93" concept="7" />
+      <node id="1847832089535814187" at="11,79,12,91" concept="7" />
       <node id="1847832089535814187" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1847832089535814187" at="11,79,12,93" />
+      <scope id="1847832089535814187" at="11,79,12,91" />
       <scope id="1847832089535814187" at="11,0,14,0">
         <var name="editorContext" id="1847832089535814187" />
         <var name="node" id="1847832089535814187" />
       </scope>
       <unit id="1847832089535814187" at="10,0,15,0" name="com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor.ParameterizedMenuManualTest_Editor" />
     </file>
-    <file name="ParameterizedMenuManualTest_EditorBuilder_a.java">
-      <node id="1847832089535814187" at="29,107,30,19" concept="10" />
+    <file name="ParameterizedMenuManualTest_EditorBuilder.java">
+      <node id="1847832089535814187" at="29,105,30,19" concept="10" />
       <node id="1847832089535814187" at="30,19,31,18" concept="1" />
       <node id="1847832089535814187" at="36,26,37,18" concept="7" />
       <node id="1847832089535814187" at="40,39,41,32" concept="7" />
@@ -553,7 +553,7 @@
       <node id="1847832089535814187" at="150,0,151,0" concept="9" trace="ParameterizedMenuManualTest$aG" />
       <node id="1847832089535814187" at="26,0,28,0" concept="2" trace="myNode" />
       <node id="1847832089535814187" at="40,0,43,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1847832089535814187" at="29,0,33,0" concept="0" trace="ParameterizedMenuManualTest_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1847832089535814187" at="29,0,33,0" concept="0" trace="ParameterizedMenuManualTest_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1847832089535814187" at="34,0,39,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1847832089535814196" at="53,0,59,0" concept="5" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1847832089535901710" at="70,0,76,0" concept="5" trace="createConstant_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -570,7 +570,7 @@
       <node id="1847832089535862933" at="92,0,103,0" concept="5" trace="createConstant_3#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="1847832089535814187" at="36,26,37,18" />
       <scope id="1847832089535814187" at="40,39,41,32" />
-      <scope id="1847832089535814187" at="29,107,31,18" />
+      <scope id="1847832089535814187" at="29,105,31,18" />
       <scope id="1847832089535814187" at="40,0,43,0" />
       <scope id="1847832089535814187" at="29,0,33,0">
         <var name="context" id="1847832089535814187" />
@@ -634,8 +634,8 @@
       <scope id="1847832089535814187" at="109,0,119,0" />
       <scope id="1847832089535814187" at="59,0,70,0" />
       <scope id="1847832089535862933" at="92,0,103,0" />
-      <unit id="1847832089535814187" at="149,0,152,0" name="com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor.ParameterizedMenuManualTest_EditorBuilder_a$CONCEPTS" />
-      <unit id="1847832089535814187" at="25,0,153,0" name="com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor.ParameterizedMenuManualTest_EditorBuilder_a" />
+      <unit id="1847832089535814187" at="149,0,152,0" name="com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor.ParameterizedMenuManualTest_EditorBuilder$CONCEPTS" />
+      <unit id="1847832089535814187" at="25,0,153,0" name="com.mbeddr.mpsutil.parameterizedMenu.sandbox.editor.ParameterizedMenuManualTest_EditorBuilder" />
     </file>
   </root>
 </debug-info>

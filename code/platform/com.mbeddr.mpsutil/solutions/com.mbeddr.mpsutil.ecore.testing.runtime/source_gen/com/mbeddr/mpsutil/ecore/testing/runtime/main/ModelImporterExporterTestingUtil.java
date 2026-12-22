@@ -54,7 +54,7 @@ public class ModelImporterExporterTestingUtil {
     //      exported file as part of the test.
 
     // now import the temporary file back into a new temporary MPS model
-    SModel importedModel = TemporaryModels.getInstance().create(true, TempModuleOptions.forDefaultModule());
+    SModel importedModel = TemporaryModels.getInstance().createReadOnly(TempModuleOptions.nonReloadableModule(mpsMetaModel.getRepository()));
     EcoreModelImporter importer = new EcoreModelImporter(importedModel, language, XCoreURI, instanceFileURI);
     importer.importEcoreModel(SModuleOperations.getProjectForModule(mpsMetaModel.getModule()).getRepository());
     tempFile.delete();

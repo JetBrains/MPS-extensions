@@ -154,8 +154,10 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     return check_81docr_a6a52(Sequence.fromIterable(text.getLines()).first());
   }
 
-  protected Iterable<Word> loadWords(ILayoutable container, _FunctionTypes._return_P2_E0<? extends Size, ? super ILayoutable, ? super Integer> sizeGetter) {
-    return loadWords(container, 0, 0, Integer.MAX_VALUE, sizeGetter);
+  protected List<Word> loadWords(ILayoutable container, _FunctionTypes._return_P2_E0<? extends Size, ? super ILayoutable, ? super Integer> sizeGetter) {
+    List<Word> words = ListSequence.fromList(new ArrayList<Word>());
+    loadWords(container, 0, 0, Integer.MAX_VALUE, sizeGetter, words);
+    return words;
   }
 
   protected boolean isLayoutedByParent(ILayoutableContainer container) {
@@ -163,18 +165,19 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     return parentLayout instanceof IndentLayout && ((IndentLayout) parentLayout).isIntermediateCollection(container);
   }
 
-  protected Iterable<Word> loadWords(ILayoutable container, final int treeDepth, int indentLevel, int parentMaxWidth, final _FunctionTypes._return_P2_E0<? extends Size, ? super ILayoutable, ? super Integer> sizeGetter) {
-    final Wrappers._int _indentLevel = new Wrappers._int(indentLevel);
+  protected void loadWords(ILayoutable container, int treeDepth, int indentLevel, int parentMaxWidth, _FunctionTypes._return_P2_E0<? extends Size, ? super ILayoutable, ? super Integer> sizeGetter, List<Word> words) {
     if (((IEditorCellBasedLayoutable) container).hasIndent()) {
-      _indentLevel.value++;
+      indentLevel++;
     }
-    final int maxWidth = Math.min(parentMaxWidth, getMaxWidth(container));
+    int maxWidth = Math.min(parentMaxWidth, getMaxWidth(container));
 
     if (isIntermediateCollection(container) || treeDepth == 0) {
-      return ListSequence.fromList(((ILayoutableContainer) container).getChildren()).translate((it) -> loadWords(it, treeDepth + 1, _indentLevel.value, maxWidth, sizeGetter));
+      for (ILayoutable child : ListSequence.fromList(((ILayoutableContainer) container).getChildren())) {
+        loadWords(child, treeDepth + 1, indentLevel, maxWidth, sizeGetter, words);
+      }
     } else {
-      Word word = new Word(container, SizeExtensions.zeroIfOverflow(sizeGetter.invoke(container, getIndentSize(_indentLevel.value)), container), treeDepth, _indentLevel.value, maxWidth);
-      return Sequence.<Word>singleton(word);
+      Word word = new Word(container, SizeExtensions.zeroIfOverflow(sizeGetter.invoke(container, getIndentSize(indentLevel)), container), treeDepth, indentLevel, maxWidth);
+      ListSequence.fromList(words).addElement(word);
     }
   }
 
@@ -560,7 +563,7 @@ public class IndentLayout extends AbstractLayout implements ILayouter {
     }
 
     public List<Word> getWords() {
-      return ListSequence.fromListWithValues(new ArrayList<Word>(), myWords);
+      return Collections.unmodifiableList(myWords);
     }
 
     public boolean isEmpty() {

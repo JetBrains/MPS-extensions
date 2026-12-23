@@ -18,6 +18,7 @@
     <import index="qxi4" ref="r:45c19b6d-dd9a-4f15-973f-0267c5e76303(de.itemis.mps.editor.celllayout.runtime)" />
     <import index="cj4x" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor(MPS.Editor/)" />
     <import index="hhnx" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.editor.runtime(MPS.Editor/)" />
+    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
   </imports>
   <registry>
     <language id="5dc5fc0d-37ef-4782-8192-8b5ce1f69f80" name="jetbrains.mps.baseLanguage.extensionMethods">
@@ -13030,14 +13031,11 @@
         <node concept="3Tm1VV" id="3Osd_yx02Zk" role="1B3o_S" />
         <node concept="3clFbS" id="3Osd_yx02Zl" role="3clF47">
           <node concept="3clFbF" id="3Osd_yx06fw" role="3cqZAp">
-            <node concept="2ShNRf" id="3Osd_yx06fu" role="3clFbG">
-              <node concept="Tc6Ow" id="3Osd_yx06nl" role="2ShVmc">
-                <node concept="3uibUv" id="3Osd_yx06uM" role="HW$YZ">
-                  <ref role="3uigEE" node="40e1npHz$yZ" resolve="IndentLayout.Word" />
-                </node>
-                <node concept="37vLTw" id="3Osd_yx06Ea" role="I$8f6">
-                  <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
-                </node>
+            <node concept="2YIFZM" id="4S0q9gRHB4_" role="3clFbG">
+              <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+              <ref role="37wK5l" to="33ny:~Collections.unmodifiableList(java.util.List)" resolve="unmodifiableList" />
+              <node concept="37vLTw" id="4S0q9gRHB4A" role="37wK5m">
+                <ref role="3cqZAo" node="40e1npHzy9i" resolve="myWords" />
               </node>
             </node>
           </node>

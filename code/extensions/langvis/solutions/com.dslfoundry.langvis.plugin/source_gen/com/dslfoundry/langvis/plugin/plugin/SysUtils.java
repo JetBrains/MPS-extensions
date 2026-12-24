@@ -17,6 +17,7 @@ import jetbrains.mps.ide.messages.MessagesViewTool;
 import jetbrains.mps.ide.project.ProjectHelper;
 import jetbrains.mps.messages.Message;
 import jetbrains.mps.messages.MessageKind;
+import com.intellij.openapi.diagnostic.Logger;
 import org.jetbrains.mps.openapi.model.SModel;
 import jetbrains.mps.smodel.LanguageAspect;
 import javax.swing.table.DefaultTableModel;
@@ -69,8 +70,16 @@ public class SysUtils {
   public static void reportError(final Project project, final String message) {
     // Rendering reports failures from a pooled thread; the Messages tool must be updated on the EDT.
     ApplicationManager.getApplication().invokeLater(() -> {
-      if (!(project.isDisposed())) {
-        MessagesViewTool.getInstance(ProjectHelper.fromIdeaProject(project)).add(new Message(MessageKind.ERROR, "Language Visualization", message));
+      {
+        if (project != null && project.isDisposed()) {
+          return;
+        }
+        MessagesViewTool tool = (project == null ? null : MessagesViewTool.getInstance(ProjectHelper.fromIdeaProject(project)));
+        if (tool != null) {
+          tool.add(new Message(MessageKind.ERROR, "Language Visualization", message));
+        } else {
+          Logger.getInstance(SysUtils.class).warn(message);
+        }
       }
     });
   }

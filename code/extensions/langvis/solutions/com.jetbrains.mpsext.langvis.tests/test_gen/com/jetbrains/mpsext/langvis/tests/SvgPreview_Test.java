@@ -483,7 +483,8 @@ public class SvgPreview_Test {
     SwingUtilities.invokeAndWait(verification);
     // Propagate failures captured by the EDT task to the test runner.
     verification.get();
-    viewer.reloadImage(snapshot, () -> false);
+    final DiagramExportSnapshot staleSnapshot = SysUtils.renderDiagramSnapshot("@startuml\nclass Stale\n@enduml", "structure", 2L);
+    viewer.reloadImage(staleSnapshot, () -> false);
     final FutureTask<Void> staleVerification = new FutureTask<Void>(() -> {
       Assert.assertTrue("A stale render must not replace the displayed export snapshot", snapshot == viewer.getDiagramSnapshot());
       return null;

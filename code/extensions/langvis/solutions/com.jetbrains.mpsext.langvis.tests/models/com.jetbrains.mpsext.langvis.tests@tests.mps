@@ -24718,6 +24718,28 @@
               </node>
             </node>
           </node>
+          <node concept="3cpWs8" id="206T5HpQh44" role="3cqZAp">
+            <node concept="3cpWsn" id="206T5HpQh43" role="3cpWs9">
+              <property role="3TUv4t" value="true" />
+              <property role="TrG5h" value="staleSnapshot" />
+              <node concept="3uibUv" id="206T5HpQh45" role="1tU5fm">
+                <ref role="3uigEE" to="lr45:1DSb6czpFlj" resolve="DiagramExportSnapshot" />
+              </node>
+              <node concept="2YIFZM" id="206T5HpQm0d" role="33vP2m">
+                <ref role="1Pybhc" to="lr45:4LYtwg8GTh" resolve="SysUtils" />
+                <ref role="37wK5l" to="lr45:1DSb6czwoR8" resolve="renderDiagramSnapshot" />
+                <node concept="Xl_RD" id="206T5HpQm0e" role="37wK5m">
+                  <property role="Xl_RC" value="@startuml\nclass Stale\n@enduml" />
+                </node>
+                <node concept="Xl_RD" id="206T5HpQm0f" role="37wK5m">
+                  <property role="Xl_RC" value="structure" />
+                </node>
+                <node concept="1adDum" id="206T5HpQm0g" role="37wK5m">
+                  <property role="1adDun" value="2L" />
+                </node>
+              </node>
+            </node>
+          </node>
           <node concept="3clFbF" id="1DSb6c$roal" role="3cqZAp">
             <node concept="2OqwBi" id="1DSb6c$roKa" role="3clFbG">
               <node concept="37vLTw" id="1DSb6c$rogv" role="2Oq$k0">
@@ -24726,7 +24748,7 @@
               <node concept="liA8E" id="1DSb6c$roKb" role="2OqNvi">
                 <ref role="37wK5l" to="lr45:1DSb6c_Nly_" resolve="reloadImage" />
                 <node concept="37vLTw" id="1DSb6cA3_dj" role="37wK5m">
-                  <ref role="3cqZAo" node="1DSb6c$ro7D" resolve="snapshot" />
+                  <ref role="3cqZAo" node="206T5HpQh43" resolve="staleSnapshot" />
                 </node>
                 <node concept="1bVj0M" id="1DSb6c$roKe" role="37wK5m">
                   <node concept="3clFbS" id="1DSb6c$roKf" role="1bW5cS">

@@ -9220,62 +9220,106 @@
           <ref role="3uigEE" to="wyt6:~String" resolve="String" />
         </node>
       </node>
-      <node concept="3clFbS" id="72NrxrDFE4t" role="3clF47">
-        <node concept="3cpWs6" id="72NrxrDFE4u" role="3cqZAp">
-          <node concept="3K4zz7" id="72NrxrDFE4J" role="3cqZAk">
-            <node concept="3clFbC" id="72NrxrDFE4v" role="3K4Cdx">
-              <node concept="37vLTw" id="72NrxrDFE4w" role="3uHU7B">
+      <node concept="3clFbS" id="1DSb6cv4Zr3" role="3clF47">
+        <node concept="3cpWs6" id="1DSb6cv4Zq_" role="3cqZAp">
+          <node concept="3K4zz7" id="1DSb6cv4Zr2" role="3cqZAk">
+            <node concept="3clFbC" id="1DSb6cv4ZqA" role="3K4Cdx">
+              <node concept="37vLTw" id="1DSb6cv4ZqB" role="3uHU7B">
                 <ref role="3cqZAo" node="72NrxrDFE4r" resolve="text" />
               </node>
-              <node concept="10Nm6u" id="72NrxrDFE4x" role="3uHU7w" />
+              <node concept="10Nm6u" id="1DSb6cv4ZqC" role="3uHU7w" />
             </node>
-            <node concept="Xl_RD" id="72NrxrDFE4y" role="3K4E3e">
+            <node concept="Xl_RD" id="1DSb6cv4ZqD" role="3K4E3e">
               <property role="Xl_RC" value="" />
             </node>
-            <node concept="2OqwBi" id="72NrxrDFEb2" role="3K4GZi">
-              <node concept="2OqwBi" id="72NrxrDFEa9" role="2Oq$k0">
-                <node concept="2OqwBi" id="72NrxrDFE9l" role="2Oq$k0">
-                  <node concept="2OqwBi" id="72NrxrDFE8B" role="2Oq$k0">
-                    <node concept="37vLTw" id="72NrxrDFE7Y" role="2Oq$k0">
-                      <ref role="3cqZAo" node="72NrxrDFE4r" resolve="text" />
-                    </node>
-                    <node concept="liA8E" id="72NrxrDFE8C" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                      <node concept="Xl_RD" id="72NrxrDFE8D" role="37wK5m">
-                        <property role="Xl_RC" value="\\" />
+            <node concept="2OqwBi" id="1DSb6cv4ZEs" role="3K4GZi">
+              <node concept="2OqwBi" id="1DSb6cv4ZCL" role="2Oq$k0">
+                <node concept="2OqwBi" id="1DSb6cv4ZBb" role="2Oq$k0">
+                  <node concept="2OqwBi" id="1DSb6cv4Z_E" role="2Oq$k0">
+                    <node concept="2OqwBi" id="1DSb6cv4Z$e" role="2Oq$k0">
+                      <node concept="2OqwBi" id="1DSb6cv4ZyR" role="2Oq$k0">
+                        <node concept="2OqwBi" id="1DSb6cv4Zx_" role="2Oq$k0">
+                          <node concept="2OqwBi" id="1DSb6cv4Zwp" role="2Oq$k0">
+                            <node concept="37vLTw" id="1DSb6cv4Zvg" role="2Oq$k0">
+                              <ref role="3cqZAo" node="72NrxrDFE4r" resolve="text" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cv4Zwq" role="2OqNvi">
+                              <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                              <node concept="Xl_RD" id="1DSb6cv4Zwr" role="37wK5m">
+                                <property role="Xl_RC" value="\\" />
+                              </node>
+                              <node concept="Xl_RD" id="1DSb6cv4Zws" role="37wK5m">
+                                <property role="Xl_RC" value="\\\\" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="1DSb6cv4ZxA" role="2OqNvi">
+                            <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                            <node concept="Xl_RD" id="1DSb6cv4ZxB" role="37wK5m">
+                              <property role="Xl_RC" value="\r\n" />
+                            </node>
+                            <node concept="Xl_RD" id="1DSb6cv4ZxC" role="37wK5m">
+                              <property role="Xl_RC" value="\n" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="1DSb6cv4ZyS" role="2OqNvi">
+                          <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                          <node concept="Xl_RD" id="1DSb6cv4ZyT" role="37wK5m">
+                            <property role="Xl_RC" value="\r" />
+                          </node>
+                          <node concept="Xl_RD" id="1DSb6cv4ZyU" role="37wK5m">
+                            <property role="Xl_RC" value="\n" />
+                          </node>
+                        </node>
                       </node>
-                      <node concept="Xl_RD" id="72NrxrDFE8E" role="37wK5m">
-                        <property role="Xl_RC" value="\\\\" />
+                      <node concept="liA8E" id="1DSb6cv4Z$f" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                        <node concept="Xl_RD" id="1DSb6cv4Z$g" role="37wK5m">
+                          <property role="Xl_RC" value="\n" />
+                        </node>
+                        <node concept="Xl_RD" id="1DSb6cv4Z$h" role="37wK5m">
+                          <property role="Xl_RC" value="\\n" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="1DSb6cv4Z_F" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                      <node concept="Xl_RD" id="1DSb6cv4Z_G" role="37wK5m">
+                        <property role="Xl_RC" value="[" />
+                      </node>
+                      <node concept="Xl_RD" id="1DSb6cv4Z_H" role="37wK5m">
+                        <property role="Xl_RC" value="&lt;U+005B&gt;" />
                       </node>
                     </node>
                   </node>
-                  <node concept="liA8E" id="72NrxrDFE9m" role="2OqNvi">
+                  <node concept="liA8E" id="1DSb6cv4ZBc" role="2OqNvi">
                     <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                    <node concept="Xl_RD" id="72NrxrDFE9n" role="37wK5m">
-                      <property role="Xl_RC" value="\r\n" />
+                    <node concept="Xl_RD" id="1DSb6cv4ZBd" role="37wK5m">
+                      <property role="Xl_RC" value="]" />
                     </node>
-                    <node concept="Xl_RD" id="72NrxrDFE9o" role="37wK5m">
-                      <property role="Xl_RC" value="\n" />
+                    <node concept="Xl_RD" id="1DSb6cv4ZBe" role="37wK5m">
+                      <property role="Xl_RC" value="&lt;U+005D&gt;" />
                     </node>
                   </node>
                 </node>
-                <node concept="liA8E" id="72NrxrDFEaa" role="2OqNvi">
+                <node concept="liA8E" id="1DSb6cv4ZCM" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                  <node concept="Xl_RD" id="72NrxrDFEab" role="37wK5m">
-                    <property role="Xl_RC" value="\r" />
+                  <node concept="Xl_RD" id="1DSb6cv4ZCN" role="37wK5m">
+                    <property role="Xl_RC" value="{" />
                   </node>
-                  <node concept="Xl_RD" id="72NrxrDFEac" role="37wK5m">
-                    <property role="Xl_RC" value="\n" />
+                  <node concept="Xl_RD" id="1DSb6cv4ZCO" role="37wK5m">
+                    <property role="Xl_RC" value="&lt;U+007B&gt;" />
                   </node>
                 </node>
               </node>
-              <node concept="liA8E" id="72NrxrDFEb3" role="2OqNvi">
+              <node concept="liA8E" id="1DSb6cv4ZEt" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                <node concept="Xl_RD" id="72NrxrDFEb4" role="37wK5m">
-                  <property role="Xl_RC" value="\n" />
+                <node concept="Xl_RD" id="1DSb6cv4ZEu" role="37wK5m">
+                  <property role="Xl_RC" value="}" />
                 </node>
-                <node concept="Xl_RD" id="72NrxrDFEb5" role="37wK5m">
-                  <property role="Xl_RC" value="\\n" />
+                <node concept="Xl_RD" id="1DSb6cv4ZEv" role="37wK5m">
+                  <property role="Xl_RC" value="&lt;U+007D&gt;" />
                 </node>
               </node>
             </node>
@@ -13446,6 +13490,98 @@
                       <node concept="Xl_RD" id="5kBF9y1C0fn" role="37wK5m">
                         <property role="Xl_RC" value="PlantUML produced an empty SVG file" />
                       </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3SKdUt" id="1DSb6cv6fC3" role="3cqZAp">
+              <node concept="1PaTwC" id="1DSb6cv6fC4" role="1aUNEU">
+                <node concept="3oM_SD" id="1DSb6cv6fC6" role="1PaTwD">
+                  <property role="3oM_SC" value="PlantUML's" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fC7" role="1PaTwD">
+                  <property role="3oM_SC" value="SVG" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fC8" role="1PaTwD">
+                  <property role="3oM_SC" value="writer" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fC9" role="1PaTwD">
+                  <property role="3oM_SC" value="leaves" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCa" role="1PaTwD">
+                  <property role="3oM_SC" value="the" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCb" role="1PaTwD">
+                  <property role="3oM_SC" value="XML-forbidden" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCc" role="1PaTwD">
+                  <property role="3oM_SC" value="text" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCd" role="1PaTwD">
+                  <property role="3oM_SC" value="sequence" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCe" role="1PaTwD">
+                  <property role="3oM_SC" value="]]&gt;" />
+                </node>
+                <node concept="3oM_SD" id="1DSb6cv6fCf" role="1PaTwD">
+                  <property role="3oM_SC" value="unescaped." />
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="1DSb6cv6fBM" role="3cqZAp">
+              <node concept="3cpWsn" id="1DSb6cv6fBL" role="3cpWs9">
+                <property role="TrG5h" value="svg" />
+                <node concept="3uibUv" id="1DSb6cv6fBN" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2YIFZM" id="1DSb6cv6fCn" role="33vP2m">
+                  <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
+                  <ref role="37wK5l" to="eoo2:~Files.readString(java.nio.file.Path,java.nio.charset.Charset)" resolve="readString" />
+                  <node concept="37vLTw" id="1DSb6cv6fCo" role="37wK5m">
+                    <ref role="3cqZAo" node="5kBF9y1BZEr" resolve="temporaryFile" />
+                  </node>
+                  <node concept="10M0yZ" id="1DSb6cv6fCN" role="37wK5m">
+                    <ref role="1PxDUh" to="7x5y:~StandardCharsets" resolve="StandardCharsets" />
+                    <ref role="3cqZAo" to="7x5y:~StandardCharsets.UTF_8" resolve="UTF_8" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="1DSb6cv6fBR" role="3cqZAp">
+              <node concept="2YIFZM" id="1DSb6cv6fCx" role="3clFbG">
+                <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
+                <ref role="37wK5l" to="eoo2:~Files.writeString(java.nio.file.Path,java.lang.CharSequence,java.nio.charset.Charset,java.nio.file.OpenOption...)" resolve="writeString" />
+                <node concept="37vLTw" id="1DSb6cv6fCy" role="37wK5m">
+                  <ref role="3cqZAo" node="5kBF9y1BZEr" resolve="temporaryFile" />
+                </node>
+                <node concept="2OqwBi" id="1DSb6cv6fDl" role="37wK5m">
+                  <node concept="37vLTw" id="1DSb6cv6fCV" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1DSb6cv6fBL" resolve="svg" />
+                  </node>
+                  <node concept="liA8E" id="1DSb6cv6fDm" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                    <node concept="Xl_RD" id="1DSb6cv6fDn" role="37wK5m">
+                      <property role="Xl_RC" value="]]&gt;" />
+                    </node>
+                    <node concept="Xl_RD" id="1DSb6cv6fDo" role="37wK5m">
+                      <property role="Xl_RC" value="]]&amp;gt;" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="10M0yZ" id="1DSb6cv6fD6" role="37wK5m">
+                  <ref role="1PxDUh" to="7x5y:~StandardCharsets" resolve="StandardCharsets" />
+                  <ref role="3cqZAo" to="7x5y:~StandardCharsets.UTF_8" resolve="UTF_8" />
+                </node>
+                <node concept="2ShNRf" id="1DSb6cv6fCB" role="37wK5m">
+                  <node concept="3$_iS1" id="1DSb6cv6fCC" role="2ShVmc">
+                    <node concept="3$GHV9" id="1DSb6cv6fCD" role="3$GQph">
+                      <node concept="3cmrfG" id="1DSb6cv6fCE" role="3$I4v7">
+                        <property role="3cmrfH" value="0" />
+                      </node>
+                    </node>
+                    <node concept="3uibUv" id="1DSb6cv6fCF" role="3$_nBY">
+                      <ref role="3uigEE" to="eoo2:~OpenOption" resolve="OpenOption" />
                     </node>
                   </node>
                 </node>

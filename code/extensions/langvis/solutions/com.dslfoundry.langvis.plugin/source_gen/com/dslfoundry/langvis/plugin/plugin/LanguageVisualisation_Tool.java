@@ -5,19 +5,32 @@ package com.dslfoundry.langvis.plugin.plugin;
 import jetbrains.mps.plugins.tool.GeneratedTool;
 import javax.swing.Icon;
 import javax.swing.JPanel;
-import java.util.Set;
-import org.jetbrains.mps.openapi.model.SNode;
-import jetbrains.mps.internal.collections.runtime.SetSequence;
-import java.util.HashSet;
 import javax.swing.JCheckBox;
 import com.intellij.openapi.project.Project;
+import org.jetbrains.mps.openapi.module.SModuleReference;
+import javax.swing.JTabbedPane;
+import java.util.concurrent.atomic.AtomicLong;
 import com.intellij.openapi.wm.ToolWindowAnchor;
 import java.awt.BorderLayout;
 import javax.swing.JScrollPane;
-import com.intellij.util.concurrency.AppExecutorUtil;
-import jetbrains.mps.project.MPSProject;
+import javax.swing.JButton;
+import java.awt.CardLayout;
+import java.awt.FlowLayout;
+import javax.swing.JToggleButton;
+import java.awt.Dimension;
 import jetbrains.mps.ide.project.ProjectHelper;
+import javax.swing.JViewport;
+import java.util.Set;
+import org.jetbrains.mps.openapi.model.SNode;
+import jetbrains.mps.project.MPSProject;
+import org.jetbrains.mps.openapi.module.SModule;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.io.File;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.OpenOption;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import java.nio.file.Paths;
 import java.io.UncheckedIOException;
 import javax.swing.JComponent;
 
@@ -27,57 +40,98 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
   private ImageViewer imageViewer;
   private String pumlFilePath = System.getProperty("user.home") + "/mps-metamodel.puml";
   private String svgImagePath = System.getProperty("user.home") + "/mps-metamodel.svg";
-  private Set<SNode> contextElements = SetSequence.fromSet(new HashSet<SNode>());
   private JCheckBox collectStructureDown = new JCheckBox("Structure", true);
   private JCheckBox collectHierarchyUp = new JCheckBox("Hierarchy", true);
   private JCheckBox renderCardinalities = new JCheckBox("Cardinalities", true);
   private JCheckBox renderRoleNames = new JCheckBox("Role names", true);
   private JCheckBox flattenNamespaces = new JCheckBox("Flatten namespaces", false);
+  private JCheckBox renderAttributes = new JCheckBox("Attributes", false);
   private Project ideaProject;
+  private SModuleReference dependencyModule;
+  private DependencyDiagramSettings dependencySettings;
+  private JPanel settingsPanel;
+  private StructureDiagramSettings structureSettings;
+  private JTabbedPane tabs;
+  private LanguageStatisticsPanel statisticsPanel;
+  private AtomicLong renderRevision = new AtomicLong();
   public LanguageVisualisation_Tool(Project project) {
     super(project, "Language Vis", null, ICON, ToolWindowAnchor.RIGHT, false);
   }
   public void init(Project project) {
     super.init(project);
     LanguageVisualisation_Tool.this.ideaProject = project;
-
-    //  Register toolbar actions
-    LanguageVisualiserListener actionListener = new LanguageVisualiserListener();
+    final LanguageVisualiserListener actionListener = new LanguageVisualiserListener();
     actionListener.setTool(LanguageVisualisation_Tool.this);
-
-    //  Build panel and contents
-    LanguageVisualisation_Tool.this.mainPanel = new JPanel();
-    LanguageVisualisation_Tool.this.mainPanel.setLayout(new BorderLayout());
-
-
+    LanguageVisualisation_Tool.this.mainPanel = new JPanel(new BorderLayout());
     LanguageVisualisation_Tool.this.imageViewer = new ImageViewer();
-    JScrollPane diagramScroller = new JScrollPane(LanguageVisualisation_Tool.this.imageViewer);
+    JScrollPane diagramScroller = new DiagramScrollPane(LanguageVisualisation_Tool.this.imageViewer);
     diagramScroller.getVerticalScrollBar().setUnitIncrement(16);
     diagramScroller.getHorizontalScrollBar().setUnitIncrement(16);
     LanguageVisualisation_Tool.this.mainPanel.add(diagramScroller, BorderLayout.CENTER);
-
-    JPanel settingPanel = new JPanel();
-    settingPanel.add(LanguageVisualisation_Tool.this.collectStructureDown);
-    settingPanel.add(LanguageVisualisation_Tool.this.collectHierarchyUp);
-    settingPanel.add(LanguageVisualisation_Tool.this.renderCardinalities);
-    settingPanel.add(LanguageVisualisation_Tool.this.renderRoleNames);
-    settingPanel.add(LanguageVisualisation_Tool.this.flattenNamespaces);
-    LanguageVisualisation_Tool.this.mainPanel.add(settingPanel, BorderLayout.PAGE_END);
-
-    // Enable drag scrolling for the diagram
-    DragScrollListener sl = new DragScrollListener(LanguageVisualisation_Tool.this.imageViewer);
-
-    SysUtils.installToolbar(LanguageVisualisation_Tool.this.ideaProject, LanguageVisualisation_Tool.this.mainPanel);
+    new DragScrollListener(LanguageVisualisation_Tool.this.imageViewer);
+    SysUtils.installToolbar(LanguageVisualisation_Tool.this.ideaProject, LanguageVisualisation_Tool.this.mainPanel, new DiagramJumpPanel(LanguageVisualisation_Tool.this.imageViewer));
     LanguageVisualisation_Tool.this.imageViewer.setErrorHandler((message) -> SysUtils.reportError(LanguageVisualisation_Tool.this.ideaProject, message));
+    JButton filter = new JButton("Filter list...");
+    filter.addActionListener((event) -> LanguageVisualisation_Tool.this.showFilterList());
+    LanguageVisualisation_Tool.this.structureSettings = new StructureDiagramSettings(LanguageVisualisation_Tool.this.collectStructureDown, LanguageVisualisation_Tool.this.collectHierarchyUp, LanguageVisualisation_Tool.this.renderCardinalities, LanguageVisualisation_Tool.this.renderRoleNames, LanguageVisualisation_Tool.this.flattenNamespaces, LanguageVisualisation_Tool.this.renderAttributes, filter);
+    LanguageVisualisation_Tool.this.structureSettings.setReloadAction(() -> LanguageVisualisation_Tool.this.redrawBasedOnCurrentContextAndSettings());
+    LanguageVisualisation_Tool.this.dependencySettings = new DependencyDiagramSettings();
+    LanguageVisualisation_Tool.this.dependencySettings.setReloadAction(() -> LanguageVisualisation_Tool.this.redrawBasedOnCurrentContextAndSettings());
+    LanguageVisualisation_Tool.this.settingsPanel = new JPanel(new CardLayout());
+    LanguageVisualisation_Tool.this.settingsPanel.add(LanguageVisualisation_Tool.this.structureSettings, "structure");
+    LanguageVisualisation_Tool.this.settingsPanel.add(LanguageVisualisation_Tool.this.dependencySettings, "dependencies");
+    final JPanel settingsContainer = LanguageVisualisation_Tool.this.settingsPanel;
+    final JPanel footer = new JPanel(new BorderLayout());
+    footer.add(settingsContainer, BorderLayout.CENTER);
+    JPanel common = new JPanel(new FlowLayout(FlowLayout.LEADING, 4, 2));
+    JButton snapshot = new JButton("Snapshot...");
+    snapshot.setToolTipText("Save the current diagram as PNG or SVG.");
+    snapshot.addActionListener((event) -> LanguageVisualisation_Tool.this.imageViewer.exportSnapshotWithDialog());
+    settingsContainer.setVisible(false);
+    final JToggleButton settingsToggle = new JToggleButton("Show/Hide Settings");
+    settingsToggle.setToolTipText("Show or hide the current diagram's settings.");
+    settingsToggle.addActionListener((event) -> {
+      if (settingsToggle.isSelected()) {
+        int maximumHeight = Math.max(60, Math.min(420, LanguageVisualisation_Tool.this.mainPanel.getHeight() / 2));
+        settingsContainer.setPreferredSize(new Dimension(0, maximumHeight));
+      }
+      settingsContainer.setVisible(settingsToggle.isSelected());
+      footer.revalidate();
+      footer.repaint();
+    });
+    common.add(settingsToggle);
+    common.add(snapshot);
+    footer.add(common, BorderLayout.SOUTH);
+    LanguageVisualisation_Tool.this.mainPanel.add(footer, BorderLayout.PAGE_END);
+    LanguageVisualisation_Tool.this.imageViewer.setNodeLinkHandler((link) -> NodeLinkNavigator.navigate(LanguageVisualisation_Tool.this.ideaProject, link));
+    LanguageVisualisation_Tool.this.statisticsPanel = new LanguageStatisticsPanel(ProjectHelper.fromIdeaProject(LanguageVisualisation_Tool.this.ideaProject));
+    LanguageVisualisation_Tool.this.tabs = new JTabbedPane();
+    LanguageVisualisation_Tool.this.tabs.addTab("Diagram", LanguageVisualisation_Tool.this.mainPanel);
+    LanguageVisualisation_Tool.this.tabs.addTab("Statistics", LanguageVisualisation_Tool.this.statisticsPanel);
+    LanguageVisualisation_Tool.this.tabs.addChangeListener((event) -> {
+      if (LanguageVisualisation_Tool.this.tabs.getSelectedIndex() == 1) {
+        LanguageVisualisation_Tool.this.statisticsPanel.refresh();
+      }
+    });
+    (LanguageVisualisation_Tool.this.imageViewer).setSeedLinkHandler((seedLink) -> {
+      (LanguageVisualisation_Tool.this.structureSettings).selectDiagramSeed(LanguageVisualisation_Tool.this.ideaProject, seedLink);
+      if (!(settingsToggle.isSelected())) {
+        settingsToggle.doClick();
+      }
+    });
+    JButton exportDiagram = new JButton("Export...");
+    exportDiagram.setName("diagram.export");
+    exportDiagram.setToolTipText("Export the displayed diagram as PlantUML, Mermaid, plain text, JSON or XML.");
+    exportDiagram.addActionListener((event) -> (LanguageVisualisation_Tool.this.imageViewer).exportDiagramWithDialog());
+    common.add(exportDiagram);
   }
   @Override
   protected boolean isInitiallyAvailable() {
     return true;
   }
   public void zoomMax() {
-    int clientWidth = Math.max(LanguageVisualisation_Tool.this.mainPanel.getWidth(), 100);
-    int clientHeight = Math.max(LanguageVisualisation_Tool.this.mainPanel.getHeight(), 100);
-    LanguageVisualisation_Tool.this.imageViewer.zoomMax(clientWidth, clientHeight);
+    Dimension available = ((JViewport) LanguageVisualisation_Tool.this.imageViewer.getParent()).getExtentSize();
+    LanguageVisualisation_Tool.this.imageViewer.zoomMax(available.width, available.height);
   }
   public void zoomOneToOne() {
     LanguageVisualisation_Tool.this.imageViewer.refreshView(1);
@@ -89,22 +143,84 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
     LanguageVisualisation_Tool.this.imageViewer.refreshView(LanguageVisualisation_Tool.this.imageViewer.getCurrentZoom() * 0.5);
   }
   public void setContextElements(Set<SNode> elements) {
-    LanguageVisualisation_Tool.this.contextElements = elements;
+    LanguageVisualisation_Tool.this.structureSettings.setConcepts(elements);
+    LanguageVisualisation_Tool.this.dependencyModule = null;
+    ((CardLayout) LanguageVisualisation_Tool.this.settingsPanel.getLayout()).show(LanguageVisualisation_Tool.this.settingsPanel, "structure");
+    LanguageVisualisation_Tool.this.tabs.setSelectedIndex(0);
   }
   public void redrawBasedOnCurrentContextAndSettings() {
-    AppExecutorUtil.getAppExecutorService().execute(() -> {
+    final SModuleReference dependencyReference = LanguageVisualisation_Tool.this.dependencyModule;
+    if (((dependencyReference != null ? !(LanguageVisualisation_Tool.this.dependencySettings.commitSettings()) : !(LanguageVisualisation_Tool.this.structureSettings.commitSettings())))) {
+      return;
+    }
+    final int maximumDependencyDepth = LanguageVisualisation_Tool.this.dependencySettings.getMaximumDepth();
+    final boolean outgoingDependencies = LanguageVisualisation_Tool.this.dependencySettings.isOutgoing();
+    final boolean incomingDependencies = LanguageVisualisation_Tool.this.dependencySettings.isIncoming();
+    final boolean declaredDependencies = LanguageVisualisation_Tool.this.dependencySettings.isDeclaredDependencies();
+    final boolean usedLanguages = LanguageVisualisation_Tool.this.dependencySettings.isUsedLanguages();
+    final Set<SNode> selectedElements = LanguageVisualisation_Tool.this.structureSettings.getSelectedElements();
+    final int structureDepth = LanguageVisualisation_Tool.this.structureSettings.getTraversalDepth();
+    final boolean followStructure = LanguageVisualisation_Tool.this.structureSettings.isFollowStructure();
+    final boolean followParents = LanguageVisualisation_Tool.this.structureSettings.isFollowParents();
+    final boolean includeInheritors = LanguageVisualisation_Tool.this.structureSettings.isIncludeInheritors();
+    final boolean descending = LanguageVisualisation_Tool.this.structureSettings.isDescending();
+    final boolean editors = LanguageVisualisation_Tool.this.structureSettings.isEditors();
+    final boolean behavior = LanguageVisualisation_Tool.this.structureSettings.isBehavior();
+    final boolean constraints = LanguageVisualisation_Tool.this.structureSettings.isConstraints();
+    final Set<String> aspects = LanguageVisualisation_Tool.this.structureSettings.getSelectedAspects();
+    final boolean documentation = LanguageVisualisation_Tool.this.structureSettings.isDocumentation();
+    final boolean attributes = LanguageVisualisation_Tool.this.renderAttributes.isSelected();
+    final boolean structure = LanguageVisualisation_Tool.this.collectStructureDown.isSelected();
+    final boolean hierarchy = LanguageVisualisation_Tool.this.collectHierarchyUp.isSelected();
+    final boolean cardinalities = LanguageVisualisation_Tool.this.renderCardinalities.isSelected();
+    final boolean roleNames = LanguageVisualisation_Tool.this.renderRoleNames.isSelected();
+    final boolean flatten = LanguageVisualisation_Tool.this.flattenNamespaces.isSelected();
+    final long revision = LanguageVisualisation_Tool.this.renderRevision.incrementAndGet();
+    // Serialize the shared output files off the EDT, where PlantUML layout cannot block the UI.
+    SysUtils.renderExecutor().execute(() -> {
+      if (LanguageVisualisation_Tool.this.ideaProject.isDisposed() || revision != LanguageVisualisation_Tool.this.renderRevision.get()) {
+        return;
+      }
       try {
+        final String[] capturedDiagramSource = new String[1];
         final PlantUMLRenderer r = new PlantUMLRenderer(false, true);
-        MPSProject mpsProject = ProjectHelper.fromIdeaProject(LanguageVisualisation_Tool.this.ideaProject);
+        final MPSProject mpsProject = ProjectHelper.fromIdeaProject(LanguageVisualisation_Tool.this.ideaProject);
+        // Models can change after the query preview: reject detached seeds and read all render metadata together.
         mpsProject.getRepository().getModelAccess().runReadAction(() -> {
           try {
-            r.renderPlantUMLSource(LanguageVisualisation_Tool.this.contextElements, LanguageVisualisation_Tool.this.collectStructureDown.isSelected(), LanguageVisualisation_Tool.this.collectHierarchyUp.isSelected(), LanguageVisualisation_Tool.this.renderCardinalities.isSelected(), LanguageVisualisation_Tool.this.renderRoleNames.isSelected(), LanguageVisualisation_Tool.this.flattenNamespaces.isSelected(), LanguageVisualisation_Tool.this.pumlFilePath);
-          } catch (IOException e) {
-            throw new UncheckedIOException(e);
+            if (dependencyReference != null) {
+              SModule module = dependencyReference.resolve(mpsProject.getRepository());
+              if (module == null) {
+                throw new IOException("The selected dependency module is no longer available.");
+              }
+              Files.writeString(new File(LanguageVisualisation_Tool.this.pumlFilePath).toPath(), r.renderModuleDependencies(module, maximumDependencyDepth, outgoingDependencies, incomingDependencies, declaredDependencies, usedLanguages), StandardCharsets.UTF_8, new OpenOption[0]);
+            } else {
+              r.setRenderAttributes(attributes);
+              r.setRenderEditors(editors);
+              r.setRenderBehavior(behavior);
+              r.setRenderConstraints(constraints);
+              r.setRenderedAspects(aspects);
+              r.setRenderDocumentation(documentation);
+              for (SNode seed : selectedElements) {
+                if (SNodeOperations.getModel(seed) == null) {
+                  throw new IOException("The selected structure scope changed. Run Visualize Structure again.");
+                }
+              }
+              Set<SNode> diagramElements = r.collectContext(selectedElements, structureDepth, followStructure, followParents, includeInheritors, descending);
+              r.renderPlantUMLSource(diagramElements, structure, hierarchy, cardinalities, roleNames, flatten, LanguageVisualisation_Tool.this.pumlFilePath);
+            }
+            capturedDiagramSource[0] = Files.readString(Paths.get(LanguageVisualisation_Tool.this.pumlFilePath, new String[0]), StandardCharsets.UTF_8);
+          } catch (IOException exception) {
+            throw new UncheckedIOException(exception);
           }
         });
-        SysUtils.renderPlantUMLToSvg(LanguageVisualisation_Tool.this.pumlFilePath, LanguageVisualisation_Tool.this.svgImagePath);
-        LanguageVisualisation_Tool.this.reloadImage();
+        if (revision != LanguageVisualisation_Tool.this.renderRevision.get()) {
+          return;
+        }
+        final DiagramExportSnapshot renderedDiagram = SysUtils.renderDiagramSnapshot(capturedDiagramSource[0], LanguageVisualisation_Tool.this.svgImagePath, (dependencyReference == null ? "structure" : "dependencies"), revision);
+        if (revision == LanguageVisualisation_Tool.this.renderRevision.get() && !(LanguageVisualisation_Tool.this.ideaProject.isDisposed())) {
+          (LanguageVisualisation_Tool.this.imageViewer).reloadImage(LanguageVisualisation_Tool.this.svgImagePath, renderedDiagram, () -> revision == (LanguageVisualisation_Tool.this.renderRevision).get() && !((LanguageVisualisation_Tool.this.ideaProject).isDisposed()));
+        }
       } catch (IOException exception) {
         SysUtils.reportError(LanguageVisualisation_Tool.this.ideaProject, "Could not render the language diagram: " + exception.getMessage());
       } catch (UncheckedIOException exception) {
@@ -115,7 +231,17 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
   private void reloadImage() {
     LanguageVisualisation_Tool.this.imageViewer.reloadImage(LanguageVisualisation_Tool.this.svgImagePath);
   }
+  private void showFilterList() {
+    if (LanguageVisualisation_Tool.this.structureSettings.showConceptSelection(LanguageVisualisation_Tool.this.mainPanel)) {
+      LanguageVisualisation_Tool.this.redrawBasedOnCurrentContextAndSettings();
+    }
+  }
+  public void showModuleDependencies(SModule module) {
+    LanguageVisualisation_Tool.this.dependencyModule = module.getModuleReference();
+    ((CardLayout) LanguageVisualisation_Tool.this.settingsPanel.getLayout()).show(LanguageVisualisation_Tool.this.settingsPanel, "dependencies");
+    LanguageVisualisation_Tool.this.tabs.setSelectedIndex(0);
+  }
   public JComponent getComponent() {
-    return LanguageVisualisation_Tool.this.mainPanel;
+    return LanguageVisualisation_Tool.this.tabs;
   }
 }

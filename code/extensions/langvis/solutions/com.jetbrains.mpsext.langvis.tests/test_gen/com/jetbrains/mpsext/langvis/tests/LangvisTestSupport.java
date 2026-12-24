@@ -17,6 +17,10 @@ import org.jetbrains.mps.openapi.model.SNode;
 import java.util.Set;
 import jetbrains.mps.internal.collections.runtime.SetSequence;
 import java.util.LinkedHashSet;
+import java.util.Collections;
+import java.util.List;
+import java.util.ArrayList;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import java.io.File;
 import java.util.Map;
@@ -26,14 +30,60 @@ import jetbrains.mps.smodel.CopyUtil;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
 import java.nio.file.Files;
 import java.nio.charset.StandardCharsets;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
+import com.dslfoundry.langvis.plugin.plugin.NodeLinkNavigator;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.project.Project;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPointerOperations;
 import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
+import org.jetbrains.mps.openapi.module.SModule;
 import com.dslfoundry.langvis.plugin.plugin.ImageViewer;
+import org.jetbrains.mps.openapi.language.SLanguage;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import org.jetbrains.mps.openapi.module.SDependency;
+import jetbrains.mps.project.Solution;
+import java.nio.file.Path;
+import java.nio.file.OpenOption;
+import com.intellij.ui.svg.JSvgDocument;
+import java.util.LinkedHashMap;
+import java.lang.reflect.Proxy;
+import org.jetbrains.mps.openapi.module.SModuleReference;
+import org.jetbrains.mps.openapi.module.SDependencyScope;
+import com.intellij.util.concurrency.ThreadingAssertions;
+import com.dslfoundry.langvis.plugin.plugin.DependencyDiagramSettings;
+import java.awt.Component;
+import javax.swing.JSpinner;
+import javax.swing.JCheckBox;
+import javax.swing.JButton;
+import java.awt.Container;
+import javax.swing.SwingUtilities;
+import com.dslfoundry.langvis.plugin.plugin.StructureDiagramSettings;
+import javax.swing.JTabbedPane;
+import javax.swing.JScrollPane;
+import java.awt.BorderLayout;
 import com.intellij.ui.scale.ScaleContext;
 import com.intellij.ui.scale.ScaleType;
-import org.jetbrains.mps.openapi.language.SConcept;
+import java.io.FileWriter;
+import org.w3c.dom.Document;
+import javax.xml.parsers.DocumentBuilderFactory;
+import java.io.ByteArrayInputStream;
+import org.w3c.dom.NodeList;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
+import com.dslfoundry.langvis.plugin.plugin.LanguageStatisticsPanel;
+import javax.swing.JComboBox;
+import javax.swing.JTable;
+import javax.swing.JTextField;
+import com.dslfoundry.langvis.plugin.plugin.ConceptQueryCondition;
+import com.dslfoundry.langvis.plugin.plugin.ConceptQueryEngine;
+import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SReferenceLink;
 
 public class LangvisTestSupport {
   private static SModel model(String name, SRepository repo4temp) {
@@ -55,10 +105,34 @@ public class LangvisTestSupport {
     PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
     Set<SNode> actual = SetSequence.fromSet(new LinkedHashSet<SNode>());
     Set<SNode> expected = SetSequence.fromSetAndArray(new LinkedHashSet<SNode>(), derived, parent, target, targetParent, nested, intf, grandInterface, interfaceTarget);
+    PlantUMLRenderer limitedRenderer = new PlantUMLRenderer(false, false, 1);
+    Set<SNode> limited = SetSequence.fromSet(new LinkedHashSet<SNode>());
+    limitedRenderer.collectDownUp(derived, limited);
+    Assert.assertTrue("A depth-one traversal must include the selected concept", SetSequence.fromSet(limited).contains(derived));
+    Assert.assertTrue("A depth-one traversal must exclude deeper context", !(SetSequence.fromSet(limited).contains(nested)));
     renderer.collectDownUp(derived, actual);
     Assert.assertEquals("Inherited concept and interface links must be traversed, including cycles", expected, actual);
     renderer.collectDownUp(derived, actual);
     Assert.assertEquals("Collecting the same inherited structure twice must be idempotent", expected, actual);
+    Set<? extends SNode> seeds = Collections.singleton(derived);
+    Assert.assertEquals("Depth 0 must retain only the Derived seed", Collections.singleton(derived), renderer.collectContext(seeds, 0, true, true, false, false));
+    Assert.assertEquals("Depth 1 must add Parent without traversing its links", new LinkedHashSet<>(Arrays.asList(derived, parent)), renderer.collectContext(seeds, 1, true, true, false, false));
+    Assert.assertEquals("Depth 2 must add Parent's reference target and interface", new LinkedHashSet<>(Arrays.asList(derived, parent, target, intf)), renderer.collectContext(seeds, 2, true, true, false, false));
+    Assert.assertEquals("Full traversal must terminate at cycles and include all reachable structure", expected, renderer.collectContext(seeds, Integer.MAX_VALUE, true, true, false, false));
+    Assert.assertEquals("Selection must be independent of traversal", Collections.singleton(derived), renderer.collectContext(seeds, Integer.MAX_VALUE, false, false, false, false));
+    Assert.assertEquals("Unlimited inheritance-only expansion must reach GrandInterface without following references", new LinkedHashSet<>(Arrays.asList(derived, parent, intf, grandInterface)), renderer.collectContext(seeds, Integer.MAX_VALUE, false, true, false, false));
+    Assert.assertEquals("Reference-only expansion from Parent must include Target without traversing inheritance", new LinkedHashSet<>(Arrays.asList(parent, target)), renderer.collectContext(Collections.singleton(parent), Integer.MAX_VALUE, true, false, false, false));
+    Assert.assertTrue("One-level inheritor expansion must include direct subclasses", renderer.collectContext(Collections.singleton(targetParent), 1, false, false, true, false).contains(target));
+    List<String> ascending = new ArrayList<>();
+    for (SNode concept : renderer.collectContext(seeds, 2, true, true, false, false)) {
+      ascending.add(SPropertyOperations.getString(concept, PROPS.name$MnvL));
+    }
+    List<String> descending = new ArrayList<>();
+    for (SNode concept : renderer.collectContext(seeds, 2, true, true, false, true)) {
+      descending.add(SPropertyOperations.getString(concept, PROPS.name$MnvL));
+    }
+    Collections.reverse(ascending);
+    Assert.assertEquals("Ordering must apply to the expanded context, not only the seeds", ascending, descending);
   }
   public static void qualifiedNames(SNode owner, SNode target, boolean flatten) throws Exception {
     SModel first = model("langvis.first.structure", SNodeOperations.getModel(target).getRepository());
@@ -73,13 +147,39 @@ public class LangvisTestSupport {
       SModelOperations.addRootNode(second, b);
       PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
       renderer.renderPlantUMLSource(SetSequence.fromSetAndArray(new LinkedHashSet<SNode>(), a, b), true, true, false, true, flatten, file.getPath());
+      String withoutAttributes = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
+      Assert.assertTrue("Aspect notes must be disabled by default", !(withoutAttributes.contains("LangVis documentation test note")));
+      Assert.assertTrue("Attribute rendering must be disabled by default", !(withoutAttributes.contains("@DeprecatedNodeAnnotation")));
+      renderer.setRenderAttributes(true);
+      renderer.setRenderAspectLayers(true);
+      renderer.renderPlantUMLSource(SetSequence.fromSetAndArray(new LinkedHashSet<SNode>(), a, b), true, true, false, true, flatten, file.getPath());
       String output = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
+      for (SNode annotation : new IAttributeDescriptor.AllAttributes().list(b)) {
+        if (SNodeOperations.isInstanceOf(annotation, CONCEPTS.DocumentedNodeAnnotation$C3)) {
+          SPropertyOperations.assign(SNodeOperations.cast(annotation, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf, "LangVis documentation test note\nsecond line");
+        }
+      }
+      renderer.setRenderDocumentation(false);
+      renderer.renderPlantUMLSource(Collections.singleton(b), true, true, false, true, flatten, file.getPath());
+      Assert.assertFalse("Disabling documentation must not require disabling other aspect layers", Files.readString(file.toPath()).contains("LangVis documentation test note"));
+      renderer.setRenderAspectLayers(false);
+      renderer.setRenderDocumentation(true);
+      renderer.setRenderAttributes(false);
+      renderer.renderPlantUMLSource(Collections.singleton(b), true, true, false, true, flatten, file.getPath());
+      String documentationOnly = Files.readString(file.toPath());
+      Assert.assertTrue("Multiline documentation must stay on a valid PlantUML note line", documentationOnly.contains("LangVis documentation test note\\nsecond line"));
+      Assert.assertTrue("Documentation-only rendering must include the fixture's documentation text", documentationOnly.contains("LangVis documentation test note"));
+      Assert.assertFalse("Attributes must be independent of documentation", documentationOnly.contains("@DeprecatedNodeAnnotation"));
+      Assert.assertTrue("Aspect notes must render enabled documentation annotations", output.contains("LangVis documentation test note"));
+      Assert.assertTrue("Enabled attribute rendering must include concept annotations", output.contains("@DeprecatedNodeAnnotation"));
       Assert.assertTrue("First model must qualify SameName", output.contains("class \"" + SModelOperations.getModelName(first) + ".SameName" + "\""));
-      Assert.assertTrue("Second model must qualify SameName", output.contains("class \"" + SModelOperations.getModelName(second) + ".SameName" + "\""));
+      Assert.assertTrue("Second model must qualify and strike through deprecated SameName", output.contains(((flatten ? "class \"<s>" : "class \"<s>SameName</s>\" as ")) + SModelOperations.getModelName(second) + ".SameName" + ((flatten ? "</s>\"" : ""))));
       Assert.assertTrue("Inheritance must distinguish the two same-named concepts", output.contains("\"" + SModelOperations.getModelName(second) + ".SameName" + "\" <|-- \"" + SModelOperations.getModelName(first) + ".SameName" + "\""));
       Assert.assertTrue("The child relation must start at the qualified owner", output.contains("\"" + SModelOperations.getModelName(first) + ".SameName" + "\" \"1\""));
-      Assert.assertTrue("The child relation must end at the qualified target", output.contains("\"" + SModelOperations.getModelName(second) + ".SameName" + "\" : child"));
+      Assert.assertTrue("The child relation must end at the qualified target", output.contains("\"" + SModelOperations.getModelName(second) + ".SameName" + ("\" : [[" + NodeLinkNavigator.link(ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(a, CONCEPTS.AbstractConceptDeclaration$KA), LINKS.linkDeclaration$YU1f)).first()) + " child]]")));
       Assert.assertEquals("Namespace flattening must match the requested renderer option", flatten, output.contains("set namespaceSeparator none"));
+      Assert.assertEquals("Diagram links must preserve persistent node references", SNodeOperations.getPointer(a), NodeLinkNavigator.reference(NodeLinkNavigator.link(a)));
+      Assert.assertTrue("Concept declarations must emit native SVG hyperlinks", output.contains("[[" + NodeLinkNavigator.link(a) + "]]"));
     } finally {
       TemporaryModels.getInstance().dispose(first);
       TemporaryModels.getInstance().dispose(second);
@@ -100,19 +200,830 @@ public class LangvisTestSupport {
     } finally {
       TemporaryModels.getInstance().dispose(misleadingName);
     }
+    SModule testModule = null;
+    for (SModule module : project.getRepository().getModules()) {
+      if ("com.jetbrains.mpsext.langvis.testdata".equals(module.getModuleName())) {
+        testModule = module;
+        break;
+      }
+    }
+    Assert.assertTrue("LangVis test data module must be available", testModule != null);
+    String diagram = new PlantUMLRenderer(false, true).renderModuleDependencies(testModule);
+    Assert.assertTrue("Dependency diagram must start with PlantUML marker", diagram.startsWith("@startuml\n"));
+    Assert.assertTrue("Dependency diagram must identify the selected module", diagram.contains("component \"com.jetbrains.mpsext.langvis.testdata\" as M0"));
+    Assert.assertTrue("Dependency diagram must render resolved direct module dependencies", diagram.contains("M0 --> M1"));
+    Assert.assertTrue("Dependency diagram must be terminated", diagram.endsWith("@enduml\n"));
+    String statistics = new PlantUMLRenderer(false, true).renderLanguageStatistics(testModule);
+    Assert.assertTrue("Statistics must summarize concept kinds, rootability, and attributes per package", statistics.contains("com.jetbrains.mpsext.langvis.testdata | 8 | 0 | 6 | 2 | 0 | 2"));
+    Assert.assertTrue("Statistics must include language totals", statistics.contains("TOTAL | 8 | 0 | 6 | 2 | 0 | 2"));
+    Assert.assertTrue("Statistics must report language dependencies", statistics.contains("External dependencies: "));
   }
   public static ImageViewer viewer(final double systemScale) {
+    return viewer(systemScale, 1.0);
+  }
+  public static void moduleDependencyKinds(Project project) throws Exception {
+    SModule solution = null;
+    for (SModule module : project.getRepository().getModules()) {
+      if ("com.dslfoundry.langvis.plugin".equals(module.getModuleName())) {
+        solution = module;
+        break;
+      }
+    }
+    if (solution == null) {
+      Assert.fail("moduleDependencyKinds: expected solution to be present.");
+      return;
+    }
+    String source = new PlantUMLRenderer(false, true).renderModuleDependencies(solution);
+    Assert.assertTrue("The selected LangVis plugin must be rendered as a solution, not a language", source.contains("\"com.dslfoundry.langvis.plugin\" as M0 <<solution>>"));
+    boolean usedLanguage = false;
+    for (SLanguage language : solution.getUsedLanguages()) {
+      SModule target = language.getSourceModule();
+      if (target != null) {
+        Matcher node = Pattern.compile(Pattern.quote("component \"" + target.getModuleName() + "\" as ") + "(M\\d+) <<language>>").matcher(source);
+        Assert.assertTrue("Used languages need typed diagram nodes", node.find());
+        Assert.assertTrue("Language use must be a distinct relationship", source.contains("M0 -[#blue,dashed]-> " + node.group(1) + " : uses\n"));
+        usedLanguage = true;
+      }
+    }
+    Assert.assertTrue("The fixture must exercise language-use edges", usedLanguage);
+    boolean solutionDependency = false;
+    for (SDependency dependency : solution.getDeclaredDependencies()) {
+      SModule target = dependency.getTargetModule().resolve(project.getRepository());
+      if (target instanceof Solution) {
+        Matcher node = Pattern.compile(Pattern.quote("component \"" + target.getModuleName() + "\" as ") + "(M\\d+) <<solution>>").matcher(source);
+        Assert.assertTrue("Solution dependencies need typed diagram nodes", node.find());
+        Assert.assertTrue("Declared dependencies must remain visible alongside language use", source.contains("M0 --> " + node.group(1) + " : depends ("));
+        solutionDependency = true;
+      }
+    }
+    Assert.assertTrue("The fixture must exercise solution-to-solution edges", solutionDependency);
+    Path directory = Files.createTempDirectory("langvis-dependencies-test");
+    Path puml = directory.resolve("diagram.puml");
+    Path svg = directory.resolve("diagram.svg");
+    try {
+      Files.writeString(puml, source, StandardCharsets.UTF_8, new OpenOption[0]);
+      SysUtils.renderPlantUMLToSvg(puml.toString(), svg.toString());
+      JSvgDocument document = JSvgDocument.create(Files.readAllBytes(svg));
+      Assert.assertTrue("The dependency SVG must have a nonempty viewport", document.getWidth() > 0 && document.getHeight() > 0);
+    } finally {
+      Files.deleteIfExists(svg);
+      Files.deleteIfExists(puml);
+      Files.deleteIfExists(directory);
+    }
+  }
+  public static void dependencyTraversal() {
+    final Map<String, SModule> modules = new LinkedHashMap<>();
+    final Map<String, String[]> links = new LinkedHashMap<>();
+    links.put("A", new String[]{"B"});
+    links.put("B", new String[]{"C"});
+    links.put("C", new String[]{"B"});
+    links.put("D", new String[]{"A"});
+    links.put("E", new String[]{"D"});
+    links.put("L", new String[0]);
+    links.put("I", new String[0]);
+    final ClassLoader loader = SModule.class.getClassLoader();
+    final SRepository repository = (SRepository) Proxy.newProxyInstance(loader, new Class<?>[]{SRepository.class}, (proxy, method, arguments) -> {
+      if ("getModules".equals(method.getName())) {
+        return modules.values();
+      }
+      throw new UnsupportedOperationException(method.getName());
+    });
+    for (final String name : links.keySet()) {
+      SModule module = (SModule) Proxy.newProxyInstance(loader, new Class<?>[]{SModule.class}, (proxy, method, arguments) -> {
+        if ("getModuleName".equals(method.getName()) || "toString".equals(method.getName())) {
+          return name;
+        }
+        if ("hashCode".equals(method.getName())) {
+          return System.identityHashCode(proxy);
+        }
+        if ("equals".equals(method.getName())) {
+          return proxy == arguments[0];
+        }
+        if ("getRepository".equals(method.getName())) {
+          return repository;
+        }
+        if ("getDeclaredDependencies".equals(method.getName())) {
+          List<SDependency> dependencies = new ArrayList<>();
+          for (final String target : links.get(name)) {
+            final SModuleReference reference = (SModuleReference) Proxy.newProxyInstance(loader, new Class<?>[]{SModuleReference.class}, (referenceProxy, referenceMethod, referenceArguments) -> {
+              if ("resolve".equals(referenceMethod.getName())) {
+                return modules.get(target);
+              }
+              throw new UnsupportedOperationException(referenceMethod.getName());
+            });
+            SDependency dependency = (SDependency) Proxy.newProxyInstance(loader, new Class<?>[]{SDependency.class}, (dependencyProxy, dependencyMethod, dependencyArguments) -> {
+              if ("getTargetModule".equals(dependencyMethod.getName())) {
+                return reference;
+              }
+              if ("getScope".equals(dependencyMethod.getName())) {
+                return SDependencyScope.DEFAULT;
+              }
+              if ("isReexport".equals(dependencyMethod.getName())) {
+                return false;
+              }
+              throw new UnsupportedOperationException(dependencyMethod.getName());
+            });
+            dependencies.add(dependency);
+          }
+          return dependencies;
+        }
+        if ("getUsedLanguages".equals(method.getName())) {
+          Set<SLanguage> languages = new LinkedHashSet<>();
+          if ("A".equals(name)) {
+            languages.add((SLanguage) Proxy.newProxyInstance(loader, new Class<?>[]{SLanguage.class}, (languageProxy, languageMethod, languageArguments) -> {
+              if ("getSourceModule".equals(languageMethod.getName())) {
+                return modules.get("L");
+              }
+              if ("hashCode".equals(languageMethod.getName())) {
+                return System.identityHashCode(languageProxy);
+              }
+              if ("equals".equals(languageMethod.getName())) {
+                return languageProxy == languageArguments[0];
+              }
+              throw new UnsupportedOperationException(languageMethod.getName());
+            }));
+          }
+          return languages;
+        }
+        throw new UnsupportedOperationException(method.getName());
+      });
+      modules.put(name, module);
+    }
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, true);
+    SModule root = modules.get("A");
+    String direct = renderer.renderModuleDependencies(root);
+    Assert.assertTrue("One-hop outgoing dependencies from A must include B", direct.contains("component \"B\""));
+    Assert.assertTrue("One-hop used-language dependencies from A must include L", direct.contains("component \"L\""));
+    Assert.assertFalse("One-hop traversal from A must not include B's dependency C", direct.contains("component \"C\""));
+    String twoDeep = renderer.renderModuleDependencies(root, 2, true, false, true, true);
+    Assert.assertTrue("Two-hop outgoing traversal from A must include C", twoDeep.contains("component \"C\""));
+    Assert.assertFalse("Outgoing traversal from A must not include its incoming dependent D", twoDeep.contains("component \"D\""));
+    String incoming = renderer.renderModuleDependencies(root, 1, false, true, true, true);
+    Assert.assertTrue("One-hop incoming traversal to A must include D", incoming.contains("component \"D\""));
+    Assert.assertTrue("Incoming edges must keep their actual direction", incoming.contains("M1 --> M0 : depends"));
+    Assert.assertFalse("Incoming-only traversal to A must not follow its outgoing dependency B", incoming.contains("component \"B\""));
+    Assert.assertFalse("One-hop incoming traversal to A must not include D's dependent E", incoming.contains("component \"E\""));
+    String incomingTwoDeep = renderer.renderModuleDependencies(root, 2, false, true, true, true);
+    Assert.assertTrue("Two-hop incoming traversal to A must include E", incomingTwoDeep.contains("component \"E\""));
+    String both = renderer.renderModuleDependencies(root, 1, true, true, true, true);
+    Assert.assertTrue("Bidirectional one-hop traversal from A must include outgoing B", both.contains("component \"B\""));
+    Assert.assertTrue("Bidirectional one-hop traversal from A must include incoming D", both.contains("component \"D\""));
+    Assert.assertFalse("Bidirectional one-hop traversal from A must not include second-hop C", both.contains("component \"C\""));
+    Assert.assertFalse("Bidirectional one-hop traversal from A must not include second-hop E", both.contains("component \"E\""));
+    String transitive = renderer.renderModuleDependencies(root, Integer.MAX_VALUE, true, true, true, true);
+    Assert.assertEquals("Traversal must terminate on cycles and not duplicate modules", Integer.valueOf(6), Integer.valueOf(transitive.split("component \"", -1).length - 1));
+    Assert.assertFalse("Transitive traversal from A must exclude isolated I", transitive.contains("component \"I\""));
+    String languagesOnly = renderer.renderModuleDependencies(root, Integer.MAX_VALUE, true, false, false, true);
+    Assert.assertTrue("Used-language-only traversal from A must include L", languagesOnly.contains("component \"L\""));
+    Assert.assertFalse("Used-language-only traversal from A must exclude declared dependency B", languagesOnly.contains("component \"B\""));
+    Assert.assertFalse("Used-language-only diagrams must not emit declared-dependency edges", languagesOnly.contains(" : depends"));
+    String declaredOnly = renderer.renderModuleDependencies(root, 2, true, false, true, false);
+    Assert.assertTrue("Declared-only transitive traversal from A must reach C", declaredOnly.contains("component \"C\""));
+    Assert.assertFalse("Declared-only traversal from A must exclude used language L", declaredOnly.contains("component \"L\""));
+    Assert.assertEquals("Disabling both directions must retain only the selected module A", Integer.valueOf(1), Integer.valueOf(renderer.renderModuleDependencies(root, 2, false, false, true, true).split("component \"", -1).length - 1));
+    Assert.assertEquals("Disabling both relationship kinds must retain only the selected module A", Integer.valueOf(1), Integer.valueOf(renderer.renderModuleDependencies(root, 2, true, true, false, false).split("component \"", -1).length - 1));
+    try {
+      renderer.renderModuleDependencies(root, 0, true, false, true, true);
+      Assert.fail("Zero depth must not be accepted");
+    } catch (IllegalArgumentException expected) {
+      Assert.assertTrue("A zero traversal depth must explain that a positive depth is required", expected.getMessage().contains("positive"));
+    }
+  }
+  public static void dependencySettingsReload() throws Exception {
+    ThreadingAssertions.assertEventDispatchThread();
+    {
+      final DependencyDiagramSettings settings = new DependencyDiagramSettings();
+      List<Component> components = new ArrayList<>();
+      components.add(settings);
+      JSpinner depth = null;
+      JCheckBox transitive = null;
+      JButton reload = null;
+      for (int index = 0; index < components.size(); index++) {
+        Component component = components.get(index);
+        if (component instanceof Container) {
+          Collections.addAll(components, ((Container) component).getComponents());
+        }
+        if (component instanceof JSpinner) {
+          depth = (JSpinner) component;
+        }
+        if (component instanceof JCheckBox && "Transitive".equals(((JCheckBox) component).getText())) {
+          transitive = (JCheckBox) component;
+        }
+        if (component instanceof JButton && "Reload".equals(((JButton) component).getText())) {
+          reload = (JButton) component;
+        }
+      }
+      if (depth == null) {
+        Assert.fail("dependencySettingsReload: expected depth to be present.");
+        return;
+      }
+      if (transitive == null) {
+        Assert.fail("dependencySettingsReload: expected transitive to be present.");
+        return;
+      }
+      if (reload == null) {
+        Assert.fail("dependencySettingsReload: expected reload to be present.");
+        return;
+      }
+      final int[] appliedDepth = {0};
+      settings.setReloadAction(() -> {
+        if (settings.commitSettings()) {
+          appliedDepth[0] = settings.getMaximumDepth();
+        }
+      });
+      ((JSpinner.DefaultEditor) depth.getEditor()).getTextField().setText("3");
+      reload.doClick();
+      Assert.assertEquals("Reload must commit typed depth, not the previous spinner value", Integer.valueOf(3), Integer.valueOf(appliedDepth[0]));
+      transitive.doClick();
+      Assert.assertFalse("Transitive traversal must disable the finite depth control", depth.isEnabled());
+      reload.doClick();
+      Assert.assertEquals("Reload in transitive mode must apply unlimited depth", Integer.valueOf(Integer.MAX_VALUE), Integer.valueOf(appliedDepth[0]));
+      transitive.doClick();
+      Assert.assertTrue("Leaving transitive mode must re-enable finite depth", depth.isEnabled());
+      reload.doClick();
+      Assert.assertEquals("Leaving transitive mode must restore the chosen finite depth", Integer.valueOf(3), Integer.valueOf(appliedDepth[0]));
+      settings.setSize(1000, 400);
+      for (Component item : components) {
+        if (item instanceof Container) {
+          ((Container) item).doLayout();
+        }
+      }
+      Assert.assertTrue("Dependency Reload must be above its settings", SwingUtilities.convertPoint(reload.getParent(), reload.getLocation(), settings).y < SwingUtilities.convertPoint(transitive.getParent(), transitive.getLocation(), settings).y);
+    }
+  }
+  public static void structureSettingsReload() throws Exception {
+    ThreadingAssertions.assertEventDispatchThread();
+    {
+      final StructureDiagramSettings settings = new StructureDiagramSettings(new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JButton());
+      final int[] appliedDepth = {-1};
+      settings.setReloadAction(() -> {
+        if (settings.commitSettings()) {
+          appliedDepth[0] = settings.getTraversalDepth();
+        }
+      });
+      List<Component> components = new ArrayList<>();
+      components.add(settings);
+      JSpinner depth = null;
+      JCheckBox expand = null;
+      JCheckBox full = null;
+      JCheckBox documentation = null;
+      JButton apply = null;
+      JButton reset = null;
+      for (int index = 0; index < components.size(); index++) {
+        Component component = components.get(index);
+        if (component instanceof Container) {
+          Collections.addAll(components, ((Container) component).getComponents());
+        }
+        if (component instanceof JSpinner) {
+          depth = (JSpinner) component;
+        }
+        if (component instanceof JCheckBox) {
+          JCheckBox checkbox = (JCheckBox) component;
+          if ("Expand selected concepts".equals(checkbox.getText())) {
+            expand = checkbox;
+          }
+          if ("Full depth".equals(checkbox.getText())) {
+            full = checkbox;
+          }
+          if ("Documentation/comments".equals(checkbox.getText())) {
+            documentation = checkbox;
+          }
+        }
+        if (component instanceof JButton) {
+          JButton button = (JButton) component;
+          if ("Apply / Reload".equals(button.getText())) {
+            apply = button;
+          }
+          if ("Reset filter".equals(button.getText())) {
+            reset = button;
+          }
+        }
+      }
+      if (expand == null) {
+        Assert.fail("structureSettingsReload: expected expand to be present.");
+        return;
+      }
+      if (full == null) {
+        Assert.fail("structureSettingsReload: expected full to be present.");
+        return;
+      }
+      if (apply == null) {
+        Assert.fail("structureSettingsReload: expected apply to be present.");
+        return;
+      }
+      if (reset == null) {
+        Assert.fail("structureSettingsReload: expected reset to be present.");
+        return;
+      }
+      if (depth == null) {
+        Assert.fail("structureSettingsReload: expected depth to be present.");
+        return;
+      }
+      if (documentation == null) {
+        Assert.fail("structureSettingsReload: expected documentation to be present.");
+        return;
+      }
+      Assert.assertFalse("Finite depth must start disabled while expansion is off", depth.isEnabled());
+      expand.doClick();
+      ((JSpinner.DefaultEditor) depth.getEditor()).getTextField().setText("4");
+      apply.doClick();
+      Assert.assertEquals("Apply must commit typed depth", Integer.valueOf(4), Integer.valueOf(appliedDepth[0]));
+      full.doClick();
+      Assert.assertFalse("Selecting Full depth must disable finite depth", depth.isEnabled());
+      apply.doClick();
+      Assert.assertEquals("Apply with Full depth selected must use unlimited traversal", Integer.valueOf(Integer.MAX_VALUE), Integer.valueOf(appliedDepth[0]));
+      documentation.doClick();
+      Assert.assertTrue("Selecting Documentation/comments must enable its independent aspect layer", settings.isDocumentation());
+      Assert.assertFalse("Aspect layers must be independent", settings.isEditors() || settings.isBehavior() || settings.isConstraints());
+      reset.doClick();
+      Assert.assertEquals("Reset must restore the unexpanded full diagram", Integer.valueOf(0), Integer.valueOf(appliedDepth[0]));
+      Assert.assertFalse("Reset filter must turn concept expansion off", expand.isSelected());
+      JTabbedPane tabs = (JTabbedPane) ((JScrollPane) ((BorderLayout) settings.getLayout()).getLayoutComponent(BorderLayout.CENTER)).getViewport().getView();
+      tabs.setSelectedIndex(tabs.indexOfTab("Aspects"));
+      settings.setSize(1000, 400);
+      for (Component item : components) {
+        if (item instanceof Container) {
+          ((Container) item).doLayout();
+        }
+      }
+      Assert.assertTrue("Apply must be above the settings tabs", SwingUtilities.convertPoint(apply.getParent(), apply.getLocation(), settings).y < SwingUtilities.convertPoint(tabs.getParent(), tabs.getLocation(), settings).y);
+      Assert.assertTrue("Reset must stay with Apply at the top", SwingUtilities.convertPoint(reset.getParent(), reset.getLocation(), settings).y < SwingUtilities.convertPoint(tabs.getParent(), tabs.getLocation(), settings).y);
+      Container checks = (Container) queryControl(settings, "structure.aspects", 0);
+      Component first = checks.getComponent(0);
+      Component third = checks.getComponent(2);
+      Assert.assertTrue("Aspect checks must keep their preferred width in a wide tool window", checks.getWidth() > 0 && checks.getWidth() <= checks.getPreferredSize().width);
+      Assert.assertTrue("Aspect rows must retain natural checkbox spacing", third.getY() - first.getY() <= first.getPreferredSize().height + 4);
+    }
+  }
+  public static ImageViewer viewer(final double systemScale, final double userScale) {
     return new ImageViewer() {
       @Override
       public ScaleContext getRenderScaleContext() {
         ScaleContext context = ScaleContext.createIdentity();
         context.setScale(ScaleType.SYS_SCALE.of(systemScale));
+        context.setScale(ScaleType.USR_SCALE.of(userScale));
         return context;
       }
     };
   }
+  public static void linkedBehaviorLabels(Project project) throws Exception {
+    SNode owner = null;
+    SNode method = null;
+    for (SModule module : project.getRepository().getModules()) {
+      if (!("jetbrains.mps.lang.resources".equals(module.getModuleName()))) {
+        continue;
+      }
+      for (SModel model : module.getModels()) {
+        for (SNode root : SModelOperations.roots(model, null)) {
+          if (!(SNodeOperations.isInstanceOf(root, CONCEPTS.ConceptBehavior$2))) {
+            continue;
+          }
+          for (SNode candidate : SNodeOperations.getChildren(root)) {
+            if (SNodeOperations.isInstanceOf(candidate, CONCEPTS.ConceptMethodDeclaration$N0) && SNodeOperations.present(candidate).contains("byte[]]>")) {
+              owner = SLinkOperations.getTarget(SNodeOperations.cast(root, CONCEPTS.ConceptBehavior$2), LINKS.concept$u6dL);
+              method = candidate;
+            }
+          }
+        }
+      }
+    }
+    Assert.assertNotNull("The nested array/tuple behavior regression fixture must resolve", method);
+    Path source = Files.createTempFile("langvis-linked-behavior-", ".puml");
+    Path svg = Files.createTempFile("langvis-linked-behavior-", ".svg");
+    try {
+      PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+      renderer.setRenderBehavior(true);
+      try (FileWriter writer = new FileWriter(source.toFile())) {
+        writer.write("@startuml\n");
+        renderer.writeBehaviorOperations(writer, SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA));
+        writer.write("@enduml\n");
+      }
+      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
+      byte[] data = Files.readAllBytes(svg);
+      Assert.assertTrue("SVG containing linked behavior labels must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
+      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
+      NodeList anchors = document.getElementsByTagName("a");
+      boolean found = false;
+      for (int index = 0; index < anchors.getLength(); index++) {
+        Element anchor = (Element) anchors.item(index);
+        if (NodeLinkNavigator.link(method).equals(anchor.getAttribute("href"))) {
+          Assert.assertEquals("Linked labels must preserve the exact method presentation", SNodeOperations.present(method), anchor.getTextContent());
+          found = true;
+        }
+      }
+      Assert.assertTrue("The method, not just its concept, must retain its SVG hyperlink", found);
+    } finally {
+      Files.deleteIfExists(source);
+      Files.deleteIfExists(svg);
+    }
+  }
+  public static void editorIndicators(Project project) throws Exception {
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+    SNode owner = null;
+    for (SModule module : project.getRepository().getModules()) {
+      if (!("jetbrains.mps.lang.structure".equals(module.getModuleName()))) {
+        continue;
+      }
+      for (SModel model : module.getModels()) {
+        if (!(SysUtils.isStructureModel(model))) {
+          continue;
+        }
+        for (SNode root : SModelOperations.roots(model, null)) {
+          if (SNodeOperations.isInstanceOf(root, CONCEPTS.ConceptDeclaration$gH) && renderer.findAspectRoot(root, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ) != null) {
+            owner = root;
+            break;
+          }
+        }
+      }
+    }
+    Assert.assertNotNull("An actual structure-language editor fixture must resolve", owner);
+    SNode editor = renderer.findAspectRoot(owner, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ);
+    String link = NodeLinkNavigator.link(editor);
+    Path source = Files.createTempFile("langvis-editor-indicator-", ".puml");
+    Path svg = Files.createTempFile("langvis-editor-indicator-", ".svg");
+    try {
+      renderer.setRenderEditors(true);
+      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
+      String text = Files.readString(source);
+      Assert.assertTrue("Editor indicators must be clickable stereotypes", text.contains("<<[[" + link + " Editor]]>>"));
+      Assert.assertFalse("Editor indicators must not create external notes", text.contains("note right of"));
+      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
+      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(svg.toFile());
+      NodeList anchors = document.getElementsByTagName("a");
+      boolean found = false;
+      for (int index = 0; index < anchors.getLength(); index++) {
+        Element anchor = (Element) anchors.item(index);
+        if (link.equals(anchor.getAttribute("href")) && anchor.getTextContent().equals("Editor")) {
+          Node parent = anchor;
+          while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
+            parent = parent.getParentNode();
+          }
+          Assert.assertTrue("Editor link must be inside the class box", parent instanceof Element);
+          found = true;
+        }
+      }
+      Assert.assertTrue("The SVG must preserve the editor node link", found);
+      renderer.setRenderEditors(false);
+      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
+      Assert.assertFalse("Editor indicators must remain independently optional", Files.readString(source).contains(link));
+    } finally {
+      Files.deleteIfExists(source);
+      Files.deleteIfExists(svg);
+    }
+  }
+  public static void memberLinks(Project project) throws Exception {
+    Set<SNode> elements = new LinkedHashSet<>();
+    for (SModule module : project.getRepository().getModules()) {
+      if ("jetbrains.mps.lang.structure".equals(module.getModuleName())) {
+        for (SModel model : module.getModels()) {
+          if (SysUtils.isStructureModel(model)) {
+            for (SNode root : SModelOperations.roots(model, null)) {
+              if (SNodeOperations.isInstanceOf(root, CONCEPTS.ConceptDeclaration$gH) || SNodeOperations.isInstanceOf(root, CONCEPTS.InterfaceConceptDeclaration$CG)) {
+                elements.add(SNodeOperations.cast(root, CONCEPTS.AbstractConceptDeclaration$KA));
+              }
+            }
+          }
+        }
+      }
+    }
+    Assert.assertFalse("The real structure-language fixture must resolve", elements.isEmpty());
+    Map<SNode, String> expected = new LinkedHashMap<>();
+    int properties = 0;
+    int roles = 0;
+    int attributes = 0;
+    for (SNode concept : elements) {
+      for (SNode property : SLinkOperations.getChildren(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA), LINKS.propertyDeclaration$YUgg)) {
+        expected.put(property, SPropertyOperations.getString(SNodeOperations.cast(property, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL));
+        SNode type = SLinkOperations.getTarget(SNodeOperations.cast(property, CONCEPTS.PropertyDeclaration$1S), LINKS.dataType$5j5Y);
+        expected.put(type, SPropertyOperations.getString(SNodeOperations.cast(type, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL));
+        properties++;
+      }
+      for (SNode role : SLinkOperations.getChildren(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA), LINKS.linkDeclaration$YU1f)) {
+        if (elements.contains(SLinkOperations.getTarget(SNodeOperations.cast(role, CONCEPTS.LinkDeclaration$1p), LINKS.target$m40F))) {
+          expected.put(role, SPropertyOperations.getString(SNodeOperations.cast(role, CONCEPTS.LinkDeclaration$1p), PROPS.role$Nsjf));
+          roles++;
+        }
+      }
+      for (SNode attribute : new IAttributeDescriptor.AllAttributes().list(concept)) {
+        expected.put(attribute, "@" + SNodeOperations.getConcept(attribute).getName());
+        attributes++;
+      }
+      if (SNodeOperations.isInstanceOf(concept, CONCEPTS.ConceptDeclaration$gH)) {
+        for (SNode implemented : SLinkOperations.getChildren(SNodeOperations.cast(concept, CONCEPTS.ConceptDeclaration$gH), LINKS.implements$u_P2)) {
+          SNode target = SLinkOperations.getTarget(SNodeOperations.cast(implemented, CONCEPTS.InterfaceConceptReference$O4), LINKS.intfc$zM4e);
+          expected.put(target, SPropertyOperations.getString(SNodeOperations.cast(target, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL));
+        }
+      }
+    }
+    Assert.assertTrue("The structure fixture must exercise property, role, and annotation links", properties > 0 && roles > 0 && attributes > 0);
+    Path source = Files.createTempFile("langvis-member-links-", ".puml");
+    Path svg = Files.createTempFile("langvis-member-links-", ".svg");
+    try {
+      PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+      renderer.setRenderAttributes(true);
+      renderer.setRenderDocumentation(true);
+      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
+      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
+      byte[] data = Files.readAllBytes(svg);
+      Assert.assertTrue("SVG containing member links must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
+      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
+      Map<String, Set<String>> labels = new LinkedHashMap<>();
+      NodeList anchors = document.getElementsByTagName("a");
+      for (int index = 0; index < anchors.getLength(); index++) {
+        Element anchor = (Element) anchors.item(index);
+        String href = anchor.getAttribute("href");
+        if (!(labels.containsKey(href))) {
+          labels.put(href, new LinkedHashSet<>());
+        }
+        labels.get(href).add(anchor.getTextContent());
+      }
+      for (Map.Entry<SNode, String> entry : expected.entrySet()) {
+        String href = NodeLinkNavigator.link(entry.getKey());
+        Assert.assertTrue("Missing exact declaration link for " + entry.getValue(), labels.containsKey(href) && labels.get(href).contains(entry.getValue()));
+        Assert.assertEquals("Each rendered member hyperlink must resolve to its original declaration", SNodeOperations.getPointer(entry.getKey()), NodeLinkNavigator.reference(href));
+        if (entry.getValue().startsWith("@")) {
+          boolean headerLink = false;
+          for (int index = 0; index < anchors.getLength(); index++) {
+            Element anchor = (Element) anchors.item(index);
+            if (!(href.equals(anchor.getAttribute("href"))) || !(entry.getValue().equals(anchor.getTextContent()))) {
+              continue;
+            }
+            Node parent = anchor;
+            while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
+              parent = parent.getParentNode();
+            }
+            Assert.assertTrue("Attribute badge must belong to a concept box", parent instanceof Element);
+            NodeList lines = ((Element) parent).getElementsByTagName("line");
+            double separator = Double.POSITIVE_INFINITY;
+            for (int lineIndex = 0; lineIndex < lines.getLength(); lineIndex++) {
+              Element line = (Element) lines.item(lineIndex);
+              if (line.getAttribute("y1").equals(line.getAttribute("y2"))) {
+                separator = Math.min(separator, Double.parseDouble(line.getAttribute("y1")));
+              }
+            }
+            Assert.assertTrue("The concept's header separator must exist", Double.isFinite(separator));
+            NodeList texts = anchor.getElementsByTagName("text");
+            for (int textIndex = 0; textIndex < texts.getLength(); textIndex++) {
+              Element text = (Element) texts.item(textIndex);
+              Assert.assertTrue("Attributes must be above the field compartment", Double.parseDouble(text.getAttribute("y")) < separator);
+            }
+            headerLink = true;
+          }
+          Assert.assertTrue("Each attribute must retain its own header hyperlink", headerLink);
+        }
+      }
+      renderer.setRenderDocumentation(false);
+      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
+      String badgesOnly = Files.readString(source);
+      Assert.assertTrue("Turning documentation off must remove its notes", !(badgesOnly.contains("note right of")));
+      for (Map.Entry<SNode, String> attribute : expected.entrySet()) {
+        if (attribute.getValue().startsWith("@")) {
+          String link = NodeLinkNavigator.link(attribute.getKey());
+          Assert.assertTrue("Attribute badges must not depend on documentation notes", badgesOnly.contains("<<[[" + link + " " + attribute.getValue() + "]]>>"));
+          Assert.assertTrue("Attributes must not also render as fields", !(badgesOnly.contains("\" : [[" + link)));
+        }
+      }
+      renderer.setRenderAttributes(false);
+      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
+      Assert.assertTrue("Disabling Attributes must remove the header badges", !(Files.readString(source).contains(" @")));
+    } finally {
+      Files.deleteIfExists(source);
+      Files.deleteIfExists(svg);
+    }
+  }
+  public static void statisticsTab(Project project) throws Exception {
+    ThreadingAssertions.assertEventDispatchThread();
+    {
+      LanguageStatisticsPanel panel = new LanguageStatisticsPanel(project);
+      panel.refresh();
+      List<Component> components = new ArrayList<>();
+      components.add(panel);
+      JComboBox<?> languages = null;
+      JButton reload = null;
+      for (int index = 0; index < components.size(); index++) {
+        Component component = components.get(index);
+        if (component instanceof Container) {
+          Collections.addAll(components, ((Container) component).getComponents());
+        }
+        if (component instanceof JComboBox) {
+          languages = (JComboBox<?>) component;
+        }
+        if (component instanceof JButton && "Reload".equals(((JButton) component).getText())) {
+          reload = (JButton) component;
+        }
+      }
+      Assert.assertTrue("Statistics must expose an in-tab language selector and Reload", languages != null && reload != null);
+      int fixture = -1;
+      boolean solution = false;
+      boolean sdkLanguage = false;
+      for (int index = 0; index < languages.getItemCount(); index++) {
+        SModuleReference reference = (SModuleReference) languages.getItemAt(index);
+        if ("com.jetbrains.mpsext.langvis.testdata".equals(reference.getModuleName())) {
+          fixture = index;
+        }
+        solution = solution || "com.dslfoundry.langvis.plugin".equals(reference.getModuleName());
+        sdkLanguage = sdkLanguage || "jetbrains.mps.lang.structure".equals(reference.getModuleName());
+      }
+      Assert.assertTrue("The chooser must include the test language and SDK languages, not solutions", fixture >= 0 && sdkLanguage && !(solution));
+      languages.setSelectedIndex(fixture);
+      Object selected = languages.getSelectedItem();
+      for (int pass = 0; pass < 2; pass++) {
+        components.clear();
+        components.add(panel);
+        JTable table = null;
+        for (int index = 0; index < components.size(); index++) {
+          Component component = components.get(index);
+          if (component instanceof Container) {
+            Collections.addAll(components, ((Container) component).getComponents());
+          }
+          if (component instanceof JTable) {
+            table = (JTable) component;
+          }
+        }
+        Assert.assertTrue("Selecting a language must render its numeric statistics table", table != null);
+        boolean total = false;
+        for (int row = 0; row < table.getRowCount(); row++) {
+          if ("TOTAL".equals(table.getValueAt(row, 0))) {
+            total = Integer.valueOf(8).equals(table.getValueAt(row, 1)) && Integer.valueOf(2).equals(table.getValueAt(row, 6));
+          }
+        }
+        Assert.assertTrue("The statistics tab must report all eight fixture concepts and both attributes", total);
+        reload.doClick();
+        Assert.assertTrue("Reload must retain the selected language", selected.equals(languages.getSelectedItem()));
+      }
+      JTextField filter = null;
+      for (Component item : components) {
+        if (item instanceof JTextField && "statistics.languageFilter".equals(item.getName())) {
+          filter = (JTextField) item;
+        }
+      }
+      Assert.assertTrue("Statistics must expose a language-name filter", filter != null);
+      filter.setText("LANGVIS.TESTDATA");
+      Assert.assertTrue("Language filtering must ignore case and retain the selected matching language", languages.getItemCount() == 1 && selected.equals(languages.getSelectedItem()));
+      reload.doClick();
+      Assert.assertTrue("Reload must retain the filter and matching language", languages.getItemCount() == 1 && "LANGVIS.TESTDATA".equals(filter.getText()) && selected.equals(languages.getSelectedItem()));
+      filter.setText("no-language-has-this-name");
+      Assert.assertTrue("A filter with no matches must not leave a stale choice", languages.getItemCount() == 0 && languages.getSelectedItem() == null);
+      filter.setText("");
+      Assert.assertTrue("Clearing the filter must restore all choices and the previously chosen language", languages.getItemCount() > 1 && selected.equals(languages.getSelectedItem()));
+      languages.setSelectedIndex(-1);
+      components.clear();
+      components.add(panel);
+      for (int index = 0; index < components.size(); index++) {
+        Component component = components.get(index);
+        if (component instanceof Container) {
+          Collections.addAll(components, ((Container) component).getComponents());
+        }
+        Assert.assertTrue("Clearing the selection must not leave another language's table visible", !(component instanceof JTable));
+      }
+    }
+  }
+  private static List<Component> queryComponents(Component root) {
+    List<Component> result = new ArrayList<>();
+    result.add(root);
+    for (int index = 0; index < result.size(); index++) {
+      Component component = result.get(index);
+      if (component instanceof Container) {
+        Collections.addAll(result, ((Container) component).getComponents());
+      }
+    }
+    return result;
+  }
+  public static Component queryControl(Component root, String name, int occurrence) {
+    for (Component component : queryComponents(root)) {
+      if (name.equals(component.getName())) {
+        if (occurrence == 0) {
+          return component;
+        }
+        occurrence--;
+      }
+    }
+    return null;
+  }
+  private static ConceptQueryCondition queryCondition(String kind, String value, boolean inherited) {
+    return new ConceptQueryCondition(kind, value, "", "Any", false, inherited);
+  }
+  public static void queryHierarchy(SNode derived, SNode parent, SNode target, SNode targetParent, SNode nested, SNode intf, SNode grandInterface, SNode interfaceTarget) {
+    ConceptQueryEngine engine = new ConceptQueryEngine();
+    String parentName = ConceptQueryEngine.qualifiedName(parent);
+    String interfaceName = ConceptQueryEngine.qualifiedName(intf);
+    String grandName = ConceptQueryEngine.qualifiedName(grandInterface);
+    Assert.assertTrue("Derived must directly extend Parent", engine.matches(derived, queryCondition("Extends", parentName, false)));
+    Assert.assertTrue("Derived must not declare Parent's interface", !(engine.matches(derived, queryCondition("Implements", interfaceName, false))));
+    Assert.assertTrue("Parent must directly implement Interface", engine.matches(parent, queryCondition("Implements", interfaceName, false)));
+    Assert.assertTrue("GrandInterface is not a direct implementation", !(engine.matches(parent, queryCondition("Implements", grandName, false))));
+    Assert.assertTrue("Transitive implementation must follow class and interface inheritance", engine.matches(derived, queryCondition("Implements", grandName, true)));
+    Assert.assertTrue("Interface extension is distinct from class implementation", engine.matches(intf, queryCondition("Extends", grandName, false)) && !(engine.matches(intf, queryCondition("Implements", grandName, false))));
+    Assert.assertTrue("Declared-only roles must exclude inherited roles", !(engine.matches(derived, queryCondition("Reference", "inheritedChild1", false))));
+    Assert.assertTrue("Inherited role lookup must include parent roles", engine.matches(derived, queryCondition("Reference", "inheritedChild1", true)));
+    Assert.assertTrue("TargetParent's role must resolve its actual NestedTarget", engine.matches(targetParent, new ConceptQueryCondition("Reference", "inheritedChild2", ConceptQueryEngine.qualifiedName(nested), "Any", false, false)));
+    Assert.assertTrue("InheritedTarget must inherit TargetParent's reference", engine.matches(target, queryCondition("Reference", "inheritedChild2", true)));
+    Assert.assertTrue("GrandInterface's role must target InterfaceTarget", engine.matches(grandInterface, new ConceptQueryCondition("Reference", "inheritedChild3", ConceptQueryEngine.qualifiedName(interfaceTarget), "Any", false, false)));
+    Assert.assertTrue("Interface queries must not classify a concrete concept as an interface", engine.matches(intf, queryCondition("Interface", "", false)) && !(engine.matches(derived, queryCondition("Interface", "", false))));
+    Set<SNode> seeds = new LinkedHashSet<>();
+    seeds.add(derived);
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+    Assert.assertTrue("Query seeds and expansion must remain independent", renderer.collectContext(seeds, 0, true, true, false, false).equals(seeds) && renderer.collectContext(seeds, 1, true, true, false, false).contains(parent));
+    Assert.assertTrue("Parent must implicitly extend BaseConcept; Derived reaches it only transitively", engine.matches(parent, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", false)) && engine.matches(derived, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", true)) && !(engine.matches(derived, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", false))));
+    Assert.assertTrue("Inherited properties must include BaseConcept's shortDescription without treating it as declared", engine.matches(parent, queryCondition("Property", "shortDescription", true)) && !(engine.matches(parent, queryCondition("Property", "shortDescription", false))));
+  }
+  public static void queryMetadata(SNode subject) {
+    ConceptQueryEngine engine = new ConceptQueryEngine();
+    Assert.assertTrue("Name globs must support ? and * case-insensitively", engine.matches(subject, queryCondition("Name", "qUer?Subj*", false)));
+    Assert.assertTrue("Regular-expression punctuation must be literal, not executable regex", !(engine.matches(subject, queryCondition("Name", "[QuerySubject]", false))));
+    Assert.assertTrue("Abstract/rootable classification must read the declared flags", engine.matches(subject, queryCondition("Abstract", "", false)) && engine.matches(subject, queryCondition("Rootable", "", false)) && !(engine.matches(subject, queryCondition("Concrete", "", false))));
+    Assert.assertTrue("Property queries must match both name and data type", engine.matches(subject, new ConceptQueryCondition("Property", "caption", "string", "Any", false, false)) && !(engine.matches(subject, new ConceptQueryCondition("Property", "caption", "integer", "Any", false, false))));
+    Assert.assertTrue("Child queries must match the role target and cardinality", engine.matches(subject, new ConceptQueryCondition("Child", "items", "Parent", "0..n", false, false)) && !(engine.matches(subject, new ConceptQueryCondition("Child", "items", "Parent", "1", false, false))));
+    Assert.assertTrue("Child and reference roles must not be conflated", !(engine.matches(subject, queryCondition("Reference", "items", false))) && engine.matches(subject, new ConceptQueryCondition("Reference", "peer", "Parent", "0..1", false, false)));
+    Assert.assertTrue("Annotation queries must find attached metadata", engine.matches(subject, queryCondition("Annotation", "DeprecatedNodeAnnotation", false)));
+    Assert.assertTrue("Documentation must be found independently of diagram aspect visibility", engine.matches(subject, queryCondition("Documentation", "", false)));
+    Assert.assertTrue("Not must negate the whole condition", !(engine.matches(subject, new ConceptQueryCondition("Documentation", "", "", "Any", true, false))));
+    Assert.assertTrue("Virtual-package queries must use the declared package", engine.matches(subject, queryCondition("Package", "query.fixtures", false)));
+    Assert.assertTrue("Annotation globs must match simple as well as qualified names", engine.matches(subject, queryCondition("Annotation", "Deprecated*", false)) && engine.matches(subject, queryCondition("Annotation", "*.Deprecated*", false)));
+    Assert.assertTrue("Qualified QuerySubject names must not contain its virtual package", !(ConceptQueryEngine.qualifiedName(subject).contains(".query.fixtures.")));
+    Assert.assertTrue("Unicode wildcard matching must ignore case and consume one code point", queryCondition("Name", "caf?", false).matchesValue("CAFÉ") && queryCondition("Name", "n?de", false).matchesValue("n😀de"));
+    Assert.assertTrue("Repeated wildcard segments must reject a missing suffix without regex backtracking", !(queryCondition("Name", "*a".repeat(32) + "b", false).matchesValue("a".repeat(128))));
+  }
+  public static void queryUi(SNode derived, SNode parent, SNode target, SNode targetParent, SNode nested, SNode intf, SNode grandInterface, SNode interfaceTarget) {
+    Assert.assertTrue("Query UI tests must be invoked on EDT", SwingUtilities.isEventDispatchThread());
+    Set<SNode> scope = new LinkedHashSet<>(Arrays.asList(derived, parent, target, targetParent, nested, intf, grandInterface, interfaceTarget));
+    StructureDiagramSettings settings = new StructureDiagramSettings(new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JButton());
+    settings.setConcepts(scope);
+    Assert.assertTrue("An empty query must preserve the complete initial scope", settings.getSelectedElements().size() == 8);
+    JButton add = (JButton) queryControl(settings, "query.add", 0);
+    Assert.assertTrue("The query builder must expose Add condition", add != null);
+    add.doClick();
+    JComboBox<?> kind = (JComboBox<?>) queryControl(settings, "query.kind", 0);
+    JComboBox<?> value = (JComboBox<?>) queryControl(settings, "query.value", 0);
+    Assert.assertTrue("A condition must expose its kind and value controls", kind != null && value != null);
+    kind.setSelectedItem("Extends");
+    value.getEditor().setItem(ConceptQueryEngine.qualifiedName(parent));
+    Assert.assertTrue("Applying an Extends query must select Derived without implicitly expanding it", settings.commitSettings() && settings.getSelectedElements().size() == 1 && settings.getSelectedElements().contains(derived) && settings.getTraversalDepth() == 0);
+    JTable results = (JTable) queryControl(settings, "query.results", 0);
+    Assert.assertTrue("The preview must explain why Derived matched", results != null && results.getRowCount() == 1 && String.valueOf(results.getValueAt(0, 2)).contains("Extends"));
+    results.setValueAt(false, 0, 0);
+    Assert.assertTrue("Excluding every match must not silently restore all concepts", !(settings.commitSettings()));
+    results.setValueAt(true, 0, 0);
+    Assert.assertTrue("Re-including a result must restore its seed", settings.commitSettings());
+    add.doClick();
+    JComboBox<?> secondValue = (JComboBox<?>) queryControl(settings, "query.value", 1);
+    Assert.assertTrue("Multiple condition rows must remain editable", secondValue != null);
+    secondValue.getEditor().setItem("Interface");
+    Assert.assertTrue("All conditions must intersect the result sets", !(settings.commitSettings()));
+    JComboBox<?> combination = (JComboBox<?>) queryControl(settings, "query.combination", 0);
+    Assert.assertTrue("The builder must expose All/Any", combination != null);
+    combination.setSelectedIndex(1);
+    Assert.assertTrue("Any must union the hierarchy and name matches", settings.commitSettings() && settings.getSelectedElements().size() == 4);
+    JCheckBox not = (JCheckBox) queryControl(settings, "query.not", 1);
+    Assert.assertTrue("Each row must expose Not", not != null);
+    not.setSelected(true);
+    combination.setSelectedIndex(0);
+    Assert.assertTrue("Per-row Not must compose with All", settings.commitSettings() && settings.getSelectedElements().size() == 1 && settings.getSelectedElements().contains(derived));
+    JComboBox<?> order = (JComboBox<?>) queryControl(settings, "structure.seedOrdering", 0);
+    Assert.assertTrue("Seed ordering must remain selectable", order != null);
+    order.setSelectedIndex(1);
+    Assert.assertTrue("Ordering must not change the query match set", settings.commitSettings() && settings.getSelectedElements().contains(derived));
+    settings.setConcepts(scope);
+    Assert.assertTrue("A new visualization scope must reset conditions and exclusions", settings.getSelectedElements().size() == 8);
+  }
+  public static void queryAspects(SNode parent, SNode derived) {
+    ConceptQueryEngine engine = new ConceptQueryEngine();
+    Assert.assertTrue("Editor queries must find a declared editor", engine.matches(parent, queryCondition("Editor", "", false)));
+    Assert.assertTrue("Constraint queries must find a declared constraint aspect", engine.matches(parent, queryCondition("Constraints", "", false)));
+    Assert.assertTrue("Behavior queries must match declared method-name patterns", engine.matches(parent, queryCondition("Behavior method", "evaluate*", false)) && !(engine.matches(parent, queryCondition("Behavior method", "missing*", false))));
+    Assert.assertTrue("Own-aspect queries must not include inherited declarations", !(engine.matches(derived, queryCondition("Editor", "", false))) && !(engine.matches(derived, queryCondition("Constraints", "", false))) && !(engine.matches(derived, queryCondition("Behavior method", "evaluate*", false))));
+    Assert.assertTrue("Inherited-aspect queries must follow the superclass", engine.matches(derived, queryCondition("Editor", "", true)) && engine.matches(derived, queryCondition("Constraints", "", true)) && engine.matches(derived, queryCondition("Behavior method", "evaluate*", true)));
+    Assert.assertTrue("A negated editor query must exclude concepts with an own editor", !(engine.matches(parent, new ConceptQueryCondition("Editor", "", "", "Any", true, false))));
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty text$W7yf = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x6d1df6c2700b0ea9L, 0x6d1df6c2700b0eb1L, "text");
+    /*package*/ static final SProperty role$Nsjf = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98052f333L, "role");
+  }
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept AbstractConceptDeclaration$KA = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, "jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration");
+    /*package*/ static final SConcept DocumentedNodeAnnotation$C3 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x6d1df6c2700b0ea9L, "jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation");
+    /*package*/ static final SConcept ConceptBehavior$2 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, "jetbrains.mps.lang.behavior.structure.ConceptBehavior");
+    /*package*/ static final SConcept ConceptMethodDeclaration$N0 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d4348057eL, "jetbrains.mps.lang.behavior.structure.ConceptMethodDeclaration");
+    /*package*/ static final SConcept ConceptDeclaration$gH = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, "jetbrains.mps.lang.structure.structure.ConceptDeclaration");
+    /*package*/ static final SConcept ConceptEditorDeclaration$BH = MetaAdapterFactory.getConcept(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xf9845363abL, "jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration");
+    /*package*/ static final SConcept InterfaceConceptDeclaration$CG = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103556dcafL, "jetbrains.mps.lang.structure.structure.InterfaceConceptDeclaration");
+    /*package*/ static final SInterfaceConcept INamedConcept$Kd = MetaAdapterFactory.getInterfaceConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, "jetbrains.mps.lang.core.structure.INamedConcept");
+    /*package*/ static final SConcept PropertyDeclaration$1S = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, "jetbrains.mps.lang.structure.structure.PropertyDeclaration");
+    /*package*/ static final SConcept LinkDeclaration$1p = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, "jetbrains.mps.lang.structure.structure.LinkDeclaration");
+    /*package*/ static final SConcept InterfaceConceptReference$O4 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x110356fc618L, "jetbrains.mps.lang.structure.structure.InterfaceConceptReference");
+  }
+
+  private static final class LINKS {
+    /*package*/ static final SContainmentLink linkDeclaration$YU1f = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, 0xf979c3ba6bL, "linkDeclaration");
+    /*package*/ static final SReferenceLink concept$u6dL = MetaAdapterFactory.getReferenceLink(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, 0x11d43447b1fL, "concept");
+    /*package*/ static final SReferenceLink conceptDeclaration$HJmJ = MetaAdapterFactory.getReferenceLink(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0x10f7df344a9L, 0x10f7df451aeL, "conceptDeclaration");
+    /*package*/ static final SContainmentLink propertyDeclaration$YUgg = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, 0xf979c3ba6cL, "propertyDeclaration");
+    /*package*/ static final SReferenceLink dataType$5j5Y = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, 0xfc26f42fe5L, "dataType");
+    /*package*/ static final SReferenceLink target$m40F = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98055fef0L, "target");
+    /*package*/ static final SContainmentLink implements$u_P2 = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, 0x110358d693eL, "implements");
+    /*package*/ static final SReferenceLink intfc$zM4e = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x110356fc618L, 0x110356fe029L, "intfc");
   }
 }

@@ -11,6 +11,7 @@ import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.ide.actions.MPSCommonDataKeys;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.jetbrains.annotations.NotNull;
+import javax.swing.JOptionPane;
 import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import java.util.Set;
 import jetbrains.mps.internal.collections.runtime.SetSequence;
@@ -24,7 +25,7 @@ public class VisualizeConceptContext_Action extends BaseAction {
   public VisualizeConceptContext_Action() {
     super("Visualize Concept Context", "", ICON);
     this.setIsAlwaysVisible(false);
-    this.setActionAccess(ActionAccess.UNDO_PROJECT);
+    this.setActionAccess(ActionAccess.READ_PROJECT);
     this.setMnemonic("c".charAt(0));
     updateInBackground(true);
   }
@@ -50,7 +51,22 @@ public class VisualizeConceptContext_Action extends BaseAction {
   }
   @Override
   public void doExecute(@NotNull final AnActionEvent event, final Map<String, Object> _params) {
-    PlantUMLRenderer r = new PlantUMLRenderer(false, true);
+    String depthText = JOptionPane.showInputDialog("Maximum traversal depth", "5");
+    if (depthText == null) {
+      return;
+    }
+    int maximumDepth;
+    try {
+      maximumDepth = Integer.parseInt(depthText);
+    } catch (NumberFormatException exception) {
+      JOptionPane.showMessageDialog(null, "Enter a positive whole number.", "Invalid traversal depth", JOptionPane.ERROR_MESSAGE);
+      return;
+    }
+    if (maximumDepth < 1) {
+      JOptionPane.showMessageDialog(null, "Traversal depth must be at least one.", "Invalid traversal depth", JOptionPane.ERROR_MESSAGE);
+      return;
+    }
+    PlantUMLRenderer r = new PlantUMLRenderer(false, true, maximumDepth);
     LogContext.with(VisualizeConceptContext_Action.class, null, null, null).info(String.format("Rendering concept context for %s", r.getName(event.getData(MPSCommonDataKeys.NODE))));
     Set<SNode> elements = SetSequence.fromSet(new HashSet<SNode>());
     r.collectDownUp(event.getData(MPSCommonDataKeys.NODE), elements);

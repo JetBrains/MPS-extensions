@@ -15,21 +15,37 @@ import java.util.List;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import java.io.FileWriter;
 import java.io.IOException;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SEnumOperations;
+import java.util.ArrayList;
+import org.jetbrains.mps.openapi.module.SModule;
+import org.jetbrains.mps.openapi.language.SReferenceLink;
+import org.jetbrains.mps.openapi.model.SModel;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
+import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.Queue;
+import java.util.ArrayDeque;
+import jetbrains.mps.smodel.Language;
+import jetbrains.mps.project.Solution;
+import org.jetbrains.mps.openapi.module.SDependency;
 import java.util.Objects;
-import jetbrains.mps.internal.collections.runtime.IterableUtils;
+import java.util.Locale;
+import org.jetbrains.mps.openapi.language.SLanguage;
+import java.util.Collections;
+import jetbrains.mps.smodel.LanguageAspect;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
-import org.jetbrains.mps.openapi.language.SReferenceLink;
 import org.jetbrains.mps.openapi.language.SProperty;
 
 public class PlantUMLRenderer {
   private boolean collapseTraits;
   private boolean collectInheritors;
-  private boolean showPackages;
 
   /**
    * All entries except INamedConcept and IResolveInfo will also be detected
@@ -73,27 +89,29 @@ public class PlantUMLRenderer {
   }
 
   public boolean showAsBox(SNode concept) {
-    return !(showAsAnnotation(concept)) && !(SetSequence.fromSet(neverABox).contains(getName(concept)));
+    return !(showAsAnnotation(concept)) && !(SetSequence.fromSet(neverABox).contains(getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA))));
   }
 
   public boolean showAsAnnotation(SNode concept) {
-    return SetSequence.fromSet(showAsAnnotation).contains(getName(concept)) || isTrait(concept);
+    return SetSequence.fromSet(showAsAnnotation).contains(getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA))) || isTrait(concept);
   }
 
   public void writeProperties(FileWriter fw, SNode concept) throws IOException {
     for (SNode property : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.propertyDeclaration$YUgg))) {
-      fw.write(String.format("\"%s\" : %s : %s\n", getName(concept), SPropertyOperations.getString(property, PROPS.name$MnvL), SPropertyOperations.getString(SLinkOperations.getTarget(property, LINKS.dataType$5j5Y), PROPS.name$MnvL)));
+      fw.write(String.format("\"%s\" : %s\n", getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)), propertyText(property)));
     }
+    writeDocumentationNotes(fw, concept);
   }
 
   public void renderPlantUMLSource(Set<SNode> elements, boolean renderChildren, boolean renderParents, boolean renderCardinalities, boolean renderRoleNames, boolean flattenNamespaces, String outFile) throws IOException {
+    LanguageAspectIndex aspectIndex = new LanguageAspectIndex(elements, enabledAspects());
     FileWriter fw = null;
 
     final List<SNode> interfaces = Sequence.fromIterable(SNodeOperations.ofConcept(elements, CONCEPTS.InterfaceConceptDeclaration$CG)).toList();
-    final List<SNode> interfacesBoxes = ListSequence.fromList(interfaces).where((it) -> showAsBox(it)).toList();
+    final List<SNode> interfacesBoxes = ListSequence.fromList(interfaces).where((it) -> showAsBox(SNodeOperations.cast(it, CONCEPTS.AbstractConceptDeclaration$KA))).toList();
 
     final List<SNode> concepts = Sequence.fromIterable(SNodeOperations.ofConcept(elements, CONCEPTS.ConceptDeclaration$gH)).toList();
-    final List<SNode> conceptsBoxes = ListSequence.fromList(concepts).where((it) -> showAsBox(it)).toList();
+    final List<SNode> conceptsBoxes = ListSequence.fromList(concepts).where((it) -> showAsBox(SNodeOperations.cast(it, CONCEPTS.AbstractConceptDeclaration$KA))).toList();
 
     boolean showAllInheritanceAsAnnotation = !(renderParents);
 
@@ -106,8 +124,9 @@ public class PlantUMLRenderer {
       }
 
       for (SNode intf : ListSequence.fromList(interfacesBoxes)) {
-        fw.write(String.format("interface \"%s\" %s\n", getName(intf), makeStereotypeList(null, SLinkOperations.getChildren(intf, LINKS.extends$nawU), showAllInheritanceAsAnnotation)));
+        fw.write(String.format("interface %s %s %s %s [[%s]]\n", declarationName(intf, flattenNamespaces), makeStereotypeList(null, SLinkOperations.getChildren(intf, LINKS.extends$nawU), showAllInheritanceAsAnnotation), editorStereotype(intf), attributeStereotypes(intf), NodeLinkNavigator.link(intf)));
         writeProperties(fw, intf);
+        writeAspectMembers(fw, intf, aspectIndex, flattenNamespaces);
       }
       for (SNode concept : ListSequence.fromList(conceptsBoxes)) {
         // A custom "spot" is the circular symbol rendered in plantUML in the top-left corner of the box
@@ -116,14 +135,18 @@ public class PlantUMLRenderer {
           customSpot = "<< (R, lightgrey) >>";
         }
 
-        fw.write(String.format("class \"%s\" %s %s\n", getName(concept), makeStereotypeList(SLinkOperations.getTarget(concept, LINKS.extends$_Isg), SLinkOperations.getChildren(concept, LINKS.implements$u_P2), showAllInheritanceAsAnnotation), customSpot));
+        fw.write(String.format("class %s %s %s %s %s [[%s]]\n", declarationName(concept, flattenNamespaces), makeStereotypeList(SLinkOperations.getTarget(concept, LINKS.extends$_Isg), SLinkOperations.getChildren(concept, LINKS.implements$u_P2), showAllInheritanceAsAnnotation), customSpot, editorStereotype(concept), attributeStereotypes(concept), NodeLinkNavigator.link(concept)));
         writeProperties(fw, concept);
+        writeAspectMembers(fw, concept, aspectIndex, flattenNamespaces);
       }
 
       if (renderParents) {
         for (SNode intf : ListSequence.fromList(interfaces)) {
           // Interface extension
           for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(intf, LINKS.extends$nawU)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
+            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
+              continue;
+            }
             fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(intf)));
           }
         }
@@ -131,10 +154,16 @@ public class PlantUMLRenderer {
         for (SNode concept : ListSequence.fromList(concepts)) {
           // Interface implementation
           for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.implements$u_P2)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
+            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
+              continue;
+            }
             fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(concept)));
           }
           // Concept extension
           if ((SLinkOperations.getTarget(concept, LINKS.extends$_Isg) != null) && showAsBox(SLinkOperations.getTarget(concept, LINKS.extends$_Isg))) {
+            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)))) {
+              continue;
+            }
             fw.write(String.format("\"%s\" <|-- \"%s\"\n", getName(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)), getName(concept)));
           }
         }
@@ -144,13 +173,17 @@ public class PlantUMLRenderer {
         for (SNode concept : SetSequence.fromSet(elements)) {
           // Children and references
           for (SNode child : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.linkDeclaration$YU1f))) {
+            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(child, LINKS.target$m40F)))) {
+              continue;
+            }
             final String relationString = (SEnumOperations.isMember(SPropertyOperations.getEnum(child, PROPS.metaClass$PeKc), 0xfc6f4e95b9L) ? "*--" : "-->");
-            final String cardinalityString = (renderCardinalities ? String.format("\"%s\"", SEnumOperations.getMemberPresentation(SPropertyOperations.getEnum(child, PROPS.sourceCardinality$cxYK)).toString()) : "");
-            final String roleString = (renderRoleNames ? String.format(" : %s", SPropertyOperations.getString(child, PROPS.role$Nsjf)) : "");
+            final String cardinalityString = (renderCardinalities ? String.format("\"%s\"", linkedText(child, SEnumOperations.getMemberPresentation(SPropertyOperations.getEnum(child, PROPS.sourceCardinality$cxYK)).toString())) : "");
+            final String roleString = (renderRoleNames ? String.format(" : %s", linkedText(child, SPropertyOperations.getString(child, PROPS.role$Nsjf))) : "");
             fw.write(String.format("\"%s\" \"1\" %s %s \"%s\"%s\n", getName(concept), relationString, cardinalityString, getName(SLinkOperations.getTarget(child, LINKS.target$m40F)), roleString));
           }
         }
       }
+      writeLanguageWideAspects(fw, aspectIndex);
       fw.write("\n@enduml\n\n");
     } finally {
       if (fw != null) {
@@ -162,13 +195,17 @@ public class PlantUMLRenderer {
 
 
   private void collectStructure(SNode node, Set<SNode> collectedNodes) {
-    if (SetSequence.fromSet(neverABox).contains(getName(node))) {
+    if (SetSequence.fromSet(neverABox).contains(getName(SNodeOperations.cast(node, CONCEPTS.AbstractConceptDeclaration$KA)))) {
       return;
     }
     if (SetSequence.fromSet(collectedNodes).contains(node)) {
       return;
     }
+    if (this.currentDepth >= this.maximumDepth) {
+      return;
+    }
     SetSequence.fromSet(collectedNodes).addElement(node);
+    this.currentDepth++;
     {
       final SNode cdecl = node;
       if (SNodeOperations.isInstanceOf(cdecl, CONCEPTS.ConceptDeclaration$gH)) {
@@ -191,37 +228,446 @@ public class PlantUMLRenderer {
     for (SNode child : ListSequence.fromList(SLinkOperations.getChildren(node, LINKS.linkDeclaration$YU1f))) {
       collectStructure(SLinkOperations.getTarget(child, LINKS.target$m40F), collectedNodes);
     }
+    this.currentDepth--;
   }
   public void collectDownUp(SNode node, Set<SNode> collectedNodes) {
     collectStructure(node, collectedNodes);
     if (this.collectInheritors) {
-      for (SNode n : ListSequence.fromList(inheritors(node))) {
+      for (SNode n : ListSequence.fromList(inheritors(SNodeOperations.cast(node, CONCEPTS.AbstractConceptDeclaration$KA)))) {
         collectStructure(n, collectedNodes);
       }
     }
-    List<SNode> filter = SetSequence.fromSet(collectedNodes).where((it) -> !(showAsBox(it))).toList();
+    List<SNode> filter = SetSequence.fromSet(collectedNodes).where((it) -> !(showAsBox(SNodeOperations.cast(it, CONCEPTS.AbstractConceptDeclaration$KA)))).toList();
     SetSequence.fromSet(collectedNodes).removeSequence(ListSequence.fromList(filter));
   }
 
   private String makeStereotypeList(SNode extendedConcept, List<SNode> Interfaces, boolean alwaysAsAnnotation) {
-    List<String> annotations;
-    if (alwaysAsAnnotation) {
-      annotations = ListSequence.fromList(Interfaces).select((it) -> SPropertyOperations.getString(SLinkOperations.getTarget(it, LINKS.intfc$zM4e), PROPS.name$MnvL)).toList();
-      //  Render extended concept, but only if this is not MPS's standard BaseConcept
-      if ((extendedConcept != null) && !(Objects.equals(SPropertyOperations.getString(extendedConcept, PROPS.name$MnvL), "BaseConcept"))) {
-        ListSequence.fromList(annotations).addElement(SPropertyOperations.getString(extendedConcept, PROPS.name$MnvL));
+    List<String> annotations = new ArrayList<>();
+    for (SNode reference : Interfaces) {
+      SNode declaration = SLinkOperations.getTarget(SNodeOperations.cast(reference, CONCEPTS.InterfaceConceptReference$O4), LINKS.intfc$zM4e);
+      if (alwaysAsAnnotation || showAsAnnotation(SNodeOperations.cast(declaration, CONCEPTS.AbstractConceptDeclaration$KA))) {
+        annotations.add(linkedText(declaration, SPropertyOperations.getString(SNodeOperations.cast(declaration, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL)));
       }
-
-    } else {
-      annotations = ListSequence.fromList(Interfaces).where((it) -> showAsAnnotation(SLinkOperations.getTarget(it, LINKS.intfc$zM4e))).select((it) -> SPropertyOperations.getString(SLinkOperations.getTarget(it, LINKS.intfc$zM4e), PROPS.name$MnvL)).toList();
     }
+    if (alwaysAsAnnotation && extendedConcept != null && !(SConceptOperations.isExactly(SNodeOperations.asSConcept(SNodeOperations.asSConcept(SNodeOperations.cast(extendedConcept, CONCEPTS.AbstractConceptDeclaration$KA))), CONCEPTS.BaseConcept$gP))) {
+      annotations.add(linkedText(extendedConcept, SPropertyOperations.getString(SNodeOperations.cast(extendedConcept, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL)));
+    }
+    return (annotations.isEmpty() ? "" : "<<" + String.join(", ", annotations) + ">>");
+  }
 
-    String stereoTypeString = IterableUtils.join(ListSequence.fromList(annotations), "\\n");
-    if ((stereoTypeString != null && stereoTypeString.length() > 0)) {
-      return "<" + stereoTypeString + ">";
-    } else {
+  private int maximumDepth = Integer.MAX_VALUE;
+  private int currentDepth = 0;
+  public PlantUMLRenderer(boolean showTraitsAsAnnotations, boolean inheritors, int maximumDepth) {
+    this(showTraitsAsAnnotations, inheritors);
+    if (maximumDepth < 1) {
+      throw new IllegalArgumentException("Maximum traversal depth must be at least one.");
+    }
+    this.maximumDepth = maximumDepth;
+  }
+  private boolean renderAttributes = false;
+  public void setRenderAttributes(boolean renderAttributes) {
+    this.renderAttributes = renderAttributes;
+  }
+  public String renderModuleDependencies(SModule module) {
+    return renderModuleDependencies(module, 1, true, false, true, true);
+  }
+  public String renderLanguageStatistics(SModule languageModule) {
+    if (languageModule == null) {
+      throw new IllegalArgumentException("Language module is required");
+    }
+    LanguageStatisticsReport statistics = LanguageStatisticsReport.collect(languageModule);
+    return (statistics.packages.isEmpty() ? "" : statistics.asText());
+  }
+  public boolean hasEditor(SNode concept) {
+    return this.renderEditors && findAspectRoot(concept, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ) != null;
+  }
+  public SNode findAspectRoot(SNode concept, SAbstractConcept rootConcept, SReferenceLink ownerLink) {
+    SModule module = ((SModel) SNodeOperations.getModel(concept)).getModule();
+    for (SModel aspectModel : module.getModels()) {
+      for (SNode root : SModelOperations.roots(aspectModel, null)) {
+        if (SNodeOperations.getConcept(root).isSubConceptOf(rootConcept) && ((SNode) root).getReferenceTarget(ownerLink) == concept) {
+          return root;
+        }
+      }
+    }
+    return null;
+  }
+  public void writeBehaviorOperations(FileWriter fw, SNode concept) throws IOException {
+    if (!(this.renderBehavior)) {
+      return;
+    }
+    SNode behavior = findAspectRoot(concept, CONCEPTS.ConceptBehavior$2, LINKS.concept$u6dL);
+    if (behavior == null) {
+      return;
+    }
+    fw.write(((SNodeOperations.isInstanceOf(concept, CONCEPTS.InterfaceConceptDeclaration$CG) ? "interface" : "class")) + " \"" + getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)) + "\" {\n");
+    for (SNode method : SNodeOperations.getChildren(behavior)) {
+      if (SNodeOperations.isInstanceOf(method, CONCEPTS.ConceptMethodDeclaration$N0)) {
+        fw.write("  + [[" + NodeLinkNavigator.link(method) + " " + noteText(SNodeOperations.present(method)) + "]]\n");
+      }
+    }
+    fw.write("}\n");
+  }
+  public void setRenderAspectLayers(boolean renderAspectLayers) {
+    this.renderEditors = renderAspectLayers;
+    this.renderBehavior = renderAspectLayers;
+    this.renderConstraints = renderAspectLayers;
+    this.renderDocumentation = renderAspectLayers;
+  }
+  public void writeConstraintNotes(FileWriter fw, SNode concept) throws IOException {
+    if (!(this.renderConstraints)) {
+      return;
+    }
+    SNode constraints = findAspectRoot(concept, CONCEPTS.ConceptConstraints$Yt, LINKS.concept$EVpZ);
+    if (constraints == null) {
+      return;
+    }
+    for (SNode constraint : SNodeOperations.getChildren(constraints)) {
+      fw.write("note right of \"" + getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)) + "\" : [[" + NodeLinkNavigator.link(constraint) + " Constraint: " + noteText(SNodeOperations.present(constraint)) + "]]\n");
+    }
+  }
+  public void writeDocumentationNotes(FileWriter fw, SNode concept) throws IOException {
+    if (!(this.renderDocumentation)) {
+      return;
+    }
+    for (SNode attribute : ListSequence.fromList(new IAttributeDescriptor.AllAttributes().list(concept))) {
+      if ("DocumentedNodeAnnotation".equals(SNodeOperations.getConcept(attribute).getName())) {
+        fw.write(String.format("note right of \"%s\" : %s\n", getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)), linkedText(attribute, SPropertyOperations.getString(SNodeOperations.cast(attribute, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf))));
+      }
+    }
+  }
+  public String renderModuleDependencies(SModule module, int maximumDepth, boolean outgoing, boolean incoming, boolean declaredDependencies, boolean usedLanguages) {
+    if (module == null) {
+      throw new IllegalArgumentException("Module is required");
+    }
+    if (maximumDepth < 1) {
+      throw new IllegalArgumentException("Dependency depth must be positive");
+    }
+    Map<SModule, Map<SModule, Set<String>>> relations = new LinkedHashMap<>();
+    Map<SModule, Set<SModule>> dependents = new LinkedHashMap<>();
+    if (incoming && (declaredDependencies || usedLanguages)) {
+      for (SModule candidate : module.getRepository().getModules()) {
+        Map<SModule, Set<String>> targets = collectModuleDependencyRelations(candidate, declaredDependencies, usedLanguages);
+        relations.put(candidate, targets);
+        for (SModule target : targets.keySet()) {
+          Set<SModule> sources = dependents.get(target);
+          if (sources == null) {
+            sources = new LinkedHashSet<>();
+            dependents.put(target, sources);
+          }
+          sources.add(candidate);
+        }
+      }
+    }
+    Map<SModule, Integer> distances = new LinkedHashMap<>();
+    Queue<SModule> pending = new ArrayDeque<>();
+    distances.put(module, 0);
+    pending.add(module);
+    while (!(pending.isEmpty())) {
+      SModule current = pending.remove();
+      int distance = distances.get(current);
+      if (distance >= maximumDepth) {
+        continue;
+      }
+      Set<SModule> neighbors = new LinkedHashSet<>();
+      if (outgoing) {
+        Map<SModule, Set<String>> targets = relations.get(current);
+        if (targets == null) {
+          targets = collectModuleDependencyRelations(current, declaredDependencies, usedLanguages);
+          relations.put(current, targets);
+        }
+        neighbors.addAll(targets.keySet());
+      }
+      if (incoming && dependents.containsKey(current)) {
+        neighbors.addAll(dependents.get(current));
+      }
+      for (SModule neighbor : neighbors) {
+        if (!(distances.containsKey(neighbor))) {
+          distances.put(neighbor, distance + 1);
+          pending.add(neighbor);
+        }
+      }
+    }
+    Map<SModule, String> identifiers = new LinkedHashMap<>();
+    StringBuilder source = new StringBuilder("@startuml\nskinparam componentStyle rectangle\n");
+    for (SModule visible : distances.keySet()) {
+      String identifier = "M" + identifiers.size();
+      identifiers.put(visible, identifier);
+      String label = visible.getModuleName().replace("\\", "\\\\").replace("\"", "\\\"");
+      String kind = "module";
+      String color = "#F2F2F2";
+      if (visible instanceof Language) {
+        kind = "language";
+        color = "#E7F1FB";
+      } else
+      if (visible instanceof Solution) {
+        kind = "solution";
+        color = "#EAF7E3";
+      }
+      source.append("component \"" + label + "\" as " + identifier + " <<" + kind + ">> " + color + "\n");
+    }
+    if (outgoing || incoming) {
+      for (SModule visible : distances.keySet()) {
+        if (!(incoming) && distances.get(visible) >= maximumDepth) {
+          continue;
+        }
+        Map<SModule, Set<String>> targets = relations.get(visible);
+        if (targets == null) {
+          targets = collectModuleDependencyRelations(visible, declaredDependencies, usedLanguages);
+        }
+        for (Map.Entry<SModule, Set<String>> target : targets.entrySet()) {
+          String identifier = identifiers.get(target.getKey());
+          if (identifier == null) {
+            continue;
+          }
+          if (!(outgoing && distances.get(visible) < maximumDepth) && !(incoming && distances.get(target.getKey()) < maximumDepth)) {
+            continue;
+          }
+          for (String relation : target.getValue()) {
+            String arrow = ("uses".equals(relation) ? " -[#blue,dashed]-> " : " --> ");
+            source.append(identifiers.get(visible) + arrow + identifier + " : " + relation + "\n");
+          }
+        }
+      }
+    }
+    source.append("@enduml\n");
+    return source.toString();
+  }
+  private Map<SModule, Set<String>> collectModuleDependencyRelations(SModule module, boolean declaredDependencies, boolean usedLanguages) {
+    Map<SModule, Set<String>> targets = new LinkedHashMap<>();
+    if (declaredDependencies) {
+      for (SDependency dependency : module.getDeclaredDependencies()) {
+        SModule target = dependency.getTargetModule().resolve(Objects.requireNonNull(module.getRepository(), "LangVis requires a module attached to a repository."));
+        if (target == null) {
+          continue;
+        }
+        Set<String> labels = targets.get(target);
+        if (labels == null) {
+          labels = new LinkedHashSet<>();
+          targets.put(target, labels);
+        }
+        String label = "depends (" + dependency.getScope().toString().toLowerCase(Locale.ROOT) + ")";
+        if (dependency.isReexport()) {
+          label += "\\nreexport";
+        }
+        labels.add(label);
+      }
+    }
+    if (usedLanguages) {
+      for (SLanguage language : module.getUsedLanguages()) {
+        SModule target = language.getSourceModule();
+        if (target == null) {
+          continue;
+        }
+        Set<String> labels = targets.get(target);
+        if (labels == null) {
+          labels = new LinkedHashSet<>();
+          targets.put(target, labels);
+        }
+        labels.add("uses");
+      }
+    }
+    return targets;
+  }
+  public Set<SNode> collectContext(Set<? extends SNode> seeds, int depth, boolean structure, boolean parents, boolean inheritors, boolean descending) {
+    if (depth < 0) {
+      throw new IllegalArgumentException("Structure traversal depth must not be negative");
+    }
+    Map<SNode, Integer> distances = new LinkedHashMap<>();
+    Queue<SNode> pending = new ArrayDeque<>();
+    for (SNode seed : seeds) {
+      if (seed != null && showAsBox(SNodeOperations.cast(seed, CONCEPTS.AbstractConceptDeclaration$KA))) {
+        distances.put(seed, 0);
+        pending.add(seed);
+      }
+    }
+    while (!(pending.isEmpty())) {
+      SNode current = pending.remove();
+      int distance = distances.get(current);
+      if (distance >= depth) {
+        continue;
+      }
+      Set<SNode> neighbors = new LinkedHashSet<>();
+      ConceptQueryEngine hierarchy = new ConceptQueryEngine();
+      if (structure) {
+        for (SNode link : SLinkOperations.getChildren(SNodeOperations.cast(current, CONCEPTS.AbstractConceptDeclaration$KA), LINKS.linkDeclaration$YU1f)) {
+          neighbors.add(SLinkOperations.getTarget(SNodeOperations.cast(link, CONCEPTS.LinkDeclaration$1p), LINKS.target$m40F));
+        }
+      }
+      if (parents) {
+        for (SNode ancestor : hierarchy.parents(current)) {
+          neighbors.add(SNodeOperations.cast(ancestor, CONCEPTS.AbstractConceptDeclaration$KA));
+        }
+      }
+      if (inheritors) {
+        Set<SNode> candidates = new LinkedHashSet<>();
+        candidates.addAll(inheritors(SNodeOperations.cast(current, CONCEPTS.AbstractConceptDeclaration$KA)));
+        for (SNode localConcept : SModelOperations.roots(SNodeOperations.getModel(current), CONCEPTS.AbstractConceptDeclaration$KA)) {
+          candidates.add(localConcept);
+        }
+        for (SNode candidate : candidates) {
+          if (hierarchy.parents(candidate).contains(current)) {
+            neighbors.add(candidate);
+          }
+        }
+      }
+      List<SNode> sorted = new ArrayList<>();
+      for (SNode neighbor : neighbors) {
+        if (neighbor != null && showAsBox(SNodeOperations.cast(neighbor, CONCEPTS.AbstractConceptDeclaration$KA))) {
+          sorted.add(neighbor);
+        }
+      }
+      sorted.sort((left, right) -> getName(SNodeOperations.cast(left, CONCEPTS.AbstractConceptDeclaration$KA)).compareTo(getName(SNodeOperations.cast(right, CONCEPTS.AbstractConceptDeclaration$KA))));
+      for (SNode neighbor : sorted) {
+        if (!(distances.containsKey(neighbor))) {
+          distances.put(neighbor, distance + 1);
+          pending.add(neighbor);
+        }
+      }
+    }
+    List<SNode> ordered = new ArrayList<>(distances.keySet());
+    ordered.sort((left, right) -> getName(SNodeOperations.cast(left, CONCEPTS.AbstractConceptDeclaration$KA)).compareTo(getName(SNodeOperations.cast(right, CONCEPTS.AbstractConceptDeclaration$KA))));
+    if (descending) {
+      Collections.reverse(ordered);
+    }
+    Set<SNode> result = new LinkedHashSet<>();
+    for (SNode concept : ordered) {
+      result.add(concept);
+    }
+    return result;
+  }
+  private boolean renderEditors;
+  private boolean renderBehavior;
+  private boolean renderConstraints;
+  private boolean renderDocumentation;
+  public void setRenderEditors(boolean enabled) {
+    renderEditors = enabled;
+  }
+  public void setRenderBehavior(boolean enabled) {
+    renderBehavior = enabled;
+  }
+  public void setRenderConstraints(boolean enabled) {
+    renderConstraints = enabled;
+  }
+  public void setRenderDocumentation(boolean enabled) {
+    renderDocumentation = enabled;
+  }
+  private String noteText(String text) {
+    return (text == null ? "" : text.replace("\\", "\\\\").replace("\r\n", "\n").replace("\r", "\n").replace("\n", "\\n").replace("[", "<U+005B>").replace("]", "<U+005D>").replace("{", "<U+007B>").replace("}", "<U+007D>"));
+  }
+  private String editorStereotype(SNode concept) {
+    if (!(renderEditors)) {
       return "";
     }
+    SNode editor = findAspectRoot(concept, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ);
+    return (editor == null ? "" : "<<" + linkedText(editor, "Editor") + ">>");
+  }
+  private String linkedText(SNode node, String text) {
+    return styledText(node, "[[" + NodeLinkNavigator.link(node) + " " + noteText(text) + "]]");
+  }
+  private String propertyText(SNode property) {
+    SNode type = SLinkOperations.getTarget(SNodeOperations.cast(property, CONCEPTS.PropertyDeclaration$1S), LINKS.dataType$5j5Y);
+    return linkedText(property, SPropertyOperations.getString(SNodeOperations.cast(property, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL)) + " : " + ((type == null ? "?" : linkedText(type, SPropertyOperations.getString(SNodeOperations.cast(type, CONCEPTS.INamedConcept$Kd), PROPS.name$MnvL))));
+  }
+  private String attributeText(SNode attribute) {
+    return linkedText(attribute, "@" + SNodeOperations.getConcept(attribute).getName());
+  }
+  private String attributeStereotypes(SNode concept) {
+    if (!(renderAttributes)) {
+      return "";
+    }
+    List<String> stereotypes = new ArrayList<>();
+    for (SNode attribute : ListSequence.fromList(new IAttributeDescriptor.AllAttributes().list(concept))) {
+      stereotypes.add("<<" + attributeText(attribute) + ">>");
+    }
+    return String.join(" ", stereotypes);
+  }
+  private Set<String> renderedAspects = new LinkedHashSet<>();
+  public void setRenderedAspects(Set<String> aspects) {
+    renderedAspects = new LinkedHashSet<>(aspects);
+  }
+  private Set<String> enabledAspects() {
+    Set<String> result = new LinkedHashSet<>(renderedAspects);
+    if (renderEditors) {
+      result.add(LanguageAspect.EDITOR.getName());
+    }
+    if (renderBehavior) {
+      result.add(LanguageAspect.BEHAVIOR.getName());
+    }
+    if (renderConstraints) {
+      result.add(LanguageAspect.CONSTRAINTS.getName());
+    }
+    return result;
+  }
+  private String aspectLabel(SNode declaration) {
+    String text = SNodeOperations.present(declaration);
+    if (text == null || text.trim().isEmpty()) {
+      text = SNodeOperations.getConcept(declaration).getName();
+    }
+    text = text.replaceAll("\\s+", " ").trim();
+    if (text.codePointCount(0, text.length()) > 120) {
+      text = text.substring(0, text.offsetByCodePoints(0, 120)) + "...";
+    }
+    return noteText(text);
+  }
+  private void writeAspectMembers(FileWriter writer, SNode concept, LanguageAspectIndex index, boolean flatNames) throws IOException {
+    boolean opened = false;
+    for (LanguageAspectEntry aspectEntry : index.entries) {
+      if (!(aspectEntry.owners.contains(concept))) {
+        continue;
+      }
+      if (!(opened)) {
+        writer.write(declarationHeader(concept, flatNames) + " {\n");
+        opened = true;
+      }
+      String aspectLink = "[[" + NodeLinkNavigator.link(aspectEntry.declaration) + " " + noteText(aspectEntry.aspect) + ": " + aspectLabel(aspectEntry.declaration) + ((aspectEntry.unresolved ? " (unresolved reference)" : "")) + "]]";
+      writer.write("  {method} " + styledText(aspectEntry.declaration, aspectLink) + "\n");
+    }
+    if (opened) {
+      writer.write("}\n");
+    }
+  }
+  private void writeLanguageWideAspects(FileWriter writer, LanguageAspectIndex index) throws IOException {
+    Map<String, List<LanguageAspectEntry>> groupedLanguages = new LinkedHashMap<>();
+    for (LanguageAspectEntry aspectEntry : index.entries) {
+      if (!(aspectEntry.owners.isEmpty())) {
+        continue;
+      }
+      if (!(groupedLanguages.containsKey(aspectEntry.language))) {
+        groupedLanguages.put(aspectEntry.language, new ArrayList<>());
+      }
+      groupedLanguages.get(aspectEntry.language).add(aspectEntry);
+    }
+    int noteNumber = 0;
+    for (Map.Entry<String, List<LanguageAspectEntry>> languageGroup : groupedLanguages.entrySet()) {
+      writer.write("note as langvis_aspects_" + noteNumber++ + " #E8F0FE\n");
+      writer.write("**Language-wide aspect definitions**\n" + noteText(languageGroup.getKey()) + "\n");
+      String lastAspect = null;
+      for (LanguageAspectEntry groupEntry : languageGroup.getValue()) {
+        if (!(groupEntry.aspect.equals(lastAspect))) {
+          writer.write("\n**" + noteText(groupEntry.aspect) + "**\n");
+          lastAspect = groupEntry.aspect;
+        }
+        String globalLink = "[[" + NodeLinkNavigator.link(groupEntry.declaration) + " " + aspectLabel(groupEntry.declaration) + ((groupEntry.unresolved ? " (unresolved owner/reference)" : "")) + "]]";
+        writer.write(styledText(groupEntry.declaration, globalLink) + "\n");
+      }
+      writer.write("end note\n");
+    }
+  }
+  private String styledText(SNode declaration, String escapedText) {
+    return (SysUtils.isDeprecated(declaration) ? "<s>" + escapedText + "</s>" : escapedText);
+  }
+  private String declarationName(SNode concept, boolean flatNames) {
+    String identity = getName(concept);
+    String quoted = "\"" + identity + "\"";
+    if (!(SysUtils.isDeprecated(concept))) {
+      return quoted;
+    }
+    String display = (flatNames ? identity : identity.substring(identity.lastIndexOf('.') + 1));
+    return "\"<s>" + noteText(display) + "</s>\" as " + identity;
+  }
+  private String declarationHeader(SNode concept, boolean flatNames) {
+    return ((SNodeOperations.isInstanceOf(concept, CONCEPTS.InterfaceConceptDeclaration$CG) ? "interface " : "class ")) + declarationName(concept, flatNames);
   }
 
   private static final class CONCEPTS {
@@ -229,6 +675,15 @@ public class PlantUMLRenderer {
     /*package*/ static final SConcept ConceptDeclaration$gH = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, "jetbrains.mps.lang.structure.structure.ConceptDeclaration");
     /*package*/ static final SConcept BaseConcept$gP = MetaAdapterFactory.getConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x10802efe25aL, "jetbrains.mps.lang.core.structure.BaseConcept");
     /*package*/ static final SConcept AbstractConceptDeclaration$KA = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, "jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration");
+    /*package*/ static final SConcept InterfaceConceptReference$O4 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x110356fc618L, "jetbrains.mps.lang.structure.structure.InterfaceConceptReference");
+    /*package*/ static final SInterfaceConcept INamedConcept$Kd = MetaAdapterFactory.getInterfaceConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, "jetbrains.mps.lang.core.structure.INamedConcept");
+    /*package*/ static final SConcept ConceptEditorDeclaration$BH = MetaAdapterFactory.getConcept(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xf9845363abL, "jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration");
+    /*package*/ static final SConcept ConceptBehavior$2 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, "jetbrains.mps.lang.behavior.structure.ConceptBehavior");
+    /*package*/ static final SConcept ConceptMethodDeclaration$N0 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d4348057eL, "jetbrains.mps.lang.behavior.structure.ConceptMethodDeclaration");
+    /*package*/ static final SConcept ConceptConstraints$Yt = MetaAdapterFactory.getConcept(0x3f4bc5f5c6c14a28L, 0x8b10c83066ffa4a1L, 0x11a7208faaeL, "jetbrains.mps.lang.constraints.structure.ConceptConstraints");
+    /*package*/ static final SConcept DocumentedNodeAnnotation$C3 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x6d1df6c2700b0ea9L, "jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation");
+    /*package*/ static final SConcept LinkDeclaration$1p = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, "jetbrains.mps.lang.structure.structure.LinkDeclaration");
+    /*package*/ static final SConcept PropertyDeclaration$1S = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, "jetbrains.mps.lang.structure.structure.PropertyDeclaration");
   }
 
   private static final class LINKS {
@@ -237,16 +692,20 @@ public class PlantUMLRenderer {
     /*package*/ static final SReferenceLink extends$_Isg = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, 0xf979be93cfL, "extends");
     /*package*/ static final SContainmentLink implements$u_P2 = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, 0x110358d693eL, "implements");
     /*package*/ static final SContainmentLink propertyDeclaration$YUgg = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, 0xf979c3ba6cL, "propertyDeclaration");
-    /*package*/ static final SReferenceLink dataType$5j5Y = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, 0xfc26f42fe5L, "dataType");
     /*package*/ static final SReferenceLink target$m40F = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98055fef0L, "target");
     /*package*/ static final SContainmentLink linkDeclaration$YU1f = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, 0xf979c3ba6bL, "linkDeclaration");
+    /*package*/ static final SReferenceLink conceptDeclaration$HJmJ = MetaAdapterFactory.getReferenceLink(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0x10f7df344a9L, 0x10f7df451aeL, "conceptDeclaration");
+    /*package*/ static final SReferenceLink concept$u6dL = MetaAdapterFactory.getReferenceLink(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, 0x11d43447b1fL, "concept");
+    /*package*/ static final SReferenceLink concept$EVpZ = MetaAdapterFactory.getReferenceLink(0x3f4bc5f5c6c14a28L, 0x8b10c83066ffa4a1L, 0x11a7208faaeL, 0x11a720969b6L, "concept");
+    /*package*/ static final SReferenceLink dataType$5j5Y = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, 0xfc26f42fe5L, "dataType");
   }
 
   private static final class PROPS {
-    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
     /*package*/ static final SProperty rootable$_9pz = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, 0xff49c1d648L, "rootable");
     /*package*/ static final SProperty metaClass$PeKc = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf980556927L, "metaClass");
     /*package*/ static final SProperty sourceCardinality$cxYK = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98054bb04L, "sourceCardinality");
     /*package*/ static final SProperty role$Nsjf = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98052f333L, "role");
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty text$W7yf = MetaAdapterFactory.getProperty(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x6d1df6c2700b0ea9L, 0x6d1df6c2700b0eb1L, "text");
   }
 }

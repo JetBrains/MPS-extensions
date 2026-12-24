@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <root>
+    <file name="EditorAspectDescriptorImpl.java">
+      <unit at="15,0,31,0" name="com.jetbrains.mpsext.langvis.testdata.editor.EditorAspectDescriptorImpl" />
+    </file>
+  </root>
+  <root nodeRef="r:77face81-97df-4cdd-aee8-7bac434f32a5(com.jetbrains.mpsext.langvis.testdata.editor)/1907323246461249470">
+    <file name="Parent_Editor.java">
+      <node id="1907323246461249470" at="11,79,12,70" concept="5" />
+      <node id="1907323246461249470" at="11,0,14,0" concept="3" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <scope id="1907323246461249470" at="11,79,12,70" />
+      <scope id="1907323246461249470" at="11,0,14,0">
+        <var name="editorContext" id="1907323246461249470" />
+        <var name="node" id="1907323246461249470" />
+      </scope>
+      <unit id="1907323246461249470" at="10,0,15,0" name="com.jetbrains.mpsext.langvis.testdata.editor.Parent_Editor" />
+    </file>
+    <file name="Parent_EditorBuilder.java">
+      <node id="1907323246461249470" at="16,84,17,19" concept="6" />
+      <node id="1907323246461249470" at="17,19,18,18" concept="1" />
+      <node id="1907323246461249470" at="23,26,24,18" concept="5" />
+      <node id="1907323246461249470" at="27,39,28,30" concept="5" />
+      <node id="1907323246462088588" at="31,41,32,98" concept="4" />
+      <node id="1907323246462088588" at="32,98,33,45" concept="1" />
+      <node id="1907323246462088588" at="33,45,34,28" concept="1" />
+      <node id="1907323246462088588" at="34,28,35,31" concept="1" />
+      <node id="1907323246462088588" at="35,31,36,34" concept="1" />
+      <node id="1907323246462088588" at="36,34,37,22" concept="5" />
+      <node id="1907323246461249470" at="13,0,15,0" concept="2" trace="myNode" />
+      <node id="1907323246461249470" at="27,0,30,0" concept="3" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1907323246461249470" at="16,0,20,0" concept="0" trace="Parent_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1907323246461249470" at="21,0,26,0" concept="3" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="1907323246462088588" at="31,0,39,0" concept="3" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <scope id="1907323246461249470" at="23,26,24,18" />
+      <scope id="1907323246461249470" at="27,39,28,30" />
+      <scope id="1907323246461249470" at="16,84,18,18" />
+      <scope id="1907323246461249470" at="27,0,30,0" />
+      <scope id="1907323246461249470" at="16,0,20,0">
+        <var name="context" id="1907323246461249470" />
+        <var name="node" id="1907323246461249470" />
+      </scope>
+      <scope id="1907323246461249470" at="21,0,26,0" />
+      <scope id="1907323246462088588" at="31,41,37,22">
+        <var name="editorCell" id="1907323246462088588" />
+      </scope>
+      <scope id="1907323246462088588" at="31,0,39,0" />
+      <unit id="1907323246461249470" at="12,0,40,0" name="com.jetbrains.mpsext.langvis.testdata.editor.Parent_EditorBuilder" />
+    </file>
+  </root>
+</debug-info>
+

@@ -4,6 +4,7 @@ package com.dslfoundry.langvis.plugin.plugin;
 
 import java.util.Set;
 import org.jetbrains.mps.openapi.model.SNode;
+import org.jetbrains.mps.openapi.module.SModule;
 
 public class LanguageVisualiserListener {
 
@@ -21,5 +22,8 @@ public class LanguageVisualiserListener {
   }
   public void setElements(Set<SNode> elements) {
     tool.setContextElements(elements);
+  }
+  public void setDependencyModule(SModule module) {
+    tool.showModuleDependencies(module);
   }
 }

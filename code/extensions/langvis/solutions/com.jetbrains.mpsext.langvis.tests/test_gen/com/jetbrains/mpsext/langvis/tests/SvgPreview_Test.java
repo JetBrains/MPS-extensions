@@ -19,9 +19,38 @@ import java.util.Arrays;
 import java.io.IOException;
 import com.dslfoundry.langvis.plugin.plugin.SysUtils;
 import com.intellij.ui.svg.JSvgDocument;
+import java.util.concurrent.atomic.AtomicReference;
+import com.intellij.ui.JreHiDpiUtil;
+import java.nio.file.OpenOption;
+import com.intellij.ui.scale.DerivedScaleType;
+import java.awt.Graphics2D;
 import java.util.List;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
+import javax.imageio.ImageIO;
+import javax.swing.Icon;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import javax.swing.BorderFactory;
+import java.awt.Point;
+import java.awt.event.MouseEvent;
+import java.awt.Cursor;
+import java.awt.event.InputEvent;
+import javax.swing.JViewport;
+import java.awt.Dimension;
+import java.util.concurrent.FutureTask;
+import com.dslfoundry.langvis.plugin.plugin.StructureDiagramSettings;
+import javax.swing.JCheckBox;
+import javax.swing.JButton;
+import javax.swing.JPanel;
+import com.dslfoundry.langvis.plugin.plugin.DependencyDiagramSettings;
+import java.awt.Component;
+import java.awt.BorderLayout;
+import javax.swing.JScrollPane;
+import com.dslfoundry.langvis.plugin.plugin.DiagramExportSnapshot;
+import com.dslfoundry.langvis.plugin.plugin.DiagramJumpPanel;
+import javax.swing.JTextField;
+import javax.swing.JLabel;
+import org.w3c.dom.Document;
+import javax.xml.parsers.DocumentBuilderFactory;
 import org.junit.jupiter.api.BeforeEach;
 import com.intellij.ui.scale.JBUIScale;
 import org.junit.jupiter.api.AfterEach;
@@ -76,8 +105,8 @@ public class SvgPreview_Test {
       SwingUtilities.invokeAndWait(() -> viewer.reloadImage(file.toString()));
       SwingUtilities.invokeAndWait(() -> {
         viewer.refreshView(1000);
-        Assert.assertEquals("The rendered image must use the clamped zoom, not the requested 1000x", Integer.valueOf(10000), Integer.valueOf(viewer.getIcon().getIconWidth()));
-        Assert.assertEquals("Clamping must preserve the wide SVG aspect ratio", Integer.valueOf(5), Integer.valueOf(viewer.getIcon().getIconHeight()));
+        Assert.assertEquals("Logical dimensions must stay within the Swing layout bound", Integer.valueOf(1000000), Integer.valueOf(viewer.getIcon().getIconWidth()));
+        Assert.assertEquals("Clamping must preserve the wide SVG aspect ratio", Integer.valueOf(500), Integer.valueOf(viewer.getIcon().getIconHeight()));
         viewer.refreshView(1.0E-4);
         Assert.assertEquals("Minimum zoom preserves aspect ratio instead of stretching both dimensions", Integer.valueOf(50), Integer.valueOf(viewer.getIcon().getIconWidth()));
         Assert.assertEquals("The narrow SVG dimension remains at least one pixel", Integer.valueOf(1), Integer.valueOf(viewer.getIcon().getIconHeight()));
@@ -135,28 +164,94 @@ public class SvgPreview_Test {
     }
   }
   @Test
-  public void test_hidpiRasterStaysWithinDevicePixelBudget() throws Exception {
-    final Path file = Files.createTempFile("langvis-hidpi-", ".svg");
+  public void test_largeZoomPaintsOnlyVisibleRegion() throws Exception {
+    final AtomicReference<Boolean> hiDpi = JreHiDpiUtil.INSTANCE.test_jreHiDPI();
+    final Boolean previousHiDpi = hiDpi.getAndSet(Boolean.TRUE);
     try {
-      Files.writeString(file, "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100000\" height=\"100000\"><rect width=\"100000\" height=\"100000\" fill=\"blue\"/></svg>", StandardCharsets.UTF_8);
-      for (final double scale : new double[]{2.0, 3.0}) {
-        final ImageViewer viewer = LangvisTestSupport.viewer(scale);
-        SwingUtilities.invokeAndWait(() -> viewer.reloadImage(file.toString()));
-        SwingUtilities.invokeAndWait(() -> {
-          {
-            viewer.refreshView(1000);
-            Image raster = ((ImageIcon) viewer.getIcon()).getImage();
-            int width = ImageUtil.getRealWidth(raster);
-            int height = ImageUtil.getRealHeight(raster);
-            Assert.assertTrue("HiDPI raster sides must not exceed 10000 device pixels at scale " + scale, width > 0 && height > 0 && width <= 10000 && height <= 10000);
-            Assert.assertTrue("HiDPI raster must stay below 16 million device pixels at scale " + scale, (long) width * height <= 16000000L);
-            Assert.assertTrue("A square diagram must retain its aspect ratio at scale " + scale, width == height);
-            Assert.assertTrue("The device-pixel budget should be used at scale " + scale, width >= 3990 && width <= 4000);
+      final Path file = Files.createTempFile("langvis-hidpi-", ".svg");
+      try {
+        Files.writeString(file, "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100000\" height=\"100000\"><rect width=\"100000\" height=\"100000\" fill=\"blue\"/><rect x=\"90000\" y=\"90000\" width=\"100\" height=\"100\" fill=\"red\"/></svg>", StandardCharsets.UTF_8, new OpenOption[0]);
+        for (final double userScale : new double[]{1.0, 1.5}) {
+          for (final double scale : new double[]{2.0, 3.0}) {
+            final ImageViewer viewer = LangvisTestSupport.viewer(scale, userScale);
+            Assert.assertTrue("Exercise actual device scaling, including in the isolated test JVM", Math.abs(viewer.getRenderScaleContext().getScale(DerivedScaleType.PIX_SCALE) - scale * userScale) <= 1.0E-6);
+            SwingUtilities.invokeAndWait(() -> viewer.reloadImage(file.toString()));
+            SwingUtilities.invokeAndWait(() -> {
+              {
+                viewer.refreshView(5.0E-4);
+                Assert.assertEquals("Zooming out must remain available", Integer.valueOf(50), Integer.valueOf(viewer.getIcon().getIconWidth()));
+                viewer.refreshView(10.0);
+                Assert.assertTrue("Zooming back in must not stop at the whole-diagram raster budget", Math.abs(viewer.getCurrentZoom() - 10.0) <= 1.0E-6);
+                Assert.assertEquals("Large logical dimensions must remain scrollable without allocating the whole diagram", Integer.valueOf(1000000), Integer.valueOf(viewer.getIcon().getIconWidth()));
+                BufferedImage visible = new BufferedImage((int) (64 * scale), (int) (64 * scale), BufferedImage.TYPE_INT_ARGB);
+                Graphics2D graphics = visible.createGraphics();
+                try {
+                  graphics.scale(scale, scale);
+                  graphics.setClip(0, 0, 64, 64);
+                  viewer.getIcon().paintIcon(viewer, graphics, 0, 0);
+                  Assert.assertEquals("Vector zoom must paint the visible region at HiDPI scale", Integer.valueOf(0xFF0000FF), Integer.valueOf(visible.getRGB(10, 10)));
+                  viewer.getIcon().paintIcon(viewer, graphics, -900000, -900000);
+                  Assert.assertEquals("Scrolling must paint the correct region of the enlarged SVG", Integer.valueOf(0xFFFF0000), Integer.valueOf(visible.getRGB(10, 10)));
+                } finally {
+                  graphics.dispose();
+                  visible.flush();
+                }
+              }
+            });
           }
-        });
+        }
+      } finally {
+        Files.deleteIfExists(file);
       }
     } finally {
-      Files.deleteIfExists(file);
+      hiDpi.set(previousHiDpi);
+    }
+  }
+  @Test
+  public void test_loadsLargeDocumentsWithoutDisablingNestingLimits() throws Exception {
+    final Path source = Files.createTempFile("langvis-large-document-", ".svg");
+    Path snapshot = Files.createTempFile("langvis-large-document-", ".png");
+    try {
+      String shape = "<rect width=\"1\" height=\"1\" fill=\"blue\"/>";
+      Files.writeString(source, "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\">" + shape.repeat(3000) + "<rect x=\"10\" y=\"10\" width=\"3\" height=\"3\" fill=\"red\"/></svg>");
+      final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+      final List<String> errors = new ArrayList<>();
+      viewer.setErrorHandler((message) -> errors.add(message));
+      SwingUtilities.invokeAndWait(() -> viewer.reloadImage(source.toString()));
+      SwingUtilities.invokeAndWait(() -> {
+        {
+          Assert.assertTrue("A 3,000-element diagram must load without an SVG icon-limit error", errors.isEmpty() && viewer.getIcon() != null);
+          viewer.refreshView(0.5);
+          Assert.assertTrue("Large documents must support cached raster zoom", viewer.getIcon().getIconWidth() == 64);
+          viewer.refreshView(64);
+          Assert.assertTrue("Large documents must also support clipped vector zoom", viewer.getIcon().getIconWidth() == 8192);
+          BufferedImage visible = new BufferedImage(32, 32, BufferedImage.TYPE_INT_ARGB);
+          Graphics2D graphics = visible.createGraphics();
+          try {
+            graphics.setClip(0, 0, 32, 32);
+            viewer.getIcon().paintIcon(viewer, graphics, -640, -640);
+            Assert.assertTrue("Vector zoom must paint the correct region after loading a large document", visible.getRGB(10, 10) == 0xffff0000);
+          } finally {
+            graphics.dispose();
+            visible.flush();
+          }
+        }
+      });
+      viewer.exportSnapshot(snapshot, "png");
+      BufferedImage exported = ImageIO.read(snapshot.toFile());
+      Assert.assertTrue("Large-document PNG export must remain independent of preview zoom", exported.getWidth() == 512 && exported.getHeight() == 512);
+      Assert.assertTrue("PNG export must use the same successfully loaded SVG", exported.getRGB(42, 42) == 0xffff0000);
+      exported.flush();
+      Files.writeString(source, "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\">" + "<g>".repeat(40) + shape + "</g>".repeat(40) + "</svg>");
+      final Icon previous = viewer.getIcon();
+      SwingUtilities.invokeAndWait(() -> viewer.reloadImage(source.toString()));
+      SwingUtilities.invokeAndWait(() -> {
+        Assert.assertTrue("SVG nesting limits must still report one explicit failure", errors.size() == 1);
+        Assert.assertTrue("A rejected SVG must preserve the previous diagram and zoom", viewer.getIcon() == previous && viewer.getCurrentZoom() == 64);
+      });
+    } finally {
+      Files.deleteIfExists(source);
+      Files.deleteIfExists(snapshot);
     }
   }
   @Test
@@ -183,6 +278,237 @@ public class SvgPreview_Test {
       });
     } finally {
       Files.deleteIfExists(file);
+    }
+  }
+  @Test
+  public void test_exportsSnapshotsAsSvgAndPng() throws Exception {
+    final Path source = Files.createTempFile("langvis-export-source-", ".svg");
+    final Path svgTarget = Files.createTempFile("langvis-export-target-", ".svg");
+    final Path pngTarget = Files.createTempFile("langvis-export-target-", ".png");
+    try {
+      String svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"50\"><rect width=\"100\" height=\"50\" fill=\"red\"/></svg>";
+      Files.writeString(source, svg, StandardCharsets.UTF_8);
+      for (double systemScale : new double[]{1.0, 2.0}) {
+        final ImageViewer viewer = LangvisTestSupport.viewer(systemScale);
+        SwingUtilities.invokeAndWait(() -> viewer.reloadImage(source.toString()));
+        for (final double zoom : new double[]{0.125, 2.0}) {
+          SwingUtilities.invokeAndWait(() -> {
+            try {
+              viewer.refreshView(zoom);
+              viewer.exportSnapshot(svgTarget, "svg");
+              viewer.exportSnapshot(pngTarget, "png");
+            } catch (IOException exception) {
+              Assert.fail("Snapshot export failed: " + exception);
+            }
+          });
+          Assert.assertTrue("SVG export must preserve the rendered source bytes", Arrays.equals(Files.readAllBytes(source), Files.readAllBytes(svgTarget)));
+          BufferedImage png = ImageIO.read(pngTarget.toFile());
+          Assert.assertNotNull("PNG export must write a readable image", png);
+          Assert.assertEquals("PNG width must use 4x SVG resolution, independent of zoom and display scaling", Integer.valueOf(400), Integer.valueOf(png.getWidth()));
+          Assert.assertEquals("PNG export must preserve the SVG aspect ratio", Integer.valueOf(200), Integer.valueOf(png.getHeight()));
+          Assert.assertEquals("PNG export must render the SVG content", Integer.valueOf(0xFFFF0000), Integer.valueOf(png.getRGB(200, 100)));
+        }
+      }
+    } finally {
+      Files.deleteIfExists(source);
+      Files.deleteIfExists(svgTarget);
+      Files.deleteIfExists(pngTarget);
+    }
+  }
+  @Test
+  public void test_navigatesSvgLinksAcrossZoomAndDragging() throws Exception {
+    Path source = Files.createTempFile("langvis-node-links", ".svg");
+    try {
+      String svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" width=\"100\" height=\"50\" viewBox=\"10 20 100 50\"><a xlink:href=\"mps://node/concept\"><rect x=\"20\" y=\"30\" width=\"40\" height=\"20\" fill=\"blue\"/></a><a href=\"mps://node/behavior\"><text x=\"25\" y=\"45\" textLength=\"20\" font-size=\"10\">method</text></a><a href=\"https://example.invalid\"><rect x=\"80\" y=\"30\" width=\"20\" height=\"10\"/></a></svg>";
+      Files.writeString(source, svg, StandardCharsets.UTF_8, new OpenOption[0]);
+      for (double systemScale : new double[]{1, 2}) {
+        final ImageViewer viewer = LangvisTestSupport.viewer(systemScale);
+        final List<String> clicked = new ArrayList<>();
+        final List<String> errors = new ArrayList<>();
+        viewer.setNodeLinkHandler((link) -> clicked.add(link));
+        viewer.setErrorHandler((message) -> errors.add(message));
+        viewer.reloadImage(source.toString());
+        SwingUtilities.invokeAndWait(() -> {
+        });
+        for (final double zoom : new double[]{0.5, 2, 100}) {
+          SwingUtilities.invokeAndWait(() -> {
+            {
+              viewer.refreshView(zoom);
+              viewer.setBorder(BorderFactory.createEmptyBorder(3, 5, 7, 9));
+              Icon icon = viewer.getIcon();
+              viewer.setSize(icon.getIconWidth() + 80, icon.getIconHeight() + 60);
+              int left = (viewer.getWidth() - icon.getIconWidth() + 5 - 9) / 2;
+              int top = (viewer.getHeight() - icon.getIconHeight() + 3 - 7) / 2;
+              Point concept = new Point(left + icon.getIconWidth() * 12 / 100, top + icon.getIconHeight() * 24 / 100);
+              Point method = new Point(left + icon.getIconWidth() / 4, top + icon.getIconHeight() * 2 / 5);
+              Assert.assertEquals("Centered concept links must follow logical icon coordinates at every zoom and display scale", "mps://node/concept", viewer.getNodeLinkAt(concept));
+              Assert.assertEquals("Smaller aspect text links take precedence over a containing concept box", "mps://node/behavior", viewer.getNodeLinkAt(method));
+              Assert.assertNull("Padding outside a diagram must not resolve to a node link", viewer.getNodeLinkAt(new Point(1, 1)));
+              Assert.assertNull("External URLs must not become MPS navigation actions", viewer.getNodeLinkAt(new Point(left + icon.getIconWidth() * 4 / 5, top + icon.getIconHeight() * 3 / 10)));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_MOVED, 1, 0, concept.x, concept.y, 0, false, MouseEvent.NOBUTTON));
+              Assert.assertEquals("Hovering over a concept link must display a hand cursor", Integer.valueOf(Cursor.HAND_CURSOR), Integer.valueOf(viewer.getCursor().getType()));
+              int before = clicked.size();
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_PRESSED, 1, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON1));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_RELEASED, 2, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON1));
+              Assert.assertEquals("A normal concept click must navigate exactly once", Integer.valueOf(before + 1), Integer.valueOf(clicked.size()));
+              Assert.assertEquals("A concept click must navigate to that concept's MPS URL", "mps://node/concept", clicked.get(before));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_PRESSED, 3, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON1));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_DRAGGED, 4, InputEvent.BUTTON1_DOWN_MASK, concept.x + 20, concept.y + 20, 0, false, MouseEvent.NOBUTTON));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_RELEASED, 5, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON1));
+              Assert.assertEquals("Dragging back onto a link must not navigate", Integer.valueOf(before + 1), Integer.valueOf(clicked.size()));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_PRESSED, 6, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON3));
+              viewer.dispatchEvent(new MouseEvent(viewer, MouseEvent.MOUSE_RELEASED, 7, 0, concept.x, concept.y, 1, false, MouseEvent.BUTTON3));
+              Assert.assertEquals("Snapshot context-menu clicks must not navigate", Integer.valueOf(before + 1), Integer.valueOf(clicked.size()));
+              JViewport viewport = new JViewport();
+              viewport.setExtentSize(new Dimension(40, 20));
+              viewport.setView(viewer);
+              viewport.setViewSize(viewer.getSize());
+              viewport.setViewPosition(new Point(Math.max(0, concept.x - 10), Math.max(0, concept.y - 10)));
+              Point visible = SwingUtilities.convertPoint(viewer, concept, viewport);
+              Assert.assertEquals("Scrolling must retain the link underneath the visible pointer", "mps://node/concept", viewer.getNodeLinkAt(SwingUtilities.convertPoint(viewport, visible, viewer)));
+            }
+          });
+        }
+        Assert.assertTrue(errors.toString(), errors.isEmpty());
+      }
+    } finally {
+      Files.deleteIfExists(source);
+    }
+  }
+  @Test
+  public void test_settingsActionsRemainVisibleWhileOptionsScroll() throws Exception {
+    final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+      {
+        StructureDiagramSettings structure = new StructureDiagramSettings(new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JButton());
+        structure.setReloadAction(() -> {
+        });
+        JPanel[] panels = new JPanel[]{structure, new DependencyDiagramSettings()};
+        for (JPanel settings : panels) {
+          settings.setSize(320, 130);
+          settings.doLayout();
+          Component actions = ((BorderLayout) settings.getLayout()).getLayoutComponent(BorderLayout.NORTH);
+          Component content = ((BorderLayout) settings.getLayout()).getLayoutComponent(BorderLayout.CENTER);
+          Assert.assertTrue("Structure and dependency options must scroll separately from their action bar", content instanceof JScrollPane);
+          JScrollPane scroll = (JScrollPane) content;
+          scroll.getViewport().getView().setPreferredSize(new Dimension(900, 700));
+          scroll.doLayout();
+          scroll.getVerticalScrollBar().setValue(scroll.getVerticalScrollBar().getMaximum());
+          Assert.assertTrue("Scrolling overflowing options must not move the settings action bar", !(SwingUtilities.isDescendingFrom(actions, scroll)));
+          Assert.assertTrue("Apply/Reset or Reload must remain within the visible settings area after scrolling", actions.getY() >= 0 && actions.getY() + actions.getHeight() <= settings.getHeight());
+        }
+        return null;
+      }
+    });
+    SwingUtilities.invokeAndWait(verification);
+    // Propagate failures captured by the EDT task to the test runner.
+    verification.get();
+  }
+  @Test
+  public void test_deprecatedLabelsHaveVisibleStrikes() throws Exception {
+    final Path plainSvg = Files.createTempFile("langvis-plain-", ".svg");
+    final Path struckSvg = Files.createTempFile("langvis-struck-", ".svg");
+    final Path plainPng = Files.createTempFile("langvis-plain-", ".png");
+    final Path struckPng = Files.createTempFile("langvis-struck-", ".png");
+    try {
+      SysUtils.renderDiagramSnapshot("@startuml\nclass \"Legacy\" as Legacy\n@enduml", plainSvg.toString(), "structure", 1L);
+      SysUtils.renderDiagramSnapshot("@startuml\nclass \"<s>Legacy</s>\" as Legacy\n@enduml", struckSvg.toString(), "structure", 2L);
+      final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+      final ImageViewer struckViewer = LangvisTestSupport.viewer(1.0);
+      viewer.reloadImage(plainSvg.toString());
+      struckViewer.reloadImage(struckSvg.toString());
+      final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+        {
+          viewer.exportSnapshot(plainPng, "png");
+          struckViewer.exportSnapshot(struckPng, "png");
+          BufferedImage plain = ImageIO.read(plainPng.toFile());
+          BufferedImage struck = ImageIO.read(struckPng.toFile());
+          try {
+            Assert.assertTrue("Deprecating Legacy must retain its diagram dimensions", plain.getWidth() == struck.getWidth() && plain.getHeight() == struck.getHeight());
+            Assert.assertTrue("Legacy must have a visible strike in the bundled SVG viewer, not only SVG markup", !(Arrays.equals(plain.getRGB(0, 0, plain.getWidth(), plain.getHeight(), null, 0, plain.getWidth()), struck.getRGB(0, 0, struck.getWidth(), struck.getHeight(), null, 0, struck.getWidth()))));
+          } finally {
+            plain.flush();
+            struck.flush();
+          }
+          return null;
+        }
+      });
+      SwingUtilities.invokeAndWait(verification);
+      // Propagate failures captured by the EDT task to the test runner.
+      verification.get();
+    } finally {
+      Files.deleteIfExists(plainSvg);
+      Files.deleteIfExists(struckSvg);
+      Files.deleteIfExists(plainPng);
+      Files.deleteIfExists(struckPng);
+    }
+  }
+  @Test
+  public void test_jumpCyclesDisplayedConceptsWithoutChangingDiagram() throws Exception {
+    final Path svg = Files.createTempFile("langvis-jump-", ".svg");
+    try {
+      final DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot("@startuml\nleft to right direction\nclass pkg.FirstCommon [[mps://node/first]]\nclass pkg.SecondCommon [[mps://node/second]]\nclass pkg.UnlinkedCommon\nnote \"Common note\" as CommonNote\npkg.FirstCommon --> pkg.SecondCommon\npkg.SecondCommon --> pkg.UnlinkedCommon\npkg.UnlinkedCommon .. CommonNote\n@enduml", svg.toString(), "structure", 1L);
+      final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+      viewer.reloadImage(svg.toString(), snapshot, () -> true);
+      final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+        {
+          JScrollPane scroll = new JScrollPane(viewer);
+          scroll.setSize(180, 110);
+          scroll.doLayout();
+          scroll.getViewport().doLayout();
+          DiagramJumpPanel panel = new DiagramJumpPanel(viewer);
+          JTextField query = (JTextField) LangvisTestSupport.queryControl(panel, "diagram.jump.query", 0);
+          JLabel status = (JLabel) LangvisTestSupport.queryControl(panel, "diagram.jump.result", 0);
+          final double zoom = viewer.getCurrentZoom();
+          query.setText("cOmMoN");
+          query.postActionEvent();
+          Assert.assertTrue("Common must match only the two navigable concepts, not notes or unlinked entities", "1 / 2".equals(status.getText()));
+          final String first = status.getToolTipText();
+          final Point firstPosition = scroll.getViewport().getViewPosition();
+          query.postActionEvent();
+          Assert.assertTrue("Repeating Common must center the next concept", "2 / 2".equals(status.getText()) && !(first.equals(status.getToolTipText())) && !(firstPosition.equals(scroll.getViewport().getViewPosition())));
+          query.postActionEvent();
+          Assert.assertTrue("Repeating Common must wrap to the first concept", "1 / 2".equals(status.getText()) && first.equals(status.getToolTipText()));
+          query.setText("pKg.sEcOnD");
+          query.postActionEvent();
+          Assert.assertTrue("Jump to must support case-insensitive qualified-name substrings", "1 / 1".equals(status.getText()) && status.getToolTipText().endsWith("SecondCommon"));
+          final Point matchedPosition = scroll.getViewport().getViewPosition();
+          query.setText("NoSuchConcept");
+          query.postActionEvent();
+          Assert.assertTrue("An unmatched name must report No match without moving the viewport", "No match".equals(status.getText()) && matchedPosition.equals(scroll.getViewport().getViewPosition()));
+          Assert.assertTrue("Jump to must leave the displayed snapshot and zoom unchanged", snapshot == viewer.getDiagramSnapshot() && zoom == viewer.getCurrentZoom());
+          return null;
+        }
+      });
+      SwingUtilities.invokeAndWait(verification);
+      // Propagate failures captured by the EDT task to the test runner.
+      verification.get();
+      viewer.reloadImage(svg.toString(), null, () -> false);
+      final FutureTask<Void> staleVerification = new FutureTask<Void>(() -> {
+        Assert.assertTrue("A stale render must not replace the displayed export snapshot", snapshot == viewer.getDiagramSnapshot());
+        return null;
+      });
+      SwingUtilities.invokeAndWait(staleVerification);
+      // Propagate failures captured by the EDT task to the test runner.
+      staleVerification.get();
+    } finally {
+      Files.deleteIfExists(svg);
+    }
+  }
+  @Test
+  public void test_exportsArbitraryBadgesAndFrozenRevision() throws Exception {
+    final Path svg = Files.createTempFile("langvis-export-badges-", ".svg");
+    try {
+      final String source = "@startuml\nclass Sample <<@Attribute>> [[mps://node/sample]] {\n  value : String\n}\n@enduml";
+      DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot(source, svg.toString(), "structure", 73L);
+      String mermaid = snapshot.format("mmd");
+      Assert.assertTrue("Mermaid must retain arbitrary MPS badges as notes, not invalid identifier annotations", mermaid.contains("note for N0 \"Stereotype: ") && mermaid.contains("@Attribute") && !(mermaid.contains("<<&lt;")) && !(mermaid.contains("<<@Attribute")));
+      Files.delete(svg);
+      Assert.assertTrue("PlantUML export must retain its rendered revision after the source SVG disappears", source.equals(snapshot.format("puml")));
+      String xml = snapshot.format("xml");
+      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+      Assert.assertTrue("XML must retain the captured revision and concept metadata independently of the viewer", "73".equals(document.getDocumentElement().getAttribute("revision")) && xml.contains("mps://node/sample") && xml.contains("value : String"));
+    } finally {
+      Files.deleteIfExists(svg);
     }
   }
   @BeforeEach

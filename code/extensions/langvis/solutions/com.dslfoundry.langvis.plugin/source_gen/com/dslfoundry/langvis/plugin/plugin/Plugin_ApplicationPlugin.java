@@ -24,6 +24,7 @@ public class Plugin_ApplicationPlugin extends BaseApplicationPlugin {
     addAction(new Reload_Action());
     addAction(new VisualizeConceptContext_Action());
     addAction(new VisualizeLanguageStructure_Action());
+    addAction(new VisualizeModuleDependencies_Action());
     addAction(new ZoomIn_Action());
     addAction(new ZoomMax_Action());
     addAction(new ZoomOneToOne_Action());

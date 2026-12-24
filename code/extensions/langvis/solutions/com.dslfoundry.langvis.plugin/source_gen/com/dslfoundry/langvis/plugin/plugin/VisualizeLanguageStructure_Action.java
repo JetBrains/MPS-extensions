@@ -14,8 +14,9 @@ import java.util.Set;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.internal.collections.runtime.SetSequence;
 import java.util.HashSet;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SModelOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import javax.swing.JOptionPane;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
@@ -25,7 +26,7 @@ public class VisualizeLanguageStructure_Action extends BaseAction {
   public VisualizeLanguageStructure_Action() {
     super("Visualize Language Structure", "", ICON);
     this.setIsAlwaysVisible(false);
-    this.setActionAccess(ActionAccess.UNDO_PROJECT);
+    this.setActionAccess(ActionAccess.READ_PROJECT);
     this.setMnemonic("l".charAt(0));
     updateInBackground(true);
   }
@@ -52,18 +53,25 @@ public class VisualizeLanguageStructure_Action extends BaseAction {
   }
   @Override
   public void doExecute(@NotNull final AnActionEvent event, final Map<String, Object> _params) {
-    PlantUMLRenderer r = new PlantUMLRenderer(false, true);
-    Set<SNode> elements = SetSequence.fromSet(new HashSet<SNode>());
-    for (SNode node : ListSequence.fromList(SModelOperations.nodes(event.getData(MPSCommonDataKeys.CONTEXT_MODEL), CONCEPTS.AbstractConceptDeclaration$KA))) {
-      r.collectDownUp(node, elements);
+    Set<SNode> concepts = SetSequence.fromSet(new HashSet<SNode>());
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, true);
+    for (SNode node : SModelOperations.roots(((SModel) event.getData(MPSCommonDataKeys.CONTEXT_MODEL)), null)) {
+      if (SNodeOperations.isInstanceOf(node, CONCEPTS.ConceptDeclaration$gH) || SNodeOperations.isInstanceOf(node, CONCEPTS.InterfaceConceptDeclaration$CG)) {
+        renderer.collectDownUp(SNodeOperations.cast(node, CONCEPTS.AbstractConceptDeclaration$KA), concepts);
+      }
     }
-
+    if (SetSequence.fromSet(concepts).isEmpty()) {
+      JOptionPane.showMessageDialog(null, "No concepts are available in this language structure.", "Language Structure", JOptionPane.INFORMATION_MESSAGE);
+      return;
+    }
     LanguageVisualiserListener listener = new LanguageVisualiserListener();
-    listener.setElements(elements);
+    listener.setElements(concepts);
     listener.rebuild();
   }
 
   private static final class CONCEPTS {
+    /*package*/ static final SConcept ConceptDeclaration$gH = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, "jetbrains.mps.lang.structure.structure.ConceptDeclaration");
+    /*package*/ static final SConcept InterfaceConceptDeclaration$CG = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103556dcafL, "jetbrains.mps.lang.structure.structure.InterfaceConceptDeclaration");
     /*package*/ static final SConcept AbstractConceptDeclaration$KA = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, "jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration");
   }
 }

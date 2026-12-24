@@ -15,5 +15,6 @@ public class LanguageStructureVisualization_ActionGroup extends GeneratedActionG
     setPopup(false);
     updateInBackground(true);
     LanguageStructureVisualization_ActionGroup.this.addAction("com.dslfoundry.langvis.plugin.plugin.VisualizeLanguageStructure_Action");
+    LanguageStructureVisualization_ActionGroup.this.addAction("com.dslfoundry.langvis.plugin.plugin.VisualizeModuleDependencies_Action");
   }
 }

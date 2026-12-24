@@ -8,6 +8,15 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- LangVis adds concept-name Jump to navigation, additional language-aspect overlays, automatic deprecation strikethrough, Ctrl/Cmd-click query-seed selection, Ctrl+wheel and platform pinch zoom, five-format diagram exports and selected/all-language statistics reports.
+- LangVis labels its diagram settings toggle Show/Hide Settings to make its expand and collapse behavior explicit.
+- LangVis: make expanded diagram settings taller and keep action buttons visible while scrolling.
+- LangVis serializes diagram rendering and discards superseded requests to prevent overlapping output writes and stale previews.
+- LangVis now offers visual concept queries with All/Any, negation, hierarchy/member/aspect predicates, match explanations, exclusions, and seed selection independent of diagram expansion.
+- Langvis: Add a filterable language dropdown to Statistics, retaining the chosen language when the filter is cleared.
+- Langvis: Move language statistics into a Language Vis tool-window tab with a language selector and reloadable package totals.
+- LangVis previews and PNG exports now support large all-aspect diagrams beyond the IDE icon loader limit, while retaining bounded SVG complexity and external-resource restrictions.
+- LangVis attributes now appear as individually clickable stereotypes in concept and interface headers.
 - *com.mbeddr.mpsutil.grammarcells* Performance improvements, reducing the size of the generated code.
 - *de.slisson.mps.richtext.customcell* A custom factory cell whose wrapped child has a rendering condition now generates that condition as a private method `showWrapped_N()` of the editor builder instead of an anonymous class per cell. The condition and its behavior are unchanged. Grammar cells wraps every optional cell this way, so editors with optional cells get one class file less per optional cell.
 - *de.itemis.mps.editor.celllayout.runtime* Faster editor updates in large editors. After a layout, only the cells whose layout changed or that the layout moved or resized are updated, instead of all cells of the editor. Before and after a layout, only the cells that requested a relayout or contain a collection with `overflow-x` or `overflow-y` are visited.

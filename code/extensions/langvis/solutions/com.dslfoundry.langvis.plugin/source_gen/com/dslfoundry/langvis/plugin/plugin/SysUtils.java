@@ -4,6 +4,7 @@ package com.dslfoundry.langvis.plugin.plugin;
 
 import com.intellij.openapi.project.Project;
 import javax.swing.JPanel;
+import javax.swing.JComponent;
 import com.intellij.openapi.wm.ToolWindowManager;
 import com.intellij.openapi.actionSystem.ActionGroup;
 import jetbrains.mps.workbench.action.ActionUtils;
@@ -16,12 +17,6 @@ import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.nio.charset.StandardCharsets;
 import net.sourceforge.plantuml.SourceStringReader;
-import java.nio.file.Path;
-import java.io.OutputStream;
-import net.sourceforge.plantuml.core.DiagramDescription;
-import net.sourceforge.plantuml.FileFormatOption;
-import net.sourceforge.plantuml.FileFormat;
-import java.nio.file.StandardCopyOption;
 import com.intellij.openapi.application.ApplicationManager;
 import jetbrains.mps.ide.messages.MessagesViewTool;
 import jetbrains.mps.ide.project.ProjectHelper;
@@ -29,12 +24,34 @@ import jetbrains.mps.messages.Message;
 import jetbrains.mps.messages.MessageKind;
 import org.jetbrains.mps.openapi.model.SModel;
 import jetbrains.mps.smodel.LanguageAspect;
+import javax.swing.table.DefaultTableModel;
+import javax.swing.JTable;
+import java.awt.FontMetrics;
+import java.awt.Dimension;
+import javax.swing.JTextArea;
+import javax.swing.JLabel;
+import javax.swing.JScrollPane;
+import java.util.concurrent.Executor;
+import com.intellij.util.concurrency.SequentialTaskExecutor;
+import org.jetbrains.mps.openapi.model.SNode;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import java.nio.file.Path;
+import java.io.OutputStream;
+import net.sourceforge.plantuml.core.DiagramDescription;
+import net.sourceforge.plantuml.FileFormatOption;
+import net.sourceforge.plantuml.FileFormat;
+import java.nio.file.OpenOption;
+import java.nio.file.StandardCopyOption;
+import org.jetbrains.mps.openapi.language.SConcept;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
 public class SysUtils {
-  public static void installToolbar(final Project project, final JPanel panel) {
+  public static void installToolbar(final Project project, final JPanel panel, final JComponent trailingControls) {
     if (project == null || panel == null) {
       throw new IllegalArgumentException("Langvis toolbar requires a project and panel");
     }
+    // Install Swing toolbar components only after the project tool window is ready on the EDT.
     ToolWindowManager.getInstance(project).invokeLater(() -> {
       {
         if (project.isDisposed() || panel.getClientProperty("langvis.toolbar") != null) {
@@ -43,7 +60,12 @@ public class SysUtils {
         ActionGroup group = ActionUtils.getGroup("com.dslfoundry.langvis.plugin.plugin.Toolbar_ActionGroup");
         ActionToolbar toolbar = ActionManager.getInstance().createActionToolbar(ActionPlaces.TOOLBAR, group, true);
         toolbar.setTargetComponent(panel);
-        panel.add(toolbar.getComponent(), BorderLayout.PAGE_START);
+        JPanel toolbarRow = new JPanel(new BorderLayout());
+        toolbarRow.add(toolbar.getComponent(), BorderLayout.CENTER);
+        if (trailingControls != null) {
+          toolbarRow.add(trailingControls, BorderLayout.LINE_END);
+        }
+        panel.add(toolbarRow, BorderLayout.PAGE_START);
         panel.putClientProperty("langvis.toolbar", toolbar);
         panel.revalidate();
       }
@@ -51,7 +73,93 @@ public class SysUtils {
   }
   public static void renderPlantUMLToSvg(String pumlFilePath, String svgFilePath) throws IOException {
     String source = Files.readString(Paths.get(pumlFilePath), StandardCharsets.UTF_8);
-    SourceStringReader reader = new SourceStringReader(source);
+    writeSvg(new SourceStringReader(source), svgFilePath);
+  }
+  public static void reportError(final Project project, final String message) {
+    // Rendering reports failures from a pooled thread; the Messages tool must be updated on the EDT.
+    ApplicationManager.getApplication().invokeLater(() -> {
+      if (!(project.isDisposed())) {
+        MessagesViewTool.getInstance(ProjectHelper.fromIdeaProject(project)).add(new Message(MessageKind.ERROR, "Language Visualization", message));
+      }
+    });
+  }
+  public static boolean isStructureModel(SModel model) {
+    return model != null && LanguageAspect.STRUCTURE.is(model);
+  }
+  public static JPanel createStatisticsView(String report) {
+    String[] lines = report.split("\n");
+    if (lines.length < 3) {
+      throw new IllegalArgumentException("The language statistics report is incomplete.");
+    }
+    String[] headers = lines[1].split("\\s*\\|\\s*");
+    DefaultTableModel model = new DefaultTableModel(headers, 0) {
+      public boolean isCellEditable(int row, int column) {
+        return false;
+      }
+      public Class<?> getColumnClass(int column) {
+        return (column == 0 ? String.class : Integer.class);
+      }
+    };
+    int index = 2;
+    while (index < lines.length && lines[index].contains("|")) {
+      String[] values = lines[index].split("\\s*\\|\\s*");
+      if (values.length != headers.length) {
+        throw new IllegalArgumentException("Invalid language statistics row: " + lines[index]);
+      }
+      Object[] row = new Object[values.length];
+      row[0] = values[0];
+      for (int column = 1; column < values.length; column++) {
+        row[column] = Integer.valueOf(values[column].trim());
+      }
+      model.addRow(row);
+      index++;
+    }
+    JTable table = new JTable(model);
+    table.setAutoResizeMode(JTable.AUTO_RESIZE_OFF);
+    table.setFillsViewportHeight(true);
+    FontMetrics metrics = table.getFontMetrics(table.getFont());
+    FontMetrics headerMetrics = table.getTableHeader().getFontMetrics(table.getTableHeader().getFont());
+    int totalWidth = 0;
+    for (int column = 0; column < headers.length; column++) {
+      int width = headerMetrics.stringWidth(headers[column]) + 28;
+      for (int row = 0; row < table.getRowCount(); row++) {
+        width = Math.max(width, metrics.stringWidth(table.getValueAt(row, column).toString()) + 28);
+      }
+      table.getColumnModel().getColumn(column).setPreferredWidth(width);
+      totalWidth += width;
+    }
+    table.setPreferredScrollableViewportSize(new Dimension(Math.min(1100, totalWidth), Math.min(400, Math.max(100, table.getRowCount() * table.getRowHeight()))));
+    StringBuilder dependencies = new StringBuilder();
+    while (index < lines.length) {
+      dependencies.append(lines[index]).append("\n");
+      index++;
+    }
+    JTextArea dependencyArea = new JTextArea(dependencies.toString(), 6, 40);
+    dependencyArea.setEditable(false);
+    dependencyArea.setCaretPosition(0);
+    JPanel panel = new JPanel(new BorderLayout(0, 8));
+    panel.add(new JLabel(lines[0]), BorderLayout.NORTH);
+    panel.add(new JScrollPane(table), BorderLayout.CENTER);
+    panel.add(new JScrollPane(dependencyArea), BorderLayout.SOUTH);
+    return panel;
+  }
+  private static final Executor RENDER_EXECUTOR = SequentialTaskExecutor.createSequentialApplicationPoolExecutor("LangVis rendering");
+  public static Executor renderExecutor() {
+    return RENDER_EXECUTOR;
+  }
+  /**
+   * 
+   * Requires caller-owned model read access.
+   */
+  public static boolean isDeprecated(SNode declaration) {
+    for (SNode annotation : new IAttributeDescriptor.AllAttributes().list(declaration)) {
+      if (SNodeOperations.isInstanceOf(annotation, CONCEPTS.DeprecatedNodeAnnotation$zV)) {
+        return true;
+      }
+    }
+    return false;
+  }
+  private static void writeSvg(SourceStringReader reader, String svgFilePath) throws IOException {
     Path outputPath = Paths.get(svgFilePath).toAbsolutePath();
     Files.createDirectories(outputPath.getParent());
     Path temporaryFile = Files.createTempFile(outputPath.getParent(), "langvis-", ".svg");
@@ -65,19 +173,24 @@ public class SysUtils {
       if (Files.size(temporaryFile) == 0) {
         throw new IOException("PlantUML produced an empty SVG file");
       }
+      // PlantUML's SVG writer leaves the XML-forbidden text sequence ]]> unescaped.
+      String svg = Files.readString(temporaryFile, StandardCharsets.UTF_8);
+      Files.writeString(temporaryFile, SvgTextDecorations.explicitStrikethrough(svg.replace("]]>", "]]&gt;")), StandardCharsets.UTF_8, new OpenOption[0]);
       Files.move(temporaryFile, outputPath, StandardCopyOption.REPLACE_EXISTING);
     } finally {
       Files.deleteIfExists(temporaryFile);
     }
   }
-  public static void reportError(final Project project, final String message) {
-    ApplicationManager.getApplication().invokeLater(() -> {
-      if (!(project.isDisposed())) {
-        MessagesViewTool.getInstance(ProjectHelper.fromIdeaProject(project)).add(new Message(MessageKind.ERROR, "Language Visualization", message));
-      }
-    });
+  public static DiagramExportSnapshot renderDiagramSnapshot(String source, String svgFilePath, String mode, long revision) throws IOException {
+    SourceStringReader reader = new SourceStringReader(source);
+    writeSvg(reader, svgFilePath);
+    return DiagramExportSnapshot.capture(reader, source, mode, revision);
   }
-  public static boolean isStructureModel(SModel model) {
-    return model != null && LanguageAspect.STRUCTURE.is(model);
+  public static void installToolbar(final Project project, final JPanel panel) {
+    installToolbar(project, panel, null);
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SConcept DeprecatedNodeAnnotation$zV = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x11d0a70ae54L, "jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation");
   }
 }

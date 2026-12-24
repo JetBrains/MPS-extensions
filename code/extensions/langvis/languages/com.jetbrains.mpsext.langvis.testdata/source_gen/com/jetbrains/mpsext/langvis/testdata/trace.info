@@ -2,7 +2,7 @@
 <debug-info version="2">
   <root>
     <file name="Language.java">
-      <unit at="16,0,56,0" name="com.jetbrains.mpsext.langvis.testdata.Language" />
+      <unit at="20,0,69,0" name="com.jetbrains.mpsext.langvis.testdata.Language" />
     </file>
   </root>
 </debug-info>

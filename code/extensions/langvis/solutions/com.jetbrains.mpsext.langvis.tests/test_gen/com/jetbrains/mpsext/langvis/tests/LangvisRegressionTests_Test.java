@@ -10,11 +10,9 @@ import jetbrains.mps.lang.test.runtime.TestParametersCacheBuilder;
 import org.junit.jupiter.api.Test;
 import jetbrains.mps.lang.test.runtime.BaseTestBody;
 import jetbrains.mps.lang.test.runtime.TransformationTest;
-import java.util.concurrent.FutureTask;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPointerOperations;
 import jetbrains.mps.smodel.SNodePointer;
-import javax.swing.SwingUtilities;
 import javax.swing.JPanel;
 import com.dslfoundry.langvis.plugin.plugin.SysUtils;
 import javax.swing.JScrollPane;
@@ -111,266 +109,138 @@ public class LangvisRegressionTests_Test extends BaseTransformationTest {
 
     @Override
     protected void initTestNodes() {
-      prepareTestNodes("6136062788320526502", "6136062788320528099", "1907323246458462061");
+      prepareTestNodes("6136062788320526502", "6136062788320528099", "1907323246458462061", "1907323246528232138");
     }
 
     public void test_inheritedStructure() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.inheritedStructure(getAnnotatedNode("Derived"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526506"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526509"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528085"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528088"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528091"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528094"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528097"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA));
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_queryUi() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
-        LangvisTestSupport.queryUi(getAnnotatedNode("Derived"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526506"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526509"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528085"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528088"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528091"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528094"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528097"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA));
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
+        LangvisTestSupport.queryUi(getAnnotatedNode("Derived"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526506"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526509"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528085"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528088"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528091"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528094"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528097"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_queryAspects() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.queryAspects(SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526506"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), getAnnotatedNode("Derived"));
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_queryMetadata() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
-        LangvisTestSupport.queryMetadata(getAnnotatedNode("QuerySubject"));
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
+        LangvisTestSupport.queryMetadata(getAnnotatedNode("QuerySubject"), getAnnotatedNode("EmptyDocumentation"));
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_queryHierarchy() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.queryHierarchy(getAnnotatedNode("Derived"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526506"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320526509"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528085"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528088"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528091"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528094"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528097"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA));
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_qualifiedNamesGrouped() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.qualifiedNames(getAnnotatedNode("NameOwner"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528103"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), false);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_qualifiedNamesFlattened() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.qualifiedNames(getAnnotatedNode("NameOwner"), SNodeOperations.cast(SPointerOperations.resolveNode(new SNodePointer("r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)", "6136062788320528103"), myProject.getRepository()), CONCEPTS.AbstractConceptDeclaration$KA), true);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_structureActionScopeAndModuleDependencies() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.structureActionScope(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_statisticsTab() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.statisticsTab(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_memberLinks() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.memberLinks(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_editorIndicators() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.editorIndicators(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_linkedBehaviorLabels() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         LangvisTestSupport.linkedBehaviorLabels(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_structureSettingsReload() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.structureSettingsReload();
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_dependencySettingsReload() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.dependencySettingsReload();
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_dependencyTraversal() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.dependencyTraversal();
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_moduleDependencyKinds() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtWrite(myProject, () -> {
         LangvisTestSupport.moduleDependencyKinds(myProject);
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
     public void test_statisticsTableLayout() throws Exception {
       initTestNodes();
-      final FutureTask<Void> langvisTestTask = new FutureTask<Void>(() -> {
+      LangvisTestSupport.runInEdtRead(myProject, () -> {
         {
           String report = "Language: sample\nPackage | Concepts | Abstract | Concrete | Interfaces | Rootable | Attributes\nshort | 2 | 1 | 1 | 0 | 1 | 0\nsample.a.very.long.package.name | 1200 | 100 | 1000 | 100 | 40 | 3\nTOTAL | 1202 | 101 | 1001 | 100 | 41 | 3\nExternal dependencies: 1\n  sample.dependency\n";
           JPanel panel = SysUtils.createStatisticsView(report);
           JScrollPane scroll = (JScrollPane) ((BorderLayout) panel.getLayout()).getLayoutComponent(BorderLayout.CENTER);
           JTable table = (JTable) scroll.getViewport().getView();
-          Assert.assertEquals("check: expected Equals for check", Integer.valueOf(3), Integer.valueOf(table.getRowCount()));
-          Assert.assertEquals("check: expected Equals for sample.a.very.long.package.name", "sample.a.very.long.package.name", table.getValueAt(1, 0));
-          Assert.assertEquals("check: expected Equals for check", Integer.valueOf(1200), table.getValueAt(1, 1));
-          Assert.assertEquals("check: expected Equals for TOTAL", "TOTAL", table.getValueAt(2, 0));
-          Assert.assertEquals("check: expected Equals for check", Integer.valueOf(1202), table.getValueAt(2, 1));
+          Assert.assertEquals("Statistics must contain two language rows and one TOTAL row", Integer.valueOf(3), Integer.valueOf(table.getRowCount()));
+          Assert.assertEquals("Row 1 column 0 must preserve the full long package name", "sample.a.very.long.package.name", table.getValueAt(1, 0));
+          Assert.assertEquals("Row 1 column 1 must contain the 1200 concepts in the long package", Integer.valueOf(1200), table.getValueAt(1, 1));
+          Assert.assertEquals("Row 2 column 0 must label the totals row TOTAL", "TOTAL", table.getValueAt(2, 0));
+          Assert.assertEquals("Row 2 column 1 must total 1202 concepts across both packages", Integer.valueOf(1202), table.getValueAt(2, 1));
           for (int column = 0; column < table.getColumnCount(); column++) {
-            Assert.assertFalse("check: expected False for check", table.isCellEditable(0, column));
+            Assert.assertFalse("Every column in statistics row 0 must be read-only", table.isCellEditable(0, column));
             if (column > 0) {
-              Assert.assertEquals("check: expected Equals for check", Integer.class, table.getColumnClass(column));
+              Assert.assertEquals("Every numeric statistics column must report Integer values", Integer.class, table.getColumnClass(column));
             }
             int headerWidth = table.getTableHeader().getFontMetrics(table.getTableHeader().getFont()).stringWidth(table.getColumnName(column));
             Assert.assertTrue("Column must fit its header", table.getColumnModel().getColumn(column).getPreferredWidth() > headerWidth);
@@ -378,18 +248,10 @@ public class LangvisRegressionTests_Test extends BaseTransformationTest {
           int packageWidth = table.getFontMetrics(table.getFont()).stringWidth("sample.a.very.long.package.name");
           Assert.assertTrue("Long packages must not shift numeric columns", table.getColumnModel().getColumn(0).getPreferredWidth() > packageWidth);
           JScrollPane dependencies = (JScrollPane) ((BorderLayout) panel.getLayout()).getLayoutComponent(BorderLayout.SOUTH);
-          Assert.assertTrue("check: expected True for sample.dependency", ((JTextArea) dependencies.getViewport().getView()).getText().contains("sample.dependency"));
+          Assert.assertTrue("The dependency summary must list sample.dependency", ((JTextArea) dependencies.getViewport().getView()).getText().contains("sample.dependency"));
         }
         return null;
       });
-      final Runnable langvisEdtWork = () -> myProject.getRepository().getModelAccess().runWriteAction(() -> langvisTestTask.run());
-      if (SwingUtilities.isEventDispatchThread()) {
-        langvisEdtWork.run();
-      } else {
-        SwingUtilities.invokeAndWait(langvisEdtWork);
-      }
-      // Propagate failures captured by the EDT task to the test runner.
-      langvisTestTask.get();
     }
 
   }

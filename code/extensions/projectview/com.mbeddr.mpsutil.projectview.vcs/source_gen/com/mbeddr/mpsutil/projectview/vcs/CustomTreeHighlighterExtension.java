@@ -6,6 +6,7 @@ import jetbrains.mps.ide.ui.tree.TreeHighlighterExtension;
 import com.intellij.openapi.project.Project;
 import jetbrains.mps.ide.ui.tree.MPSTree;
 import com.mbeddr.mpsutil.projectview.runtime.tree.CustomProjectTree;
+import com.intellij.openapi.extensions.Extensions;
 
 public class CustomTreeHighlighterExtension extends TreeHighlighterExtension {
 
@@ -24,11 +25,11 @@ public class CustomTreeHighlighterExtension extends TreeHighlighterExtension {
   }
 
   public void register() {
-    myProject.getExtensionArea().getExtensionPoint(TreeHighlighterExtension.EP_NAME).registerExtension(this);
+    Extensions.getRootArea().getExtensionPoint(EP_NAME).registerExtension(this);
   }
 
   public void unregister() {
-    myProject.getExtensionArea().getExtensionPoint(TreeHighlighterExtension.EP_NAME).unregisterExtension(this);
+    Extensions.getRootArea().getExtensionPoint(EP_NAME).unregisterExtension(this);
   }
 
 }

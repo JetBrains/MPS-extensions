@@ -65,7 +65,6 @@ import javax.swing.JScrollPane;
 import java.awt.BorderLayout;
 import com.intellij.ui.scale.ScaleContext;
 import com.intellij.ui.scale.ScaleType;
-import java.io.FileWriter;
 import org.w3c.dom.Document;
 import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.ByteArrayInputStream;
@@ -78,6 +77,10 @@ import javax.swing.JTable;
 import javax.swing.JTextField;
 import com.dslfoundry.langvis.plugin.plugin.ConceptQueryCondition;
 import com.dslfoundry.langvis.plugin.plugin.ConceptQueryEngine;
+import jetbrains.mps.ide.project.ProjectHelper;
+import com.dslfoundry.langvis.plugin.plugin.ConceptQueryPanel;
+import java.util.concurrent.Callable;
+import java.util.concurrent.FutureTask;
 import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SConcept;
@@ -149,7 +152,7 @@ public class LangvisTestSupport {
       renderer.renderPlantUMLSource(SetSequence.fromSetAndArray(new LinkedHashSet<SNode>(), a, b), true, true, false, true, flatten, file.getPath());
       String withoutAttributes = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
       Assert.assertTrue("Aspect notes must be disabled by default", !(withoutAttributes.contains("LangVis documentation test note")));
-      Assert.assertTrue("Attribute rendering must be disabled by default", !(withoutAttributes.contains("@DeprecatedNodeAnnotation")));
+      Assert.assertTrue("Attribute rendering must be disabled by default", !(withoutAttributes.contains("@DocumentedNodeAnnotation")));
       renderer.setRenderAttributes(true);
       renderer.setRenderAspectLayers(true);
       renderer.renderPlantUMLSource(SetSequence.fromSetAndArray(new LinkedHashSet<SNode>(), a, b), true, true, false, true, flatten, file.getPath());
@@ -169,11 +172,11 @@ public class LangvisTestSupport {
       String documentationOnly = Files.readString(file.toPath());
       Assert.assertTrue("Multiline documentation must stay on a valid PlantUML note line", documentationOnly.contains("LangVis documentation test note\\nsecond line"));
       Assert.assertTrue("Documentation-only rendering must include the fixture's documentation text", documentationOnly.contains("LangVis documentation test note"));
-      Assert.assertFalse("Attributes must be independent of documentation", documentationOnly.contains("@DeprecatedNodeAnnotation"));
+      Assert.assertFalse("Attributes must be independent of documentation", documentationOnly.contains("@DocumentedNodeAnnotation"));
       Assert.assertTrue("Aspect notes must render enabled documentation annotations", output.contains("LangVis documentation test note"));
-      Assert.assertTrue("Enabled attribute rendering must include concept annotations", output.contains("@DeprecatedNodeAnnotation"));
+      Assert.assertTrue("Enabled attribute rendering must include concept annotations", output.contains("@DocumentedNodeAnnotation"));
       Assert.assertTrue("First model must qualify SameName", output.contains("class \"" + SModelOperations.getModelName(first) + ".SameName" + "\""));
-      Assert.assertTrue("Second model must qualify and strike through deprecated SameName", output.contains(((flatten ? "class \"<s>" : "class \"<s>SameName</s>\" as ")) + SModelOperations.getModelName(second) + ".SameName" + ((flatten ? "</s>\"" : ""))));
+      Assert.assertTrue("Second model must qualify SameName", output.contains("class \"" + SModelOperations.getModelName(second) + ".SameName" + "\""));
       Assert.assertTrue("Inheritance must distinguish the two same-named concepts", output.contains("\"" + SModelOperations.getModelName(second) + ".SameName" + "\" <|-- \"" + SModelOperations.getModelName(first) + ".SameName" + "\""));
       Assert.assertTrue("The child relation must start at the qualified owner", output.contains("\"" + SModelOperations.getModelName(first) + ".SameName" + "\" \"1\""));
       Assert.assertTrue("The child relation must end at the qualified target", output.contains("\"" + SModelOperations.getModelName(second) + ".SameName" + ("\" : [[" + NodeLinkNavigator.link(ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(a, CONCEPTS.AbstractConceptDeclaration$KA), LINKS.linkDeclaration$YU1f)).first()) + " child]]")));
@@ -214,8 +217,8 @@ public class LangvisTestSupport {
     Assert.assertTrue("Dependency diagram must render resolved direct module dependencies", diagram.contains("M0 --> M1"));
     Assert.assertTrue("Dependency diagram must be terminated", diagram.endsWith("@enduml\n"));
     String statistics = new PlantUMLRenderer(false, true).renderLanguageStatistics(testModule);
-    Assert.assertTrue("Statistics must summarize concept kinds, rootability, and attributes per package", statistics.contains("com.jetbrains.mpsext.langvis.testdata | 8 | 0 | 6 | 2 | 0 | 2"));
-    Assert.assertTrue("Statistics must include language totals", statistics.contains("TOTAL | 8 | 0 | 6 | 2 | 0 | 2"));
+    Assert.assertTrue("Statistics must summarize concept kinds, rootability, and attributes per package", statistics.contains("com.jetbrains.mpsext.langvis.testdata | 8 | 0 | 6 | 2 | 0 | 1"));
+    Assert.assertTrue("Statistics must include language totals", statistics.contains("TOTAL | 8 | 0 | 6 | 2 | 0 | 1"));
     Assert.assertTrue("Statistics must report language dependencies", statistics.contains("External dependencies: "));
   }
   public static ImageViewer viewer(final double systemScale) {
@@ -593,11 +596,7 @@ public class LangvisTestSupport {
     try {
       PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
       renderer.setRenderBehavior(true);
-      try (FileWriter writer = new FileWriter(source.toFile())) {
-        writer.write("@startuml\n");
-        renderer.writeBehaviorOperations(writer, SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA));
-        writer.write("@enduml\n");
-      }
+      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
       SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
       byte[] data = Files.readAllBytes(svg);
       Assert.assertTrue("SVG containing linked behavior labels must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
@@ -607,7 +606,7 @@ public class LangvisTestSupport {
       for (int index = 0; index < anchors.getLength(); index++) {
         Element anchor = (Element) anchors.item(index);
         if (NodeLinkNavigator.link(method).equals(anchor.getAttribute("href"))) {
-          Assert.assertEquals("Linked labels must preserve the exact method presentation", SNodeOperations.present(method), anchor.getTextContent());
+          Assert.assertTrue("Behavior entries must preserve the exact method presentation after the aspect prefix", anchor.getTextContent().endsWith(": " + SNodeOperations.present(method)));
           found = true;
         }
       }
@@ -645,6 +644,7 @@ public class LangvisTestSupport {
       renderer.setRenderEditors(true);
       renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
       String text = Files.readString(source);
+      Assert.assertEquals("An editor must appear only once, as its linked header stereotype", Integer.valueOf(1), Integer.valueOf(text.split(Pattern.quote(link), -1).length - 1));
       Assert.assertTrue("Editor indicators must be clickable stereotypes", text.contains("<<[[" + link + " Editor]]>>"));
       Assert.assertFalse("Editor indicators must not create external notes", text.contains("note right of"));
       SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
@@ -844,10 +844,10 @@ public class LangvisTestSupport {
         boolean total = false;
         for (int row = 0; row < table.getRowCount(); row++) {
           if ("TOTAL".equals(table.getValueAt(row, 0))) {
-            total = Integer.valueOf(8).equals(table.getValueAt(row, 1)) && Integer.valueOf(2).equals(table.getValueAt(row, 6));
+            total = Integer.valueOf(8).equals(table.getValueAt(row, 1)) && Integer.valueOf(1).equals(table.getValueAt(row, 6));
           }
         }
-        Assert.assertTrue("The statistics tab must report all eight fixture concepts and both attributes", total);
+        Assert.assertTrue("The statistics tab must report all eight fixture concepts and the documentation annotation", total);
         reload.doClick();
         Assert.assertTrue("Reload must retain the selected language", selected.equals(languages.getSelectedItem()));
       }
@@ -927,7 +927,7 @@ public class LangvisTestSupport {
     Assert.assertTrue("Parent must implicitly extend BaseConcept; Derived reaches it only transitively", engine.matches(parent, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", false)) && engine.matches(derived, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", true)) && !(engine.matches(derived, queryCondition("Extends", "jetbrains.mps.lang.core.structure.BaseConcept", false))));
     Assert.assertTrue("Inherited properties must include BaseConcept's shortDescription without treating it as declared", engine.matches(parent, queryCondition("Property", "shortDescription", true)) && !(engine.matches(parent, queryCondition("Property", "shortDescription", false))));
   }
-  public static void queryMetadata(SNode subject) {
+  public static void queryMetadata(SNode subject, SNode emptyDocumentation) throws Exception {
     ConceptQueryEngine engine = new ConceptQueryEngine();
     Assert.assertTrue("Name globs must support ? and * case-insensitively", engine.matches(subject, queryCondition("Name", "qUer?Subj*", false)));
     Assert.assertTrue("Regular-expression punctuation must be literal, not executable regex", !(engine.matches(subject, queryCondition("Name", "[QuerySubject]", false))));
@@ -943,8 +943,18 @@ public class LangvisTestSupport {
     Assert.assertTrue("Qualified QuerySubject names must not contain its virtual package", !(ConceptQueryEngine.qualifiedName(subject).contains(".query.fixtures.")));
     Assert.assertTrue("Unicode wildcard matching must ignore case and consume one code point", queryCondition("Name", "caf?", false).matchesValue("CAFÉ") && queryCondition("Name", "n?de", false).matchesValue("n😀de"));
     Assert.assertTrue("Repeated wildcard segments must reject a missing suffix without regex backtracking", !(queryCondition("Name", "*a".repeat(32) + "b", false).matchesValue("a".repeat(128))));
+    Assert.assertFalse("An unset documentation text must not match Documentation", engine.matches(emptyDocumentation, queryCondition("Documentation", "", false)));
+    Path deprecatedSource = Files.createTempFile("langvis-deprecated-concept-", ".puml");
+    try {
+      PlantUMLRenderer deprecatedRenderer = new PlantUMLRenderer(false, false);
+      deprecatedRenderer.renderPlantUMLSource(Collections.singleton(subject), false, false, false, false, true, deprecatedSource.toString());
+      String deprecatedText = Files.readString(deprecatedSource);
+      Assert.assertTrue("The deprecated QuerySubject header must have PlantUML strikethrough", deprecatedText.contains("class \"<s>" + ConceptQueryEngine.qualifiedName(subject) + "</s>\""));
+    } finally {
+      Files.deleteIfExists(deprecatedSource);
+    }
   }
-  public static void queryUi(SNode derived, SNode parent, SNode target, SNode targetParent, SNode nested, SNode intf, SNode grandInterface, SNode interfaceTarget) {
+  public static void queryUi(SNode derived, SNode parent, SNode target, SNode targetParent, SNode nested, SNode intf, SNode grandInterface, SNode interfaceTarget, Project project) {
     Assert.assertTrue("Query UI tests must be invoked on EDT", SwingUtilities.isEventDispatchThread());
     Set<SNode> scope = new LinkedHashSet<>(Arrays.asList(derived, parent, target, targetParent, nested, intf, grandInterface, interfaceTarget));
     StructureDiagramSettings settings = new StructureDiagramSettings(new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JCheckBox(), new JButton());
@@ -985,6 +995,25 @@ public class LangvisTestSupport {
     Assert.assertTrue("Ordering must not change the query match set", settings.commitSettings() && settings.getSelectedElements().contains(derived));
     settings.setConcepts(scope);
     Assert.assertTrue("A new visualization scope must reset conditions and exclusions", settings.getSelectedElements().size() == 8);
+    settings.setConcepts(Collections.singleton(parent));
+    settings.selectDiagramSeed(ProjectHelper.toIdeaProject(project), NodeLinkNavigator.link(derived));
+    Assert.assertTrue("The first modifier-click on expanded Derived must select it alongside Parent", settings.getSelectedElements().size() == 2 && settings.getSelectedElements().contains(derived));
+    settings.selectDiagramSeed(ProjectHelper.toIdeaProject(project), NodeLinkNavigator.link(derived));
+    Assert.assertFalse("A second modifier-click must deselect the existing Derived seed", settings.getSelectedElements().contains(derived));
+    settings.selectDiagramSeed(ProjectHelper.toIdeaProject(project), NodeLinkNavigator.link(derived));
+    add.doClick();
+    JComboBox<?> modifierKind = (JComboBox<?>) queryControl(settings, "query.kind", 0);
+    JComboBox<?> modifierValue = (JComboBox<?>) queryControl(settings, "query.value", 0);
+    modifierKind.setSelectedItem("Name");
+    modifierValue.getEditor().setItem("Parent");
+    Assert.assertTrue("The Parent-only condition must commit before testing a failed expanded-node match", settings.commitSettings() && settings.getSelectedElements().size() == 1);
+    settings.selectDiagramSeed(ProjectHelper.toIdeaProject(project), NodeLinkNavigator.link(nested));
+    Component queryComponent = queryControl(settings, "query.add", 0);
+    while (!(queryComponent instanceof ConceptQueryPanel)) {
+      queryComponent = queryComponent.getParent();
+    }
+    ((ConceptQueryPanel) queryComponent).reset();
+    Assert.assertTrue("A failed modifier-click on Nested must not change the stored scope or seed selection", settings.commitSettings() && settings.getSelectedElements().size() == 2 && !(settings.getSelectedElements().contains(nested)));
   }
   public static void queryAspects(SNode parent, SNode derived) {
     ConceptQueryEngine engine = new ConceptQueryEngine();
@@ -994,6 +1023,30 @@ public class LangvisTestSupport {
     Assert.assertTrue("Own-aspect queries must not include inherited declarations", !(engine.matches(derived, queryCondition("Editor", "", false))) && !(engine.matches(derived, queryCondition("Constraints", "", false))) && !(engine.matches(derived, queryCondition("Behavior method", "evaluate*", false))));
     Assert.assertTrue("Inherited-aspect queries must follow the superclass", engine.matches(derived, queryCondition("Editor", "", true)) && engine.matches(derived, queryCondition("Constraints", "", true)) && engine.matches(derived, queryCondition("Behavior method", "evaluate*", true)));
     Assert.assertTrue("A negated editor query must exclude concepts with an own editor", !(engine.matches(parent, new ConceptQueryCondition("Editor", "", "", "Any", true, false))));
+  }
+  public static void runInEdtRead(final Project project, Callable<Void> operation) throws Exception {
+    final FutureTask<Void> task = new FutureTask<Void>(operation);
+    final Runnable work = () -> project.getRepository().getModelAccess().runReadAction(() -> task.run());
+    if (SwingUtilities.isEventDispatchThread()) {
+      work.run();
+    } else {
+      // Swing-backed test scenarios must execute on the EDT.
+      SwingUtilities.invokeAndWait(work);
+    }
+    // Propagate assertions and checked failures captured on the EDT to the test runner.
+    task.get();
+  }
+  public static void runInEdtWrite(final Project project, Callable<Void> operation) throws Exception {
+    final FutureTask<Void> task = new FutureTask<Void>(operation);
+    final Runnable work = () -> project.getRepository().getModelAccess().runWriteAction(() -> task.run());
+    if (SwingUtilities.isEventDispatchThread()) {
+      work.run();
+    } else {
+      // Swing-backed test scenarios must execute on the EDT.
+      SwingUtilities.invokeAndWait(work);
+    }
+    // Propagate assertions and checked failures captured on the EDT to the test runner.
+    task.get();
   }
 
   private static final class PROPS {

@@ -10,7 +10,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="ConceptPresentationAspectImpl.java">
-      <unit at="11,0,85,0" name="com.jetbrains.mpsext.langvis.testdata.structure.ConceptPresentationAspectImpl" />
+      <unit at="11,0,84,0" name="com.jetbrains.mpsext.langvis.testdata.structure.ConceptPresentationAspectImpl" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <unit at="12,0,50,0" name="com.jetbrains.mpsext.langvis.testdata.structure.LanguageConceptSwitch" />
@@ -91,15 +91,15 @@
   <root nodeRef="r:fcdfdc09-a314-4711-bac0-738d1733edc5(com.jetbrains.mpsext.langvis.testdata.structure)/6136062788320528085">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="6136062788320528085" at="19,0,20,0" concept="1" trace="props_TargetParent" />
-      <node id="6136062788320528085" at="75,41,76,76" concept="3" />
-      <node id="6136062788320528085" at="76,76,77,46" concept="0" />
-      <node id="6136062788320528085" at="77,46,78,44" concept="0" />
-      <node id="6136062788320528085" at="79,9,80,34" concept="4" />
-      <node id="6136062788320528085" at="74,46,79,9" concept="2" />
-      <scope id="6136062788320528085" at="75,41,78,44">
+      <node id="6136062788320528085" at="74,41,75,76" concept="3" />
+      <node id="6136062788320528085" at="75,76,76,46" concept="0" />
+      <node id="6136062788320528085" at="76,46,77,44" concept="0" />
+      <node id="6136062788320528085" at="78,9,79,34" concept="4" />
+      <node id="6136062788320528085" at="73,46,78,9" concept="2" />
+      <scope id="6136062788320528085" at="74,41,77,44">
         <var name="cpb" id="6136062788320528085" />
       </scope>
-      <scope id="6136062788320528085" at="74,46,80,34" />
+      <scope id="6136062788320528085" at="73,46,79,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="6136062788320528085" at="21,0,22,0" concept="6" trace="TargetParent" />
@@ -260,15 +260,14 @@
     <file name="ConceptPresentationAspectImpl.java">
       <node id="6136062788320528103" at="18,0,19,0" concept="1" trace="props_SameName" />
       <node id="6136062788320528103" at="67,37,68,76" concept="3" />
-      <node id="6136062788320528103" at="68,76,69,31" concept="0" />
-      <node id="6136062788320528103" at="69,31,70,42" concept="0" />
-      <node id="6136062788320528103" at="70,42,71,40" concept="0" />
-      <node id="6136062788320528103" at="72,9,73,30" concept="4" />
-      <node id="6136062788320528103" at="66,42,72,9" concept="2" />
-      <scope id="6136062788320528103" at="67,37,71,40">
+      <node id="6136062788320528103" at="68,76,69,42" concept="0" />
+      <node id="6136062788320528103" at="69,42,70,40" concept="0" />
+      <node id="6136062788320528103" at="71,9,72,30" concept="4" />
+      <node id="6136062788320528103" at="66,42,71,9" concept="2" />
+      <scope id="6136062788320528103" at="67,37,70,40">
         <var name="cpb" id="6136062788320528103" />
       </scope>
-      <scope id="6136062788320528103" at="66,42,73,30" />
+      <scope id="6136062788320528103" at="66,42,72,30" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="6136062788320528103" at="20,0,21,0" concept="6" trace="SameName" />

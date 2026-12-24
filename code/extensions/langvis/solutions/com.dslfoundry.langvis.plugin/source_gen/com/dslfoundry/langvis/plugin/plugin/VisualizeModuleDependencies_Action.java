@@ -13,9 +13,9 @@ import org.jetbrains.annotations.NotNull;
 import javax.swing.JOptionPane;
 import jetbrains.mps.project.MPSProject;
 import jetbrains.mps.ide.project.ProjectHelper;
-import java.util.List;
+import org.jetbrains.mps.openapi.module.SModuleReference;
+import java.util.TreeMap;
 import org.jetbrains.mps.openapi.module.SModule;
-import java.util.ArrayList;
 
 public class VisualizeModuleDependencies_Action extends BaseAction {
   private static final Icon ICON = null;
@@ -23,7 +23,7 @@ public class VisualizeModuleDependencies_Action extends BaseAction {
   public VisualizeModuleDependencies_Action() {
     super("Visualize Module Dependencies", "Render direct dependencies of a selected project module", ICON);
     this.setIsAlwaysVisible(false);
-    this.setActionAccess(ActionAccess.READ_PROJECT);
+    this.setActionAccess(ActionAccess.NONE);
     this.setMnemonic("d".charAt(0));
     updateInBackground(true);
   }
@@ -51,39 +51,42 @@ public class VisualizeModuleDependencies_Action extends BaseAction {
       JOptionPane.showMessageDialog(null, "LangVis requires an open project.", "Module Dependencies", JOptionPane.ERROR_MESSAGE);
       return;
     }
-    MPSProject mpsProject = ProjectHelper.fromIdeaProject(activeProject);
+    final MPSProject mpsProject = ProjectHelper.fromIdeaProject(activeProject);
     if (mpsProject == null) {
       SysUtils.reportError(activeProject, "LangVis requires an open MPS project.");
       return;
     }
-    List<SModule> modules = new ArrayList<>();
-    for (SModule module : mpsProject.getRepository().getModules()) {
-      modules.add(module);
-    }
-    if (modules.isEmpty()) {
+    final Map<String, SModuleReference> availableModules = new TreeMap<>();
+    // Modules can unload while the chooser is open; resolve the saved reference again after the dialog.
+    mpsProject.getRepository().getModelAccess().runReadAction(() -> {
+      for (SModule module : mpsProject.getRepository().getModules()) {
+        availableModules.put(module.getModuleName(), module.getModuleReference());
+      }
+    });
+    if (availableModules.isEmpty()) {
       JOptionPane.showMessageDialog(null, "No modules are available in this project.", "Module Dependencies", JOptionPane.INFORMATION_MESSAGE);
       return;
     }
-    String[] moduleNames = new String[modules.size()];
-    for (int index = 0; index < modules.size(); index++) {
-      moduleNames[index] = modules.get(index).getModuleName();
-    }
-    String selectedName = (String) JOptionPane.showInputDialog(null, "Select a module", "Module Dependencies", JOptionPane.PLAIN_MESSAGE, null, moduleNames, moduleNames[0]);
+    String[] moduleNames = availableModules.keySet().toArray(new String[0]);
+    final String selectedName = (String) JOptionPane.showInputDialog(null, "Select a module", "Module Dependencies", JOptionPane.PLAIN_MESSAGE, null, moduleNames, moduleNames[0]);
     if (selectedName == null) {
       return;
     }
-    SModule selectedModule = null;
-    for (SModule module : modules) {
-      if (selectedName.equals(module.getModuleName())) {
-        selectedModule = module;
-        break;
+    final LanguageVisualiserListener listener = new LanguageVisualiserListener();
+    final boolean[] resolved = new boolean[]{false};
+    mpsProject.getRepository().getModelAccess().runReadAction(() -> {
+      {
+        SModule selectedModule = availableModules.get(selectedName).resolve(mpsProject.getRepository());
+        if (selectedModule != null) {
+          listener.setDependencyModule(selectedModule);
+          resolved[0] = true;
+        }
       }
+    });
+    if (!(resolved[0])) {
+      SysUtils.reportError(activeProject, "The selected module is no longer available. Run Visualize Module Dependencies again.");
+      return;
     }
-    if (selectedModule == null) {
-      throw new IllegalStateException("The selected module is no longer available");
-    }
-    LanguageVisualiserListener listener = new LanguageVisualiserListener();
-    listener.setDependencyModule(selectedModule);
     listener.rebuild();
   }
 }

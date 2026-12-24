@@ -62,19 +62,19 @@ public class LanguageAspectIndex {
           for (SNode aspectRoot : SModelOperations.roots(aspectModel, null)) {
             indexRoot(descriptor.getPresentableAspectName(), language, aspectRoot);
           }
-          // Built-in identities also support model-only callers without registered IDE aspect descriptors.
-          for (LanguageAspect aspect : LanguageAspect.values()) {
-            if (aspect == LanguageAspect.STRUCTURE || registered.contains(aspect.getName()) || !(selected.contains(aspect.getName()))) {
-              continue;
-            }
-            for (SModel standardModel : module.getModels()) {
-              if (!(aspect.is(standardModel))) {
-                continue;
-              }
-              for (SNode standardRoot : SModelOperations.roots(standardModel, null)) {
-                indexRoot(aspect.getName(), language, standardRoot);
-              }
-            }
+        }
+      }
+      // Built-in identities also support model-only callers without registered IDE aspect descriptors.
+      for (LanguageAspect aspect : LanguageAspect.values()) {
+        if (aspect == LanguageAspect.STRUCTURE || registered.contains(aspect.getName()) || !(selected.contains(aspect.getName()))) {
+          continue;
+        }
+        for (SModel standardModel : module.getModels()) {
+          if (!(aspect.is(standardModel))) {
+            continue;
+          }
+          for (SNode standardRoot : SModelOperations.roots(standardModel, null)) {
+            indexRoot(aspect.getName(), language, standardRoot);
           }
         }
       }

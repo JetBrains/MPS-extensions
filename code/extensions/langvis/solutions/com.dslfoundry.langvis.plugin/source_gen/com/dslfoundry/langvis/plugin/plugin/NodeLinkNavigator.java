@@ -39,8 +39,9 @@ public final class NodeLinkNavigator {
       SysUtils.reportError(ideaProject, "LangVis navigation requires an open MPS project.");
       return;
     }
-    boolean available = project.getRepository().getModelAccess().computeReadAction(() -> SPointerOperations.resolveNode(reference, project.getRepository()) != null);
-    if (!(available)) {
+    final boolean[] availableResult = new boolean[]{false};
+    project.getRepository().getModelAccess().runReadAction(() -> availableResult[0] = SPointerOperations.resolveNode(reference, project.getRepository()) != null);
+    if (!(availableResult[0])) {
       SysUtils.reportError(ideaProject, "The diagram node is no longer available. Reload the diagram.");
       return;
     }

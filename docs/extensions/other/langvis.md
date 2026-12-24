@@ -189,15 +189,16 @@ Full-depth expansion, especially with inheritors, can produce a large diagram.
 
 ### Aspects: add implementation detail
 
-Enable any combination of **Editor indicators**, **Behavior methods**,
-**Constraint notes**, and **Documentation/comments**, then apply. Additional
+Enable any combination of **Editor**, **Behavior**, **Constraints**, and
+**Documentation/comments**, then apply. Additional
 checkboxes expose the other language aspects registered in the running MPS
 installation, rather than a fixed list of four aspects.
 
-Editor indicators appear as clickable `Editor` stereotypes inside class boxes,
-not external notes. Behavior methods appear as linked operations; constraint
-definitions and concept `DocumentedNodeAnnotation` text appear as notes.
-An empty constraints declaration may match a query without producing a note.
+Editors appear once, as clickable `Editor` stereotypes inside class boxes.
+Behavior methods and constraint definitions appear as linked entries in the
+lower compartment of their owning concept's box. Concept
+`DocumentedNodeAnnotation` text appears as a note.
+An empty constraints declaration may match a query without producing an entry.
 These overlays start disabled and are independent of **Attributes**.
 
 Additional aspect entries associated with a concept appear in the lower

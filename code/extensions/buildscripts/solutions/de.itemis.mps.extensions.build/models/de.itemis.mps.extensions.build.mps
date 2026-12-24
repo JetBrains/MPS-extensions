@@ -28377,11 +28377,6 @@
             <ref role="3bR37D" to="ffeo:7Kfy9QB6L4X" resolve="jetbrains.mps.lang.editor" />
           </node>
         </node>
-        <node concept="1SiIV0" id="1DSb6cyTWrj" role="3bR37C">
-          <node concept="3bR9La" id="1DSb6cyTWrk" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4x" resolve="jetbrains.mps.lang.constraints" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="1DSb6cyTWrl" role="3bR37C">
           <node concept="3bR9La" id="1DSb6cyTWrm" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6L4p" resolve="jetbrains.mps.lang.behavior" />

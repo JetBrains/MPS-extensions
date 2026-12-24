@@ -215,19 +215,30 @@ public class ConceptQueryPanel extends JPanel {
       summary.setText("No query scope. Run Visualize Structure again.");
       return false;
     }
-    if (!(scope.contains(concept))) {
+    boolean added = !(scope.contains(concept));
+    if (added) {
       scope.add(concept);
     }
     refreshResults();
     if (error != null) {
+      if (added) {
+        scope.remove(concept);
+        refreshResults();
+      }
       return false;
     }
     int resultRow = matches.indexOf(concept);
     if (resultRow < 0) {
+      if (added) {
+        scope.remove(concept);
+        refreshResults();
+      }
       summary.setText("The clicked concept does not match the query conditions.");
       return false;
     }
-    resultModel.setValueAt(excluded.contains(concept), resultRow, 0);
+    if (!(added)) {
+      resultModel.setValueAt(excluded.contains(concept), resultRow, 0);
+    }
     return true;
   }
 }

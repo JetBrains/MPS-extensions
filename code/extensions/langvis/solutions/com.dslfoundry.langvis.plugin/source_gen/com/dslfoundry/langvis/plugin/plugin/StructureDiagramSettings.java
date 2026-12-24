@@ -53,6 +53,7 @@ public class StructureDiagramSettings extends JPanel {
   public StructureDiagramSettings(JCheckBox structure, JCheckBox hierarchy, JCheckBox cardinalities, JCheckBox roleNames, JCheckBox flattenNamespaces, JCheckBox attributes, JButton filter) {
     super(new BorderLayout());
     JTabbedPane tabs = new JTabbedPane();
+    tabs.addTab("Query", null, queryPanel, "Select seed concepts by model metadata.");
     JPanel display = new JPanel(new GridLayout(0, 2));
     display.add(structure);
     display.add(hierarchy);
@@ -85,8 +86,7 @@ public class StructureDiagramSettings extends JPanel {
     JPanel orderingRow = new JPanel(new FlowLayout(FlowLayout.LEADING, 4, 0));
     orderingRow.add(new JLabel("Ordering:"));
     orderingRow.add(ordering);
-    scope.add(orderingRow);
-    tabs.addTab("Scope", compactTab(scope));
+    tabs.addTab("Expansion", compactTab(scope));
     JPanel aspects = new JPanel(new GridLayout(0, 2));
     aspects.setName("structure.aspects");
     for (Map.Entry<String, String> aspect : LanguageAspectIndex.availableAspects().entrySet()) {
@@ -136,8 +136,6 @@ public class StructureDiagramSettings extends JPanel {
     fullDepth.setToolTipText("No depth limit. Including inheritors can produce a large diagram.");
     updateDepthControls();
     settingsTabs = tabs;
-    tabs.insertTab("Query", null, queryPanel, "Select seed concepts by model metadata.", 0);
-    tabs.setTitleAt(2, "Expansion");
     tabs.setSelectedIndex(0);
     filter.setText("Query / selection");
     filter.setToolTipText("Edit query conditions and include or exclude matched concepts.");
@@ -181,7 +179,6 @@ public class StructureDiagramSettings extends JPanel {
     selection = new LinkedHashSet<>(concepts.keySet());
     expand.setSelected(false);
     updateDepthControls();
-    selectionSummary.setText("All " + concepts.size() + " concepts");
     queryPanel.reset();
     selectionSummary.setText(concepts.size() + " available concepts");
   }
@@ -280,22 +277,29 @@ public class StructureDiagramSettings extends JPanel {
       SysUtils.reportError(ideaProject, "LangVis selection requires an open MPS project.");
       return;
     }
-    boolean selected = selectionProject.getRepository().getModelAccess().computeReadAction(() -> {
+    final boolean[] selectedResult = new boolean[]{false};
+    selectionProject.getRepository().getModelAccess().runReadAction(() -> {
       {
         SNode seedNode = SPointerOperations.resolveNode(seedReference, selectionProject.getRepository());
         while (seedNode != null) {
           if (SNodeOperations.isInstanceOf(seedNode, CONCEPTS.AbstractConceptDeclaration$KA)) {
             String seedName = ConceptQueryEngine.qualifiedName(seedNode);
-            concepts.put(seedName, SNodeOperations.cast(seedNode, CONCEPTS.AbstractConceptDeclaration$KA));
-            selection.add(seedName);
-            return queryPanel.toggleDiagramSeed(SNodeOperations.cast(seedNode, CONCEPTS.AbstractConceptDeclaration$KA));
+            if (queryPanel.toggleDiagramSeed(SNodeOperations.cast(seedNode, CONCEPTS.AbstractConceptDeclaration$KA))) {
+              concepts.put(seedName, SNodeOperations.cast(seedNode, CONCEPTS.AbstractConceptDeclaration$KA));
+              selection.add(seedName);
+              selectedResult[0] = true;
+              return;
+            }
+            selectedResult[0] = false;
+            return;
           }
           seedNode = SNodeOperations.getParent(seedNode);
         }
-        return false;
+        selectedResult[0] = false;
+        return;
       }
     });
-    if (!(selected)) {
+    if (!(selectedResult[0])) {
       SysUtils.reportError(ideaProject, "Could not toggle the seed. Click a concept header or its structural members; the concept must match the current query. Reload if the diagram is stale.");
     }
   }

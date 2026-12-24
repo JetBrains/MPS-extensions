@@ -278,9 +278,6 @@ public class PlantUMLRenderer {
     LanguageStatisticsReport statistics = LanguageStatisticsReport.collect(languageModule);
     return (statistics.packages.isEmpty() ? "" : statistics.asText());
   }
-  public boolean hasEditor(SNode concept) {
-    return this.renderEditors && findAspectRoot(concept, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ) != null;
-  }
   public SNode findAspectRoot(SNode concept, SAbstractConcept rootConcept, SReferenceLink ownerLink) {
     SModule module = ((SModel) SNodeOperations.getModel(concept)).getModule();
     for (SModel aspectModel : module.getModels()) {
@@ -292,46 +289,18 @@ public class PlantUMLRenderer {
     }
     return null;
   }
-  public void writeBehaviorOperations(FileWriter fw, SNode concept) throws IOException {
-    if (!(this.renderBehavior)) {
-      return;
-    }
-    SNode behavior = findAspectRoot(concept, CONCEPTS.ConceptBehavior$2, LINKS.concept$u6dL);
-    if (behavior == null) {
-      return;
-    }
-    fw.write(((SNodeOperations.isInstanceOf(concept, CONCEPTS.InterfaceConceptDeclaration$CG) ? "interface" : "class")) + " \"" + getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)) + "\" {\n");
-    for (SNode method : SNodeOperations.getChildren(behavior)) {
-      if (SNodeOperations.isInstanceOf(method, CONCEPTS.ConceptMethodDeclaration$N0)) {
-        fw.write("  + [[" + NodeLinkNavigator.link(method) + " " + noteText(SNodeOperations.present(method)) + "]]\n");
-      }
-    }
-    fw.write("}\n");
-  }
   public void setRenderAspectLayers(boolean renderAspectLayers) {
     this.renderEditors = renderAspectLayers;
     this.renderBehavior = renderAspectLayers;
     this.renderConstraints = renderAspectLayers;
     this.renderDocumentation = renderAspectLayers;
   }
-  public void writeConstraintNotes(FileWriter fw, SNode concept) throws IOException {
-    if (!(this.renderConstraints)) {
-      return;
-    }
-    SNode constraints = findAspectRoot(concept, CONCEPTS.ConceptConstraints$Yt, LINKS.concept$EVpZ);
-    if (constraints == null) {
-      return;
-    }
-    for (SNode constraint : SNodeOperations.getChildren(constraints)) {
-      fw.write("note right of \"" + getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)) + "\" : [[" + NodeLinkNavigator.link(constraint) + " Constraint: " + noteText(SNodeOperations.present(constraint)) + "]]\n");
-    }
-  }
   public void writeDocumentationNotes(FileWriter fw, SNode concept) throws IOException {
     if (!(this.renderDocumentation)) {
       return;
     }
     for (SNode attribute : ListSequence.fromList(new IAttributeDescriptor.AllAttributes().list(concept))) {
-      if ("DocumentedNodeAnnotation".equals(SNodeOperations.getConcept(attribute).getName())) {
+      if (SNodeOperations.isInstanceOf(attribute, CONCEPTS.DocumentedNodeAnnotation$C3)) {
         fw.write(String.format("note right of \"%s\" : %s\n", getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)), linkedText(attribute, SPropertyOperations.getString(SNodeOperations.cast(attribute, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf))));
       }
     }
@@ -597,6 +566,7 @@ public class PlantUMLRenderer {
     if (renderConstraints) {
       result.add(LanguageAspect.CONSTRAINTS.getName());
     }
+    result.remove(LanguageAspect.EDITOR.getName());
     return result;
   }
   private String aspectLabel(SNode declaration) {
@@ -688,12 +658,9 @@ public class PlantUMLRenderer {
     /*package*/ static final SConcept ConceptDeclaration$gH = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979ba0450L, "jetbrains.mps.lang.structure.structure.ConceptDeclaration");
     /*package*/ static final SConcept AbstractConceptDeclaration$KA = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, "jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration");
     /*package*/ static final SConcept InterfaceConceptReference$O4 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x110356fc618L, "jetbrains.mps.lang.structure.structure.InterfaceConceptReference");
-    /*package*/ static final SConcept ConceptEditorDeclaration$BH = MetaAdapterFactory.getConcept(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xf9845363abL, "jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration");
-    /*package*/ static final SConcept ConceptBehavior$2 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, "jetbrains.mps.lang.behavior.structure.ConceptBehavior");
-    /*package*/ static final SConcept ConceptMethodDeclaration$N0 = MetaAdapterFactory.getConcept(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d4348057eL, "jetbrains.mps.lang.behavior.structure.ConceptMethodDeclaration");
-    /*package*/ static final SConcept ConceptConstraints$Yt = MetaAdapterFactory.getConcept(0x3f4bc5f5c6c14a28L, 0x8b10c83066ffa4a1L, 0x11a7208faaeL, "jetbrains.mps.lang.constraints.structure.ConceptConstraints");
     /*package*/ static final SConcept DocumentedNodeAnnotation$C3 = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x6d1df6c2700b0ea9L, "jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation");
     /*package*/ static final SConcept LinkDeclaration$1p = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, "jetbrains.mps.lang.structure.structure.LinkDeclaration");
+    /*package*/ static final SConcept ConceptEditorDeclaration$BH = MetaAdapterFactory.getConcept(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0xf9845363abL, "jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration");
     /*package*/ static final SConcept PropertyDeclaration$1S = MetaAdapterFactory.getConcept(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, "jetbrains.mps.lang.structure.structure.PropertyDeclaration");
   }
 
@@ -706,8 +673,6 @@ public class PlantUMLRenderer {
     /*package*/ static final SReferenceLink target$m40F = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086aL, 0xf98055fef0L, "target");
     /*package*/ static final SContainmentLink linkDeclaration$YU1f = MetaAdapterFactory.getContainmentLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0x1103553c5ffL, 0xf979c3ba6bL, "linkDeclaration");
     /*package*/ static final SReferenceLink conceptDeclaration$HJmJ = MetaAdapterFactory.getReferenceLink(0x18bc659203a64e29L, 0xa83a7ff23bde13baL, 0x10f7df344a9L, 0x10f7df451aeL, "conceptDeclaration");
-    /*package*/ static final SReferenceLink concept$u6dL = MetaAdapterFactory.getReferenceLink(0xaf65afd8f0dd4942L, 0x87d963a55f2a9db1L, 0x11d43447b1aL, 0x11d43447b1fL, "concept");
-    /*package*/ static final SReferenceLink concept$EVpZ = MetaAdapterFactory.getReferenceLink(0x3f4bc5f5c6c14a28L, 0x8b10c83066ffa4a1L, 0x11a7208faaeL, 0x11a720969b6L, "concept");
     /*package*/ static final SReferenceLink dataType$5j5Y = MetaAdapterFactory.getReferenceLink(0xc72da2b97cce4447L, 0x8389f407dc1158b7L, 0xf979bd086bL, 0xfc26f42fe5L, "dataType");
   }
 

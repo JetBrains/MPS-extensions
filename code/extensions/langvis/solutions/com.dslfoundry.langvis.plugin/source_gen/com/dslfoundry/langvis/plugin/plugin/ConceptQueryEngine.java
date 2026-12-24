@@ -123,7 +123,7 @@ public class ConceptQueryEngine {
           if ("Annotation".equals(kind) && (condition.matchesValue(SNodeOperations.getConcept(attribute).getLanguage().getQualifiedName() + "." + SNodeOperations.getConcept(attribute).getName()) || condition.matchesValue(SNodeOperations.getConcept(attribute).getName()))) {
             return true;
           }
-          if ("Documentation".equals(kind) && SNodeOperations.isInstanceOf(attribute, CONCEPTS.DocumentedNodeAnnotation$C3) && !(SPropertyOperations.getString(SNodeOperations.cast(attribute, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf).trim().isEmpty())) {
+          if ("Documentation".equals(kind) && SNodeOperations.isInstanceOf(attribute, CONCEPTS.DocumentedNodeAnnotation$C3) && SPropertyOperations.getString(SNodeOperations.cast(attribute, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf) != null && !(SPropertyOperations.getString(SNodeOperations.cast(attribute, CONCEPTS.DocumentedNodeAnnotation$C3), PROPS.text$W7yf).trim().isEmpty())) {
             return true;
           }
         }

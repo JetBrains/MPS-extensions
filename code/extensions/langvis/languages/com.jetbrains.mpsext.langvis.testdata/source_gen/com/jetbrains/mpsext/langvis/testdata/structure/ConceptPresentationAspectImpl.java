@@ -66,7 +66,6 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
       case LanguageConceptSwitch.SameName:
         if (props_SameName == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
-          cpb.deprecated(true);
           cpb.rawPresentation("SameName");
           props_SameName = cpb.create();
         }

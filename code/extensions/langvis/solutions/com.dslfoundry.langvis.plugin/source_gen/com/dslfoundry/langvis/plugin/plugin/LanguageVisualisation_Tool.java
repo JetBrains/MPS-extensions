@@ -23,13 +23,14 @@ import javax.swing.JViewport;
 import java.util.Set;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.project.MPSProject;
-import org.jetbrains.mps.openapi.module.SModule;
 import java.io.IOException;
+import org.jetbrains.mps.openapi.module.SModule;
 import java.nio.file.Files;
 import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.OpenOption;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import org.jetbrains.mps.openapi.model.SModel;
 import java.nio.file.Paths;
 import java.io.UncheckedIOException;
 import javax.swing.JComponent;
@@ -185,6 +186,9 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
         final String[] capturedDiagramSource = new String[1];
         final PlantUMLRenderer r = new PlantUMLRenderer(false, true);
         final MPSProject mpsProject = ProjectHelper.fromIdeaProject(LanguageVisualisation_Tool.this.ideaProject);
+        if (mpsProject == null) {
+          throw new IOException("LangVis requires an open MPS project.");
+        }
         // Models can change after the query preview: reject detached seeds and read all render metadata together.
         mpsProject.getRepository().getModelAccess().runReadAction(() -> {
           try {
@@ -202,7 +206,7 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
               r.setRenderedAspects(aspects);
               r.setRenderDocumentation(documentation);
               for (SNode seed : selectedElements) {
-                if (SNodeOperations.getModel(seed) == null) {
+                if (SNodeOperations.getModel(seed) == null || ((SModel) SNodeOperations.getModel(seed)).getModule() == null || ((SModel) SNodeOperations.getModel(seed)).getRepository() == null) {
                   throw new IOException("The selected structure scope changed. Run Visualize Structure again.");
                 }
               }

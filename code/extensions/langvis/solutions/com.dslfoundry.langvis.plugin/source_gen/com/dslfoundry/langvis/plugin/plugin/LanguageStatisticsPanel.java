@@ -237,16 +237,18 @@ public class LanguageStatisticsPanel extends JPanel {
         // Separate read actions avoid locking the whole loaded SDK for the report.
         // Edits can occur between languages; unloading one aborts instead of exporting a partial report.
         for (final SModuleReference reportReference : reportReferences) {
-          LanguageStatisticsReport collected = project.getModelAccess().computeReadAction(() -> {
+          final LanguageStatisticsReport[] collectedResult = new LanguageStatisticsReport[]{null};
+          project.getRepository().getModelAccess().runReadAction(() -> {
             {
               SModule resolvedLanguageModule = reportReference.resolve(project.getRepository());
-              return (resolvedLanguageModule == null ? null : LanguageStatisticsReport.collect(resolvedLanguageModule));
+              collectedResult[0] = (resolvedLanguageModule == null ? null : LanguageStatisticsReport.collect(resolvedLanguageModule));
+              return;
             }
           });
-          if (collected == null) {
+          if (collectedResult[0] == null) {
             throw new IOException("Language " + reportReference.getModuleName() + " is no longer loaded. Run Report again.");
           }
-          reports.add(collected);
+          reports.add(collectedResult[0]);
         }
         target.write(LanguageStatisticsReport.format(reports, target.format));
       } catch (IOException | XMLStreamException exception) {

@@ -45,12 +45,12 @@
         <child id="1145553007750" name="creator" index="2ShVmc" />
       </concept>
       <concept id="1070475354124" name="jetbrains.mps.baseLanguage.structure.ThisExpression" flags="nn" index="Xjq3P" />
+      <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
+        <reference id="1144433194310" name="classConcept" index="1Pybhc" />
+      </concept>
       <concept id="1081256982272" name="jetbrains.mps.baseLanguage.structure.InstanceOfExpression" flags="nn" index="2ZW3vV">
         <child id="1081256993305" name="classType" index="2ZW6by" />
         <child id="1081256993304" name="leftExpression" index="2ZW6bz" />
-      </concept>
-      <concept id="1070533707846" name="jetbrains.mps.baseLanguage.structure.StaticFieldReference" flags="nn" index="10M0yZ">
-        <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1070534934090" name="jetbrains.mps.baseLanguage.structure.CastExpression" flags="nn" index="10QFUN">
@@ -448,29 +448,24 @@
       <property role="TrG5h" value="register" />
       <node concept="3cqZAl" id="24ObHxTnqVs" role="3clF45" />
       <node concept="3Tm1VV" id="24ObHxTnqVt" role="1B3o_S" />
-      <node concept="3clFbS" id="1DSb6cv4QKC" role="3clF47">
-        <node concept="3clFbF" id="1DSb6cv4QKy" role="3cqZAp">
-          <node concept="2OqwBi" id="1DSb6cv4Rkf" role="3clFbG">
-            <node concept="2OqwBi" id="1DSb6cv4Ris" role="2Oq$k0">
-              <node concept="2OqwBi" id="1DSb6cv4RhZ" role="2Oq$k0">
-                <node concept="37vLTw" id="1DSb6cv4Rhv" role="2Oq$k0">
-                  <ref role="3cqZAo" node="24ObHxTnWlu" resolve="myProject" />
-                </node>
-                <node concept="liA8E" id="1DSb6cv4Ri0" role="2OqNvi">
-                  <ref role="37wK5l" to="1m72:~ComponentManager.getExtensionArea()" resolve="getExtensionArea" />
-                </node>
+      <node concept="3clFbS" id="24ObHxTnqVu" role="3clF47">
+        <node concept="3clFbF" id="24ObHxTnqWh" role="3cqZAp">
+          <node concept="2OqwBi" id="24ObHxTnrah" role="3clFbG">
+            <node concept="2OqwBi" id="24ObHxTnr4J" role="2Oq$k0">
+              <node concept="2YIFZM" id="72Y5lcUQ6wy" role="2Oq$k0">
+                <ref role="37wK5l" to="9ti4:~Extensions.getRootArea()" resolve="getRootArea" />
+                <ref role="1Pybhc" to="9ti4:~Extensions" resolve="Extensions" />
               </node>
-              <node concept="liA8E" id="1DSb6cv4Rit" role="2OqNvi">
+              <node concept="liA8E" id="24ObHxTnr6X" role="2OqNvi">
                 <ref role="37wK5l" to="9ti4:~ExtensionsArea.getExtensionPoint(com.intellij.openapi.extensions.ExtensionPointName)" resolve="getExtensionPoint" />
-                <node concept="10M0yZ" id="1DSb6cv4Riu" role="37wK5m">
-                  <ref role="1PxDUh" to="7e8u:~TreeHighlighterExtension" resolve="TreeHighlighterExtension" />
+                <node concept="37vLTw" id="24ObHxTnr7P" role="37wK5m">
                   <ref role="3cqZAo" to="7e8u:~TreeHighlighterExtension.EP_NAME" resolve="EP_NAME" />
                 </node>
               </node>
             </node>
-            <node concept="liA8E" id="1DSb6cv4Rkg" role="2OqNvi">
+            <node concept="liA8E" id="24ObHxTnriw" role="2OqNvi">
               <ref role="37wK5l" to="9ti4:~ExtensionPoint.registerExtension(java.lang.Object)" resolve="registerExtension" />
-              <node concept="Xjq3P" id="1DSb6cv4Rkh" role="37wK5m" />
+              <node concept="Xjq3P" id="24ObHxTnrks" role="37wK5m" />
             </node>
           </node>
         </node>
@@ -481,29 +476,24 @@
       <property role="TrG5h" value="unregister" />
       <node concept="3cqZAl" id="24ObHxTnqVT" role="3clF45" />
       <node concept="3Tm1VV" id="24ObHxTnqVU" role="1B3o_S" />
-      <node concept="3clFbS" id="1DSb6cv4W$i" role="3clF47">
-        <node concept="3clFbF" id="1DSb6cv4W$c" role="3cqZAp">
-          <node concept="2OqwBi" id="1DSb6cv4WBA" role="3clFbG">
-            <node concept="2OqwBi" id="1DSb6cv4W_N" role="2Oq$k0">
-              <node concept="2OqwBi" id="1DSb6cv4W_m" role="2Oq$k0">
-                <node concept="37vLTw" id="1DSb6cv4W$Q" role="2Oq$k0">
-                  <ref role="3cqZAo" node="24ObHxTnWlu" resolve="myProject" />
-                </node>
-                <node concept="liA8E" id="1DSb6cv4W_n" role="2OqNvi">
-                  <ref role="37wK5l" to="1m72:~ComponentManager.getExtensionArea()" resolve="getExtensionArea" />
-                </node>
+      <node concept="3clFbS" id="24ObHxTnqVV" role="3clF47">
+        <node concept="3clFbF" id="24ObHxTnrqD" role="3cqZAp">
+          <node concept="2OqwBi" id="24ObHxTnrqE" role="3clFbG">
+            <node concept="2OqwBi" id="24ObHxTnrqF" role="2Oq$k0">
+              <node concept="2YIFZM" id="72Y5lcUQ6R4" role="2Oq$k0">
+                <ref role="37wK5l" to="9ti4:~Extensions.getRootArea()" resolve="getRootArea" />
+                <ref role="1Pybhc" to="9ti4:~Extensions" resolve="Extensions" />
               </node>
-              <node concept="liA8E" id="1DSb6cv4W_O" role="2OqNvi">
+              <node concept="liA8E" id="24ObHxTnrqH" role="2OqNvi">
                 <ref role="37wK5l" to="9ti4:~ExtensionsArea.getExtensionPoint(com.intellij.openapi.extensions.ExtensionPointName)" resolve="getExtensionPoint" />
-                <node concept="10M0yZ" id="1DSb6cv4W_P" role="37wK5m">
-                  <ref role="1PxDUh" to="7e8u:~TreeHighlighterExtension" resolve="TreeHighlighterExtension" />
+                <node concept="37vLTw" id="24ObHxTnrqL" role="37wK5m">
                   <ref role="3cqZAo" to="7e8u:~TreeHighlighterExtension.EP_NAME" resolve="EP_NAME" />
                 </node>
               </node>
             </node>
-            <node concept="liA8E" id="1DSb6cv4WBB" role="2OqNvi">
+            <node concept="liA8E" id="24ObHxTnrqI" role="2OqNvi">
               <ref role="37wK5l" to="9ti4:~ExtensionPoint.unregisterExtension(java.lang.Object)" resolve="unregisterExtension" />
-              <node concept="Xjq3P" id="1DSb6cv4WBC" role="37wK5m" />
+              <node concept="Xjq3P" id="24ObHxTnrqJ" role="37wK5m" />
             </node>
           </node>
         </node>

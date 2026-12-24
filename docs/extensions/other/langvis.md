@@ -46,7 +46,11 @@ You can create the following types of visualizations:
 
 When visualizing the structure, a tool window automatically opens on the side.
 
-Structure settings appear in three tabs in a scrollable footer. The **Display** tab contains:
+The compact bottom row keeps **Settings** and **Snapshot...** visible. Settings
+start collapsed to leave room for the diagram; click **Settings** to expand or
+hide the scrollable controls for either diagram type.
+
+Structure settings appear in three tabs. The **Display** tab contains:
 
 - **Structure** shows relations (lines) between children and descendants (the composition structure) of the concept.
 - **Hierarchy** shows concept extension and interface implementation/extension relations (the inheritance hierarchy) of the vizualized concepts.

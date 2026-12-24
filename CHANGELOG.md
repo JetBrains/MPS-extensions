@@ -8,6 +8,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- LangVis previews and PNG exports now support large all-aspect diagrams beyond the IDE icon loader limit, while retaining bounded SVG complexity and external-resource restrictions.
 - LangVis attributes now appear as individually clickable stereotypes in concept and interface headers.
 - *com.mbeddr.mpsutil.grammarcells* Performance improvements, reducing the size of the generated code.
 - *de.slisson.mps.richtext.customcell* A custom factory cell whose wrapped child has a rendering condition now generates that condition as a private method `showWrapped_N()` of the editor builder instead of an anonymous class per cell. The condition and its behavior are unchanged. Grammar cells wraps every optional cell this way, so editors with optional cells get one class file less per optional cell.

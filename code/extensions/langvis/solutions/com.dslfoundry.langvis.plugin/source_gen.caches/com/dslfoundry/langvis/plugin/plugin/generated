@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="22v6flbuqz1uco70zkuor2d0hkkotjf">
+<product version="3" modelHash="-771ngjcq4lx9chpwg7benwd4xuf80qr">
   <files names="ConceptQueryCondition.java:ConceptQueryEngine.java:ConceptQueryPanel.java:ConceptQueryRow.java:ConceptStructureVisualization_ActionGroup.java:DiagramExportSnapshot.java:DiagramScrollPane.java:DragScrollListener.java:IconContainer.java:ImageViewer.java:LanguageStatisticsPanel.java:LanguageStatisticsReport.java:LanguageStructureVisualization_ActionGroup.java:LanguageVisualisation_Tool.java:LanguageVisualiserListener.java:NodeLinkNavigator.java:PlantUMLRenderer.java:Plugin_ApplicationPlugin.java:Plugin_ProjectPlugin.java:Reload_Action.java:ReportExportTarget.java:ReportFormats.java:SvgNodeLinks.java:SysUtils.java:TextIconNewUI_1.png:TextIcon_1.png:Toolbar_ActionGroup.java:VisualizeConceptContext_Action.java:VisualizeLanguageStructure_Action.java:VisualizeModuleDependencies_Action.java:ZoomIn_Action.java:ZoomMax_Action.java:ZoomOneToOne_Action.java:ZoomOut_Action.java" />
   <files dir="com/dslfoundry/langvis/plugin/plugin" names="DependencyDiagramSettings.java:DiagramJumpPanel.java:LanguageAspectEntry.java:LanguageAspectIndex.java:StructureDiagramSettings.java:SvgDiagramIcon.java:SvgTextDecorations.java" />
 </product>

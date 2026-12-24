@@ -13,8 +13,9 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import java.util.List;
-import java.io.FileWriter;
+import java.io.Writer;
 import java.io.IOException;
+import java.io.StringWriter;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SEnumOperations;
@@ -37,6 +38,10 @@ import java.util.Locale;
 import org.jetbrains.mps.openapi.language.SLanguage;
 import java.util.Collections;
 import jetbrains.mps.smodel.LanguageAspect;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.OpenOption;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SConcept;
@@ -96,16 +101,16 @@ public class PlantUMLRenderer {
     return SetSequence.fromSet(showAsAnnotation).contains(SNodeOperations.asSConcept(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA))) || isTrait(concept);
   }
 
-  public void writeProperties(FileWriter fw, SNode concept) throws IOException {
+  public void writeProperties(Writer fw, SNode concept) throws IOException {
     for (SNode property : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.propertyDeclaration$YUgg))) {
       fw.write(String.format("\"%s\" : %s\n", getName(SNodeOperations.cast(concept, CONCEPTS.AbstractConceptDeclaration$KA)), propertyText(property)));
     }
     writeDocumentationNotes(fw, concept);
   }
 
-  public void renderPlantUMLSource(Set<SNode> elements, boolean renderChildren, boolean renderParents, boolean renderCardinalities, boolean renderRoleNames, boolean flattenNamespaces, String outFile) throws IOException {
+  public String renderPlantUMLSource(Set<SNode> elements, boolean renderChildren, boolean renderParents, boolean renderCardinalities, boolean renderRoleNames, boolean flattenNamespaces) throws IOException {
     LanguageAspectIndex aspectIndex = new LanguageAspectIndex(elements, enabledAspects());
-    FileWriter fw = null;
+    StringWriter fw = new StringWriter();
 
     final List<SNode> interfaces = Sequence.fromIterable(SNodeOperations.ofConcept(elements, CONCEPTS.InterfaceConceptDeclaration$CG)).toList();
     final List<SNode> interfacesBoxes = ListSequence.fromList(interfaces).where((it) -> showAsBox(SNodeOperations.cast(it, CONCEPTS.AbstractConceptDeclaration$KA))).toList();
@@ -115,81 +120,75 @@ public class PlantUMLRenderer {
 
     boolean showAllInheritanceAsAnnotation = !(renderParents);
 
-    try {
-      fw = new FileWriter(outFile);
-      fw.write("@startuml\n\n");
+    fw.write("@startuml\n\n");
 
-      if (flattenNamespaces) {
-        fw.write("set namespaceSeparator none\n");
+    if (flattenNamespaces) {
+      fw.write("set namespaceSeparator none\n");
+    }
+
+    for (SNode intf : ListSequence.fromList(interfacesBoxes)) {
+      fw.write(String.format("interface %s %s %s %s [[%s]]\n", declarationName(intf, flattenNamespaces), makeStereotypeList(null, SLinkOperations.getChildren(intf, LINKS.extends$nawU), showAllInheritanceAsAnnotation), editorStereotype(intf), attributeStereotypes(intf), NodeLinkNavigator.link(intf)));
+      writeProperties(fw, intf);
+      writeAspectMembers(fw, intf, aspectIndex, flattenNamespaces);
+    }
+    for (SNode concept : ListSequence.fromList(conceptsBoxes)) {
+      // A custom "spot" is the circular symbol rendered in plantUML in the top-left corner of the box
+      String customSpot = "";
+      if (SPropertyOperations.getBoolean(concept, PROPS.rootable$_9pz)) {
+        customSpot = "<< (R, lightgrey) >>";
       }
 
-      for (SNode intf : ListSequence.fromList(interfacesBoxes)) {
-        fw.write(String.format("interface %s %s %s %s [[%s]]\n", declarationName(intf, flattenNamespaces), makeStereotypeList(null, SLinkOperations.getChildren(intf, LINKS.extends$nawU), showAllInheritanceAsAnnotation), editorStereotype(intf), attributeStereotypes(intf), NodeLinkNavigator.link(intf)));
-        writeProperties(fw, intf);
-        writeAspectMembers(fw, intf, aspectIndex, flattenNamespaces);
-      }
-      for (SNode concept : ListSequence.fromList(conceptsBoxes)) {
-        // A custom "spot" is the circular symbol rendered in plantUML in the top-left corner of the box
-        String customSpot = "";
-        if (SPropertyOperations.getBoolean(concept, PROPS.rootable$_9pz)) {
-          customSpot = "<< (R, lightgrey) >>";
-        }
+      fw.write(String.format("class %s %s %s %s %s [[%s]]\n", declarationName(concept, flattenNamespaces), makeStereotypeList(SLinkOperations.getTarget(concept, LINKS.extends$_Isg), SLinkOperations.getChildren(concept, LINKS.implements$u_P2), showAllInheritanceAsAnnotation), customSpot, editorStereotype(concept), attributeStereotypes(concept), NodeLinkNavigator.link(concept)));
+      writeProperties(fw, concept);
+      writeAspectMembers(fw, concept, aspectIndex, flattenNamespaces);
+    }
 
-        fw.write(String.format("class %s %s %s %s %s [[%s]]\n", declarationName(concept, flattenNamespaces), makeStereotypeList(SLinkOperations.getTarget(concept, LINKS.extends$_Isg), SLinkOperations.getChildren(concept, LINKS.implements$u_P2), showAllInheritanceAsAnnotation), customSpot, editorStereotype(concept), attributeStereotypes(concept), NodeLinkNavigator.link(concept)));
-        writeProperties(fw, concept);
-        writeAspectMembers(fw, concept, aspectIndex, flattenNamespaces);
-      }
-
-      if (renderParents) {
-        for (SNode intf : ListSequence.fromList(interfaces)) {
-          // Interface extension
-          for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(intf, LINKS.extends$nawU)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
-            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
-              continue;
-            }
-            fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(intf)));
+    if (renderParents) {
+      for (SNode intf : ListSequence.fromList(interfaces)) {
+        // Interface extension
+        for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(intf, LINKS.extends$nawU)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
+          if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
+            continue;
           }
-        }
-
-        for (SNode concept : ListSequence.fromList(concepts)) {
-          // Interface implementation
-          for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.implements$u_P2)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
-            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
-              continue;
-            }
-            fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(concept)));
-          }
-          // Concept extension
-          if ((SLinkOperations.getTarget(concept, LINKS.extends$_Isg) != null) && showAsBox(SLinkOperations.getTarget(concept, LINKS.extends$_Isg))) {
-            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)))) {
-              continue;
-            }
-            fw.write(String.format("\"%s\" <|-- \"%s\"\n", getName(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)), getName(concept)));
-          }
+          fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(intf)));
         }
       }
 
-      if (renderChildren) {
-        for (SNode concept : SetSequence.fromSet(elements)) {
-          // Children and references
-          for (SNode child : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.linkDeclaration$YU1f))) {
-            if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(child, LINKS.target$m40F)))) {
-              continue;
-            }
-            final String relationString = (SEnumOperations.isMember(SPropertyOperations.getEnum(child, PROPS.metaClass$PeKc), 0xfc6f4e95b9L) ? "*--" : "-->");
-            final String cardinalityString = (renderCardinalities ? String.format("\"%s\"", linkedText(child, SEnumOperations.getMemberPresentation(SPropertyOperations.getEnum(child, PROPS.sourceCardinality$cxYK)).toString())) : "");
-            final String roleString = (renderRoleNames ? String.format(" : %s", linkedText(child, SPropertyOperations.getString(child, PROPS.role$Nsjf))) : "");
-            fw.write(String.format("\"%s\" \"1\" %s %s \"%s\"%s\n", getName(concept), relationString, cardinalityString, getName(SLinkOperations.getTarget(child, LINKS.target$m40F)), roleString));
+      for (SNode concept : ListSequence.fromList(concepts)) {
+        // Interface implementation
+        for (SNode implementedInterface : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.implements$u_P2)).where((it) -> showAsBox(SLinkOperations.getTarget(it, LINKS.intfc$zM4e)))) {
+          if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)))) {
+            continue;
           }
+          fw.write(String.format("\"%s\" <|.. \"%s\"\n", getName(SLinkOperations.getTarget(implementedInterface, LINKS.intfc$zM4e)), getName(concept)));
         }
-      }
-      writeLanguageWideAspects(fw, aspectIndex);
-      fw.write("\n@enduml\n\n");
-    } finally {
-      if (fw != null) {
-        fw.close();
+        // Concept extension
+        if ((SLinkOperations.getTarget(concept, LINKS.extends$_Isg) != null) && showAsBox(SLinkOperations.getTarget(concept, LINKS.extends$_Isg))) {
+          if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)))) {
+            continue;
+          }
+          fw.write(String.format("\"%s\" <|-- \"%s\"\n", getName(SLinkOperations.getTarget(concept, LINKS.extends$_Isg)), getName(concept)));
+        }
       }
     }
+
+    if (renderChildren) {
+      for (SNode concept : SetSequence.fromSet(elements)) {
+        // Children and references
+        for (SNode child : ListSequence.fromList(SLinkOperations.getChildren(concept, LINKS.linkDeclaration$YU1f))) {
+          if (!(SetSequence.fromSet(elements).contains(SLinkOperations.getTarget(child, LINKS.target$m40F)))) {
+            continue;
+          }
+          final String relationString = (SEnumOperations.isMember(SPropertyOperations.getEnum(child, PROPS.metaClass$PeKc), 0xfc6f4e95b9L) ? "*--" : "-->");
+          final String cardinalityString = (renderCardinalities ? String.format("\"%s\"", linkedText(child, SEnumOperations.getMemberPresentation(SPropertyOperations.getEnum(child, PROPS.sourceCardinality$cxYK)).toString())) : "");
+          final String roleString = (renderRoleNames ? String.format(" : %s", linkedText(child, SPropertyOperations.getString(child, PROPS.role$Nsjf))) : "");
+          fw.write(String.format("\"%s\" \"1\" %s %s \"%s\"%s\n", getName(concept), relationString, cardinalityString, getName(SLinkOperations.getTarget(child, LINKS.target$m40F)), roleString));
+        }
+      }
+    }
+    writeLanguageWideAspects(fw, aspectIndex);
+    fw.write("\n@enduml\n\n");
+    return fw.toString();
   }
 
 
@@ -295,7 +294,7 @@ public class PlantUMLRenderer {
     this.renderConstraints = renderAspectLayers;
     this.renderDocumentation = renderAspectLayers;
   }
-  public void writeDocumentationNotes(FileWriter fw, SNode concept) throws IOException {
+  public void writeDocumentationNotes(Writer fw, SNode concept) throws IOException {
     if (!(this.renderDocumentation)) {
       return;
     }
@@ -580,7 +579,7 @@ public class PlantUMLRenderer {
     }
     return noteText(text);
   }
-  private void writeAspectMembers(FileWriter writer, SNode concept, LanguageAspectIndex index, boolean flatNames) throws IOException {
+  private void writeAspectMembers(Writer writer, SNode concept, LanguageAspectIndex index, boolean flatNames) throws IOException {
     boolean opened = false;
     for (LanguageAspectEntry aspectEntry : index.entries) {
       if (!(aspectEntry.owners.contains(concept))) {
@@ -597,7 +596,7 @@ public class PlantUMLRenderer {
       writer.write("}\n");
     }
   }
-  private void writeLanguageWideAspects(FileWriter writer, LanguageAspectIndex index) throws IOException {
+  private void writeLanguageWideAspects(Writer writer, LanguageAspectIndex index) throws IOException {
     Map<String, List<LanguageAspectEntry>> groupedLanguages = new LinkedHashMap<>();
     for (LanguageAspectEntry aspectEntry : index.entries) {
       if (!(aspectEntry.owners.isEmpty())) {
@@ -638,6 +637,9 @@ public class PlantUMLRenderer {
   }
   private String declarationHeader(SNode concept, boolean flatNames) {
     return ((SNodeOperations.isInstanceOf(concept, CONCEPTS.InterfaceConceptDeclaration$CG) ? "interface " : "class ")) + declarationName(concept, flatNames);
+  }
+  public void renderPlantUMLSource(Set<SNode> elements, boolean renderChildren, boolean renderParents, boolean renderCardinalities, boolean renderRoleNames, boolean flattenNamespaces, String outFile) throws IOException {
+    Files.writeString(Paths.get(outFile, new String[0]), renderPlantUMLSource(elements, renderChildren, renderParents, renderCardinalities, renderRoleNames, flattenNamespaces), StandardCharsets.UTF_8, new OpenOption[0]);
   }
 
   private static final class CONCEPTS {

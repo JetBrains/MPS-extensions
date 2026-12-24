@@ -12,11 +12,6 @@ import com.intellij.openapi.actionSystem.ActionToolbar;
 import com.intellij.openapi.actionSystem.ActionManager;
 import com.intellij.openapi.actionSystem.ActionPlaces;
 import java.awt.BorderLayout;
-import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.Paths;
-import java.nio.charset.StandardCharsets;
-import net.sourceforge.plantuml.SourceStringReader;
 import com.intellij.openapi.application.ApplicationManager;
 import jetbrains.mps.ide.messages.MessagesViewTool;
 import jetbrains.mps.ide.project.ProjectHelper;
@@ -36,13 +31,13 @@ import com.intellij.util.concurrency.SequentialTaskExecutor;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import java.nio.file.Path;
-import java.io.OutputStream;
+import java.io.IOException;
+import net.sourceforge.plantuml.SourceStringReader;
+import java.io.ByteArrayOutputStream;
 import net.sourceforge.plantuml.core.DiagramDescription;
 import net.sourceforge.plantuml.FileFormatOption;
 import net.sourceforge.plantuml.FileFormat;
-import java.nio.file.OpenOption;
-import java.nio.file.StandardCopyOption;
+import java.nio.charset.StandardCharsets;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
@@ -70,10 +65,6 @@ public class SysUtils {
         panel.revalidate();
       }
     });
-  }
-  public static void renderPlantUMLToSvg(String pumlFilePath, String svgFilePath) throws IOException {
-    String source = Files.readString(Paths.get(pumlFilePath), StandardCharsets.UTF_8);
-    writeSvg(new SourceStringReader(source), svgFilePath);
   }
   public static void reportError(final Project project, final String message) {
     // Rendering reports failures from a pooled thread; the Messages tool must be updated on the EDT.
@@ -159,35 +150,25 @@ public class SysUtils {
     }
     return false;
   }
-  private static void writeSvg(SourceStringReader reader, String svgFilePath) throws IOException {
-    Path outputPath = Paths.get(svgFilePath).toAbsolutePath();
-    Files.createDirectories(outputPath.getParent());
-    Path temporaryFile = Files.createTempFile(outputPath.getParent(), "langvis-", ".svg");
-    try {
-      try (OutputStream output = Files.newOutputStream(temporaryFile)) {
-        DiagramDescription description = reader.outputImage(output, new FileFormatOption(FileFormat.SVG));
-        if (description == null || description.getDescription().contains("Error")) {
-          throw new IOException("PlantUML could not render the diagram: " + description);
-        }
-      }
-      if (Files.size(temporaryFile) == 0) {
-        throw new IOException("PlantUML produced an empty SVG file");
-      }
-      // PlantUML's SVG writer leaves the XML-forbidden text sequence ]]> unescaped.
-      String svg = Files.readString(temporaryFile, StandardCharsets.UTF_8);
-      Files.writeString(temporaryFile, SvgTextDecorations.explicitStrikethrough(svg.replace("]]>", "]]&gt;")), StandardCharsets.UTF_8, new OpenOption[0]);
-      Files.move(temporaryFile, outputPath, StandardCopyOption.REPLACE_EXISTING);
-    } finally {
-      Files.deleteIfExists(temporaryFile);
-    }
-  }
-  public static DiagramExportSnapshot renderDiagramSnapshot(String source, String svgFilePath, String mode, long revision) throws IOException {
+  public static DiagramExportSnapshot renderDiagramSnapshot(String source, String mode, long revision) throws IOException {
     SourceStringReader reader = new SourceStringReader(source);
-    writeSvg(reader, svgFilePath);
-    return DiagramExportSnapshot.capture(reader, source, mode, revision);
+    byte[] data = renderSvg(reader);
+    return DiagramExportSnapshot.capture(reader, source, mode, revision, data);
   }
   public static void installToolbar(final Project project, final JPanel panel) {
     installToolbar(project, panel, null);
+  }
+  private static byte[] renderSvg(SourceStringReader reader) throws IOException {
+    ByteArrayOutputStream output = new ByteArrayOutputStream();
+    DiagramDescription description = reader.outputImage(output, new FileFormatOption(FileFormat.SVG));
+    if (description == null || description.getDescription().contains("Error")) {
+      throw new IOException("PlantUML could not render the diagram: " + description);
+    }
+    if (output.size() == 0) {
+      throw new IOException("PlantUML produced an empty SVG.");
+    }
+    String svg = output.toString(StandardCharsets.UTF_8);
+    return SvgTextDecorations.explicitStrikethrough(svg.replace("]]>", "]]&gt;")).getBytes(StandardCharsets.UTF_8);
   }
 
   private static final class CONCEPTS {

@@ -6,19 +6,9 @@ LangVis visualizes MPS language structure, concept context, and module
 dependencies, and summarizes language statistics. Diagrams open in the
 **Language Vis** tool window and link back to their declarations in MPS.
 
-## Installation
-
-Install [LangVis from the JetBrains Marketplace](https://plugins.jetbrains.com/plugin/10689-com-dslfoundry-langvis),
-choosing a version compatible with your MPS installation. See the repository
-README for the MPS version used by the current sources and the maintenance
-branches for other versions.
-
-LangVis bundles the MIT-licensed PlantUML library and uses MPS's runtime.
-The Markdown plugin, a separate Oracle JDK, a PlantUML jar in your home
-directory, and `JAVA_HOME` configuration are not required. Graphviz may be
-needed for layouts that use it; make its `dot` executable available to MPS.
-
-To build from source, follow the [repository build guide](../../building.md).
+LangVis uses the MIT-licensed PlantUML library bundled with MPS-extensions
+and the MPS runtime. The standard Gradle build resolves the bundled library
+automatically; no separate renderer setup is needed.
 
 ## Quick start
 
@@ -296,18 +286,16 @@ counts, totals, and external dependencies, rather than the current diagram.
 Collection runs in the background. If a language unloads during collection,
 the failure is reported instead of silently exporting incomplete statistics.
 
-## Working files and troubleshooting
+## In-memory rendering and troubleshooting
 
-LangVis writes `mps-metamodel.puml` and `mps-metamodel.svg` in your home
-directory. These are working files overwritten by later renders; use
-**Snapshot...** or **Export...** to keep a copy. You can open the SVG in an
-external viewer that refreshes on file changes. MPS-node navigation is provided
-by the integrated preview; exported MPS-specific hyperlinks are not ordinary
-web links.
+LangVis keeps the diagram's PlantUML source and SVG in memory; rendering and
+reloading do not create working files in your home directory. Files are saved
+only when you choose **Snapshot...** or **Export...** and select a destination.
+MPS-node navigation is provided by the integrated preview; exported MPS-specific
+hyperlinks are not ordinary web links.
 
 If a diagram is missing or fails to refresh, inspect the MPS Messages tool
-window. For Graphviz-related errors, check that `dot` is installed and visible
-to the MPS process. For a very large graph, reduce the query selection or
+window. For a very large graph, reduce the query selection or
 expansion depth and disable unnecessary aspect overlays.
 If a linked node was deleted or its model unloaded, reload the diagram to
 refresh its navigation targets.

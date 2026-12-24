@@ -4,6 +4,7 @@ package com.dslfoundry.langvis.plugin.plugin;
 
 import java.util.List;
 import java.util.regex.Pattern;
+import java.util.Arrays;
 import net.sourceforge.plantuml.SourceStringReader;
 import java.io.IOException;
 import net.sourceforge.plantuml.core.Diagram;
@@ -31,18 +32,19 @@ public final class DiagramExportSnapshot {
   public final List<NodeData> nodes;
   public final List<EdgeData> edges;
   private static final Pattern LINK = Pattern.compile("\\[\\[([^\\s\\]]+)(?:\\s+([^\\]]*))?\\]\\]");
-  private DiagramExportSnapshot(String source, String diagramMode, long diagramRevision, List<NodeData> diagramNodes, List<EdgeData> diagramEdges) {
+  private DiagramExportSnapshot(String source, String diagramMode, long diagramRevision, List<NodeData> diagramNodes, List<EdgeData> diagramEdges, byte[] renderedSvg) {
     plantuml = source;
     mode = diagramMode;
     revision = diagramRevision;
     nodes = DiagramExportSnapshot.immutableCopy(diagramNodes);
     edges = DiagramExportSnapshot.immutableCopy(diagramEdges);
+    svgData = Arrays.copyOf(renderedSvg, renderedSvg.length);
   }
   /**
    * 
    * Captures the same parsed diagram used to render the SVG. Retains no mutable PlantUML or MPS objects.
    */
-  public static DiagramExportSnapshot capture(SourceStringReader reader, String source, String mode, long revision) throws IOException {
+  public static DiagramExportSnapshot capture(SourceStringReader reader, String source, String mode, long revision, byte[] renderedSvg) throws IOException {
     if (reader.getBlocks().size() != 1) {
       throw new IOException("Expected exactly one LangVis diagram.");
     }
@@ -80,7 +82,7 @@ public final class DiagramExportSnapshot {
       // PlantUML numbers decorations opposite their corresponding entity endpoints.
       edges.add(new EdgeData(from, to, link.getType().getDecor2().name(), link.getType().getDecor1().name(), link.getType().getStroke3(UStroke.simple()).getDashSpace() > 0, displayText(link.getLabel()), link.getQuantifier1(), link.getQuantifier2(), (link.getUrl() == null ? null : link.getUrl().getUrl())));
     }
-    return new DiagramExportSnapshot(source, mode, revision, nodes, edges);
+    return new DiagramExportSnapshot(source, mode, revision, nodes, edges, renderedSvg);
   }
   private static String displayText(Display display) {
     if (Display.isNull(display)) {
@@ -419,5 +421,9 @@ public final class DiagramExportSnapshot {
     List<T> copy = new ArrayList<>();
     copy.addAll(values);
     return Collections.unmodifiableList(copy);
+  }
+  private final byte[] svgData;
+  public byte[] getSvgData() {
+    return Arrays.copyOf(svgData, svgData.length);
   }
 }

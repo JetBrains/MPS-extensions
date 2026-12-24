@@ -25,13 +25,8 @@ import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.project.MPSProject;
 import java.io.IOException;
 import org.jetbrains.mps.openapi.module.SModule;
-import java.nio.file.Files;
-import java.io.File;
-import java.nio.charset.StandardCharsets;
-import java.nio.file.OpenOption;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.jetbrains.mps.openapi.model.SModel;
-import java.nio.file.Paths;
 import java.io.UncheckedIOException;
 import javax.swing.JComponent;
 
@@ -39,8 +34,6 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
   private static final Icon ICON = IconContainer.ICON5;
   private JPanel mainPanel;
   private ImageViewer imageViewer;
-  private String pumlFilePath = System.getProperty("user.home") + "/mps-metamodel.puml";
-  private String svgImagePath = System.getProperty("user.home") + "/mps-metamodel.svg";
   private JCheckBox collectStructureDown = new JCheckBox("Structure", true);
   private JCheckBox collectHierarchyUp = new JCheckBox("Hierarchy", true);
   private JCheckBox renderCardinalities = new JCheckBox("Cardinalities", true);
@@ -177,7 +170,7 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
     final boolean roleNames = LanguageVisualisation_Tool.this.renderRoleNames.isSelected();
     final boolean flatten = LanguageVisualisation_Tool.this.flattenNamespaces.isSelected();
     final long revision = LanguageVisualisation_Tool.this.renderRevision.incrementAndGet();
-    // Serialize the shared output files off the EDT, where PlantUML layout cannot block the UI.
+    // Serialize PlantUML layout off the EDT so rendering neither overlaps nor blocks the UI.
     SysUtils.renderExecutor().execute(() -> {
       if (LanguageVisualisation_Tool.this.ideaProject.isDisposed() || revision != LanguageVisualisation_Tool.this.renderRevision.get()) {
         return;
@@ -197,7 +190,7 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
               if (module == null) {
                 throw new IOException("The selected dependency module is no longer available.");
               }
-              Files.writeString(new File(LanguageVisualisation_Tool.this.pumlFilePath).toPath(), r.renderModuleDependencies(module, maximumDependencyDepth, outgoingDependencies, incomingDependencies, declaredDependencies, usedLanguages), StandardCharsets.UTF_8, new OpenOption[0]);
+              capturedDiagramSource[0] = r.renderModuleDependencies(module, maximumDependencyDepth, outgoingDependencies, incomingDependencies, declaredDependencies, usedLanguages);
             } else {
               r.setRenderAttributes(attributes);
               r.setRenderEditors(editors);
@@ -211,9 +204,8 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
                 }
               }
               Set<SNode> diagramElements = r.collectContext(selectedElements, structureDepth, followStructure, followParents, includeInheritors, descending);
-              r.renderPlantUMLSource(diagramElements, structure, hierarchy, cardinalities, roleNames, flatten, LanguageVisualisation_Tool.this.pumlFilePath);
+              capturedDiagramSource[0] = r.renderPlantUMLSource(diagramElements, structure, hierarchy, cardinalities, roleNames, flatten);
             }
-            capturedDiagramSource[0] = Files.readString(Paths.get(LanguageVisualisation_Tool.this.pumlFilePath, new String[0]), StandardCharsets.UTF_8);
           } catch (IOException exception) {
             throw new UncheckedIOException(exception);
           }
@@ -221,19 +213,16 @@ public class LanguageVisualisation_Tool extends GeneratedTool {
         if (revision != LanguageVisualisation_Tool.this.renderRevision.get()) {
           return;
         }
-        final DiagramExportSnapshot renderedDiagram = SysUtils.renderDiagramSnapshot(capturedDiagramSource[0], LanguageVisualisation_Tool.this.svgImagePath, (dependencyReference == null ? "structure" : "dependencies"), revision);
+        final DiagramExportSnapshot renderedDiagram = SysUtils.renderDiagramSnapshot(capturedDiagramSource[0], (dependencyReference == null ? "structure" : "dependencies"), revision);
         if (revision == LanguageVisualisation_Tool.this.renderRevision.get() && !(LanguageVisualisation_Tool.this.ideaProject.isDisposed())) {
-          (LanguageVisualisation_Tool.this.imageViewer).reloadImage(LanguageVisualisation_Tool.this.svgImagePath, renderedDiagram, () -> revision == (LanguageVisualisation_Tool.this.renderRevision).get() && !((LanguageVisualisation_Tool.this.ideaProject).isDisposed()));
+          (LanguageVisualisation_Tool.this.imageViewer).reloadImage(renderedDiagram, () -> revision == (LanguageVisualisation_Tool.this.renderRevision).get() && !((LanguageVisualisation_Tool.this.ideaProject).isDisposed()));
         }
       } catch (IOException exception) {
         SysUtils.reportError(LanguageVisualisation_Tool.this.ideaProject, "Could not render the language diagram: " + exception.getMessage());
       } catch (UncheckedIOException exception) {
-        SysUtils.reportError(LanguageVisualisation_Tool.this.ideaProject, "Could not write the language diagram: " + exception.getMessage());
+        SysUtils.reportError(LanguageVisualisation_Tool.this.ideaProject, "Could not prepare the language diagram: " + exception.getMessage());
       }
     });
-  }
-  private void reloadImage() {
-    LanguageVisualisation_Tool.this.imageViewer.reloadImage(LanguageVisualisation_Tool.this.svgImagePath);
   }
   private void showFilterList() {
     if (LanguageVisualisation_Tool.this.structureSettings.showConceptSelection(LanguageVisualisation_Tool.this.mainPanel)) {

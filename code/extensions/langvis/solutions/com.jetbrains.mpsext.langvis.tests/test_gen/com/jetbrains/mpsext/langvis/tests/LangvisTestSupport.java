@@ -44,8 +44,6 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import org.jetbrains.mps.openapi.module.SDependency;
 import jetbrains.mps.project.Solution;
-import java.nio.file.Path;
-import java.nio.file.OpenOption;
 import com.intellij.ui.svg.JSvgDocument;
 import java.util.LinkedHashMap;
 import java.lang.reflect.Proxy;
@@ -77,6 +75,7 @@ import javax.swing.JTable;
 import javax.swing.JTextField;
 import com.dslfoundry.langvis.plugin.plugin.ConceptQueryCondition;
 import com.dslfoundry.langvis.plugin.plugin.ConceptQueryEngine;
+import java.nio.file.Path;
 import jetbrains.mps.ide.project.ProjectHelper;
 import com.dslfoundry.langvis.plugin.plugin.ConceptQueryPanel;
 import java.util.concurrent.Callable;
@@ -260,19 +259,8 @@ public class LangvisTestSupport {
       }
     }
     Assert.assertTrue("The fixture must exercise solution-to-solution edges", solutionDependency);
-    Path directory = Files.createTempDirectory("langvis-dependencies-test");
-    Path puml = directory.resolve("diagram.puml");
-    Path svg = directory.resolve("diagram.svg");
-    try {
-      Files.writeString(puml, source, StandardCharsets.UTF_8, new OpenOption[0]);
-      SysUtils.renderPlantUMLToSvg(puml.toString(), svg.toString());
-      JSvgDocument document = JSvgDocument.create(Files.readAllBytes(svg));
-      Assert.assertTrue("The dependency SVG must have a nonempty viewport", document.getWidth() > 0 && document.getHeight() > 0);
-    } finally {
-      Files.deleteIfExists(svg);
-      Files.deleteIfExists(puml);
-      Files.deleteIfExists(directory);
-    }
+    JSvgDocument document = JSvgDocument.create(SysUtils.renderDiagramSnapshot(source, "dependencies", 1L).getSvgData());
+    Assert.assertTrue("The dependency SVG must have a nonempty viewport", document.getWidth() > 0 && document.getHeight() > 0);
   }
   public static void dependencyTraversal() {
     final Map<String, SModule> modules = new LinkedHashMap<>();
@@ -591,30 +579,22 @@ public class LangvisTestSupport {
       }
     }
     Assert.assertNotNull("The nested array/tuple behavior regression fixture must resolve", method);
-    Path source = Files.createTempFile("langvis-linked-behavior-", ".puml");
-    Path svg = Files.createTempFile("langvis-linked-behavior-", ".svg");
-    try {
-      PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
-      renderer.setRenderBehavior(true);
-      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
-      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
-      byte[] data = Files.readAllBytes(svg);
-      Assert.assertTrue("SVG containing linked behavior labels must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
-      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
-      NodeList anchors = document.getElementsByTagName("a");
-      boolean found = false;
-      for (int index = 0; index < anchors.getLength(); index++) {
-        Element anchor = (Element) anchors.item(index);
-        if (NodeLinkNavigator.link(method).equals(anchor.getAttribute("href"))) {
-          Assert.assertTrue("Behavior entries must preserve the exact method presentation after the aspect prefix", anchor.getTextContent().endsWith(": " + SNodeOperations.present(method)));
-          found = true;
-        }
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+    renderer.setRenderBehavior(true);
+    String diagramSource = renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true);
+    byte[] data = SysUtils.renderDiagramSnapshot(diagramSource, "structure", 1L).getSvgData();
+    Assert.assertTrue("SVG containing linked behavior labels must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
+    Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
+    NodeList anchors = document.getElementsByTagName("a");
+    boolean found = false;
+    for (int index = 0; index < anchors.getLength(); index++) {
+      Element anchor = (Element) anchors.item(index);
+      if (NodeLinkNavigator.link(method).equals(anchor.getAttribute("href"))) {
+        Assert.assertTrue("Behavior entries must preserve the exact method presentation after the aspect prefix", anchor.getTextContent().endsWith(": " + SNodeOperations.present(method)));
+        found = true;
       }
-      Assert.assertTrue("The method, not just its concept, must retain its SVG hyperlink", found);
-    } finally {
-      Files.deleteIfExists(source);
-      Files.deleteIfExists(svg);
     }
+    Assert.assertTrue("The method, not just its concept, must retain its SVG hyperlink", found);
   }
   public static void editorIndicators(Project project) throws Exception {
     PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
@@ -638,38 +618,30 @@ public class LangvisTestSupport {
     Assert.assertNotNull("An actual structure-language editor fixture must resolve", owner);
     SNode editor = renderer.findAspectRoot(owner, CONCEPTS.ConceptEditorDeclaration$BH, LINKS.conceptDeclaration$HJmJ);
     String link = NodeLinkNavigator.link(editor);
-    Path source = Files.createTempFile("langvis-editor-indicator-", ".puml");
-    Path svg = Files.createTempFile("langvis-editor-indicator-", ".svg");
-    try {
-      renderer.setRenderEditors(true);
-      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
-      String text = Files.readString(source);
-      Assert.assertEquals("An editor must appear only once, as its linked header stereotype", Integer.valueOf(1), Integer.valueOf(text.split(Pattern.quote(link), -1).length - 1));
-      Assert.assertTrue("Editor indicators must be clickable stereotypes", text.contains("<<[[" + link + " Editor]]>>"));
-      Assert.assertFalse("Editor indicators must not create external notes", text.contains("note right of"));
-      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
-      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(svg.toFile());
-      NodeList anchors = document.getElementsByTagName("a");
-      boolean found = false;
-      for (int index = 0; index < anchors.getLength(); index++) {
-        Element anchor = (Element) anchors.item(index);
-        if (link.equals(anchor.getAttribute("href")) && anchor.getTextContent().equals("Editor")) {
-          Node parent = anchor;
-          while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
-            parent = parent.getParentNode();
-          }
-          Assert.assertTrue("Editor link must be inside the class box", parent instanceof Element);
-          found = true;
+    renderer.setRenderEditors(true);
+    String diagramSource = renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true);
+    String text = diagramSource;
+    Assert.assertEquals("An editor must appear only once, as its linked header stereotype", Integer.valueOf(1), Integer.valueOf(text.split(Pattern.quote(link), -1).length - 1));
+    Assert.assertTrue("Editor indicators must be clickable stereotypes", text.contains("<<[[" + link + " Editor]]>>"));
+    Assert.assertFalse("Editor indicators must not create external notes", text.contains("note right of"));
+    Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(SysUtils.renderDiagramSnapshot(diagramSource, "structure", 1L).getSvgData()));
+    NodeList anchors = document.getElementsByTagName("a");
+    boolean found = false;
+    for (int index = 0; index < anchors.getLength(); index++) {
+      Element anchor = (Element) anchors.item(index);
+      if (link.equals(anchor.getAttribute("href")) && anchor.getTextContent().equals("Editor")) {
+        Node parent = anchor;
+        while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
+          parent = parent.getParentNode();
         }
+        Assert.assertTrue("Editor link must be inside the class box", parent instanceof Element);
+        found = true;
       }
-      Assert.assertTrue("The SVG must preserve the editor node link", found);
-      renderer.setRenderEditors(false);
-      renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true, source.toString());
-      Assert.assertFalse("Editor indicators must remain independently optional", Files.readString(source).contains(link));
-    } finally {
-      Files.deleteIfExists(source);
-      Files.deleteIfExists(svg);
     }
+    Assert.assertTrue("The SVG must preserve the editor node link", found);
+    renderer.setRenderEditors(false);
+    diagramSource = renderer.renderPlantUMLSource(Collections.singleton(SNodeOperations.cast(owner, CONCEPTS.AbstractConceptDeclaration$KA)), false, false, false, false, true);
+    Assert.assertFalse("Editor indicators must remain independently optional", diagramSource.contains(link));
   }
   public static void memberLinks(Project project) throws Exception {
     Set<SNode> elements = new LinkedHashSet<>();
@@ -716,80 +688,72 @@ public class LangvisTestSupport {
       }
     }
     Assert.assertTrue("The structure fixture must exercise property, role, and annotation links", properties > 0 && roles > 0 && attributes > 0);
-    Path source = Files.createTempFile("langvis-member-links-", ".puml");
-    Path svg = Files.createTempFile("langvis-member-links-", ".svg");
-    try {
-      PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
-      renderer.setRenderAttributes(true);
-      renderer.setRenderDocumentation(true);
-      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
-      SysUtils.renderPlantUMLToSvg(source.toString(), svg.toString());
-      byte[] data = Files.readAllBytes(svg);
-      Assert.assertTrue("SVG containing member links must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
-      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
-      Map<String, Set<String>> labels = new LinkedHashMap<>();
-      NodeList anchors = document.getElementsByTagName("a");
-      for (int index = 0; index < anchors.getLength(); index++) {
-        Element anchor = (Element) anchors.item(index);
-        String href = anchor.getAttribute("href");
-        if (!(labels.containsKey(href))) {
-          labels.put(href, new LinkedHashSet<>());
-        }
-        labels.get(href).add(anchor.getTextContent());
+    PlantUMLRenderer renderer = new PlantUMLRenderer(false, false);
+    renderer.setRenderAttributes(true);
+    renderer.setRenderDocumentation(true);
+    String diagramSource = renderer.renderPlantUMLSource(elements, true, false, true, true, true);
+    byte[] data = SysUtils.renderDiagramSnapshot(diagramSource, "structure", 1L).getSvgData();
+    Assert.assertTrue("SVG containing member links must load in the bundled viewer", JSvgDocument.create(data).getWidth() > 0);
+    Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(data));
+    Map<String, Set<String>> labels = new LinkedHashMap<>();
+    NodeList anchors = document.getElementsByTagName("a");
+    for (int index = 0; index < anchors.getLength(); index++) {
+      Element anchor = (Element) anchors.item(index);
+      String href = anchor.getAttribute("href");
+      if (!(labels.containsKey(href))) {
+        labels.put(href, new LinkedHashSet<>());
       }
-      for (Map.Entry<SNode, String> entry : expected.entrySet()) {
-        String href = NodeLinkNavigator.link(entry.getKey());
-        Assert.assertTrue("Missing exact declaration link for " + entry.getValue(), labels.containsKey(href) && labels.get(href).contains(entry.getValue()));
-        Assert.assertEquals("Each rendered member hyperlink must resolve to its original declaration", SNodeOperations.getPointer(entry.getKey()), NodeLinkNavigator.reference(href));
-        if (entry.getValue().startsWith("@")) {
-          boolean headerLink = false;
-          for (int index = 0; index < anchors.getLength(); index++) {
-            Element anchor = (Element) anchors.item(index);
-            if (!(href.equals(anchor.getAttribute("href"))) || !(entry.getValue().equals(anchor.getTextContent()))) {
-              continue;
-            }
-            Node parent = anchor;
-            while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
-              parent = parent.getParentNode();
-            }
-            Assert.assertTrue("Attribute badge must belong to a concept box", parent instanceof Element);
-            NodeList lines = ((Element) parent).getElementsByTagName("line");
-            double separator = Double.POSITIVE_INFINITY;
-            for (int lineIndex = 0; lineIndex < lines.getLength(); lineIndex++) {
-              Element line = (Element) lines.item(lineIndex);
-              if (line.getAttribute("y1").equals(line.getAttribute("y2"))) {
-                separator = Math.min(separator, Double.parseDouble(line.getAttribute("y1")));
-              }
-            }
-            Assert.assertTrue("The concept's header separator must exist", Double.isFinite(separator));
-            NodeList texts = anchor.getElementsByTagName("text");
-            for (int textIndex = 0; textIndex < texts.getLength(); textIndex++) {
-              Element text = (Element) texts.item(textIndex);
-              Assert.assertTrue("Attributes must be above the field compartment", Double.parseDouble(text.getAttribute("y")) < separator);
-            }
-            headerLink = true;
-          }
-          Assert.assertTrue("Each attribute must retain its own header hyperlink", headerLink);
-        }
-      }
-      renderer.setRenderDocumentation(false);
-      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
-      String badgesOnly = Files.readString(source);
-      Assert.assertTrue("Turning documentation off must remove its notes", !(badgesOnly.contains("note right of")));
-      for (Map.Entry<SNode, String> attribute : expected.entrySet()) {
-        if (attribute.getValue().startsWith("@")) {
-          String link = NodeLinkNavigator.link(attribute.getKey());
-          Assert.assertTrue("Attribute badges must not depend on documentation notes", badgesOnly.contains("<<[[" + link + " " + attribute.getValue() + "]]>>"));
-          Assert.assertTrue("Attributes must not also render as fields", !(badgesOnly.contains("\" : [[" + link)));
-        }
-      }
-      renderer.setRenderAttributes(false);
-      renderer.renderPlantUMLSource(elements, true, false, true, true, true, source.toString());
-      Assert.assertTrue("Disabling Attributes must remove the header badges", !(Files.readString(source).contains(" @")));
-    } finally {
-      Files.deleteIfExists(source);
-      Files.deleteIfExists(svg);
+      labels.get(href).add(anchor.getTextContent());
     }
+    for (Map.Entry<SNode, String> entry : expected.entrySet()) {
+      String href = NodeLinkNavigator.link(entry.getKey());
+      Assert.assertTrue("Missing exact declaration link for " + entry.getValue(), labels.containsKey(href) && labels.get(href).contains(entry.getValue()));
+      Assert.assertEquals("Each rendered member hyperlink must resolve to its original declaration", SNodeOperations.getPointer(entry.getKey()), NodeLinkNavigator.reference(href));
+      if (entry.getValue().startsWith("@")) {
+        boolean headerLink = false;
+        for (int index = 0; index < anchors.getLength(); index++) {
+          Element anchor = (Element) anchors.item(index);
+          if (!(href.equals(anchor.getAttribute("href"))) || !(entry.getValue().equals(anchor.getTextContent()))) {
+            continue;
+          }
+          Node parent = anchor;
+          while (parent instanceof Element && !("entity".equals(((Element) parent).getAttribute("class")))) {
+            parent = parent.getParentNode();
+          }
+          Assert.assertTrue("Attribute badge must belong to a concept box", parent instanceof Element);
+          NodeList lines = ((Element) parent).getElementsByTagName("line");
+          double separator = Double.POSITIVE_INFINITY;
+          for (int lineIndex = 0; lineIndex < lines.getLength(); lineIndex++) {
+            Element line = (Element) lines.item(lineIndex);
+            if (line.getAttribute("y1").equals(line.getAttribute("y2"))) {
+              separator = Math.min(separator, Double.parseDouble(line.getAttribute("y1")));
+            }
+          }
+          Assert.assertTrue("The concept's header separator must exist", Double.isFinite(separator));
+          NodeList texts = anchor.getElementsByTagName("text");
+          for (int textIndex = 0; textIndex < texts.getLength(); textIndex++) {
+            Element text = (Element) texts.item(textIndex);
+            Assert.assertTrue("Attributes must be above the field compartment", Double.parseDouble(text.getAttribute("y")) < separator);
+          }
+          headerLink = true;
+        }
+        Assert.assertTrue("Each attribute must retain its own header hyperlink", headerLink);
+      }
+    }
+    renderer.setRenderDocumentation(false);
+    diagramSource = renderer.renderPlantUMLSource(elements, true, false, true, true, true);
+    String badgesOnly = diagramSource;
+    Assert.assertTrue("Turning documentation off must remove its notes", !(badgesOnly.contains("note right of")));
+    for (Map.Entry<SNode, String> attribute : expected.entrySet()) {
+      if (attribute.getValue().startsWith("@")) {
+        String link = NodeLinkNavigator.link(attribute.getKey());
+        Assert.assertTrue("Attribute badges must not depend on documentation notes", badgesOnly.contains("<<[[" + link + " " + attribute.getValue() + "]]>>"));
+        Assert.assertTrue("Attributes must not also render as fields", !(badgesOnly.contains("\" : [[" + link)));
+      }
+    }
+    renderer.setRenderAttributes(false);
+    diagramSource = renderer.renderPlantUMLSource(elements, true, false, true, true, true);
+    Assert.assertTrue("Disabling Attributes must remove the header badges", !(diagramSource.contains(" @")));
   }
   public static void statisticsTab(Project project) throws Exception {
     ThreadingAssertions.assertEventDispatchThread();

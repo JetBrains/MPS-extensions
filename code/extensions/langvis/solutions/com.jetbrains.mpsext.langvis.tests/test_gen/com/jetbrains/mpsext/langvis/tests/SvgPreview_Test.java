@@ -17,8 +17,10 @@ import com.intellij.util.SVGLoader;
 import java.io.ByteArrayInputStream;
 import java.util.Arrays;
 import java.io.IOException;
+import com.dslfoundry.langvis.plugin.plugin.DiagramExportSnapshot;
 import com.dslfoundry.langvis.plugin.plugin.SysUtils;
 import com.intellij.ui.svg.JSvgDocument;
+import java.util.concurrent.FutureTask;
 import java.util.concurrent.atomic.AtomicReference;
 import com.intellij.ui.JreHiDpiUtil;
 import java.nio.file.OpenOption;
@@ -36,7 +38,6 @@ import java.awt.Cursor;
 import java.awt.event.InputEvent;
 import javax.swing.JViewport;
 import java.awt.Dimension;
-import java.util.concurrent.FutureTask;
 import com.dslfoundry.langvis.plugin.plugin.StructureDiagramSettings;
 import javax.swing.JCheckBox;
 import javax.swing.JButton;
@@ -45,7 +46,6 @@ import com.dslfoundry.langvis.plugin.plugin.DependencyDiagramSettings;
 import java.awt.Component;
 import java.awt.BorderLayout;
 import javax.swing.JScrollPane;
-import com.dslfoundry.langvis.plugin.plugin.DiagramExportSnapshot;
 import com.dslfoundry.langvis.plugin.plugin.DiagramJumpPanel;
 import javax.swing.JTextField;
 import javax.swing.JLabel;
@@ -121,47 +121,54 @@ public class SvgPreview_Test {
   }
   @Test
   public void test_bundledPlantumlRendersSvg() throws Exception {
-    Path source = Files.createTempFile("langvis-plantuml-", ".puml");
-    Path target = Files.createTempFile("langvis-plantuml-", ".svg");
+    final Path directory = Files.createTempDirectory("langvis-memory-export-");
+    final Path target = directory.resolve("chosen.svg");
     try {
-      Files.writeString(source, "@startuml\nclass BundledRenderer\n@enduml", StandardCharsets.UTF_8);
-      SysUtils.renderPlantUMLToSvg(source.toString(), target.toString());
-      String svg = Files.readString(target, StandardCharsets.UTF_8);
-      Assert.assertTrue("Bundled PlantUML must produce SVG for a class diagram", svg.contains("<svg") && svg.contains("BundledRenderer"));
-      Assert.assertTrue("The generated SVG must be readable by the integrated viewer", JSvgDocument.create(Files.readAllBytes(target)).getWidth() > 0);
+      final String source = "@startuml\nclass BundledRenderer\n@enduml";
+      final DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot(source, "structure", 41L);
+      String svg = new String(snapshot.getSvgData(), StandardCharsets.UTF_8);
+      Assert.assertTrue("Bundled PlantUML must produce SVG for BundledRenderer in memory", svg.contains("<svg") && svg.contains("BundledRenderer"));
+      Assert.assertTrue("The in-memory SVG must be readable by the integrated viewer", JSvgDocument.create(snapshot.getSvgData()).getWidth() > 0);
+      byte[] exposed = snapshot.getSvgData();
+      Arrays.fill(exposed, (byte) 0);
+      Assert.assertTrue("Mutating a returned SVG buffer must not change its captured revision", svg.equals(new String(snapshot.getSvgData(), StandardCharsets.UTF_8)));
+      final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+      viewer.reloadImage(snapshot, () -> true);
+      final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+        Assert.assertTrue("The viewer must publish the same in-memory export revision", snapshot == viewer.getDiagramSnapshot());
+        Assert.assertTrue("Rendering and publication must not create output artifacts", directory.toFile().list().length == 0);
+        viewer.exportSnapshot(target, "svg");
+        Assert.assertTrue("Explicit SVG export must save the displayed in-memory bytes", Arrays.equals(snapshot.getSvgData(), Files.readAllBytes(target)));
+        Assert.assertTrue("PlantUML export must retain the source without a working file", source.equals(viewer.getDiagramSnapshot().format("puml")));
+        return null;
+      });
+      SwingUtilities.invokeAndWait(verification);
+      // Propagate failures captured by the EDT task to the test runner.
+      verification.get();
     } finally {
-      Files.deleteIfExists(source);
       Files.deleteIfExists(target);
+      Files.deleteIfExists(directory);
     }
   }
   @Test
   public void test_failedPlantumlPreservesPreviousSvg() throws Exception {
-    Path source = Files.createTempFile("langvis-invalid-plantuml-", ".puml");
-    Path target = Files.createTempFile("langvis-previous-", ".svg");
+    final DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot("@startuml\nclass Previous\n@enduml", "structure", 1L);
+    final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+    viewer.reloadImage(snapshot, () -> true);
+    boolean rejected = false;
     try {
-      Files.writeString(target, "previous SVG", StandardCharsets.UTF_8);
-      Files.writeString(source, "@startuml\nthis is not a diagram !@#$\n@enduml", StandardCharsets.UTF_8);
-      boolean rejected = false;
-      try {
-        SysUtils.renderPlantUMLToSvg(source.toString(), target.toString());
-      } catch (IOException expected) {
-        rejected = true;
-      }
-      Assert.assertTrue("Malformed PlantUML must report a rendering failure", rejected);
-      Assert.assertEquals("A failed render must not replace the last successful SVG", "previous SVG", Files.readString(target, StandardCharsets.UTF_8));
-      Files.delete(source);
-      boolean missingRejected = false;
-      try {
-        SysUtils.renderPlantUMLToSvg(source.toString(), target.toString());
-      } catch (IOException expected) {
-        missingRejected = true;
-      }
-      Assert.assertTrue("A missing source must report failure, not render stale output", missingRejected);
-      Assert.assertEquals("A missing source must preserve the previous SVG", "previous SVG", Files.readString(target, StandardCharsets.UTF_8));
-    } finally {
-      Files.deleteIfExists(source);
-      Files.deleteIfExists(target);
+      viewer.reloadImage(SysUtils.renderDiagramSnapshot("@startuml\nthis is not a diagram !@#$\n@enduml", "structure", 2L), () -> true);
+    } catch (IOException expected) {
+      rejected = true;
     }
+    Assert.assertTrue("Malformed in-memory PlantUML must report a rendering failure", rejected);
+    final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+      Assert.assertTrue("A failed in-memory render must preserve the previous preview and export revision", snapshot == viewer.getDiagramSnapshot() && viewer.getIcon() != null);
+      return null;
+    });
+    SwingUtilities.invokeAndWait(verification);
+    // Propagate failures captured by the EDT task to the test runner.
+    verification.get();
   }
   @Test
   public void test_largeZoomPaintsOnlyVisibleRegion() throws Exception {
@@ -405,17 +412,15 @@ public class SvgPreview_Test {
   }
   @Test
   public void test_deprecatedLabelsHaveVisibleStrikes() throws Exception {
-    final Path plainSvg = Files.createTempFile("langvis-plain-", ".svg");
-    final Path struckSvg = Files.createTempFile("langvis-struck-", ".svg");
     final Path plainPng = Files.createTempFile("langvis-plain-", ".png");
     final Path struckPng = Files.createTempFile("langvis-struck-", ".png");
     try {
-      SysUtils.renderDiagramSnapshot("@startuml\nclass \"Legacy\" as Legacy\n@enduml", plainSvg.toString(), "structure", 1L);
-      SysUtils.renderDiagramSnapshot("@startuml\nclass \"<s>Legacy</s>\" as Legacy\n@enduml", struckSvg.toString(), "structure", 2L);
+      final DiagramExportSnapshot plainSnapshot = SysUtils.renderDiagramSnapshot("@startuml\nclass \"Legacy\" as Legacy\n@enduml", "structure", 1L);
+      final DiagramExportSnapshot struckSnapshot = SysUtils.renderDiagramSnapshot("@startuml\nclass \"<s>Legacy</s>\" as Legacy\n@enduml", "structure", 2L);
       final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
       final ImageViewer struckViewer = LangvisTestSupport.viewer(1.0);
-      viewer.reloadImage(plainSvg.toString());
-      struckViewer.reloadImage(struckSvg.toString());
+      viewer.reloadImage(plainSnapshot, () -> true);
+      struckViewer.reloadImage(struckSnapshot, () -> true);
       final FutureTask<Void> verification = new FutureTask<Void>(() -> {
         {
           viewer.exportSnapshot(plainPng, "png");
@@ -436,80 +441,67 @@ public class SvgPreview_Test {
       // Propagate failures captured by the EDT task to the test runner.
       verification.get();
     } finally {
-      Files.deleteIfExists(plainSvg);
-      Files.deleteIfExists(struckSvg);
       Files.deleteIfExists(plainPng);
       Files.deleteIfExists(struckPng);
     }
   }
   @Test
   public void test_jumpCyclesDisplayedConceptsWithoutChangingDiagram() throws Exception {
-    final Path svg = Files.createTempFile("langvis-jump-", ".svg");
-    try {
-      final DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot("@startuml\nleft to right direction\nclass pkg.FirstCommon [[mps://node/first]]\nclass pkg.SecondCommon [[mps://node/second]]\nclass pkg.UnlinkedCommon\nnote \"Common note\" as CommonNote\npkg.FirstCommon --> pkg.SecondCommon\npkg.SecondCommon --> pkg.UnlinkedCommon\npkg.UnlinkedCommon .. CommonNote\n@enduml", svg.toString(), "structure", 1L);
-      final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
-      viewer.reloadImage(svg.toString(), snapshot, () -> true);
-      final FutureTask<Void> verification = new FutureTask<Void>(() -> {
-        {
-          JScrollPane scroll = new JScrollPane(viewer);
-          scroll.setSize(180, 110);
-          scroll.doLayout();
-          scroll.getViewport().doLayout();
-          DiagramJumpPanel panel = new DiagramJumpPanel(viewer);
-          JTextField query = (JTextField) LangvisTestSupport.queryControl(panel, "diagram.jump.query", 0);
-          JLabel status = (JLabel) LangvisTestSupport.queryControl(panel, "diagram.jump.result", 0);
-          final double zoom = viewer.getCurrentZoom();
-          query.setText("cOmMoN");
-          query.postActionEvent();
-          Assert.assertTrue("Common must match only the two navigable concepts, not notes or unlinked entities", "1 / 2".equals(status.getText()));
-          final String first = status.getToolTipText();
-          final Point firstPosition = scroll.getViewport().getViewPosition();
-          query.postActionEvent();
-          Assert.assertTrue("Repeating Common must center the next concept", "2 / 2".equals(status.getText()) && !(first.equals(status.getToolTipText())) && !(firstPosition.equals(scroll.getViewport().getViewPosition())));
-          query.postActionEvent();
-          Assert.assertTrue("Repeating Common must wrap to the first concept", "1 / 2".equals(status.getText()) && first.equals(status.getToolTipText()));
-          query.setText("pKg.sEcOnD");
-          query.postActionEvent();
-          Assert.assertTrue("Jump to must support case-insensitive qualified-name substrings", "1 / 1".equals(status.getText()) && status.getToolTipText().endsWith("SecondCommon"));
-          final Point matchedPosition = scroll.getViewport().getViewPosition();
-          query.setText("NoSuchConcept");
-          query.postActionEvent();
-          Assert.assertTrue("An unmatched name must report No match without moving the viewport", "No match".equals(status.getText()) && matchedPosition.equals(scroll.getViewport().getViewPosition()));
-          Assert.assertTrue("Jump to must leave the displayed snapshot and zoom unchanged", snapshot == viewer.getDiagramSnapshot() && zoom == viewer.getCurrentZoom());
-          return null;
-        }
-      });
-      SwingUtilities.invokeAndWait(verification);
-      // Propagate failures captured by the EDT task to the test runner.
-      verification.get();
-      viewer.reloadImage(svg.toString(), null, () -> false);
-      final FutureTask<Void> staleVerification = new FutureTask<Void>(() -> {
-        Assert.assertTrue("A stale render must not replace the displayed export snapshot", snapshot == viewer.getDiagramSnapshot());
+    final DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot("@startuml\nleft to right direction\nclass pkg.FirstCommon [[mps://node/first]]\nclass pkg.SecondCommon [[mps://node/second]]\nclass pkg.UnlinkedCommon\nnote \"Common note\" as CommonNote\npkg.FirstCommon --> pkg.SecondCommon\npkg.SecondCommon --> pkg.UnlinkedCommon\npkg.UnlinkedCommon .. CommonNote\n@enduml", "structure", 1L);
+    final ImageViewer viewer = LangvisTestSupport.viewer(1.0);
+    viewer.reloadImage(snapshot, () -> true);
+    final FutureTask<Void> verification = new FutureTask<Void>(() -> {
+      {
+        JScrollPane scroll = new JScrollPane(viewer);
+        scroll.setSize(180, 110);
+        scroll.doLayout();
+        scroll.getViewport().doLayout();
+        DiagramJumpPanel panel = new DiagramJumpPanel(viewer);
+        JTextField query = (JTextField) LangvisTestSupport.queryControl(panel, "diagram.jump.query", 0);
+        JLabel status = (JLabel) LangvisTestSupport.queryControl(panel, "diagram.jump.result", 0);
+        final double zoom = viewer.getCurrentZoom();
+        query.setText("cOmMoN");
+        query.postActionEvent();
+        Assert.assertTrue("Common must match only the two navigable concepts, not notes or unlinked entities", "1 / 2".equals(status.getText()));
+        final String first = status.getToolTipText();
+        final Point firstPosition = scroll.getViewport().getViewPosition();
+        query.postActionEvent();
+        Assert.assertTrue("Repeating Common must center the next concept", "2 / 2".equals(status.getText()) && !(first.equals(status.getToolTipText())) && !(firstPosition.equals(scroll.getViewport().getViewPosition())));
+        query.postActionEvent();
+        Assert.assertTrue("Repeating Common must wrap to the first concept", "1 / 2".equals(status.getText()) && first.equals(status.getToolTipText()));
+        query.setText("pKg.sEcOnD");
+        query.postActionEvent();
+        Assert.assertTrue("Jump to must support case-insensitive qualified-name substrings", "1 / 1".equals(status.getText()) && status.getToolTipText().endsWith("SecondCommon"));
+        final Point matchedPosition = scroll.getViewport().getViewPosition();
+        query.setText("NoSuchConcept");
+        query.postActionEvent();
+        Assert.assertTrue("An unmatched name must report No match without moving the viewport", "No match".equals(status.getText()) && matchedPosition.equals(scroll.getViewport().getViewPosition()));
+        Assert.assertTrue("Jump to must leave the displayed snapshot and zoom unchanged", snapshot == viewer.getDiagramSnapshot() && zoom == viewer.getCurrentZoom());
         return null;
-      });
-      SwingUtilities.invokeAndWait(staleVerification);
-      // Propagate failures captured by the EDT task to the test runner.
-      staleVerification.get();
-    } finally {
-      Files.deleteIfExists(svg);
-    }
+      }
+    });
+    SwingUtilities.invokeAndWait(verification);
+    // Propagate failures captured by the EDT task to the test runner.
+    verification.get();
+    viewer.reloadImage(snapshot, () -> false);
+    final FutureTask<Void> staleVerification = new FutureTask<Void>(() -> {
+      Assert.assertTrue("A stale render must not replace the displayed export snapshot", snapshot == viewer.getDiagramSnapshot());
+      return null;
+    });
+    SwingUtilities.invokeAndWait(staleVerification);
+    // Propagate failures captured by the EDT task to the test runner.
+    staleVerification.get();
   }
   @Test
   public void test_exportsArbitraryBadgesAndFrozenRevision() throws Exception {
-    final Path svg = Files.createTempFile("langvis-export-badges-", ".svg");
-    try {
-      final String source = "@startuml\nclass Sample <<@Attribute>> [[mps://node/sample]] {\n  value : String\n}\n@enduml";
-      DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot(source, svg.toString(), "structure", 73L);
-      String mermaid = snapshot.format("mmd");
-      Assert.assertTrue("Mermaid must retain arbitrary MPS badges as notes, not invalid identifier annotations", mermaid.contains("note for N0 \"Stereotype: ") && mermaid.contains("@Attribute") && !(mermaid.contains("<<&lt;")) && !(mermaid.contains("<<@Attribute")));
-      Files.delete(svg);
-      Assert.assertTrue("PlantUML export must retain its rendered revision after the source SVG disappears", source.equals(snapshot.format("puml")));
-      String xml = snapshot.format("xml");
-      Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
-      Assert.assertTrue("XML must retain the captured revision and concept metadata independently of the viewer", "73".equals(document.getDocumentElement().getAttribute("revision")) && xml.contains("mps://node/sample") && xml.contains("value : String"));
-    } finally {
-      Files.deleteIfExists(svg);
-    }
+    final String source = "@startuml\nclass Sample <<@Attribute>> [[mps://node/sample]] {\n  value : String\n}\n@enduml";
+    DiagramExportSnapshot snapshot = SysUtils.renderDiagramSnapshot(source, "structure", 73L);
+    String mermaid = snapshot.format("mmd");
+    Assert.assertTrue("Mermaid must retain arbitrary MPS badges as notes, not invalid identifier annotations", mermaid.contains("note for N0 \"Stereotype: ") && mermaid.contains("@Attribute") && !(mermaid.contains("<<&lt;")) && !(mermaid.contains("<<@Attribute")));
+    Assert.assertTrue("PlantUML export must retain its rendered revision without a source SVG file", source.equals(snapshot.format("puml")));
+    String xml = snapshot.format("xml");
+    Document document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+    Assert.assertTrue("XML must retain the captured revision and concept metadata independently of the viewer", "73".equals(document.getDocumentElement().getAttribute("revision")) && xml.contains("mps://node/sample") && xml.contains("value : String"));
   }
   @BeforeEach
   public void setUp() {

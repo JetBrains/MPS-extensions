@@ -43,11 +43,11 @@ import java.awt.RenderingHints;
 import com.github.weisj.jsvg.view.ViewBox;
 import java.awt.Insets;
 import java.util.function.BooleanSupplier;
-import java.nio.file.Paths;
 import com.intellij.util.concurrency.AppExecutorUtil;
 import javax.xml.stream.XMLStreamException;
 import com.intellij.util.concurrency.ThreadingAssertions;
 import java.awt.geom.Rectangle2D;
+import java.nio.file.Paths;
 
 public class ImageViewer extends JLabel {
   private SVGDocument svgDocument;
@@ -308,9 +308,9 @@ public class ImageViewer extends JLabel {
   public DiagramExportSnapshot getDiagramSnapshot() {
     return diagramSnapshot;
   }
-  public void reloadImage(String path, final DiagramExportSnapshot snapshot, final BooleanSupplier isCurrent) {
+  private void reloadImage(byte[] inputData, final DiagramExportSnapshot snapshot, final BooleanSupplier isCurrent) {
     try {
-      final byte[] data = Files.readAllBytes(Paths.get(path));
+      final byte[] data = inputData;
       final SVGDocument document = loadDiagram(data);
       final SvgNodeLinks links = SvgNodeLinks.parse(data, document.size().getWidth(), document.size().getHeight());
       // Publish SVG and export data together on the EDT only if this render is still current.
@@ -326,7 +326,7 @@ public class ImageViewer extends JLabel {
         refreshView();
       });
     } catch (IOException exception) {
-      errorHandler.accept("Could not load the LangVis SVG " + path + ": " + exception.getMessage());
+      errorHandler.accept("Could not load the LangVis SVG: " + exception.getMessage());
     }
   }
   /**
@@ -370,5 +370,15 @@ public class ImageViewer extends JLabel {
     int y = Math.max(0, (int) Math.round(headerY) - visible.height / 2);
     scrollRectToVisible(new Rectangle(x, y, visible.width, visible.height));
     return true;
+  }
+  public void reloadImage(String path, final DiagramExportSnapshot snapshot, final BooleanSupplier isCurrent) {
+    try {
+      reloadImage(Files.readAllBytes(Paths.get(path, new String[0])), snapshot, isCurrent);
+    } catch (IOException exception) {
+      errorHandler.accept("Could not load the LangVis SVG " + path + ": " + exception.getMessage());
+    }
+  }
+  public void reloadImage(final DiagramExportSnapshot snapshot, final BooleanSupplier isCurrent) {
+    reloadImage(snapshot.getSvgData(), snapshot, isCurrent);
   }
 }

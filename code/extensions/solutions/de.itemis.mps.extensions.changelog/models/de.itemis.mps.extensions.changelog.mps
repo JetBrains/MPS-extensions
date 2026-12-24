@@ -344,6 +344,9 @@
           <node concept="3oM_SD" id="1DSb6c_tXfA" role="1PaTwD">
             <property role="3oM_SC" value="serialized" />
           </node>
+          <node concept="3oM_SD" id="1DSb6cArrX1" role="1PaTwD">
+            <property role="3oM_SC" value="in-memory" />
+          </node>
           <node concept="3oM_SD" id="1DSb6c_tXfB" role="1PaTwD">
             <property role="3oM_SC" value="rendering," />
           </node>

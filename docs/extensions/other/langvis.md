@@ -286,14 +286,13 @@ counts, totals, and external dependencies, rather than the current diagram.
 Collection runs in the background. If a language unloads during collection,
 the failure is reported instead of silently exporting incomplete statistics.
 
-## Working files and troubleshooting
+## In-memory rendering and troubleshooting
 
-LangVis writes `mps-metamodel.puml` and `mps-metamodel.svg` in your home
-directory. These are working files overwritten by later renders; use
-**Snapshot...** or **Export...** to keep a copy. You can open the SVG in an
-external viewer that refreshes on file changes. MPS-node navigation is provided
-by the integrated preview; exported MPS-specific hyperlinks are not ordinary
-web links.
+LangVis keeps the diagram's PlantUML source and SVG in memory; rendering and
+reloading do not create working files in your home directory. Files are saved
+only when you choose **Snapshot...** or **Export...** and select a destination.
+MPS-node navigation is provided by the integrated preview; exported MPS-specific
+hyperlinks are not ordinary web links.
 
 If a diagram is missing or fails to refresh, inspect the MPS Messages tool
 window. For a very large graph, reduce the query selection or

@@ -66,8 +66,10 @@ Ordering can be ascending or descending by qualified concept name.
 
 The **Aspects** tab independently controls editor indicators, behavior methods,
 constraint notes, and documentation from concept `DocumentedNodeAnnotation`s.
-Use **Navigate...** to open a displayed concept, or its editor, behavior, or
-constraints in MPS. The popup offers only aspect nodes that exist.
+Click a concept or interface box directly to open its declaration in MPS.
+Displayed editor indicators, behavior methods, and constraint notes also link
+to their corresponding nodes. Links work at every zoom level and after scrolling;
+dragging pans the diagram without opening a node.
 Press **Apply / Reload**, or the toolbar refresh icon, after changing settings.
 
 Use the visible **Snapshot...** button, or right-click the diagram preview and

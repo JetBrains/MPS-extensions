@@ -11919,6 +11919,300 @@
                         </node>
                       </node>
                     </node>
+                    <node concept="3cpWs8" id="1DSb6cwyGmv" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwyGmu" role="3cpWs9">
+                        <property role="TrG5h" value="filter" />
+                        <node concept="3uibUv" id="1DSb6cwyGmw" role="1tU5fm">
+                          <ref role="3uigEE" to="dxuu:~JTextField" resolve="JTextField" />
+                        </node>
+                        <node concept="10Nm6u" id="1DSb6cwyGmx" role="33vP2m" />
+                      </node>
+                    </node>
+                    <node concept="1DcWWT" id="1DSb6cwyGmy" role="3cqZAp">
+                      <node concept="37vLTw" id="1DSb6cwyGmS" role="1DdaDG">
+                        <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                      </node>
+                      <node concept="3cpWsn" id="1DSb6cwyGmP" role="1Duv9x">
+                        <property role="TrG5h" value="item" />
+                        <node concept="3uibUv" id="1DSb6cwyGmR" role="1tU5fm">
+                          <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="1DSb6cwyGm$" role="2LFqv$">
+                        <node concept="3clFbJ" id="1DSb6cwyGm_" role="3cqZAp">
+                          <node concept="1Wc70l" id="1DSb6cwyGmA" role="3clFbw">
+                            <node concept="2ZW3vV" id="1DSb6cwyGmD" role="3uHU7B">
+                              <node concept="37vLTw" id="1DSb6cwyGmB" role="2ZW6bz">
+                                <ref role="3cqZAo" node="1DSb6cwyGmP" resolve="item" />
+                              </node>
+                              <node concept="3uibUv" id="1DSb6cwyGmC" role="2ZW6by">
+                                <ref role="3uigEE" to="dxuu:~JTextField" resolve="JTextField" />
+                              </node>
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwyGoh" role="3uHU7w">
+                              <node concept="Xl_RD" id="1DSb6cwyGmF" role="2Oq$k0">
+                                <property role="Xl_RC" value="statistics.languageFilter" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwyGoi" role="2OqNvi">
+                                <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                <node concept="2OqwBi" id="1DSb6cwyGvd" role="37wK5m">
+                                  <node concept="37vLTw" id="1DSb6cwyGrv" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="1DSb6cwyGmP" resolve="item" />
+                                  </node>
+                                  <node concept="liA8E" id="1DSb6cwyGve" role="2OqNvi">
+                                    <ref role="37wK5l" to="z60i:~Component.getName()" resolve="getName" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwyGmI" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwyGmJ" role="3cqZAp">
+                              <node concept="37vLTI" id="1DSb6cwyGmK" role="3clFbG">
+                                <node concept="37vLTw" id="1DSb6cwyGmL" role="37vLTJ">
+                                  <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                                </node>
+                                <node concept="10QFUN" id="1DSb6cwyGmM" role="37vLTx">
+                                  <node concept="37vLTw" id="1DSb6cwyGmN" role="10QFUP">
+                                    <ref role="3cqZAo" node="1DSb6cwyGmP" resolve="item" />
+                                  </node>
+                                  <node concept="3uibUv" id="1DSb6cwyGmO" role="10QFUM">
+                                    <ref role="3uigEE" to="dxuu:~JTextField" resolve="JTextField" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwzY4Z" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwzY50" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwyGo$" role="3_1BAH">
+                          <property role="Xl_RC" value="Statistics must expose a language-name filter" />
+                        </node>
+                      </node>
+                      <node concept="3y3z36" id="1DSb6cwyGo_" role="3vwVQn">
+                        <node concept="37vLTw" id="1DSb6cwyGoA" role="3uHU7B">
+                          <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                        </node>
+                        <node concept="10Nm6u" id="1DSb6cwyGoB" role="3uHU7w" />
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwyGmZ" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwyGrM" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwyGoR" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwyGrN" role="2OqNvi">
+                          <ref role="37wK5l" to="r791:~JTextComponent.setText(java.lang.String)" resolve="setText" />
+                          <node concept="Xl_RD" id="1DSb6cwyGrO" role="37wK5m">
+                            <property role="Xl_RC" value="LANGVIS.TESTDATA" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwzY51" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwzY52" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwyGpa" role="3_1BAH">
+                          <property role="Xl_RC" value="Language filtering must ignore case and retain the selected matching language" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwyGpb" role="3vwVQn">
+                        <node concept="3clFbC" id="1DSb6cwyGpc" role="3uHU7B">
+                          <node concept="2OqwBi" id="1DSb6cwyG$d" role="3uHU7B">
+                            <node concept="37vLTw" id="1DSb6cwyGs4" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwyG$e" role="2OqNvi">
+                              <ref role="37wK5l" to="dxuu:~JComboBox.getItemCount()" resolve="getItemCount" />
+                            </node>
+                          </node>
+                          <node concept="3cmrfG" id="1DSb6cwyGpe" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwyG$o" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwyGsl" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcS4" resolve="selected" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwyG$p" role="2OqNvi">
+                            <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                            <node concept="2OqwBi" id="1DSb6cwyGYU" role="37wK5m">
+                              <node concept="37vLTw" id="1DSb6cwyGTc" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwyGYV" role="2OqNvi">
+                                <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwyGnb" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwyGsy" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwyGpw" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPG" resolve="reload" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwyGsz" role="2OqNvi">
+                          <ref role="37wK5l" to="dxuu:~AbstractButton.doClick()" resolve="doClick" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwzY53" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwzY54" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwyGpM" role="3_1BAH">
+                          <property role="Xl_RC" value="Reload must retain the filter and matching language" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwyGpN" role="3vwVQn">
+                        <node concept="1Wc70l" id="1DSb6cwyGpO" role="3uHU7B">
+                          <node concept="3clFbC" id="1DSb6cwyGpP" role="3uHU7B">
+                            <node concept="2OqwBi" id="1DSb6cwyGDp" role="3uHU7B">
+                              <node concept="37vLTw" id="1DSb6cwyGsN" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwyGDq" role="2OqNvi">
+                                <ref role="37wK5l" to="dxuu:~JComboBox.getItemCount()" resolve="getItemCount" />
+                              </node>
+                            </node>
+                            <node concept="3cmrfG" id="1DSb6cwyGpR" role="3uHU7w">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="1DSb6cwyGt3" role="3uHU7w">
+                            <node concept="Xl_RD" id="1DSb6cwyGpT" role="2Oq$k0">
+                              <property role="Xl_RC" value="LANGVIS.TESTDATA" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwyGt4" role="2OqNvi">
+                              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                              <node concept="2OqwBi" id="1DSb6cwyGTv" role="37wK5m">
+                                <node concept="37vLTw" id="1DSb6cwyGDE" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwyGTw" role="2OqNvi">
+                                  <ref role="37wK5l" to="r791:~JTextComponent.getText()" resolve="getText" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwyGDP" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwyGtl" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcS4" resolve="selected" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwyGDQ" role="2OqNvi">
+                            <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                            <node concept="2OqwBi" id="1DSb6cwyH3N" role="37wK5m">
+                              <node concept="37vLTw" id="1DSb6cwyGTK" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwyH3O" role="2OqNvi">
+                                <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwyGnq" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwyGtD" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwyGqc" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwyGtE" role="2OqNvi">
+                          <ref role="37wK5l" to="r791:~JTextComponent.setText(java.lang.String)" resolve="setText" />
+                          <node concept="Xl_RD" id="1DSb6cwyGtF" role="37wK5m">
+                            <property role="Xl_RC" value="no-language-has-this-name" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwzY55" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwzY56" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwyGqv" role="3_1BAH">
+                          <property role="Xl_RC" value="A filter with no matches must not leave a stale choice" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwyGqw" role="3vwVQn">
+                        <node concept="3clFbC" id="1DSb6cwyGqx" role="3uHU7B">
+                          <node concept="2OqwBi" id="1DSb6cwyGIQ" role="3uHU7B">
+                            <node concept="37vLTw" id="1DSb6cwyGtV" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwyGIR" role="2OqNvi">
+                              <ref role="37wK5l" to="dxuu:~JComboBox.getItemCount()" resolve="getItemCount" />
+                            </node>
+                          </node>
+                          <node concept="3cmrfG" id="1DSb6cwyGqz" role="3uHU7w">
+                            <property role="3cmrfH" value="0" />
+                          </node>
+                        </node>
+                        <node concept="3clFbC" id="1DSb6cwyGq$" role="3uHU7w">
+                          <node concept="2OqwBi" id="1DSb6cwyGNJ" role="3uHU7B">
+                            <node concept="37vLTw" id="1DSb6cwyGuc" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwyGNK" role="2OqNvi">
+                              <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                            </node>
+                          </node>
+                          <node concept="10Nm6u" id="1DSb6cwyGqA" role="3uHU7w" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwyGnB" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwyGuv" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwyGqQ" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwyGmu" resolve="filter" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwyGuw" role="2OqNvi">
+                          <ref role="37wK5l" to="r791:~JTextComponent.setText(java.lang.String)" resolve="setText" />
+                          <node concept="Xl_RD" id="1DSb6cwyGux" role="37wK5m">
+                            <property role="Xl_RC" value="" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwzY57" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwzY58" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwyGr9" role="3_1BAH">
+                          <property role="Xl_RC" value="Clearing the filter must restore all choices and the previously chosen language" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwyGra" role="3vwVQn">
+                        <node concept="3eOSWO" id="1DSb6cwyGrb" role="3uHU7B">
+                          <node concept="2OqwBi" id="1DSb6cwyGSJ" role="3uHU7B">
+                            <node concept="37vLTw" id="1DSb6cwyGuL" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwyGSK" role="2OqNvi">
+                              <ref role="37wK5l" to="dxuu:~JComboBox.getItemCount()" resolve="getItemCount" />
+                            </node>
+                          </node>
+                          <node concept="3cmrfG" id="1DSb6cwyGrd" role="3uHU7w">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwyGSU" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwyGv2" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcS4" resolve="selected" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwyGSV" role="2OqNvi">
+                            <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                            <node concept="2OqwBi" id="1DSb6cwyH8G" role="37wK5m">
+                              <node concept="37vLTw" id="1DSb6cwyGU1" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwyH8H" role="2OqNvi">
+                                <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
                     <node concept="3clFbF" id="1DSb6cwpcU4" role="3cqZAp">
                       <node concept="2OqwBi" id="1DSb6cwpdQ_" role="3clFbG">
                         <node concept="37vLTw" id="1DSb6cwpd6$" role="2Oq$k0">

@@ -245,6 +245,59 @@
       </node>
       <node concept="15bAme" id="2yFW2a6XNsJ" role="15bAlL">
         <property role="15bAli" value="Po4Z58tnOF/changed" />
+        <node concept="2DRihI" id="1DSb6cwzY59" role="15bAlk">
+          <node concept="3oM_SD" id="1DSb6cwzY5b" role="1PaTwD">
+            <property role="3oM_SC" value="Langvis:" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5c" role="1PaTwD">
+            <property role="3oM_SC" value="Add" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5d" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5e" role="1PaTwD">
+            <property role="3oM_SC" value="filterable" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5f" role="1PaTwD">
+            <property role="3oM_SC" value="language" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5g" role="1PaTwD">
+            <property role="3oM_SC" value="dropdown" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5h" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5i" role="1PaTwD">
+            <property role="3oM_SC" value="Statistics," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5j" role="1PaTwD">
+            <property role="3oM_SC" value="retaining" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5k" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5l" role="1PaTwD">
+            <property role="3oM_SC" value="chosen" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5m" role="1PaTwD">
+            <property role="3oM_SC" value="language" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5n" role="1PaTwD">
+            <property role="3oM_SC" value="when" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5o" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5p" role="1PaTwD">
+            <property role="3oM_SC" value="filter" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5q" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cwzY5r" role="1PaTwD">
+            <property role="3oM_SC" value="cleared." />
+          </node>
+        </node>
         <node concept="2DRihI" id="1DSb6cwsp6k" role="15bAlk">
           <node concept="3oM_SD" id="1DSb6cwsp6m" role="1PaTwD">
             <property role="3oM_SC" value="Langvis:" />

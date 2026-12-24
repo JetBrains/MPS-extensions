@@ -8,6 +8,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- Langvis: Add a filterable language dropdown to Statistics, retaining the chosen language when the filter is cleared.
 - Langvis: Move language statistics into a Language Vis tool-window tab with a language selector and reloadable package totals.
 - LangVis previews and PNG exports now support large all-aspect diagrams beyond the IDE icon loader limit, while retaining bounded SVG complexity and external-resource restrictions.
 - LangVis attributes now appear as individually clickable stereotypes in concept and interface headers.

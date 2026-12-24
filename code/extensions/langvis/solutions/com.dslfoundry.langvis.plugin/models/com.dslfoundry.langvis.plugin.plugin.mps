@@ -13082,46 +13082,102 @@
                 <node concept="3clFbS" id="1DSb6cy6p_I" role="1bW5cS">
                   <node concept="9aQIb" id="1DSb6cy6p_J" role="3cqZAp">
                     <node concept="3clFbS" id="1DSb6cy6p_K" role="9aQI4">
-                      <node concept="3clFbJ" id="1DSb6cy6p_L" role="3cqZAp">
-                        <node concept="3fqX7Q" id="1DSb6cy6p_M" role="3clFbw">
-                          <node concept="1eOMI4" id="1DSb6cy6p_N" role="3fr31v">
-                            <node concept="2OqwBi" id="1DSb6cy6pAc" role="1eOMHV">
-                              <node concept="37vLTw" id="1DSb6cy6p_P" role="2Oq$k0">
+                      <node concept="3clFbJ" id="206T5HpIkiP" role="3cqZAp">
+                        <node concept="1Wc70l" id="206T5HpIkiQ" role="3clFbw">
+                          <node concept="3y3z36" id="206T5HpIkiR" role="3uHU7B">
+                            <node concept="37vLTw" id="206T5HpIkiS" role="3uHU7B">
+                              <ref role="3cqZAo" node="5kBF9y1$3TT" resolve="project" />
+                            </node>
+                            <node concept="10Nm6u" id="206T5HpIkiT" role="3uHU7w" />
+                          </node>
+                          <node concept="2OqwBi" id="206T5HpIG9d" role="3uHU7w">
+                            <node concept="37vLTw" id="206T5HpIG8s" role="2Oq$k0">
+                              <ref role="3cqZAo" node="5kBF9y1$3TT" resolve="project" />
+                            </node>
+                            <node concept="liA8E" id="206T5HpIG9e" role="2OqNvi">
+                              <ref role="37wK5l" to="1m72:~ComponentManager.isDisposed()" resolve="isDisposed" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbS" id="206T5HpIkiW" role="3clFbx">
+                          <node concept="3cpWs6" id="206T5HpIkiX" role="3cqZAp" />
+                        </node>
+                      </node>
+                      <node concept="3cpWs8" id="206T5HpIkiZ" role="3cqZAp">
+                        <node concept="3cpWsn" id="206T5HpIkiY" role="3cpWs9">
+                          <property role="TrG5h" value="tool" />
+                          <node concept="3uibUv" id="206T5HpIkj0" role="1tU5fm">
+                            <ref role="3uigEE" to="57ty:~MessagesViewTool" resolve="MessagesViewTool" />
+                          </node>
+                          <node concept="3K4zz7" id="206T5HpIkj8" role="33vP2m">
+                            <node concept="3clFbC" id="206T5HpIkj1" role="3K4Cdx">
+                              <node concept="37vLTw" id="206T5HpIkj2" role="3uHU7B">
                                 <ref role="3cqZAo" node="5kBF9y1$3TT" resolve="project" />
                               </node>
-                              <node concept="liA8E" id="1DSb6cy6pAd" role="2OqNvi">
-                                <ref role="37wK5l" to="1m72:~ComponentManager.isDisposed()" resolve="isDisposed" />
+                              <node concept="10Nm6u" id="206T5HpIkj3" role="3uHU7w" />
+                            </node>
+                            <node concept="10Nm6u" id="206T5HpIkj4" role="3K4E3e" />
+                            <node concept="2YIFZM" id="206T5HpIG8$" role="3K4GZi">
+                              <ref role="1Pybhc" to="57ty:~MessagesViewTool" resolve="MessagesViewTool" />
+                              <ref role="37wK5l" to="57ty:~MessagesViewTool.getInstance(jetbrains.mps.project.Project)" resolve="getInstance" />
+                              <node concept="2YIFZM" id="206T5HpIG9l" role="37wK5m">
+                                <ref role="1Pybhc" to="alof:~ProjectHelper" resolve="ProjectHelper" />
+                                <ref role="37wK5l" to="alof:~ProjectHelper.fromIdeaProject(com.intellij.openapi.project.Project)" resolve="fromIdeaProject" />
+                                <node concept="37vLTw" id="206T5HpIG9m" role="37wK5m">
+                                  <ref role="3cqZAo" node="5kBF9y1$3TT" resolve="project" />
+                                </node>
                               </node>
                             </node>
                           </node>
                         </node>
-                        <node concept="3clFbS" id="1DSb6cy6p_Q" role="3clFbx">
-                          <node concept="3clFbF" id="1DSb6cy6p_R" role="3cqZAp">
-                            <node concept="2OqwBi" id="1DSb6cy6pAv" role="3clFbG">
-                              <node concept="2YIFZM" id="1DSb6cy6p_T" role="2Oq$k0">
-                                <ref role="1Pybhc" to="57ty:~MessagesViewTool" resolve="MessagesViewTool" />
-                                <ref role="37wK5l" to="57ty:~MessagesViewTool.getInstance(jetbrains.mps.project.Project)" resolve="getInstance" />
-                                <node concept="2YIFZM" id="1DSb6cy6pAH" role="37wK5m">
-                                  <ref role="1Pybhc" to="alof:~ProjectHelper" resolve="ProjectHelper" />
-                                  <ref role="37wK5l" to="alof:~ProjectHelper.fromIdeaProject(com.intellij.openapi.project.Project)" resolve="fromIdeaProject" />
-                                  <node concept="37vLTw" id="1DSb6cy6pAI" role="37wK5m">
-                                    <ref role="3cqZAo" node="5kBF9y1$3TT" resolve="project" />
+                      </node>
+                      <node concept="3clFbJ" id="206T5HpIkj9" role="3cqZAp">
+                        <node concept="3y3z36" id="206T5HpIkja" role="3clFbw">
+                          <node concept="37vLTw" id="206T5HpIkjb" role="3uHU7B">
+                            <ref role="3cqZAo" node="206T5HpIkiY" resolve="tool" />
+                          </node>
+                          <node concept="10Nm6u" id="206T5HpIkjc" role="3uHU7w" />
+                        </node>
+                        <node concept="9aQIb" id="206T5HpIkjl" role="9aQIa">
+                          <node concept="3clFbS" id="206T5HpIkjm" role="9aQI4">
+                            <node concept="3clFbF" id="206T5HpIkjn" role="3cqZAp">
+                              <node concept="2OqwBi" id="206T5HpIGb5" role="3clFbG">
+                                <node concept="2YIFZM" id="206T5HpIG8P" role="2Oq$k0">
+                                  <ref role="1Pybhc" to="uzhr:~Logger" resolve="Logger" />
+                                  <ref role="37wK5l" to="uzhr:~Logger.getInstance(java.lang.Class)" resolve="getInstance" />
+                                  <node concept="3VsKOn" id="206T5HpIG8Q" role="37wK5m">
+                                    <ref role="3VsUkX" node="4LYtwg8GTh" resolve="SysUtils" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="206T5HpIGb6" role="2OqNvi">
+                                  <ref role="37wK5l" to="uzhr:~Logger.warn(java.lang.String)" resolve="warn" />
+                                  <node concept="37vLTw" id="206T5HpIGb7" role="37wK5m">
+                                    <ref role="3cqZAo" node="5kBF9y1$3TV" resolve="message" />
                                   </node>
                                 </node>
                               </node>
-                              <node concept="liA8E" id="1DSb6cy6pAw" role="2OqNvi">
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbS" id="206T5HpIkje" role="3clFbx">
+                          <node concept="3clFbF" id="206T5HpIkjf" role="3cqZAp">
+                            <node concept="2OqwBi" id="206T5HpIGbh" role="3clFbG">
+                              <node concept="37vLTw" id="206T5HpIG8X" role="2Oq$k0">
+                                <ref role="3cqZAo" node="206T5HpIkiY" resolve="tool" />
+                              </node>
+                              <node concept="liA8E" id="206T5HpIGbi" role="2OqNvi">
                                 <ref role="37wK5l" to="57ty:~MessagesViewTool.add(jetbrains.mps.messages.IMessage)" resolve="add" />
-                                <node concept="2ShNRf" id="1DSb6cy6pAx" role="37wK5m">
-                                  <node concept="1pGfFk" id="1DSb6cy6pAy" role="2ShVmc">
+                                <node concept="2ShNRf" id="206T5HpIGbn" role="37wK5m">
+                                  <node concept="1pGfFk" id="206T5HpIGbH" role="2ShVmc">
                                     <ref role="37wK5l" to="et5u:~Message.&lt;init&gt;(jetbrains.mps.messages.MessageKind,java.lang.String,java.lang.String)" resolve="Message" />
-                                    <node concept="Rm8GO" id="1DSb6cy6pAQ" role="37wK5m">
+                                    <node concept="Rm8GO" id="206T5HpIGbR" role="37wK5m">
                                       <ref role="1Px2BO" to="et5u:~MessageKind" resolve="MessageKind" />
                                       <ref role="Rm8GQ" to="et5u:~MessageKind.ERROR" resolve="ERROR" />
                                     </node>
-                                    <node concept="Xl_RD" id="1DSb6cy6pA$" role="37wK5m">
+                                    <node concept="Xl_RD" id="206T5HpIGbJ" role="37wK5m">
                                       <property role="Xl_RC" value="Language Visualization" />
                                     </node>
-                                    <node concept="37vLTw" id="1DSb6cy6pA_" role="37wK5m">
+                                    <node concept="37vLTw" id="206T5HpIGbK" role="37wK5m">
                                       <ref role="3cqZAo" node="5kBF9y1$3TV" resolve="message" />
                                     </node>
                                   </node>

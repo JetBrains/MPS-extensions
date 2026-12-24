@@ -6,19 +6,9 @@ LangVis visualizes MPS language structure, concept context, and module
 dependencies, and summarizes language statistics. Diagrams open in the
 **Language Vis** tool window and link back to their declarations in MPS.
 
-## Installation
-
-Install [LangVis from the JetBrains Marketplace](https://plugins.jetbrains.com/plugin/10689-com-dslfoundry-langvis),
-choosing a version compatible with your MPS installation. See the repository
-README for the MPS version used by the current sources and the maintenance
-branches for other versions.
-
 LangVis uses the MIT-licensed PlantUML library bundled with MPS-extensions
-and the MPS runtime. There is no separate PlantUML setup.
-
-For source builds, Gradle resolves the bundled dependencies automatically.
-Follow the [repository build guide](../../building.md); no manual renderer
-installation steps are needed.
+and the MPS runtime. The standard Gradle build resolves the bundled library
+automatically; no separate renderer setup is needed.
 
 ## Quick start
 

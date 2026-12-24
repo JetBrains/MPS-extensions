@@ -13,12 +13,12 @@ choosing a version compatible with your MPS installation. See the repository
 README for the MPS version used by the current sources and the maintenance
 branches for other versions.
 
-LangVis bundles the MIT-licensed PlantUML library and uses MPS's runtime.
-The Markdown plugin, a separate Oracle JDK, a PlantUML jar in your home
-directory, and `JAVA_HOME` configuration are not required. Graphviz may be
-needed for layouts that use it; make its `dot` executable available to MPS.
+LangVis uses the MIT-licensed PlantUML library bundled with MPS-extensions
+and the MPS runtime. There is no separate PlantUML setup.
 
-To build from source, follow the [repository build guide](../../building.md).
+For source builds, Gradle resolves the bundled dependencies automatically.
+Follow the [repository build guide](../../building.md); no manual renderer
+installation steps are needed.
 
 ## Quick start
 
@@ -306,8 +306,7 @@ by the integrated preview; exported MPS-specific hyperlinks are not ordinary
 web links.
 
 If a diagram is missing or fails to refresh, inspect the MPS Messages tool
-window. For Graphviz-related errors, check that `dot` is installed and visible
-to the MPS process. For a very large graph, reduce the query selection or
+window. For a very large graph, reduce the query selection or
 expansion depth and disable unnecessary aspect overlays.
 If a linked node was deleted or its model unloaded, reload the diagram to
 refresh its navigation targets.

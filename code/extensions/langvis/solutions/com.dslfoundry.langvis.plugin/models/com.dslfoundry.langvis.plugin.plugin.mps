@@ -12,6 +12,7 @@
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
+    <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <devkit ref="2677cb18-f558-4e33-bc38-a5139cee06dc(jetbrains.mps.devkit.language-design)" />
   </languages>
   <imports>
@@ -659,6 +660,11 @@
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
+      <concept id="4222318806802425298" name="jetbrains.mps.lang.core.structure.SuppressErrorsAnnotation" flags="ng" index="15s5l7">
+        <property id="8575328350543493365" name="message" index="huDt6" />
+        <property id="8575328350543493371" name="comment" index="huDt8" />
+        <property id="2423417345669755629" name="filter" index="1eyWvh" />
+      </concept>
       <concept id="709746936026466394" name="jetbrains.mps.lang.core.structure.ChildAttribute" flags="ng" index="3VBwX9">
         <property id="709746936026609031" name="linkId" index="3V$3ak" />
         <property id="709746936026609029" name="role_DebugInfo" index="3V$3am" />
@@ -750,49 +756,56 @@
       <property role="3TUv4t" value="false" />
       <node concept="3Tm6S6" id="6H8rSFQVJLm" role="1B3o_S" />
       <node concept="2hMVRd" id="6H8rSFQVW6A" role="1tU5fm">
-        <node concept="17QB3L" id="6H8rSFQVXXl" role="2hN53Y" />
+        <node concept="3bZ5Sz" id="1DSb6c$KYOq" role="2hN53Y" />
       </node>
       <node concept="2ShNRf" id="6H8rSFQYTKj" role="33vP2m">
         <node concept="2i4dXS" id="6H8rSFQZ2Q0" role="2ShVmc">
-          <node concept="17QB3L" id="6H8rSFQZ9iF" role="HW$YZ" />
-          <node concept="Xl_RD" id="6H8rSFR0lDZ" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.INamedConcept" />
+          <node concept="3bZ5Sz" id="1DSb6c$KYOr" role="HW$YZ" />
+          <node concept="35c_gC" id="1DSb6c$KYOs" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:h0TrEE$" resolve="INamedConcept" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFRdchd" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IResolveInfo" />
+          <node concept="35c_gC" id="1DSb6c$KYOt" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:hqLv6T6" resolve="IResolveInfo" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR9MLA" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IAntisuppressErrors" />
+          <node concept="35c_gC" id="1DSb6c$KYOu" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:U99cpalq9J" resolve="IAntisuppressErrors" />
+            <node concept="15s5l7" id="1DSb6c$RlMq" role="lGtFl">
+              <property role="1eyWvh" value="FLAVOUR_MESSAGE=&quot;Warning: IAntisuppressErrors is deprecated since build 2018.3 (use ISuppressErrors.suppress() to stop suppressing descendants)&quot;;" />
+              <property role="huDt6" value="Warning: IAntisuppressErrors is deprecated since build 2018.3 (use ISuppressErrors.suppress() to stop suppressing descendants)" />
+              <property role="huDt8" value="Recognize legacy traits in existing languages without invoking their deprecated behavior." />
+            </node>
           </node>
-          <node concept="Xl_RD" id="6H8rSFRbNSz" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.ICanSuppressErrors" />
+          <node concept="35c_gC" id="1DSb6c$KYOv" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:2WmWrdnSpX2" resolve="ICanSuppressErrors" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR1uAZ" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IType" />
+          <node concept="35c_gC" id="1DSb6c$KYOw" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:hYa1RjM" resolve="IType" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR1GTT" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IDontSubstituteByDefault" />
+          <node concept="35c_gC" id="1DSb6c$KYOx" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:1_TrU5E6oyb" resolve="IDontSubstituteByDefault" />
+            <node concept="15s5l7" id="1DSb6c$RlMr" role="lGtFl">
+              <property role="1eyWvh" value="FLAVOUR_MESSAGE=&quot;Warning: IDontSubstituteByDefault is deprecated since build 2018.3 (Create empty default substitute menu for the concept instead of implementing this interface concept)&quot;;" />
+              <property role="huDt6" value="Warning: IDontSubstituteByDefault is deprecated since build 2018.3 (Create empty default substitute menu for the concept instead of implementing this interface concept)" />
+              <property role="huDt8" value="Recognize legacy traits in existing languages without invoking their deprecated behavior." />
+            </node>
           </node>
-          <node concept="Xl_RD" id="6H8rSFRcBIx" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IContainer" />
+          <node concept="35c_gC" id="1DSb6c$KYOy" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:hWu5dyl" resolve="IContainer" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR2i1t" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IDeprecatable" />
+          <node concept="35c_gC" id="1DSb6c$KYOz" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:hOwnYed" resolve="IDeprecatable" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR2BFf" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IWrapper" />
+          <node concept="35c_gC" id="1DSb6c$KYO$" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:hLJPP0O" resolve="IWrapper" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFRdNgG" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.ImplementationContainer" />
+          <node concept="35c_gC" id="1DSb6c$KYO_" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:19gBtYEvilR" resolve="ImplementationContainer" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFReIoK" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.InterfacePart" />
+          <node concept="35c_gC" id="1DSb6c$KYOA" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:19gBtYEAf4C" resolve="InterfacePart" />
           </node>
-          <node concept="Xl_RD" id="6H8rSFR2Nl6" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.ScopeProvider" />
-          </node>
-          <node concept="Xl_RD" id="6H8rSFRfjP3" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.IStructureDeprecatable" />
+          <node concept="35c_gC" id="1DSb6c$KYOB" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
           </node>
         </node>
       </node>
@@ -877,13 +890,13 @@
       <property role="TrG5h" value="neverABox" />
       <node concept="3Tm6S6" id="4LYtwgnhKY" role="1B3o_S" />
       <node concept="2hMVRd" id="4LYtwgnnQy" role="1tU5fm">
-        <node concept="17QB3L" id="4LYtwgnqc5" role="2hN53Y" />
+        <node concept="3bZ5Sz" id="1DSb6c$KYOC" role="2hN53Y" />
       </node>
       <node concept="2ShNRf" id="4LYtwgnyo6" role="33vP2m">
         <node concept="2i4dXS" id="4LYtwgn_ut" role="2ShVmc">
-          <node concept="17QB3L" id="4LYtwgnCf4" role="HW$YZ" />
-          <node concept="Xl_RD" id="4LYtwgoTPt" role="HW$Y0">
-            <property role="Xl_RC" value="jetbrains.mps.lang.core.structure.BaseConcept" />
+          <node concept="3bZ5Sz" id="1DSb6c$KYOD" role="HW$YZ" />
+          <node concept="35c_gC" id="1DSb6c$KYOE" role="HW$Y0">
+            <ref role="35c_gD" to="tpck:gw2VY9q" resolve="BaseConcept" />
           </node>
         </node>
       </node>
@@ -1357,16 +1370,16 @@
                   <ref role="3cqZAo" node="4LYtwgnqc8" resolve="neverABox" />
                 </node>
                 <node concept="3JPx81" id="4LYtwgon2e" role="2OqNvi">
-                  <node concept="1rXfSq" id="4LYtwgon2f" role="25WWJ7">
-                    <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
-                    <node concept="1PxgMI" id="1DSb6cxMQu8" role="37wK5m">
-                      <node concept="37vLTw" id="1DSb6cxMQu9" role="1m5AlR">
+                  <node concept="2OqwBi" id="1DSb6c$KYOF" role="25WWJ7">
+                    <node concept="1PxgMI" id="1DSb6c$KYOG" role="2Oq$k0">
+                      <node concept="37vLTw" id="1DSb6c$KYOH" role="1m5AlR">
                         <ref role="3cqZAo" node="6H8rSFQVJLo" resolve="concept" />
                       </node>
-                      <node concept="chp4Y" id="1DSb6cxMQua" role="3oSUPX">
+                      <node concept="chp4Y" id="1DSb6c$KYOI" role="3oSUPX">
                         <ref role="cht4Q" to="tpce:h0PkWnZ" resolve="AbstractConceptDeclaration" />
                       </node>
                     </node>
+                    <node concept="1rGIog" id="1DSb6c$KYOJ" role="2OqNvi" />
                   </node>
                 </node>
               </node>
@@ -1411,16 +1424,16 @@
                 <ref role="3cqZAo" node="6H8rSFQVJLi" resolve="showAsAnnotation" />
               </node>
               <node concept="3JPx81" id="6H8rSFQWG9E" role="2OqNvi">
-                <node concept="1rXfSq" id="4LYtwfZDeH" role="25WWJ7">
-                  <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
-                  <node concept="1PxgMI" id="1DSb6cxMQub" role="37wK5m">
-                    <node concept="37vLTw" id="1DSb6cxMQuc" role="1m5AlR">
+                <node concept="2OqwBi" id="1DSb6c$KYOK" role="25WWJ7">
+                  <node concept="1PxgMI" id="1DSb6c$KYOL" role="2Oq$k0">
+                    <node concept="37vLTw" id="1DSb6c$KYOM" role="1m5AlR">
                       <ref role="3cqZAo" node="6H8rSFQVJLB" resolve="concept" />
                     </node>
-                    <node concept="chp4Y" id="1DSb6cxMQud" role="3oSUPX">
+                    <node concept="chp4Y" id="1DSb6c$KYON" role="3oSUPX">
                       <ref role="cht4Q" to="tpce:h0PkWnZ" resolve="AbstractConceptDeclaration" />
                     </node>
                   </node>
+                  <node concept="1rGIog" id="1DSb6c$KYOO" role="2OqNvi" />
                 </node>
               </node>
             </node>
@@ -2767,16 +2780,16 @@
               <ref role="3cqZAo" node="4LYtwgnqc8" resolve="neverABox" />
             </node>
             <node concept="3JPx81" id="5kBF9y1A5h3" role="2OqNvi">
-              <node concept="1rXfSq" id="5kBF9y1A5h4" role="25WWJ7">
-                <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
-                <node concept="1PxgMI" id="1DSb6cxMQun" role="37wK5m">
-                  <node concept="37vLTw" id="1DSb6cxMQuo" role="1m5AlR">
+              <node concept="2OqwBi" id="1DSb6c$Mu4r" role="25WWJ7">
+                <node concept="1PxgMI" id="1DSb6c$Mu4s" role="2Oq$k0">
+                  <node concept="37vLTw" id="1DSb6c$Mu4t" role="1m5AlR">
                     <ref role="3cqZAo" node="75V$0rwl04a" resolve="node" />
                   </node>
-                  <node concept="chp4Y" id="1DSb6cxMQup" role="3oSUPX">
+                  <node concept="chp4Y" id="1DSb6c$Mu4u" role="3oSUPX">
                     <ref role="cht4Q" to="tpce:h0PkWnZ" resolve="AbstractConceptDeclaration" />
                   </node>
                 </node>
+                <node concept="1rGIog" id="1DSb6c$Mu4v" role="2OqNvi" />
               </node>
             </node>
           </node>

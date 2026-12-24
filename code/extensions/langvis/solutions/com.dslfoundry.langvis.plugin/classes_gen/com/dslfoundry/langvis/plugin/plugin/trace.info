@@ -3625,8 +3625,8 @@
       <node id="230654785337840898" at="82,5,83,17" concept="11" />
       <node id="6471623786246373872" at="86,45,87,58" concept="10" />
       <node id="6471623786246410388" at="87,58,88,220" concept="11" />
-      <node id="7730551403020483676" at="91,43,92,166" concept="11" />
-      <node id="7730551403020483691" at="95,50,96,158" concept="11" />
+      <node id="7730551403020483676" at="91,43,92,185" concept="11" />
+      <node id="7730551403020483691" at="95,50,96,177" concept="11" />
       <node id="86124574280962519" at="100,120,101,151" concept="4" />
       <node id="5053442599284213613" at="102,5,103,41" concept="4" />
       <node id="1907323246483525311" at="106,220,107,90" concept="10" />
@@ -3676,7 +3676,7 @@
       <node id="1907323246484817527" at="185,7,186,48" concept="4" />
       <node id="7730551403027159663" at="186,48,187,32" concept="4" />
       <node id="7730551403026998351" at="189,23,190,19" concept="4" />
-      <node id="6136062788324346992" at="198,127,199,13" concept="11" />
+      <node id="6136062788324346992" at="198,146,199,13" concept="11" />
       <node id="8177287907629072670" at="201,61,202,13" concept="11" />
       <node id="2255144609597526915" at="204,49,205,13" concept="11" />
       <node id="8177287907629072671" at="206,5,207,57" concept="4" />
@@ -3877,36 +3877,47 @@
       <node id="1907323246492381140" at="665,5,666,96" concept="10" />
       <node id="1907323246492381150" at="666,96,667,65" concept="11" />
       <node id="1907323246492381167" at="669,70,670,158" concept="11" />
-      <node id="7730551403019411418" at="674,0,675,0" concept="14" trace="InterfaceConceptDeclaration$CG" />
-      <node id="7730551403019411418" at="675,0,676,0" concept="14" trace="ConceptDeclaration$gH" />
-      <node id="7730551403019411418" at="676,0,677,0" concept="14" trace="BaseConcept$gP" />
-      <node id="7730551403019411418" at="677,0,678,0" concept="14" trace="AbstractConceptDeclaration$KA" />
-      <node id="7730551403019411418" at="678,0,679,0" concept="14" trace="InterfaceConceptReference$O4" />
-      <node id="7730551403019411418" at="679,0,680,0" concept="14" trace="INamedConcept$Kd" />
-      <node id="7730551403019411418" at="680,0,681,0" concept="14" trace="ConceptEditorDeclaration$BH" />
-      <node id="7730551403019411418" at="681,0,682,0" concept="14" trace="ConceptBehavior$2" />
-      <node id="7730551403019411418" at="682,0,683,0" concept="14" trace="ConceptMethodDeclaration$N0" />
-      <node id="7730551403019411418" at="683,0,684,0" concept="14" trace="ConceptConstraints$Yt" />
-      <node id="7730551403019411418" at="684,0,685,0" concept="14" trace="DocumentedNodeAnnotation$C3" />
-      <node id="7730551403019411418" at="685,0,686,0" concept="14" trace="LinkDeclaration$1p" />
-      <node id="7730551403019411418" at="686,0,687,0" concept="14" trace="PropertyDeclaration$1S" />
-      <node id="7730551403019411418" at="690,0,691,0" concept="14" trace="extends$nawU" />
-      <node id="7730551403019411418" at="691,0,692,0" concept="14" trace="intfc$zM4e" />
-      <node id="7730551403019411418" at="692,0,693,0" concept="14" trace="extends$_Isg" />
-      <node id="7730551403019411418" at="693,0,694,0" concept="14" trace="implements$u_P2" />
-      <node id="7730551403019411418" at="694,0,695,0" concept="14" trace="propertyDeclaration$YUgg" />
-      <node id="7730551403019411418" at="695,0,696,0" concept="14" trace="target$m40F" />
-      <node id="7730551403019411418" at="696,0,697,0" concept="14" trace="linkDeclaration$YU1f" />
-      <node id="7730551403019411418" at="697,0,698,0" concept="14" trace="conceptDeclaration$HJmJ" />
-      <node id="7730551403019411418" at="698,0,699,0" concept="14" trace="concept$u6dL" />
-      <node id="7730551403019411418" at="699,0,700,0" concept="14" trace="concept$EVpZ" />
-      <node id="7730551403019411418" at="700,0,701,0" concept="14" trace="dataType$5j5Y" />
-      <node id="7730551403019411418" at="704,0,705,0" concept="14" trace="rootable$_9pz" />
-      <node id="7730551403019411418" at="705,0,706,0" concept="14" trace="metaClass$PeKc" />
-      <node id="7730551403019411418" at="706,0,707,0" concept="14" trace="sourceCardinality$cxYK" />
-      <node id="7730551403019411418" at="707,0,708,0" concept="14" trace="role$Nsjf" />
-      <node id="7730551403019411418" at="708,0,709,0" concept="14" trace="name$MnvL" />
-      <node id="7730551403019411418" at="709,0,710,0" concept="14" trace="text$W7yf" />
+      <node id="7730551403019411418" at="674,0,675,0" concept="14" trace="INamedConcept$Kd" />
+      <node id="7730551403019411418" at="675,0,676,0" concept="14" trace="IResolveInfo$$k" />
+      <node id="7730551403019411418" at="676,0,677,0" concept="14" trace="IAntisuppressErrors$MM" />
+      <node id="7730551403019411418" at="677,0,678,0" concept="14" trace="ICanSuppressErrors$q8" />
+      <node id="7730551403019411418" at="678,0,679,0" concept="14" trace="IType$a9" />
+      <node id="7730551403019411418" at="679,0,680,0" concept="14" trace="IDontSubstituteByDefault$GY" />
+      <node id="7730551403019411418" at="680,0,681,0" concept="14" trace="IContainer$t_" />
+      <node id="7730551403019411418" at="681,0,682,0" concept="14" trace="IDeprecatable$2W" />
+      <node id="7730551403019411418" at="682,0,683,0" concept="14" trace="IWrapper$YF" />
+      <node id="7730551403019411418" at="683,0,684,0" concept="14" trace="ImplementationContainer$bk" />
+      <node id="7730551403019411418" at="684,0,685,0" concept="14" trace="InterfacePart$Y$" />
+      <node id="7730551403019411418" at="685,0,686,0" concept="14" trace="ScopeProvider$aq" />
+      <node id="7730551403019411418" at="686,0,687,0" concept="14" trace="BaseConcept$gP" />
+      <node id="7730551403019411418" at="687,0,688,0" concept="14" trace="InterfaceConceptDeclaration$CG" />
+      <node id="7730551403019411418" at="688,0,689,0" concept="14" trace="ConceptDeclaration$gH" />
+      <node id="7730551403019411418" at="689,0,690,0" concept="14" trace="AbstractConceptDeclaration$KA" />
+      <node id="7730551403019411418" at="690,0,691,0" concept="14" trace="InterfaceConceptReference$O4" />
+      <node id="7730551403019411418" at="691,0,692,0" concept="14" trace="ConceptEditorDeclaration$BH" />
+      <node id="7730551403019411418" at="692,0,693,0" concept="14" trace="ConceptBehavior$2" />
+      <node id="7730551403019411418" at="693,0,694,0" concept="14" trace="ConceptMethodDeclaration$N0" />
+      <node id="7730551403019411418" at="694,0,695,0" concept="14" trace="ConceptConstraints$Yt" />
+      <node id="7730551403019411418" at="695,0,696,0" concept="14" trace="DocumentedNodeAnnotation$C3" />
+      <node id="7730551403019411418" at="696,0,697,0" concept="14" trace="LinkDeclaration$1p" />
+      <node id="7730551403019411418" at="697,0,698,0" concept="14" trace="PropertyDeclaration$1S" />
+      <node id="7730551403019411418" at="701,0,702,0" concept="14" trace="extends$nawU" />
+      <node id="7730551403019411418" at="702,0,703,0" concept="14" trace="intfc$zM4e" />
+      <node id="7730551403019411418" at="703,0,704,0" concept="14" trace="extends$_Isg" />
+      <node id="7730551403019411418" at="704,0,705,0" concept="14" trace="implements$u_P2" />
+      <node id="7730551403019411418" at="705,0,706,0" concept="14" trace="propertyDeclaration$YUgg" />
+      <node id="7730551403019411418" at="706,0,707,0" concept="14" trace="target$m40F" />
+      <node id="7730551403019411418" at="707,0,708,0" concept="14" trace="linkDeclaration$YU1f" />
+      <node id="7730551403019411418" at="708,0,709,0" concept="14" trace="conceptDeclaration$HJmJ" />
+      <node id="7730551403019411418" at="709,0,710,0" concept="14" trace="concept$u6dL" />
+      <node id="7730551403019411418" at="710,0,711,0" concept="14" trace="concept$EVpZ" />
+      <node id="7730551403019411418" at="711,0,712,0" concept="14" trace="dataType$5j5Y" />
+      <node id="7730551403019411418" at="715,0,716,0" concept="14" trace="rootable$_9pz" />
+      <node id="7730551403019411418" at="716,0,717,0" concept="14" trace="metaClass$PeKc" />
+      <node id="7730551403019411418" at="717,0,718,0" concept="14" trace="sourceCardinality$cxYK" />
+      <node id="7730551403019411418" at="718,0,719,0" concept="14" trace="role$Nsjf" />
+      <node id="7730551403019411418" at="719,0,720,0" concept="14" trace="name$MnvL" />
+      <node id="7730551403019411418" at="720,0,721,0" concept="14" trace="text$W7yf" />
       <node id="86124574272504197" at="63,0,66,0" concept="9" trace="getName#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
       <node id="230654785337860108" at="71,33,74,9" concept="8" />
       <node id="230654785338810267" at="77,33,80,9" concept="8" />
@@ -4079,8 +4090,8 @@
       <scope id="86124574272504200" at="63,34,64,75" />
       <scope id="230654785337860110" at="72,91,73,187" />
       <scope id="230654785338810271" at="78,82,79,357" />
-      <scope id="7730551403020483675" at="91,43,92,166" />
-      <scope id="7730551403020483690" at="95,50,96,158" />
+      <scope id="7730551403020483675" at="91,43,92,185" />
+      <scope id="7730551403020483690" at="95,50,96,177" />
       <scope id="86124574280962518" at="100,120,101,151" />
       <scope id="86124574282863919" at="122,30,123,50" />
       <scope id="6818449504269543537" at="134,75,135,46" />
@@ -4089,7 +4100,7 @@
       <scope id="5053442599268638972" at="164,116,165,23" />
       <scope id="5053442599268314755" at="176,113,177,23" />
       <scope id="7730551403026994079" at="189,23,190,19" />
-      <scope id="6136062788324346991" at="198,127,199,13" />
+      <scope id="6136062788324346991" at="198,146,199,13" />
       <scope id="8177287907629072669" at="201,61,202,13" />
       <scope id="2255144609597526914" at="204,49,205,13" />
       <scope id="8177287907629072685" at="212,77,213,97" />
@@ -4645,10 +4656,10 @@
         <var name="outgoing" id="8120955597758029183" />
         <var name="usedLanguages" id="8120955597758029189" />
       </scope>
-      <unit id="7730551403019411418" at="703,0,711,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$PROPS" />
-      <unit id="7730551403019411418" at="689,0,702,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$LINKS" />
-      <unit id="7730551403019411418" at="673,0,688,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$CONCEPTS" />
-      <unit id="7730551403019411418" at="46,0,712,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer" />
+      <unit id="7730551403019411418" at="714,0,722,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$PROPS" />
+      <unit id="7730551403019411418" at="700,0,713,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$LINKS" />
+      <unit id="7730551403019411418" at="673,0,699,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer$CONCEPTS" />
+      <unit id="7730551403019411418" at="46,0,723,0" name="com.dslfoundry.langvis.plugin.plugin.PlantUMLRenderer" />
     </file>
   </root>
   <root nodeRef="r:d92c6c4c-23fa-4276-9826-db386386bf87(com.dslfoundry.langvis.plugin.plugin)/8120955597757948766">

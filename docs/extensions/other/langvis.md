@@ -73,7 +73,9 @@ Press **Apply / Reload**, or the toolbar refresh icon, after changing settings.
 Use the visible **Snapshot...** button, or right-click the diagram preview and
 choose **Export snapshot...**, to save the
 current diagram as SVG or PNG. SVG preserves the vector output; PNG is rendered
-at the current zoom and capped at 16 million pixels.
+directly from the SVG at four times its native width and height, independently of
+preview zoom and display scaling. Large PNG exports are proportionally reduced
+to stay within 16 million pixels.
 
 Zoom re-renders the retained SVG at the selected scale rather than magnifying a
 bitmap. It does not rerun PlantUML. Refresh regenerates the diagram from the

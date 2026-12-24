@@ -10467,37 +10467,14 @@
         </node>
         <node concept="3cpWs8" id="72NrxrDpsby" role="3cqZAp">
           <node concept="3cpWsn" id="72NrxrDpsbx" role="3cpWs9">
-            <property role="TrG5h" value="settingsScroller" />
-            <node concept="3uibUv" id="72NrxrDpsbz" role="1tU5fm">
-              <ref role="3uigEE" to="dxuu:~JScrollPane" resolve="JScrollPane" />
+            <property role="TrG5h" value="settingsContainer" />
+            <node concept="3uibUv" id="1DSb6cynB_R" role="1tU5fm">
+              <ref role="3uigEE" to="dxuu:~JPanel" resolve="JPanel" />
             </node>
-            <node concept="2ShNRf" id="72NrxrDpsE2" role="33vP2m">
-              <node concept="1pGfFk" id="72NrxrDpsEq" role="2ShVmc">
-                <ref role="37wK5l" to="dxuu:~JScrollPane.&lt;init&gt;(java.awt.Component)" resolve="JScrollPane" />
-                <node concept="2OqwBi" id="72NrxrDpsEr" role="37wK5m">
-                  <node concept="2WthIp" id="72NrxrDqhMh" role="2Oq$k0" />
-                  <node concept="2BZ7hE" id="72NrxrDqhMi" role="2OqNvi">
-                    <ref role="2WH_rO" node="72NrxrD6ZAW" resolve="settingsPanel" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="72NrxrDpsbH" role="3cqZAp">
-          <node concept="2OqwBi" id="72NrxrDpt1E" role="3clFbG">
-            <node concept="2OqwBi" id="72NrxrDpsWy" role="2Oq$k0">
-              <node concept="37vLTw" id="72NrxrDpsEG" role="2Oq$k0">
-                <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsScroller" />
-              </node>
-              <node concept="liA8E" id="72NrxrDpsWz" role="2OqNvi">
-                <ref role="37wK5l" to="dxuu:~JScrollPane.getVerticalScrollBar()" resolve="getVerticalScrollBar" />
-              </node>
-            </node>
-            <node concept="liA8E" id="72NrxrDpt1F" role="2OqNvi">
-              <ref role="37wK5l" to="dxuu:~JScrollBar.setUnitIncrement(int)" resolve="setUnitIncrement" />
-              <node concept="3cmrfG" id="72NrxrDpt1G" role="37wK5m">
-                <property role="3cmrfH" value="16" />
+            <node concept="2OqwBi" id="1DSb6cynB_S" role="33vP2m">
+              <node concept="2WthIp" id="1DSb6cynB_T" role="2Oq$k0" />
+              <node concept="2BZ7hE" id="1DSb6cynB_U" role="2OqNvi">
+                <ref role="2WH_rO" node="72NrxrD6ZAW" resolve="settingsPanel" />
               </node>
             </node>
           </node>
@@ -10528,7 +10505,7 @@
             <node concept="liA8E" id="72NrxrDpsX3" role="2OqNvi">
               <ref role="37wK5l" to="z60i:~Container.add(java.awt.Component,java.lang.Object)" resolve="add" />
               <node concept="37vLTw" id="72NrxrDpsX4" role="37wK5m">
-                <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsScroller" />
+                <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsContainer" />
               </node>
               <node concept="10M0yZ" id="72NrxrDpt1H" role="37wK5m">
                 <ref role="1PxDUh" to="z60i:~BorderLayout" resolve="BorderLayout" />
@@ -10628,7 +10605,7 @@
         <node concept="3clFbF" id="1DSb6cuUAZg" role="3cqZAp">
           <node concept="2OqwBi" id="1DSb6cuUBjL" role="3clFbG">
             <node concept="37vLTw" id="1DSb6cuUB0u" role="2Oq$k0">
-              <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsScroller" />
+              <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsContainer" />
             </node>
             <node concept="liA8E" id="1DSb6cuUBjM" role="2OqNvi">
               <ref role="37wK5l" to="dxuu:~JComponent.setVisible(boolean)" resolve="setVisible" />
@@ -10705,7 +10682,7 @@
                                   <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
                                   <ref role="37wK5l" to="wyt6:~Math.min(int,int)" resolve="min" />
                                   <node concept="3cmrfG" id="1DSb6cuUBmO" role="37wK5m">
-                                    <property role="3cmrfH" value="180" />
+                                    <property role="3cmrfH" value="420" />
                                   </node>
                                   <node concept="FJ1c_" id="1DSb6cuUBmP" role="37wK5m">
                                     <node concept="2OqwBi" id="1DSb6cuURZH" role="3uHU7B">
@@ -10720,7 +10697,7 @@
                                       </node>
                                     </node>
                                     <node concept="3cmrfG" id="1DSb6cuUBmU" role="3uHU7w">
-                                      <property role="3cmrfH" value="3" />
+                                      <property role="3cmrfH" value="2" />
                                     </node>
                                   </node>
                                 </node>
@@ -10730,7 +10707,7 @@
                           <node concept="3clFbF" id="1DSb6cuUBl4" role="3cqZAp">
                             <node concept="2OqwBi" id="1DSb6cuUBng" role="3clFbG">
                               <node concept="37vLTw" id="1DSb6cuUBmb" role="2Oq$k0">
-                                <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsScroller" />
+                                <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsContainer" />
                               </node>
                               <node concept="liA8E" id="1DSb6cuUBnh" role="2OqNvi">
                                 <ref role="37wK5l" to="dxuu:~JComponent.setPreferredSize(java.awt.Dimension)" resolve="setPreferredSize" />
@@ -10740,28 +10717,8 @@
                                     <node concept="3cmrfG" id="1DSb6cuUBp5" role="37wK5m">
                                       <property role="3cmrfH" value="0" />
                                     </node>
-                                    <node concept="2YIFZM" id="1DSb6cuUBpu" role="37wK5m">
-                                      <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
-                                      <ref role="37wK5l" to="wyt6:~Math.min(int,int)" resolve="min" />
-                                      <node concept="37vLTw" id="1DSb6cuUBpv" role="37wK5m">
-                                        <ref role="3cqZAo" node="1DSb6cuUBkS" resolve="maximumHeight" />
-                                      </node>
-                                      <node concept="2OqwBi" id="1DSb6cuUBpw" role="37wK5m">
-                                        <node concept="2OqwBi" id="1DSb6cuUS02" role="2Oq$k0">
-                                          <node concept="2OqwBi" id="1DSb6cuUBpy" role="2Oq$k0">
-                                            <node concept="2WthIp" id="1DSb6cuVfxg" role="2Oq$k0" />
-                                            <node concept="2BZ7hE" id="1DSb6cuVfxh" role="2OqNvi">
-                                              <ref role="2WH_rO" node="72NrxrD6ZAW" resolve="settingsPanel" />
-                                            </node>
-                                          </node>
-                                          <node concept="liA8E" id="1DSb6cuUS03" role="2OqNvi">
-                                            <ref role="37wK5l" to="dxuu:~JComponent.getPreferredSize()" resolve="getPreferredSize" />
-                                          </node>
-                                        </node>
-                                        <node concept="2OwXpG" id="1DSb6cuUBp_" role="2OqNvi">
-                                          <ref role="2Oxat5" to="z60i:~Dimension.height" resolve="height" />
-                                        </node>
-                                      </node>
+                                    <node concept="37vLTw" id="1DSb6cynBA3" role="37wK5m">
+                                      <ref role="3cqZAo" node="1DSb6cuUBkS" resolve="maximumHeight" />
                                     </node>
                                   </node>
                                 </node>
@@ -10773,7 +10730,7 @@
                       <node concept="3clFbF" id="1DSb6cuUBlg" role="3cqZAp">
                         <node concept="2OqwBi" id="1DSb6cuUBnT" role="3clFbG">
                           <node concept="37vLTw" id="1DSb6cuUBmw" role="2Oq$k0">
-                            <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsScroller" />
+                            <ref role="3cqZAo" node="72NrxrDpsbx" resolve="settingsContainer" />
                           </node>
                           <node concept="liA8E" id="1DSb6cuUBnU" role="2OqNvi">
                             <ref role="37wK5l" to="dxuu:~JComponent.setVisible(boolean)" resolve="setVisible" />
@@ -19849,11 +19806,45 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="1DSb6cyqkEf" role="3cqZAp">
+          <node concept="3cpWsn" id="1DSb6cyqkEe" role="3cpWs9">
+            <property role="TrG5h" value="optionsScroller" />
+            <node concept="3uibUv" id="1DSb6cyqkEg" role="1tU5fm">
+              <ref role="3uigEE" to="dxuu:~JScrollPane" resolve="JScrollPane" />
+            </node>
+            <node concept="2ShNRf" id="1DSb6cyqkEv" role="33vP2m">
+              <node concept="1pGfFk" id="1DSb6cyqkYG" role="2ShVmc">
+                <ref role="37wK5l" to="dxuu:~JScrollPane.&lt;init&gt;(java.awt.Component)" resolve="JScrollPane" />
+                <node concept="37vLTw" id="1DSb6cyqkYH" role="37wK5m">
+                  <ref role="3cqZAo" node="1DSb6cveJpm" resolve="options" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1DSb6cyqkEj" role="3cqZAp">
+          <node concept="2OqwBi" id="1DSb6cyqkZK" role="3clFbG">
+            <node concept="2OqwBi" id="1DSb6cyqkZa" role="2Oq$k0">
+              <node concept="37vLTw" id="1DSb6cyqkYR" role="2Oq$k0">
+                <ref role="3cqZAo" node="1DSb6cyqkEe" resolve="optionsScroller" />
+              </node>
+              <node concept="liA8E" id="1DSb6cyqkZb" role="2OqNvi">
+                <ref role="37wK5l" to="dxuu:~JScrollPane.getVerticalScrollBar()" resolve="getVerticalScrollBar" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1DSb6cyqkZL" role="2OqNvi">
+              <ref role="37wK5l" to="dxuu:~JScrollBar.setUnitIncrement(int)" resolve="setUnitIncrement" />
+              <node concept="3cmrfG" id="1DSb6cyqkZM" role="37wK5m">
+                <property role="3cmrfH" value="16" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="1DSb6cveJpx" role="3cqZAp">
           <node concept="1rXfSq" id="1DSb6cveJpy" role="3clFbG">
             <ref role="37wK5l" to="z60i:~Container.add(java.awt.Component,java.lang.Object)" resolve="add" />
-            <node concept="37vLTw" id="1DSb6cveJpz" role="37wK5m">
-              <ref role="3cqZAo" node="1DSb6cveJpm" resolve="options" />
+            <node concept="37vLTw" id="1DSb6cyqsVK" role="37wK5m">
+              <ref role="3cqZAo" node="1DSb6cyqkEe" resolve="optionsScroller" />
             </node>
             <node concept="10M0yZ" id="1DSb6cveMRE" role="37wK5m">
               <ref role="1PxDUh" to="z60i:~BorderLayout" resolve="BorderLayout" />
@@ -21182,11 +21173,45 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="1DSb6cypvod" role="3cqZAp">
+          <node concept="3cpWsn" id="1DSb6cypvoc" role="3cpWs9">
+            <property role="TrG5h" value="optionsScroller" />
+            <node concept="3uibUv" id="1DSb6cypvoe" role="1tU5fm">
+              <ref role="3uigEE" to="dxuu:~JScrollPane" resolve="JScrollPane" />
+            </node>
+            <node concept="2ShNRf" id="1DSb6cypvot" role="33vP2m">
+              <node concept="1pGfFk" id="1DSb6cypvJA" role="2ShVmc">
+                <ref role="37wK5l" to="dxuu:~JScrollPane.&lt;init&gt;(java.awt.Component)" resolve="JScrollPane" />
+                <node concept="37vLTw" id="1DSb6cypvJB" role="37wK5m">
+                  <ref role="3cqZAo" node="72NrxrDfKH3" resolve="tabs" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1DSb6cypvoh" role="3cqZAp">
+          <node concept="2OqwBi" id="1DSb6cypvK$" role="3clFbG">
+            <node concept="2OqwBi" id="1DSb6cypvK4" role="2Oq$k0">
+              <node concept="37vLTw" id="1DSb6cypvJL" role="2Oq$k0">
+                <ref role="3cqZAo" node="1DSb6cypvoc" resolve="optionsScroller" />
+              </node>
+              <node concept="liA8E" id="1DSb6cypvK5" role="2OqNvi">
+                <ref role="37wK5l" to="dxuu:~JScrollPane.getVerticalScrollBar()" resolve="getVerticalScrollBar" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1DSb6cypvK_" role="2OqNvi">
+              <ref role="37wK5l" to="dxuu:~JScrollBar.setUnitIncrement(int)" resolve="setUnitIncrement" />
+              <node concept="3cmrfG" id="1DSb6cypvKA" role="37wK5m">
+                <property role="3cmrfH" value="16" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="72NrxrDfKJB" role="3cqZAp">
           <node concept="1rXfSq" id="72NrxrDfKJC" role="3clFbG">
             <ref role="37wK5l" to="z60i:~Container.add(java.awt.Component,java.lang.Object)" resolve="add" />
-            <node concept="37vLTw" id="72NrxrDfKJD" role="37wK5m">
-              <ref role="3cqZAo" node="72NrxrDfKH3" resolve="tabs" />
+            <node concept="37vLTw" id="1DSb6cypUgD" role="37wK5m">
+              <ref role="3cqZAo" node="1DSb6cypvoc" resolve="optionsScroller" />
             </node>
             <node concept="10M0yZ" id="72NrxrDfOO7" role="37wK5m">
               <ref role="1PxDUh" to="z60i:~BorderLayout" resolve="BorderLayout" />

@@ -8,6 +8,7 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- LangVis: make expanded diagram settings taller and keep action buttons visible while scrolling.
 - LangVis serializes diagram rendering and discards superseded requests to prevent overlapping output writes and stale previews.
 - LangVis now offers visual concept queries with All/Any, negation, hierarchy/member/aspect predicates, match explanations, exclusions, and seed selection independent of diagram expansion.
 - Langvis: Add a filterable language dropdown to Statistics, retaining the chosen language when the filter is cleared.

@@ -73,6 +73,10 @@ Use the Query table's **Use** checkboxes for selection.
 
 ## Structure settings
 
+Expanding **Settings** gives the controls more vertical space. **Apply / Reload**
+and **Reset filter** stay at the top while the options scroll underneath them.
+Hide Settings again to give that space back to the diagram.
+
 The scrollable settings have four tabs: **Query**, **Display**, **Expansion**,
 and **Aspects**. These control different stages:
 

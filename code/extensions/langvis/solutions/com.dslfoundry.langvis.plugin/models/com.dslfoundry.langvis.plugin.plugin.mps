@@ -14950,8 +14950,25 @@
             <node concept="3uibUv" id="1DSb6cu_yMl" role="1tU5fm">
               <ref role="3uigEE" to="l5y2:~ScaleContext" resolve="ScaleContext" />
             </node>
-            <node concept="1rXfSq" id="1DSb6cu_yMm" role="33vP2m">
-              <ref role="37wK5l" node="5kBF9y1$Bvw" resolve="getRenderScaleContext" />
+            <node concept="2OqwBi" id="1DSb6cuZdbK" role="33vP2m">
+              <node concept="1rXfSq" id="1DSb6cuZdaj" role="2Oq$k0">
+                <ref role="37wK5l" node="5kBF9y1$Bvw" resolve="getRenderScaleContext" />
+              </node>
+              <node concept="liA8E" id="1DSb6cuZdbL" role="2OqNvi">
+                <ref role="37wK5l" to="l5y2:~ScaleContext.copyWithScale(com.intellij.ui.scale.Scale)" resolve="copyWithScale" />
+                <node concept="2OqwBi" id="1DSb6cuZdc8" role="37wK5m">
+                  <node concept="Rm8GO" id="1DSb6cuZdbR" role="2Oq$k0">
+                    <ref role="1Px2BO" to="l5y2:~ScaleType" resolve="ScaleType" />
+                    <ref role="Rm8GQ" to="l5y2:~ScaleType.USR_SCALE" resolve="USR_SCALE" />
+                  </node>
+                  <node concept="liA8E" id="1DSb6cuZdc9" role="2OqNvi">
+                    <ref role="37wK5l" to="l5y2:~ScaleType.of(double)" resolve="of" />
+                    <node concept="3b6qkQ" id="1DSb6cuZdca" role="37wK5m">
+                      <property role="$nhwW" value="1.0" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -15293,11 +15310,18 @@
                     <node concept="37vLTw" id="1DSb6cu_yNQ" role="37vLTJ">
                       <ref role="3cqZAo" node="1DSb6cu_yNf" resolve="icon" />
                     </node>
-                    <node concept="2ShNRf" id="1DSb6cu_yY_" role="37vLTx">
-                      <node concept="1pGfFk" id="1DSb6cu_yYN" role="2ShVmc">
+                    <node concept="2ShNRf" id="1DSb6cuWf8h" role="37vLTx">
+                      <node concept="1pGfFk" id="1DSb6cuWf8x" role="2ShVmc">
                         <ref role="37wK5l" to="g1qu:~JBImageIcon.&lt;init&gt;(java.awt.Image)" resolve="JBImageIcon" />
-                        <node concept="37vLTw" id="1DSb6cu_yYO" role="37wK5m">
-                          <ref role="3cqZAo" node="1DSb6cu_yNE" resolve="image" />
+                        <node concept="2YIFZM" id="1DSb6cuWf8C" role="37wK5m">
+                          <ref role="1Pybhc" to="g1qu:~ImageUtil" resolve="ImageUtil" />
+                          <ref role="37wK5l" to="g1qu:~ImageUtil.ensureHiDPI(java.awt.Image,com.intellij.ui.scale.ScaleContext)" resolve="ensureHiDPI" />
+                          <node concept="37vLTw" id="1DSb6cuWf8D" role="37wK5m">
+                            <ref role="3cqZAo" node="1DSb6cu_yNE" resolve="image" />
+                          </node>
+                          <node concept="37vLTw" id="1DSb6cuWf8E" role="37wK5m">
+                            <ref role="3cqZAo" node="1DSb6cu_yMj" resolve="scaleContext" />
+                          </node>
                         </node>
                       </node>
                     </node>

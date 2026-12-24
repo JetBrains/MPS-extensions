@@ -49,6 +49,8 @@ When visualizing the structure, a tool window automatically opens on the side.
 The compact bottom row keeps **Settings** and **Snapshot...** visible. Settings
 start collapsed to leave room for the diagram; click **Settings** to expand or
 hide the scrollable controls for either diagram type.
+Apply/reload and reset actions are at the top of the settings. Checkbox groups
+keep their natural spacing rather than stretching across the panel.
 
 Structure settings appear in three tabs. The **Display** tab contains:
 

@@ -82,6 +82,7 @@
         <child id="1068498886297" name="rValue" index="37vLTx" />
         <child id="1068498886295" name="lValue" index="37vLTJ" />
       </concept>
+      <concept id="1153417849900" name="jetbrains.mps.baseLanguage.structure.GreaterThanOrEqualsExpression" flags="nn" index="2d3UOw" />
       <concept id="1153422305557" name="jetbrains.mps.baseLanguage.structure.LessThanOrEqualsExpression" flags="nn" index="2dkUwp" />
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="1179360813171" name="jetbrains.mps.baseLanguage.structure.HexIntegerLiteral" flags="nn" index="2nou5x">
@@ -251,6 +252,7 @@
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
+      <concept id="1171903607971" name="jetbrains.mps.baseLanguage.structure.WildCardType" flags="in" index="3qTvmN" />
       <concept id="1171903916106" name="jetbrains.mps.baseLanguage.structure.UpperBoundType" flags="in" index="3qUE_q">
         <child id="1171903916107" name="bound" index="3qUE_r" />
       </concept>
@@ -11041,6 +11043,1064 @@
       <node concept="3Tm1VV" id="1DSb6cvDa_t" role="1B3o_S" />
       <node concept="3cqZAl" id="1DSb6cvDa_u" role="3clF45" />
     </node>
+    <node concept="2YIFZL" id="1DSb6cwpcP5" role="jymVt">
+      <property role="TrG5h" value="statisticsTab" />
+      <node concept="37vLTG" id="1DSb6cwpcP6" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="1DSb6cwpcP7" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+        </node>
+      </node>
+      <node concept="3uibUv" id="1DSb6cwpcP8" role="Sfmx6">
+        <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
+      </node>
+      <node concept="3clFbS" id="1DSb6cwpcP9" role="3clF47">
+        <node concept="3vwNmj" id="1DSb6cwrBOH" role="3cqZAp">
+          <node concept="3_1$Yv" id="1DSb6cwrBOI" role="3_9lra">
+            <node concept="Xl_RD" id="1DSb6cwpcWV" role="3_1BAH">
+              <property role="Xl_RC" value="The statistics UI caller must not wait for EDT while holding repository access" />
+            </node>
+          </node>
+          <node concept="22lmx$" id="1DSb6cwpcWW" role="3vwVQn">
+            <node concept="2YIFZM" id="1DSb6cwpd9r" role="3uHU7B">
+              <ref role="1Pybhc" to="dxuu:~SwingUtilities" resolve="SwingUtilities" />
+              <ref role="37wK5l" to="dxuu:~SwingUtilities.isEventDispatchThread()" resolve="isEventDispatchThread" />
+            </node>
+            <node concept="3fqX7Q" id="1DSb6cwpcWY" role="3uHU7w">
+              <node concept="2OqwBi" id="1DSb6cwpe2i" role="3fr31v">
+                <node concept="2OqwBi" id="1DSb6cwpe0$" role="2Oq$k0">
+                  <node concept="37vLTw" id="1DSb6cwpd9N" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1DSb6cwpcP6" resolve="project" />
+                  </node>
+                  <node concept="liA8E" id="1DSb6cwpe0_" role="2OqNvi">
+                    <ref role="37wK5l" to="z1c3:~Project.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="1DSb6cwpe2j" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.canRead()" resolve="canRead" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1DSb6cwpcPj" role="3cqZAp">
+          <node concept="3cpWsn" id="1DSb6cwpcPi" role="3cpWs9">
+            <property role="TrG5h" value="check" />
+            <node concept="3uibUv" id="1DSb6cwpcPk" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Runnable" resolve="Runnable" />
+            </node>
+            <node concept="1bVj0M" id="1DSb6cwpcPl" role="33vP2m">
+              <node concept="3clFbS" id="1DSb6cwpcUP" role="1bW5cS">
+                <node concept="9aQIb" id="1DSb6cwpcPm" role="3cqZAp">
+                  <node concept="3clFbS" id="1DSb6cwpcPn" role="9aQI4">
+                    <node concept="3cpWs8" id="1DSb6cwpcPp" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcPo" role="3cpWs9">
+                        <property role="TrG5h" value="panel" />
+                        <node concept="3uibUv" id="1DSb6cwpcPq" role="1tU5fm">
+                          <ref role="3uigEE" to="lr45:1DSb6cwkwFw" resolve="LanguageStatisticsPanel" />
+                        </node>
+                        <node concept="2ShNRf" id="1DSb6cwpcX1" role="33vP2m">
+                          <node concept="1pGfFk" id="1DSb6cwpcXg" role="2ShVmc">
+                            <ref role="37wK5l" to="lr45:1DSb6cwkwFR" resolve="LanguageStatisticsPanel" />
+                            <node concept="37vLTw" id="1DSb6cwpcXh" role="37wK5m">
+                              <ref role="3cqZAo" node="1DSb6cwpcP6" resolve="project" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcPt" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpd9Y" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpcXx" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPo" resolve="panel" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpd9Z" role="2OqNvi">
+                          <ref role="37wK5l" to="lr45:1DSb6cwkwHM" resolve="refresh" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcPw" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcPv" role="3cpWs9">
+                        <property role="TrG5h" value="components" />
+                        <node concept="3uibUv" id="1DSb6cwpcPx" role="1tU5fm">
+                          <ref role="3uigEE" to="33ny:~List" resolve="List" />
+                          <node concept="3uibUv" id="1DSb6cwpcPy" role="11_B2D">
+                            <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
+                          </node>
+                        </node>
+                        <node concept="2ShNRf" id="1DSb6cwpcXz" role="33vP2m">
+                          <node concept="1pGfFk" id="1DSb6cwpcXC" role="2ShVmc">
+                            <property role="373rjd" value="true" />
+                            <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcP$" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpdci" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpcXS" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpdcj" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                          <node concept="37vLTw" id="1DSb6cwpdck" role="37wK5m">
+                            <ref role="3cqZAo" node="1DSb6cwpcPo" resolve="panel" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcPC" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcPB" role="3cpWs9">
+                        <property role="TrG5h" value="languages" />
+                        <node concept="3uibUv" id="1DSb6cwpcPD" role="1tU5fm">
+                          <ref role="3uigEE" to="dxuu:~JComboBox" resolve="JComboBox" />
+                          <node concept="3qTvmN" id="1DSb6cwpcPE" role="11_B2D" />
+                        </node>
+                        <node concept="10Nm6u" id="1DSb6cwpcPF" role="33vP2m" />
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcPH" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcPG" role="3cpWs9">
+                        <property role="TrG5h" value="reload" />
+                        <node concept="3uibUv" id="1DSb6cwpcPI" role="1tU5fm">
+                          <ref role="3uigEE" to="dxuu:~JButton" resolve="JButton" />
+                        </node>
+                        <node concept="10Nm6u" id="1DSb6cwpcPJ" role="33vP2m" />
+                      </node>
+                    </node>
+                    <node concept="1Dw8fO" id="1DSb6cwpcPK" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcPL" role="1Duv9x">
+                        <property role="TrG5h" value="index" />
+                        <node concept="10Oyi0" id="1DSb6cwpcPN" role="1tU5fm" />
+                        <node concept="3cmrfG" id="1DSb6cwpcPO" role="33vP2m">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOVzh" id="1DSb6cwpcPP" role="1Dwp0S">
+                        <node concept="37vLTw" id="1DSb6cwpcPQ" role="3uHU7B">
+                          <ref role="3cqZAo" node="1DSb6cwpcPL" resolve="index" />
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwpdeB" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwpcYa" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwpdeC" role="2OqNvi">
+                            <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3uNrnE" id="1DSb6cwpcPT" role="1Dwrff">
+                        <node concept="37vLTw" id="1DSb6cwpcPU" role="2$L3a6">
+                          <ref role="3cqZAo" node="1DSb6cwpcPL" resolve="index" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="1DSb6cwpcPW" role="2LFqv$">
+                        <node concept="3cpWs8" id="1DSb6cwpcPY" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcPX" role="3cpWs9">
+                            <property role="TrG5h" value="component" />
+                            <node concept="3uibUv" id="1DSb6cwpcPZ" role="1tU5fm">
+                              <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwpdgV" role="33vP2m">
+                              <node concept="37vLTw" id="1DSb6cwpcYr" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwpdgW" role="2OqNvi">
+                                <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                                <node concept="37vLTw" id="1DSb6cwpdgX" role="37wK5m">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPL" resolve="index" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbJ" id="1DSb6cwpcQ2" role="3cqZAp">
+                          <node concept="2ZW3vV" id="1DSb6cwpcQ5" role="3clFbw">
+                            <node concept="37vLTw" id="1DSb6cwpcQ3" role="2ZW6bz">
+                              <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                            </node>
+                            <node concept="3uibUv" id="1DSb6cwpcQ4" role="2ZW6by">
+                              <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcQ7" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwpcQ8" role="3cqZAp">
+                              <node concept="2YIFZM" id="1DSb6cwpcYH" role="3clFbG">
+                                <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                                <ref role="37wK5l" to="33ny:~Collections.addAll(java.util.Collection,java.lang.Object...)" resolve="addAll" />
+                                <node concept="37vLTw" id="1DSb6cwpcYI" role="37wK5m">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                                </node>
+                                <node concept="2OqwBi" id="1DSb6cwpdh8" role="37wK5m">
+                                  <node concept="1eOMI4" id="1DSb6cwpcYK" role="2Oq$k0">
+                                    <node concept="10QFUN" id="1DSb6cwpcYL" role="1eOMHV">
+                                      <node concept="37vLTw" id="1DSb6cwpcYM" role="10QFUP">
+                                        <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                                      </node>
+                                      <node concept="3uibUv" id="1DSb6cwpcYN" role="10QFUM">
+                                        <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="1DSb6cwpdh9" role="2OqNvi">
+                                    <ref role="37wK5l" to="z60i:~Container.getComponents()" resolve="getComponents" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbJ" id="1DSb6cwpcQg" role="3cqZAp">
+                          <node concept="2ZW3vV" id="1DSb6cwpcQj" role="3clFbw">
+                            <node concept="37vLTw" id="1DSb6cwpcQh" role="2ZW6bz">
+                              <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                            </node>
+                            <node concept="3uibUv" id="1DSb6cwpcQi" role="2ZW6by">
+                              <ref role="3uigEE" to="dxuu:~JComboBox" resolve="JComboBox" />
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcQl" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwpcQm" role="3cqZAp">
+                              <node concept="37vLTI" id="1DSb6cwpcQn" role="3clFbG">
+                                <node concept="37vLTw" id="1DSb6cwpcQo" role="37vLTJ">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                                </node>
+                                <node concept="10QFUN" id="1DSb6cwpcQp" role="37vLTx">
+                                  <node concept="37vLTw" id="1DSb6cwpcQq" role="10QFUP">
+                                    <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                                  </node>
+                                  <node concept="3uibUv" id="1DSb6cwpcQr" role="10QFUM">
+                                    <ref role="3uigEE" to="dxuu:~JComboBox" resolve="JComboBox" />
+                                    <node concept="3qTvmN" id="1DSb6cwpcQs" role="11_B2D" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbJ" id="1DSb6cwpcQt" role="3cqZAp">
+                          <node concept="1Wc70l" id="1DSb6cwpcQu" role="3clFbw">
+                            <node concept="2ZW3vV" id="1DSb6cwpcQx" role="3uHU7B">
+                              <node concept="37vLTw" id="1DSb6cwpcQv" role="2ZW6bz">
+                                <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                              </node>
+                              <node concept="3uibUv" id="1DSb6cwpcQw" role="2ZW6by">
+                                <ref role="3uigEE" to="dxuu:~JButton" resolve="JButton" />
+                              </node>
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwpcZ2" role="3uHU7w">
+                              <node concept="Xl_RD" id="1DSb6cwpcQz" role="2Oq$k0">
+                                <property role="Xl_RC" value="Reload" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwpcZ3" role="2OqNvi">
+                                <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                <node concept="2OqwBi" id="1DSb6cwpdhl" role="37wK5m">
+                                  <node concept="1eOMI4" id="1DSb6cwpcZ5" role="2Oq$k0">
+                                    <node concept="10QFUN" id="1DSb6cwpcZ6" role="1eOMHV">
+                                      <node concept="37vLTw" id="1DSb6cwpcZ7" role="10QFUP">
+                                        <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                                      </node>
+                                      <node concept="3uibUv" id="1DSb6cwpcZ8" role="10QFUM">
+                                        <ref role="3uigEE" to="dxuu:~JButton" resolve="JButton" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="1DSb6cwpdhm" role="2OqNvi">
+                                    <ref role="37wK5l" to="dxuu:~AbstractButton.getText()" resolve="getText" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcQE" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwpcQF" role="3cqZAp">
+                              <node concept="37vLTI" id="1DSb6cwpcQG" role="3clFbG">
+                                <node concept="37vLTw" id="1DSb6cwpcQH" role="37vLTJ">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPG" resolve="reload" />
+                                </node>
+                                <node concept="10QFUN" id="1DSb6cwpcQI" role="37vLTx">
+                                  <node concept="37vLTw" id="1DSb6cwpcQJ" role="10QFUP">
+                                    <ref role="3cqZAo" node="1DSb6cwpcPX" resolve="component" />
+                                  </node>
+                                  <node concept="3uibUv" id="1DSb6cwpcQK" role="10QFUM">
+                                    <ref role="3uigEE" to="dxuu:~JButton" resolve="JButton" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwrBOJ" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwrBOK" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwpcZp" role="3_1BAH">
+                          <property role="Xl_RC" value="Statistics must expose an in-tab language selector and Reload" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwpcZq" role="3vwVQn">
+                        <node concept="3y3z36" id="1DSb6cwpcZr" role="3uHU7B">
+                          <node concept="37vLTw" id="1DSb6cwpcZs" role="3uHU7B">
+                            <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                          </node>
+                          <node concept="10Nm6u" id="1DSb6cwpcZt" role="3uHU7w" />
+                        </node>
+                        <node concept="3y3z36" id="1DSb6cwpcZu" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwpcZv" role="3uHU7B">
+                            <ref role="3cqZAo" node="1DSb6cwpcPG" resolve="reload" />
+                          </node>
+                          <node concept="10Nm6u" id="1DSb6cwpcZw" role="3uHU7w" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcQW" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcQV" role="3cpWs9">
+                        <property role="TrG5h" value="fixture" />
+                        <node concept="10Oyi0" id="1DSb6cwpcQX" role="1tU5fm" />
+                        <node concept="1ZRNhn" id="1DSb6cwpcQY" role="33vP2m">
+                          <node concept="3cmrfG" id="1DSb6cwpcQZ" role="2$L3a6">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcR1" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcR0" role="3cpWs9">
+                        <property role="TrG5h" value="solution" />
+                        <node concept="10P_77" id="1DSb6cwpcR2" role="1tU5fm" />
+                        <node concept="3clFbT" id="1DSb6cwpcR3" role="33vP2m" />
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcR5" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcR4" role="3cpWs9">
+                        <property role="TrG5h" value="sdkLanguage" />
+                        <node concept="10P_77" id="1DSb6cwpcR6" role="1tU5fm" />
+                        <node concept="3clFbT" id="1DSb6cwpcR7" role="33vP2m" />
+                      </node>
+                    </node>
+                    <node concept="1Dw8fO" id="1DSb6cwpcR8" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcR9" role="1Duv9x">
+                        <property role="TrG5h" value="index" />
+                        <node concept="10Oyi0" id="1DSb6cwpcRb" role="1tU5fm" />
+                        <node concept="3cmrfG" id="1DSb6cwpcRc" role="33vP2m">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOVzh" id="1DSb6cwpcRd" role="1Dwp0S">
+                        <node concept="37vLTw" id="1DSb6cwpcRe" role="3uHU7B">
+                          <ref role="3cqZAo" node="1DSb6cwpcR9" resolve="index" />
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwpdml" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwpcZK" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwpdmm" role="2OqNvi">
+                            <ref role="37wK5l" to="dxuu:~JComboBox.getItemCount()" resolve="getItemCount" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3uNrnE" id="1DSb6cwpcRh" role="1Dwrff">
+                        <node concept="37vLTw" id="1DSb6cwpcRi" role="2$L3a6">
+                          <ref role="3cqZAo" node="1DSb6cwpcR9" resolve="index" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="1DSb6cwpcRk" role="2LFqv$">
+                        <node concept="3cpWs8" id="1DSb6cwpcRm" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcRl" role="3cpWs9">
+                            <property role="TrG5h" value="reference" />
+                            <node concept="3uibUv" id="1DSb6cwpcRn" role="1tU5fm">
+                              <ref role="3uigEE" to="lui2:~SModuleReference" resolve="SModuleReference" />
+                            </node>
+                            <node concept="10QFUN" id="1DSb6cwpcRo" role="33vP2m">
+                              <node concept="2OqwBi" id="1DSb6cwpdrl" role="10QFUP">
+                                <node concept="37vLTw" id="1DSb6cwpd01" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpdrm" role="2OqNvi">
+                                  <ref role="37wK5l" to="dxuu:~JComboBox.getItemAt(int)" resolve="getItemAt" />
+                                  <node concept="37vLTw" id="1DSb6cwpdrn" role="37wK5m">
+                                    <ref role="3cqZAo" node="1DSb6cwpcR9" resolve="index" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="3uibUv" id="1DSb6cwpcRr" role="10QFUM">
+                                <ref role="3uigEE" to="lui2:~SModuleReference" resolve="SModuleReference" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbJ" id="1DSb6cwpcRs" role="3cqZAp">
+                          <node concept="2OqwBi" id="1DSb6cwpd0i" role="3clFbw">
+                            <node concept="Xl_RD" id="1DSb6cwpcRu" role="2Oq$k0">
+                              <property role="Xl_RC" value="com.jetbrains.mpsext.langvis.testdata" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwpd0j" role="2OqNvi">
+                              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                              <node concept="2OqwBi" id="1DSb6cwpe0K" role="37wK5m">
+                                <node concept="37vLTw" id="1DSb6cwpdrB" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1DSb6cwpcRl" resolve="reference" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpe0L" role="2OqNvi">
+                                  <ref role="37wK5l" to="lui2:~SModuleReference.getModuleName()" resolve="getModuleName" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcRx" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwpcRy" role="3cqZAp">
+                              <node concept="37vLTI" id="1DSb6cwpcRz" role="3clFbG">
+                                <node concept="37vLTw" id="1DSb6cwpcR$" role="37vLTJ">
+                                  <ref role="3cqZAo" node="1DSb6cwpcQV" resolve="fixture" />
+                                </node>
+                                <node concept="37vLTw" id="1DSb6cwpcR_" role="37vLTx">
+                                  <ref role="3cqZAo" node="1DSb6cwpcR9" resolve="index" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="1DSb6cwpcRA" role="3cqZAp">
+                          <node concept="37vLTI" id="1DSb6cwpcRB" role="3clFbG">
+                            <node concept="37vLTw" id="1DSb6cwpcRC" role="37vLTJ">
+                              <ref role="3cqZAo" node="1DSb6cwpcR0" resolve="solution" />
+                            </node>
+                            <node concept="22lmx$" id="1DSb6cwpcRD" role="37vLTx">
+                              <node concept="37vLTw" id="1DSb6cwpcRE" role="3uHU7B">
+                                <ref role="3cqZAo" node="1DSb6cwpcR0" resolve="solution" />
+                              </node>
+                              <node concept="2OqwBi" id="1DSb6cwpd0z" role="3uHU7w">
+                                <node concept="Xl_RD" id="1DSb6cwpcRG" role="2Oq$k0">
+                                  <property role="Xl_RC" value="com.dslfoundry.langvis.plugin" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpd0$" role="2OqNvi">
+                                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                  <node concept="2OqwBi" id="1DSb6cwpe0W" role="37wK5m">
+                                    <node concept="37vLTw" id="1DSb6cwpdrS" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="1DSb6cwpcRl" resolve="reference" />
+                                    </node>
+                                    <node concept="liA8E" id="1DSb6cwpe0X" role="2OqNvi">
+                                      <ref role="37wK5l" to="lui2:~SModuleReference.getModuleName()" resolve="getModuleName" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="1DSb6cwpcRI" role="3cqZAp">
+                          <node concept="37vLTI" id="1DSb6cwpcRJ" role="3clFbG">
+                            <node concept="37vLTw" id="1DSb6cwpcRK" role="37vLTJ">
+                              <ref role="3cqZAo" node="1DSb6cwpcR4" resolve="sdkLanguage" />
+                            </node>
+                            <node concept="22lmx$" id="1DSb6cwpcRL" role="37vLTx">
+                              <node concept="37vLTw" id="1DSb6cwpcRM" role="3uHU7B">
+                                <ref role="3cqZAo" node="1DSb6cwpcR4" resolve="sdkLanguage" />
+                              </node>
+                              <node concept="2OqwBi" id="1DSb6cwpd0O" role="3uHU7w">
+                                <node concept="Xl_RD" id="1DSb6cwpcRO" role="2Oq$k0">
+                                  <property role="Xl_RC" value="jetbrains.mps.lang.structure" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpd0P" role="2OqNvi">
+                                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                  <node concept="2OqwBi" id="1DSb6cwpe18" role="37wK5m">
+                                    <node concept="37vLTw" id="1DSb6cwpds9" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="1DSb6cwpcRl" resolve="reference" />
+                                    </node>
+                                    <node concept="liA8E" id="1DSb6cwpe19" role="2OqNvi">
+                                      <ref role="37wK5l" to="lui2:~SModuleReference.getModuleName()" resolve="getModuleName" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3vwNmj" id="1DSb6cwrBOL" role="3cqZAp">
+                      <node concept="3_1$Yv" id="1DSb6cwrBOM" role="3_9lra">
+                        <node concept="Xl_RD" id="1DSb6cwpd17" role="3_1BAH">
+                          <property role="Xl_RC" value="The chooser must include the test language and SDK languages, not solutions" />
+                        </node>
+                      </node>
+                      <node concept="1Wc70l" id="1DSb6cwpd18" role="3vwVQn">
+                        <node concept="1Wc70l" id="1DSb6cwpd19" role="3uHU7B">
+                          <node concept="2d3UOw" id="1DSb6cwpd1a" role="3uHU7B">
+                            <node concept="37vLTw" id="1DSb6cwpd1b" role="3uHU7B">
+                              <ref role="3cqZAo" node="1DSb6cwpcQV" resolve="fixture" />
+                            </node>
+                            <node concept="3cmrfG" id="1DSb6cwpd1c" role="3uHU7w">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                          <node concept="37vLTw" id="1DSb6cwpd1d" role="3uHU7w">
+                            <ref role="3cqZAo" node="1DSb6cwpcR4" resolve="sdkLanguage" />
+                          </node>
+                        </node>
+                        <node concept="3fqX7Q" id="1DSb6cwpd1e" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwpd1f" role="3fr31v">
+                            <ref role="3cqZAo" node="1DSb6cwpcR0" resolve="solution" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcS1" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpdx2" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpd1v" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpdx3" role="2OqNvi">
+                          <ref role="37wK5l" to="dxuu:~JComboBox.setSelectedIndex(int)" resolve="setSelectedIndex" />
+                          <node concept="37vLTw" id="1DSb6cwpdx4" role="37wK5m">
+                            <ref role="3cqZAo" node="1DSb6cwpcQV" resolve="fixture" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="1DSb6cwpcS5" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcS4" role="3cpWs9">
+                        <property role="TrG5h" value="selected" />
+                        <node concept="3uibUv" id="1DSb6cwpcS6" role="1tU5fm">
+                          <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwpd_W" role="33vP2m">
+                          <node concept="37vLTw" id="1DSb6cwpd1L" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwpd_X" role="2OqNvi">
+                            <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1Dw8fO" id="1DSb6cwpcS8" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcS9" role="1Duv9x">
+                        <property role="TrG5h" value="pass" />
+                        <node concept="10Oyi0" id="1DSb6cwpcSb" role="1tU5fm" />
+                        <node concept="3cmrfG" id="1DSb6cwpcSc" role="33vP2m">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOVzh" id="1DSb6cwpcSd" role="1Dwp0S">
+                        <node concept="37vLTw" id="1DSb6cwpcSe" role="3uHU7B">
+                          <ref role="3cqZAo" node="1DSb6cwpcS9" resolve="pass" />
+                        </node>
+                        <node concept="3cmrfG" id="1DSb6cwpcSf" role="3uHU7w">
+                          <property role="3cmrfH" value="2" />
+                        </node>
+                      </node>
+                      <node concept="3uNrnE" id="1DSb6cwpcSh" role="1Dwrff">
+                        <node concept="37vLTw" id="1DSb6cwpcSi" role="2$L3a6">
+                          <ref role="3cqZAo" node="1DSb6cwpcS9" resolve="pass" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="1DSb6cwpcSk" role="2LFqv$">
+                        <node concept="3clFbF" id="1DSb6cwpcSl" role="3cqZAp">
+                          <node concept="2OqwBi" id="1DSb6cwpdCg" role="3clFbG">
+                            <node concept="37vLTw" id="1DSb6cwpd22" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwpdCh" role="2OqNvi">
+                              <ref role="37wK5l" to="33ny:~List.clear()" resolve="clear" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="1DSb6cwpcSn" role="3cqZAp">
+                          <node concept="2OqwBi" id="1DSb6cwpdE$" role="3clFbG">
+                            <node concept="37vLTw" id="1DSb6cwpd2j" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwpdE_" role="2OqNvi">
+                              <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                              <node concept="37vLTw" id="1DSb6cwpdEA" role="37wK5m">
+                                <ref role="3cqZAo" node="1DSb6cwpcPo" resolve="panel" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3cpWs8" id="1DSb6cwpcSr" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcSq" role="3cpWs9">
+                            <property role="TrG5h" value="table" />
+                            <node concept="3uibUv" id="1DSb6cwpcSs" role="1tU5fm">
+                              <ref role="3uigEE" to="dxuu:~JTable" resolve="JTable" />
+                            </node>
+                            <node concept="10Nm6u" id="1DSb6cwpcSt" role="33vP2m" />
+                          </node>
+                        </node>
+                        <node concept="1Dw8fO" id="1DSb6cwpcSu" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcSv" role="1Duv9x">
+                            <property role="TrG5h" value="index" />
+                            <node concept="10Oyi0" id="1DSb6cwpcSx" role="1tU5fm" />
+                            <node concept="3cmrfG" id="1DSb6cwpcSy" role="33vP2m">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                          <node concept="3eOVzh" id="1DSb6cwpcSz" role="1Dwp0S">
+                            <node concept="37vLTw" id="1DSb6cwpcS$" role="3uHU7B">
+                              <ref role="3cqZAo" node="1DSb6cwpcSv" resolve="index" />
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwpdGT" role="3uHU7w">
+                              <node concept="37vLTw" id="1DSb6cwpd2_" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwpdGU" role="2OqNvi">
+                                <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3uNrnE" id="1DSb6cwpcSB" role="1Dwrff">
+                            <node concept="37vLTw" id="1DSb6cwpcSC" role="2$L3a6">
+                              <ref role="3cqZAo" node="1DSb6cwpcSv" resolve="index" />
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcSE" role="2LFqv$">
+                            <node concept="3cpWs8" id="1DSb6cwpcSG" role="3cqZAp">
+                              <node concept="3cpWsn" id="1DSb6cwpcSF" role="3cpWs9">
+                                <property role="TrG5h" value="component" />
+                                <node concept="3uibUv" id="1DSb6cwpcSH" role="1tU5fm">
+                                  <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
+                                </node>
+                                <node concept="2OqwBi" id="1DSb6cwpdJd" role="33vP2m">
+                                  <node concept="37vLTw" id="1DSb6cwpd2Q" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                                  </node>
+                                  <node concept="liA8E" id="1DSb6cwpdJe" role="2OqNvi">
+                                    <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                                    <node concept="37vLTw" id="1DSb6cwpdJf" role="37wK5m">
+                                      <ref role="3cqZAo" node="1DSb6cwpcSv" resolve="index" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbJ" id="1DSb6cwpcSK" role="3cqZAp">
+                              <node concept="2ZW3vV" id="1DSb6cwpcSN" role="3clFbw">
+                                <node concept="37vLTw" id="1DSb6cwpcSL" role="2ZW6bz">
+                                  <ref role="3cqZAo" node="1DSb6cwpcSF" resolve="component" />
+                                </node>
+                                <node concept="3uibUv" id="1DSb6cwpcSM" role="2ZW6by">
+                                  <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="1DSb6cwpcSP" role="3clFbx">
+                                <node concept="3clFbF" id="1DSb6cwpcSQ" role="3cqZAp">
+                                  <node concept="2YIFZM" id="1DSb6cwpd38" role="3clFbG">
+                                    <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                                    <ref role="37wK5l" to="33ny:~Collections.addAll(java.util.Collection,java.lang.Object...)" resolve="addAll" />
+                                    <node concept="37vLTw" id="1DSb6cwpd39" role="37wK5m">
+                                      <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                                    </node>
+                                    <node concept="2OqwBi" id="1DSb6cwpdJq" role="37wK5m">
+                                      <node concept="1eOMI4" id="1DSb6cwpd3b" role="2Oq$k0">
+                                        <node concept="10QFUN" id="1DSb6cwpd3c" role="1eOMHV">
+                                          <node concept="37vLTw" id="1DSb6cwpd3d" role="10QFUP">
+                                            <ref role="3cqZAo" node="1DSb6cwpcSF" resolve="component" />
+                                          </node>
+                                          <node concept="3uibUv" id="1DSb6cwpd3e" role="10QFUM">
+                                            <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                                          </node>
+                                        </node>
+                                      </node>
+                                      <node concept="liA8E" id="1DSb6cwpdJr" role="2OqNvi">
+                                        <ref role="37wK5l" to="z60i:~Container.getComponents()" resolve="getComponents" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbJ" id="1DSb6cwpcSY" role="3cqZAp">
+                              <node concept="2ZW3vV" id="1DSb6cwpcT1" role="3clFbw">
+                                <node concept="37vLTw" id="1DSb6cwpcSZ" role="2ZW6bz">
+                                  <ref role="3cqZAo" node="1DSb6cwpcSF" resolve="component" />
+                                </node>
+                                <node concept="3uibUv" id="1DSb6cwpcT0" role="2ZW6by">
+                                  <ref role="3uigEE" to="dxuu:~JTable" resolve="JTable" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="1DSb6cwpcT3" role="3clFbx">
+                                <node concept="3clFbF" id="1DSb6cwpcT4" role="3cqZAp">
+                                  <node concept="37vLTI" id="1DSb6cwpcT5" role="3clFbG">
+                                    <node concept="37vLTw" id="1DSb6cwpcT6" role="37vLTJ">
+                                      <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                                    </node>
+                                    <node concept="10QFUN" id="1DSb6cwpcT7" role="37vLTx">
+                                      <node concept="37vLTw" id="1DSb6cwpcT8" role="10QFUP">
+                                        <ref role="3cqZAo" node="1DSb6cwpcSF" resolve="component" />
+                                      </node>
+                                      <node concept="3uibUv" id="1DSb6cwpcT9" role="10QFUM">
+                                        <ref role="3uigEE" to="dxuu:~JTable" resolve="JTable" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3vwNmj" id="1DSb6cwrBON" role="3cqZAp">
+                          <node concept="3_1$Yv" id="1DSb6cwrBOO" role="3_9lra">
+                            <node concept="Xl_RD" id="1DSb6cwpd3v" role="3_1BAH">
+                              <property role="Xl_RC" value="Selecting a language must render its numeric statistics table" />
+                            </node>
+                          </node>
+                          <node concept="3y3z36" id="1DSb6cwpd3w" role="3vwVQn">
+                            <node concept="37vLTw" id="1DSb6cwpd3x" role="3uHU7B">
+                              <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                            </node>
+                            <node concept="10Nm6u" id="1DSb6cwpd3y" role="3uHU7w" />
+                          </node>
+                        </node>
+                        <node concept="3cpWs8" id="1DSb6cwpcTh" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcTg" role="3cpWs9">
+                            <property role="TrG5h" value="total" />
+                            <node concept="10P_77" id="1DSb6cwpcTi" role="1tU5fm" />
+                            <node concept="3clFbT" id="1DSb6cwpcTj" role="33vP2m" />
+                          </node>
+                        </node>
+                        <node concept="1Dw8fO" id="1DSb6cwpcTk" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcTl" role="1Duv9x">
+                            <property role="TrG5h" value="row" />
+                            <node concept="10Oyi0" id="1DSb6cwpcTn" role="1tU5fm" />
+                            <node concept="3cmrfG" id="1DSb6cwpcTo" role="33vP2m">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                          <node concept="3eOVzh" id="1DSb6cwpcTp" role="1Dwp0S">
+                            <node concept="37vLTw" id="1DSb6cwpcTq" role="3uHU7B">
+                              <ref role="3cqZAo" node="1DSb6cwpcTl" resolve="row" />
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwpdJB" role="3uHU7w">
+                              <node concept="37vLTw" id="1DSb6cwpd3M" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwpdJC" role="2OqNvi">
+                                <ref role="37wK5l" to="dxuu:~JTable.getRowCount()" resolve="getRowCount" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3uNrnE" id="1DSb6cwpcTt" role="1Dwrff">
+                            <node concept="37vLTw" id="1DSb6cwpcTu" role="2$L3a6">
+                              <ref role="3cqZAo" node="1DSb6cwpcTl" resolve="row" />
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcTw" role="2LFqv$">
+                            <node concept="3clFbJ" id="1DSb6cwpcTx" role="3cqZAp">
+                              <node concept="2OqwBi" id="1DSb6cwpd42" role="3clFbw">
+                                <node concept="Xl_RD" id="1DSb6cwpcTz" role="2Oq$k0">
+                                  <property role="Xl_RC" value="TOTAL" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpd43" role="2OqNvi">
+                                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                  <node concept="2OqwBi" id="1DSb6cwpe1l" role="37wK5m">
+                                    <node concept="37vLTw" id="1DSb6cwpdJS" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                                    </node>
+                                    <node concept="liA8E" id="1DSb6cwpe1m" role="2OqNvi">
+                                      <ref role="37wK5l" to="dxuu:~JTable.getValueAt(int,int)" resolve="getValueAt" />
+                                      <node concept="37vLTw" id="1DSb6cwpe1n" role="37wK5m">
+                                        <ref role="3cqZAo" node="1DSb6cwpcTl" resolve="row" />
+                                      </node>
+                                      <node concept="3cmrfG" id="1DSb6cwpe1o" role="37wK5m">
+                                        <property role="3cmrfH" value="0" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="1DSb6cwpcTC" role="3clFbx">
+                                <node concept="3clFbF" id="1DSb6cwpcTD" role="3cqZAp">
+                                  <node concept="37vLTI" id="1DSb6cwpcTE" role="3clFbG">
+                                    <node concept="37vLTw" id="1DSb6cwpcTF" role="37vLTJ">
+                                      <ref role="3cqZAo" node="1DSb6cwpcTg" resolve="total" />
+                                    </node>
+                                    <node concept="1Wc70l" id="1DSb6cwpcTG" role="37vLTx">
+                                      <node concept="2OqwBi" id="1DSb6cwpdKw" role="3uHU7B">
+                                        <node concept="2YIFZM" id="1DSb6cwpd4u" role="2Oq$k0">
+                                          <ref role="1Pybhc" to="wyt6:~Integer" resolve="Integer" />
+                                          <ref role="37wK5l" to="wyt6:~Integer.valueOf(int)" resolve="valueOf" />
+                                          <node concept="3cmrfG" id="1DSb6cwpd4v" role="37wK5m">
+                                            <property role="3cmrfH" value="8" />
+                                          </node>
+                                        </node>
+                                        <node concept="liA8E" id="1DSb6cwpdKx" role="2OqNvi">
+                                          <ref role="37wK5l" to="wyt6:~Integer.equals(java.lang.Object)" resolve="equals" />
+                                          <node concept="2OqwBi" id="1DSb6cwpe1$" role="37wK5m">
+                                            <node concept="37vLTw" id="1DSb6cwpdKz" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                                            </node>
+                                            <node concept="liA8E" id="1DSb6cwpe1_" role="2OqNvi">
+                                              <ref role="37wK5l" to="dxuu:~JTable.getValueAt(int,int)" resolve="getValueAt" />
+                                              <node concept="37vLTw" id="1DSb6cwpe1A" role="37wK5m">
+                                                <ref role="3cqZAo" node="1DSb6cwpcTl" resolve="row" />
+                                              </node>
+                                              <node concept="3cmrfG" id="1DSb6cwpe1B" role="37wK5m">
+                                                <property role="3cmrfH" value="1" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                      <node concept="2OqwBi" id="1DSb6cwpdLa" role="3uHU7w">
+                                        <node concept="2YIFZM" id="1DSb6cwpd5a" role="2Oq$k0">
+                                          <ref role="1Pybhc" to="wyt6:~Integer" resolve="Integer" />
+                                          <ref role="37wK5l" to="wyt6:~Integer.valueOf(int)" resolve="valueOf" />
+                                          <node concept="3cmrfG" id="1DSb6cwpd5b" role="37wK5m">
+                                            <property role="3cmrfH" value="2" />
+                                          </node>
+                                        </node>
+                                        <node concept="liA8E" id="1DSb6cwpdLb" role="2OqNvi">
+                                          <ref role="37wK5l" to="wyt6:~Integer.equals(java.lang.Object)" resolve="equals" />
+                                          <node concept="2OqwBi" id="1DSb6cwpe1N" role="37wK5m">
+                                            <node concept="37vLTw" id="1DSb6cwpdLd" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="1DSb6cwpcSq" resolve="table" />
+                                            </node>
+                                            <node concept="liA8E" id="1DSb6cwpe1O" role="2OqNvi">
+                                              <ref role="37wK5l" to="dxuu:~JTable.getValueAt(int,int)" resolve="getValueAt" />
+                                              <node concept="37vLTw" id="1DSb6cwpe1P" role="37wK5m">
+                                                <ref role="3cqZAo" node="1DSb6cwpcTl" resolve="row" />
+                                              </node>
+                                              <node concept="3cmrfG" id="1DSb6cwpe1Q" role="37wK5m">
+                                                <property role="3cmrfH" value="6" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3vwNmj" id="1DSb6cwrBOP" role="3cqZAp">
+                          <node concept="3_1$Yv" id="1DSb6cwrBOQ" role="3_9lra">
+                            <node concept="Xl_RD" id="1DSb6cwpd5J" role="3_1BAH">
+                              <property role="Xl_RC" value="The statistics tab must report all eight fixture concepts and both attributes" />
+                            </node>
+                          </node>
+                          <node concept="37vLTw" id="1DSb6cwpd5K" role="3vwVQn">
+                            <ref role="3cqZAo" node="1DSb6cwpcTg" resolve="total" />
+                          </node>
+                        </node>
+                        <node concept="3clFbF" id="1DSb6cwpcTX" role="3cqZAp">
+                          <node concept="2OqwBi" id="1DSb6cwpdLq" role="3clFbG">
+                            <node concept="37vLTw" id="1DSb6cwpd60" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcPG" resolve="reload" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwpdLr" role="2OqNvi">
+                              <ref role="37wK5l" to="dxuu:~AbstractButton.doClick()" resolve="doClick" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3vwNmj" id="1DSb6cwrBOR" role="3cqZAp">
+                          <node concept="3_1$Yv" id="1DSb6cwrBOS" role="3_9lra">
+                            <node concept="Xl_RD" id="1DSb6cwpd6i" role="3_1BAH">
+                              <property role="Xl_RC" value="Reload must retain the selected language" />
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="1DSb6cwpe20" role="3vwVQn">
+                            <node concept="37vLTw" id="1DSb6cwpdLF" role="2Oq$k0">
+                              <ref role="3cqZAo" node="1DSb6cwpcS4" resolve="selected" />
+                            </node>
+                            <node concept="liA8E" id="1DSb6cwpe21" role="2OqNvi">
+                              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                              <node concept="2OqwBi" id="1DSb6cwpe7s" role="37wK5m">
+                                <node concept="37vLTw" id="1DSb6cwpe2z" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                                </node>
+                                <node concept="liA8E" id="1DSb6cwpe7t" role="2OqNvi">
+                                  <ref role="37wK5l" to="dxuu:~JComboBox.getSelectedItem()" resolve="getSelectedItem" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcU4" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpdQ_" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpd6$" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPB" resolve="languages" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpdQA" role="2OqNvi">
+                          <ref role="37wK5l" to="dxuu:~JComboBox.setSelectedIndex(int)" resolve="setSelectedIndex" />
+                          <node concept="1ZRNhn" id="1DSb6cwpdQB" role="37wK5m">
+                            <node concept="3cmrfG" id="1DSb6cwpdQC" role="2$L3a6">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcU8" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpdSV" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpd6R" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpdSW" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.clear()" resolve="clear" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="1DSb6cwpcUa" role="3cqZAp">
+                      <node concept="2OqwBi" id="1DSb6cwpdVf" role="3clFbG">
+                        <node concept="37vLTw" id="1DSb6cwpd78" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                        </node>
+                        <node concept="liA8E" id="1DSb6cwpdVg" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                          <node concept="37vLTw" id="1DSb6cwpdVh" role="37wK5m">
+                            <ref role="3cqZAo" node="1DSb6cwpcPo" resolve="panel" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1Dw8fO" id="1DSb6cwpcUd" role="3cqZAp">
+                      <node concept="3cpWsn" id="1DSb6cwpcUe" role="1Duv9x">
+                        <property role="TrG5h" value="index" />
+                        <node concept="10Oyi0" id="1DSb6cwpcUg" role="1tU5fm" />
+                        <node concept="3cmrfG" id="1DSb6cwpcUh" role="33vP2m">
+                          <property role="3cmrfH" value="0" />
+                        </node>
+                      </node>
+                      <node concept="3eOVzh" id="1DSb6cwpcUi" role="1Dwp0S">
+                        <node concept="37vLTw" id="1DSb6cwpcUj" role="3uHU7B">
+                          <ref role="3cqZAo" node="1DSb6cwpcUe" resolve="index" />
+                        </node>
+                        <node concept="2OqwBi" id="1DSb6cwpdX$" role="3uHU7w">
+                          <node concept="37vLTw" id="1DSb6cwpd7q" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                          </node>
+                          <node concept="liA8E" id="1DSb6cwpdX_" role="2OqNvi">
+                            <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3uNrnE" id="1DSb6cwpcUm" role="1Dwrff">
+                        <node concept="37vLTw" id="1DSb6cwpcUn" role="2$L3a6">
+                          <ref role="3cqZAo" node="1DSb6cwpcUe" resolve="index" />
+                        </node>
+                      </node>
+                      <node concept="3clFbS" id="1DSb6cwpcUp" role="2LFqv$">
+                        <node concept="3cpWs8" id="1DSb6cwpcUr" role="3cqZAp">
+                          <node concept="3cpWsn" id="1DSb6cwpcUq" role="3cpWs9">
+                            <property role="TrG5h" value="component" />
+                            <node concept="3uibUv" id="1DSb6cwpcUs" role="1tU5fm">
+                              <ref role="3uigEE" to="z60i:~Component" resolve="Component" />
+                            </node>
+                            <node concept="2OqwBi" id="1DSb6cwpdZS" role="33vP2m">
+                              <node concept="37vLTw" id="1DSb6cwpd7F" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                              </node>
+                              <node concept="liA8E" id="1DSb6cwpdZT" role="2OqNvi">
+                                <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                                <node concept="37vLTw" id="1DSb6cwpdZU" role="37wK5m">
+                                  <ref role="3cqZAo" node="1DSb6cwpcUe" resolve="index" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbJ" id="1DSb6cwpcUv" role="3cqZAp">
+                          <node concept="2ZW3vV" id="1DSb6cwpcUy" role="3clFbw">
+                            <node concept="37vLTw" id="1DSb6cwpcUw" role="2ZW6bz">
+                              <ref role="3cqZAo" node="1DSb6cwpcUq" resolve="component" />
+                            </node>
+                            <node concept="3uibUv" id="1DSb6cwpcUx" role="2ZW6by">
+                              <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                            </node>
+                          </node>
+                          <node concept="3clFbS" id="1DSb6cwpcU$" role="3clFbx">
+                            <node concept="3clFbF" id="1DSb6cwpcU_" role="3cqZAp">
+                              <node concept="2YIFZM" id="1DSb6cwpd7X" role="3clFbG">
+                                <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                                <ref role="37wK5l" to="33ny:~Collections.addAll(java.util.Collection,java.lang.Object...)" resolve="addAll" />
+                                <node concept="37vLTw" id="1DSb6cwpd7Y" role="37wK5m">
+                                  <ref role="3cqZAo" node="1DSb6cwpcPv" resolve="components" />
+                                </node>
+                                <node concept="2OqwBi" id="1DSb6cwpe05" role="37wK5m">
+                                  <node concept="1eOMI4" id="1DSb6cwpd80" role="2Oq$k0">
+                                    <node concept="10QFUN" id="1DSb6cwpd81" role="1eOMHV">
+                                      <node concept="37vLTw" id="1DSb6cwpd82" role="10QFUP">
+                                        <ref role="3cqZAo" node="1DSb6cwpcUq" resolve="component" />
+                                      </node>
+                                      <node concept="3uibUv" id="1DSb6cwpd83" role="10QFUM">
+                                        <ref role="3uigEE" to="z60i:~Container" resolve="Container" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="1DSb6cwpe06" role="2OqNvi">
+                                    <ref role="37wK5l" to="z60i:~Container.getComponents()" resolve="getComponents" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3vwNmj" id="1DSb6cwrBOT" role="3cqZAp">
+                          <node concept="3_1$Yv" id="1DSb6cwrBOU" role="3_9lra">
+                            <node concept="Xl_RD" id="1DSb6cwpd8k" role="3_1BAH">
+                              <property role="Xl_RC" value="Clearing the selection must not leave another language's table visible" />
+                            </node>
+                          </node>
+                          <node concept="3fqX7Q" id="1DSb6cwpd8l" role="3vwVQn">
+                            <node concept="1eOMI4" id="1DSb6cwpd8m" role="3fr31v">
+                              <node concept="2ZW3vV" id="1DSb6cwpd8n" role="1eOMHV">
+                                <node concept="37vLTw" id="1DSb6cwpd8o" role="2ZW6bz">
+                                  <ref role="3cqZAo" node="1DSb6cwpcUq" resolve="component" />
+                                </node>
+                                <node concept="3uibUv" id="1DSb6cwpd8p" role="2ZW6by">
+                                  <ref role="3uigEE" to="dxuu:~JTable" resolve="JTable" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="1DSb6cwpcUQ" role="3cqZAp">
+          <node concept="2YIFZM" id="1DSb6cwpd8D" role="3clFbw">
+            <ref role="1Pybhc" to="dxuu:~SwingUtilities" resolve="SwingUtilities" />
+            <ref role="37wK5l" to="dxuu:~SwingUtilities.isEventDispatchThread()" resolve="isEventDispatchThread" />
+          </node>
+          <node concept="9aQIb" id="1DSb6cwpcUW" role="9aQIa">
+            <node concept="3clFbS" id="1DSb6cwpcUX" role="9aQI4">
+              <node concept="3clFbF" id="1DSb6cwpcUY" role="3cqZAp">
+                <node concept="2YIFZM" id="1DSb6cwpd8T" role="3clFbG">
+                  <ref role="1Pybhc" to="dxuu:~SwingUtilities" resolve="SwingUtilities" />
+                  <ref role="37wK5l" to="dxuu:~SwingUtilities.invokeAndWait(java.lang.Runnable)" resolve="invokeAndWait" />
+                  <node concept="37vLTw" id="1DSb6cwpd8U" role="37wK5m">
+                    <ref role="3cqZAo" node="1DSb6cwpcPi" resolve="check" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="1DSb6cwpcUT" role="3clFbx">
+            <node concept="3clFbF" id="1DSb6cwpcUU" role="3cqZAp">
+              <node concept="2OqwBi" id="1DSb6cwpe0h" role="3clFbG">
+                <node concept="37vLTw" id="1DSb6cwpd9a" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1DSb6cwpcPi" resolve="check" />
+                </node>
+                <node concept="liA8E" id="1DSb6cwpe0i" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~Runnable.run()" resolve="run" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="1DSb6cwpcV1" role="1B3o_S" />
+      <node concept="3cqZAl" id="1DSb6cwpcV2" role="3clF45" />
+    </node>
   </node>
   <node concept="1lH9Xt" id="75V$0rwnDnc">
     <property role="TrG5h" value="LangvisRegressionTests" />
@@ -11407,6 +12467,51 @@
         </node>
       </node>
       <node concept="3uibUv" id="75V$0rwnDp3" role="Sfmx6">
+        <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1DSb6cwqrC4" role="1SL9yI">
+      <property role="TrG5h" value="statisticsTab" />
+      <node concept="3cqZAl" id="1DSb6cwqrC5" role="3clF45" />
+      <node concept="3clFbS" id="1DSb6cwqrC6" role="3clF47">
+        <node concept="3J1_TO" id="1DSb6cwslul" role="3cqZAp">
+          <node concept="3uVAMA" id="1DSb6cwslum" role="1zxBo5">
+            <node concept="3clFbS" id="1DSb6cwslug" role="1zc67A">
+              <node concept="YS8fn" id="1DSb6cwsluk" role="3cqZAp">
+                <node concept="2ShNRf" id="1DSb6cwslun" role="YScLw">
+                  <node concept="1pGfFk" id="1DSb6cwslA1" role="2ShVmc">
+                    <ref role="37wK5l" to="wyt6:~IllegalStateException.&lt;init&gt;(java.lang.String,java.lang.Throwable)" resolve="IllegalStateException" />
+                    <node concept="Xl_RD" id="1DSb6cwslA2" role="37wK5m">
+                      <property role="Xl_RC" value="LangVis statistics tab assertion failed" />
+                    </node>
+                    <node concept="37vLTw" id="1DSb6cwslA3" role="37wK5m">
+                      <ref role="3cqZAo" node="1DSb6cwsluc" resolve="failure" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="1DSb6cwsluc" role="1zc67B">
+              <property role="TrG5h" value="failure" />
+              <node concept="nSUau" id="1DSb6cwslue" role="1tU5fm">
+                <node concept="3uibUv" id="1DSb6cwslud" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~AssertionError" resolve="AssertionError" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="1DSb6cwslu7" role="1zxBo7">
+            <node concept="3clFbF" id="1DSb6cwqrC7" role="3cqZAp">
+              <node concept="2YIFZM" id="1DSb6cwqrC8" role="3clFbG">
+                <ref role="1Pybhc" node="75V$0rwmuj$" resolve="LangvisTestSupport" />
+                <ref role="37wK5l" node="1DSb6cwpcP5" resolve="statisticsTab" />
+                <node concept="1jxXqW" id="1DSb6cwqrC9" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3uibUv" id="1DSb6cwqrCa" role="Sfmx6">
         <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
       </node>
     </node>

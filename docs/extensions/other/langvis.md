@@ -37,7 +37,7 @@ Install the plugin from the [JetBrains Marketplace](https://plugins.jetbrains.co
 
 You can create the following types of visualizations:
 
-* Full structure of a language (right click `structure` of the language and select `Visualize Language Structure`) - hotkey: Ctrl+Shift+M. The full diagram opens immediately; use the **Scope** tab to filter or expand its context.
+* Full structure of a language (right click `structure` of the language and select `Visualize Language Structure`) - hotkey: Ctrl+Shift+M. The full diagram opens immediately; use **Query** to select concepts and **Expansion** to explore their context.
 * Concept structure showing the children and inheritance hierarchy of a concept (right-click a concept and select `Visualize Concept Context`). Enter a positive maximum traversal depth when prompted; the default is 5.
 * Module dependencies (right-click a model and select `Visualize Module Dependencies`, then choose a module). The **Language Vis** tool window shows declared dependencies and used languages, including solution-to-solution and solution-to-language links. Solutions and languages have distinct colors and labels; solid **depends** links show dependency scope and re-export status, while dashed blue **uses** links identify language use. Choose **Outgoing**, **Incoming**, or both; toggle **Declared dependencies** and **Used languages** independently. **Depth** counts relationship hops (1 means direct); **Transitive** removes the limit. Press **Reload** to apply the settings. Incoming links are discovered among modules loaded in the repository. Zoom, drag scrolling, refresh, and snapshot export work as for structure diagrams. Structure-specific controls are hidden for dependency diagrams.
 * Language statistics (open the **Statistics** tab in the **Language Vis** tool window, then choose a language, including SDK languages). **Filter** narrows the language dropdown by a case-insensitive name substring; clearing it restores the choices and the previously selected language. A read-only table aligns concept categories, rootable concepts, and attributes per package and in total, with external dependencies listed separately. **Reload** refreshes the counts without changing the filter or selected language. Switch back to **Diagram** to return to the existing visualization and its controls.
@@ -52,7 +52,42 @@ hide the scrollable controls for either diagram type.
 Apply/reload and reset actions are at the top of the settings. Checkbox groups
 keep their natural spacing rather than stretching across the panel.
 
-Structure settings appear in three tabs. The **Display** tab contains:
+Structure settings appear in four tabs. The **Query** tab selects the concepts
+used as diagram seeds, independently of expansion and displayed aspects.
+**Add condition** builds a flat query using **All conditions** or **Any condition**;
+each condition has an independent **Not** checkbox.
+
+- **Name**, **Package**, and **Language** match the concept's simple/qualified
+  name, virtual package, and declaring language name respectively.
+  **Concrete**, **Abstract**, **Interface**, and **Rootable** select concept kinds.
+- **Extends** and **Implements** match hierarchy targets. Choose a qualified
+  target from the editable dropdown or type a pattern. **Inherited / transitive**
+  follows superclass and interface inheritance; class inheritance includes MPS's
+  implicit `BaseConcept` superclass.
+- **Property**, **Child**, and **Reference** match declaration names. The second
+  field optionally narrows the datatype or role target by simple/qualified name.
+  Roles also support an exact cardinality filter. **Inherited / transitive**
+  includes declarations from ancestors.
+- **Annotation** matches annotation concept names. **Editor**, **Constraints**,
+  **Documentation**, and **Behavior method** find declared aspect metadata;
+  behavior conditions match method names. **Inherited / transitive** also
+  examines ancestor concepts. Aspect lookup uses the declaring language's
+  models, not effective editor selection or arbitrary method-body analysis.
+
+Text matching is case-insensitive. Plain text matches a substring; a pattern
+containing `*` or `?` matches the entire name (`*` means any text, `?` one
+character). Other punctuation is literal, not a regular expression.
+For example, combine **Rootable** with **Behavior method** `evaluate*` to find
+rootable concepts declaring evaluation methods.
+
+The preview shows matching concepts, the matching conditions, and match/seed
+counts. Uncheck **Use** to exclude an individual match; exclusions survive query
+edits until reset or a new visualization scope. Ordering is ascending or
+descending by qualified concept name. **Apply / Reload** uses the checked matches
+as seeds; an empty selection is reported without replacing the diagram.
+**Query / selection** opens this tab.
+
+The **Display** tab contains:
 
 - **Structure** shows relations (lines) between children and descendants (the composition structure) of the concept.
 - **Hierarchy** shows concept extension and interface implementation/extension relations (the inheritance hierarchy) of the vizualized concepts.
@@ -62,14 +97,12 @@ Structure settings appear in three tabs. The **Display** tab contains:
 - **Attributes** shows concept annotations as individually clickable `@AttributeName`
   stereotypes in concept and interface headers; properties remain in the field compartment.
 
-The **Scope** tab separates selection from traversal. **Filter list...** opens an
-alphabetically sorted, searchable concept list supporting Ctrl/Shift selection.
-Hidden selections survive a search; use **Clear selection** and **Select matching**
-to replace the selection with search results. **Expand selected concepts** enables
+The **Expansion** tab controls traversal from the selected seeds.
+**Expand selected concepts** enables
 the hop-count **Depth**, or **Full depth** for unlimited expansion. Choose which
 structure links, parents/interfaces, and inheritors to follow independently.
-Ordering can be ascending or descending by qualified concept name.
-**Reset filter** restores the original full diagram and disables expansion.
+**Reset filter** clears the query and exclusions, restores the original full
+diagram, and disables expansion.
 
 The **Aspects** tab independently controls editor indicators, behavior methods,
 constraint notes, and documentation from concept `DocumentedNodeAnnotation`s.

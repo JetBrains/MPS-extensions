@@ -9,7 +9,6 @@
   </imports>
   <registry>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
-      <concept id="1224240836180" name="jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation" flags="ig" index="asaX9" />
       <concept id="7862711839422615209" name="jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation" flags="ng" index="t5JxF">
         <property id="7862711839422615217" name="text" index="t5JxN" />
       </concept>
@@ -105,7 +104,6 @@
     <property role="EcuMT" value="6136062788320528103" />
     <property role="TrG5h" value="SameName" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="asaX9" id="1XbSxbWggKD" role="lGtFl" />
     <node concept="t5JxF" id="4oxrOkfC8CA" role="lGtFl">
       <property role="t5JxN" value="LangVis documentation test note" />
     </node>

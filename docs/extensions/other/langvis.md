@@ -37,22 +37,43 @@ Install the plugin from the [JetBrains Marketplace](https://plugins.jetbrains.co
 
 You can create the following types of visualizations:
 
-* Full structure of a language (right click `structure` of the language and select `Visualize Language Structure`) - hotkey: Ctrl+Shift+M
-* Concept structure showing the children and inheritance hierarchy of a concept (Right-click concept and select `Visualize Concept Context`)
+* Full structure of a language (right click `structure` of the language and select `Visualize Language Structure`) - hotkey: Ctrl+Shift+M. The full diagram opens immediately; use the **Scope** tab to filter or expand its context.
+* Concept structure showing the children and inheritance hierarchy of a concept (right-click a concept and select `Visualize Concept Context`). Enter a positive maximum traversal depth when prompted; the default is 5.
+* Module dependencies (right-click a model and select `Visualize Module Dependencies`, then choose a module). The **Language Vis** tool window shows declared dependencies and used languages, including solution-to-solution and solution-to-language links. Solutions and languages have distinct colors and labels; solid **depends** links show dependency scope and re-export status, while dashed blue **uses** links identify language use. Choose **Outgoing**, **Incoming**, or both; toggle **Declared dependencies** and **Used languages** independently. **Depth** counts relationship hops (1 means direct); **Transitive** removes the limit. Press **Reload** to apply the settings. Incoming links are discovered among modules loaded in the repository. Zoom, drag scrolling, refresh, and snapshot export work as for structure diagrams. Structure-specific controls are hidden for dependency diagrams.
+* Language statistics (`Visualize Language Statistics`, then choose a module). A read-only table aligns concept categories, rootable concepts, and attributes per package and in total, with external dependencies listed separately.
 
 <img alt="context item: visualize language structure" src="https://plugins.jetbrains.com/files/10689/screenshot_18061.png" width="400px" />
 
 When visualizing the structure, a tool window automatically opens on the side.
 
-The tool window allows you to select the following options using check boxes:
+Structure settings appear in three tabs in a scrollable footer. The **Display** tab contains:
 
 - **Structure** shows relations (lines) between children and descendants (the composition structure) of the concept.
 - **Hierarchy** shows concept extension and interface implementation/extension relations (the inheritance hierarchy) of the vizualized concepts.
 - **Cardinality** shows the cardinalities (e.g. `1`, `0..1`, `0..n`) of the visualized relations.
 - **Role names** show the names of the child/descendant next to the line.
 - **Flatten namespaces**: do not group items from the same namespace, but show fully qualified names of the items instead.
+- **Attributes** shows concept annotations as `@AttributeName` entries.
 
-After adjusting the options, you need to press the `refresh icon` to apply the changes.
+The **Scope** tab separates selection from traversal. **Filter list...** opens an
+alphabetically sorted, searchable concept list supporting Ctrl/Shift selection.
+Hidden selections survive a search; use **Clear selection** and **Select matching**
+to replace the selection with search results. **Expand selected concepts** enables
+the hop-count **Depth**, or **Full depth** for unlimited expansion. Choose which
+structure links, parents/interfaces, and inheritors to follow independently.
+Ordering can be ascending or descending by qualified concept name.
+**Reset filter** restores the original full diagram and disables expansion.
+
+The **Aspects** tab independently controls editor indicators, behavior methods,
+constraint notes, and documentation from concept `DocumentedNodeAnnotation`s.
+Use **Navigate...** to open a displayed concept, or its editor, behavior, or
+constraints in MPS. The popup offers only aspect nodes that exist.
+Press **Apply / Reload**, or the toolbar refresh icon, after changing settings.
+
+Use the visible **Snapshot...** button, or right-click the diagram preview and
+choose **Export snapshot...**, to save the
+current diagram as SVG or PNG. SVG preserves the vector output; PNG is rendered
+at the current zoom and capped at 16 million pixels.
 
 Zoom re-renders the retained SVG at the selected scale rather than magnifying a
 bitmap. It does not rerun PlantUML. Refresh regenerates the diagram from the

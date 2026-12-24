@@ -59,7 +59,8 @@ Structure settings appear in three tabs. The **Display** tab contains:
 - **Cardinality** shows the cardinalities (e.g. `1`, `0..1`, `0..n`) of the visualized relations.
 - **Role names** show the names of the child/descendant next to the line.
 - **Flatten namespaces**: do not group items from the same namespace, but show fully qualified names of the items instead.
-- **Attributes** shows concept annotations as `@AttributeName` entries.
+- **Attributes** shows concept annotations as individually clickable `@AttributeName`
+  stereotypes in concept and interface headers; properties remain in the field compartment.
 
 The **Scope** tab separates selection from traversal. **Filter list...** opens an
 alphabetically sorted, searchable concept list supporting Ctrl/Shift selection.

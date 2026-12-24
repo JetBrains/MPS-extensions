@@ -80,9 +80,12 @@ to stay within 16 million pixels.
 Zoom re-renders the retained SVG at the selected scale rather than magnifying a
 bitmap. It does not rerun PlantUML. Refresh regenerates the diagram from the
 current model and options, then renders the new SVG at the current zoom. The
-preview preserves the diagram's aspect ratio and limits the raster to 16 million
-device pixels and 10,000 device pixels per side, including on HiDPI displays.
-Large diagrams are reduced to fit these limits. Rendering failures are reported
+preview preserves the diagram's aspect ratio. Small previews use a cached raster
+of at most 16 million device pixels and 10,000 device pixels per side, including
+on HiDPI displays. At larger zoom levels, the SVG is painted directly into the
+visible region instead of limiting zoom or allocating a bitmap of the entire
+diagram. Scroll to explore the enlarged diagram; logical dimensions are limited
+to one million pixels per side for Swing layout. Rendering failures are reported
 in the MPS Messages tool window; the previous preview remains available.
 
 If the provided tool panel isn't to your liking, you can view the visualization in an image viewer instead.

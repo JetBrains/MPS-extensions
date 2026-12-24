@@ -1741,7 +1741,7 @@
                         <ref role="37wK5l" to="wyt6:~String.format(java.lang.String,java.lang.Object...)" resolve="format" />
                         <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
                         <node concept="Xl_RD" id="6H8rSFRgo_c" role="37wK5m">
-                          <property role="Xl_RC" value="interface \&quot;%s\&quot; %s [[%s]]\n" />
+                          <property role="Xl_RC" value="interface \&quot;%s\&quot; %s %s [[%s]]\n" />
                         </node>
                         <node concept="1rXfSq" id="4LYtwg1cZq" role="37wK5m">
                           <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
@@ -1764,6 +1764,12 @@
                             <ref role="3cqZAo" node="4LYtwgy_Pd" resolve="showAllInheritanceAsAnnotation" />
                           </node>
                         </node>
+                        <node concept="1rXfSq" id="1DSb6cvjg7g" role="37wK5m">
+                          <ref role="37wK5l" node="1DSb6cvi0V9" resolve="editorStereotype" />
+                          <node concept="2GrUjf" id="1DSb6cvp_ti" role="37wK5m">
+                            <ref role="2Gs0qQ" node="4LYtwgr4t8" resolve="intf" />
+                          </node>
+                        </node>
                         <node concept="2YIFZM" id="1DSb6cuFXSt" role="37wK5m">
                           <ref role="1Pybhc" node="1DSb6cuBeZC" resolve="NodeLinkNavigator" />
                           <ref role="37wK5l" node="1DSb6cuBeZI" resolve="link" />
@@ -1783,65 +1789,6 @@
                     </node>
                     <node concept="2GrUjf" id="4LYtwgtpo_" role="37wK5m">
                       <ref role="2Gs0qQ" node="4LYtwgr4t8" resolve="intf" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbJ" id="72NrxrDrwlX" role="3cqZAp">
-                  <node concept="1rXfSq" id="72NrxrDrwlY" role="3clFbw">
-                    <ref role="37wK5l" node="4oxrOkeygWg" resolve="hasEditor" />
-                    <node concept="2GrUjf" id="72NrxrDvsiI" role="37wK5m">
-                      <ref role="2Gs0qQ" node="4LYtwgr4t8" resolve="intf" />
-                    </node>
-                  </node>
-                  <node concept="3clFbS" id="72NrxrDrwm1" role="3clFbx">
-                    <node concept="3clFbF" id="1DSb6cuHfHi" role="3cqZAp">
-                      <node concept="2OqwBi" id="1DSb6cuHg8T" role="3clFbG">
-                        <node concept="37vLTw" id="1DSb6cuHg3C" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6H8rSFQVJLX" resolve="fw" />
-                        </node>
-                        <node concept="liA8E" id="1DSb6cuHg8U" role="2OqNvi">
-                          <ref role="37wK5l" to="guwi:~Writer.write(java.lang.String)" resolve="write" />
-                          <node concept="3cpWs3" id="1DSb6cuHg8V" role="37wK5m">
-                            <node concept="3cpWs3" id="1DSb6cuHg8W" role="3uHU7B">
-                              <node concept="3cpWs3" id="1DSb6cuHg8X" role="3uHU7B">
-                                <node concept="3cpWs3" id="1DSb6cuHg8Y" role="3uHU7B">
-                                  <node concept="Xl_RD" id="1DSb6cuHg8Z" role="3uHU7B">
-                                    <property role="Xl_RC" value="note right of \&quot;" />
-                                  </node>
-                                  <node concept="1rXfSq" id="1DSb6cuHg90" role="3uHU7w">
-                                    <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
-                                    <node concept="2GrUjf" id="1DSb6cuPQMN" role="37wK5m">
-                                      <ref role="2Gs0qQ" node="4LYtwgr4t8" resolve="intf" />
-                                    </node>
-                                  </node>
-                                </node>
-                                <node concept="Xl_RD" id="1DSb6cuHg92" role="3uHU7w">
-                                  <property role="Xl_RC" value="\&quot; : [[" />
-                                </node>
-                              </node>
-                              <node concept="2YIFZM" id="1DSb6cuHggt" role="3uHU7w">
-                                <ref role="1Pybhc" node="1DSb6cuBeZC" resolve="NodeLinkNavigator" />
-                                <ref role="37wK5l" node="1DSb6cuBeZI" resolve="link" />
-                                <node concept="1rXfSq" id="1DSb6cuHggu" role="37wK5m">
-                                  <ref role="37wK5l" node="4oxrOkeDgiV" resolve="findAspectRoot" />
-                                  <node concept="2GrUjf" id="1DSb6cuPQMO" role="37wK5m">
-                                    <ref role="2Gs0qQ" node="4LYtwgr4t8" resolve="intf" />
-                                  </node>
-                                  <node concept="Xl_RD" id="1DSb6cuHggw" role="37wK5m">
-                                    <property role="Xl_RC" value="ConceptEditorDeclaration" />
-                                  </node>
-                                  <node concept="Xl_RD" id="1DSb6cuHggx" role="37wK5m">
-                                    <property role="Xl_RC" value="conceptDeclaration" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="Xl_RD" id="1DSb6cuHg98" role="3uHU7w">
-                              <property role="Xl_RC" value=" Editor]]\n" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
                     </node>
                   </node>
                 </node>
@@ -1973,7 +1920,7 @@
                         <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
                         <ref role="37wK5l" to="wyt6:~String.format(java.lang.String,java.lang.Object...)" resolve="format" />
                         <node concept="Xl_RD" id="6H8rSFRiKiJ" role="37wK5m">
-                          <property role="Xl_RC" value="class \&quot;%s\&quot; %s %s [[%s]]\n" />
+                          <property role="Xl_RC" value="class \&quot;%s\&quot; %s %s %s [[%s]]\n" />
                         </node>
                         <node concept="1rXfSq" id="4LYtwg1pEx" role="37wK5m">
                           <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
@@ -2006,6 +1953,12 @@
                         <node concept="37vLTw" id="5UvZVbcVf7G" role="37wK5m">
                           <ref role="3cqZAo" node="5UvZVbcV73J" resolve="customSpot" />
                         </node>
+                        <node concept="1rXfSq" id="1DSb6cvkz8L" role="37wK5m">
+                          <ref role="37wK5l" node="1DSb6cvi0V9" resolve="editorStereotype" />
+                          <node concept="2GrUjf" id="1DSb6cvp_tj" role="37wK5m">
+                            <ref role="2Gs0qQ" node="4LYtwgreQ4" resolve="concept" />
+                          </node>
+                        </node>
                         <node concept="2YIFZM" id="1DSb6cuIEgC" role="37wK5m">
                           <ref role="1Pybhc" node="1DSb6cuBeZC" resolve="NodeLinkNavigator" />
                           <ref role="37wK5l" node="1DSb6cuBeZI" resolve="link" />
@@ -2025,65 +1978,6 @@
                     </node>
                     <node concept="2GrUjf" id="4LYtwgtw3J" role="37wK5m">
                       <ref role="2Gs0qQ" node="4LYtwgreQ4" resolve="concept" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbJ" id="4oxrOke$q9p" role="3cqZAp">
-                  <node concept="1rXfSq" id="4oxrOke$q9q" role="3clFbw">
-                    <ref role="37wK5l" node="4oxrOkeygWg" resolve="hasEditor" />
-                    <node concept="2GrUjf" id="4oxrOkeBCQ2" role="37wK5m">
-                      <ref role="2Gs0qQ" node="4LYtwgreQ4" resolve="concept" />
-                    </node>
-                  </node>
-                  <node concept="3clFbS" id="4oxrOke$q9t" role="3clFbx">
-                    <node concept="3clFbF" id="1DSb6cuK35W" role="3cqZAp">
-                      <node concept="2OqwBi" id="1DSb6cuK3xz" role="3clFbG">
-                        <node concept="37vLTw" id="1DSb6cuK3si" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6H8rSFQVJLX" resolve="fw" />
-                        </node>
-                        <node concept="liA8E" id="1DSb6cuK3x$" role="2OqNvi">
-                          <ref role="37wK5l" to="guwi:~Writer.write(java.lang.String)" resolve="write" />
-                          <node concept="3cpWs3" id="1DSb6cuK3x_" role="37wK5m">
-                            <node concept="3cpWs3" id="1DSb6cuK3xA" role="3uHU7B">
-                              <node concept="3cpWs3" id="1DSb6cuK3xB" role="3uHU7B">
-                                <node concept="3cpWs3" id="1DSb6cuK3xC" role="3uHU7B">
-                                  <node concept="Xl_RD" id="1DSb6cuK3xD" role="3uHU7B">
-                                    <property role="Xl_RC" value="note right of \&quot;" />
-                                  </node>
-                                  <node concept="1rXfSq" id="1DSb6cuK3xE" role="3uHU7w">
-                                    <ref role="37wK5l" node="4LYtwfWs65" resolve="getName" />
-                                    <node concept="2GrUjf" id="1DSb6cuPQMQ" role="37wK5m">
-                                      <ref role="2Gs0qQ" node="4LYtwgreQ4" resolve="concept" />
-                                    </node>
-                                  </node>
-                                </node>
-                                <node concept="Xl_RD" id="1DSb6cuK3xG" role="3uHU7w">
-                                  <property role="Xl_RC" value="\&quot; : [[" />
-                                </node>
-                              </node>
-                              <node concept="2YIFZM" id="1DSb6cuK3D7" role="3uHU7w">
-                                <ref role="1Pybhc" node="1DSb6cuBeZC" resolve="NodeLinkNavigator" />
-                                <ref role="37wK5l" node="1DSb6cuBeZI" resolve="link" />
-                                <node concept="1rXfSq" id="1DSb6cuK3D8" role="37wK5m">
-                                  <ref role="37wK5l" node="4oxrOkeDgiV" resolve="findAspectRoot" />
-                                  <node concept="2GrUjf" id="1DSb6cuPQMR" role="37wK5m">
-                                    <ref role="2Gs0qQ" node="4LYtwgreQ4" resolve="concept" />
-                                  </node>
-                                  <node concept="Xl_RD" id="1DSb6cuK3Da" role="37wK5m">
-                                    <property role="Xl_RC" value="ConceptEditorDeclaration" />
-                                  </node>
-                                  <node concept="Xl_RD" id="1DSb6cuK3Db" role="37wK5m">
-                                    <property role="Xl_RC" value="conceptDeclaration" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="Xl_RD" id="1DSb6cuK3xM" role="3uHU7w">
-                              <property role="Xl_RC" value=" Editor]]\n" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
                     </node>
                   </node>
                 </node>
@@ -9328,6 +9222,85 @@
       </node>
       <node concept="3Tm6S6" id="72NrxrDFE4K" role="1B3o_S" />
       <node concept="3uibUv" id="72NrxrDFE4L" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="1DSb6cvi0V9" role="jymVt">
+      <property role="TrG5h" value="editorStereotype" />
+      <node concept="37vLTG" id="1DSb6cvi0Va" role="3clF46">
+        <property role="TrG5h" value="concept" />
+        <node concept="3uibUv" id="1DSb6cvi0Vb" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="1DSb6cvi0Vc" role="3clF47">
+        <node concept="3clFbJ" id="1DSb6cvi0Vd" role="3cqZAp">
+          <node concept="3fqX7Q" id="1DSb6cvi0Ve" role="3clFbw">
+            <node concept="37vLTw" id="1DSb6cvi0Vf" role="3fr31v">
+              <ref role="3cqZAo" node="72NrxrDjfnq" resolve="renderEditors" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="1DSb6cvi0Vh" role="3clFbx">
+            <node concept="3cpWs6" id="1DSb6cvi0Vi" role="3cqZAp">
+              <node concept="Xl_RD" id="1DSb6cvi0Vj" role="3cqZAk">
+                <property role="Xl_RC" value="" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1DSb6cvi0Vl" role="3cqZAp">
+          <node concept="3cpWsn" id="1DSb6cvi0Vk" role="3cpWs9">
+            <property role="TrG5h" value="editor" />
+            <node concept="3uibUv" id="1DSb6cvi0Vm" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+            <node concept="1rXfSq" id="1DSb6cvi0Vn" role="33vP2m">
+              <ref role="37wK5l" node="4oxrOkeDgiV" resolve="findAspectRoot" />
+              <node concept="37vLTw" id="1DSb6cvi0Vo" role="37wK5m">
+                <ref role="3cqZAo" node="1DSb6cvi0Va" resolve="concept" />
+              </node>
+              <node concept="Xl_RD" id="1DSb6cvi0Vp" role="37wK5m">
+                <property role="Xl_RC" value="ConceptEditorDeclaration" />
+              </node>
+              <node concept="Xl_RD" id="1DSb6cvi0Vq" role="37wK5m">
+                <property role="Xl_RC" value="conceptDeclaration" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="1DSb6cvi0Vr" role="3cqZAp">
+          <node concept="3K4zz7" id="1DSb6cvi0VA" role="3cqZAk">
+            <node concept="3clFbC" id="1DSb6cvi0Vs" role="3K4Cdx">
+              <node concept="37vLTw" id="1DSb6cvi0Vt" role="3uHU7B">
+                <ref role="3cqZAo" node="1DSb6cvi0Vk" resolve="editor" />
+              </node>
+              <node concept="10Nm6u" id="1DSb6cvi0Vu" role="3uHU7w" />
+            </node>
+            <node concept="Xl_RD" id="1DSb6cvi0Vv" role="3K4E3e">
+              <property role="Xl_RC" value="" />
+            </node>
+            <node concept="3cpWs3" id="1DSb6cvi0Vw" role="3K4GZi">
+              <node concept="3cpWs3" id="1DSb6cvi0Vx" role="3uHU7B">
+                <node concept="Xl_RD" id="1DSb6cvi0Vy" role="3uHU7B">
+                  <property role="Xl_RC" value="&lt;&lt;[[" />
+                </node>
+                <node concept="2YIFZM" id="1DSb6cvi15t" role="3uHU7w">
+                  <ref role="1Pybhc" node="1DSb6cuBeZC" resolve="NodeLinkNavigator" />
+                  <ref role="37wK5l" node="1DSb6cuBeZI" resolve="link" />
+                  <node concept="37vLTw" id="1DSb6cvi15u" role="37wK5m">
+                    <ref role="3cqZAo" node="1DSb6cvi0Vk" resolve="editor" />
+                  </node>
+                </node>
+              </node>
+              <node concept="Xl_RD" id="1DSb6cvi0V_" role="3uHU7w">
+                <property role="Xl_RC" value=" Editor]]&gt;&gt;" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="1DSb6cvi0VB" role="1B3o_S" />
+      <node concept="3uibUv" id="1DSb6cvi0VC" role="3clF45">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
     </node>

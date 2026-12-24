@@ -72,6 +72,8 @@ Ordering can be ascending or descending by qualified concept name.
 
 The **Aspects** tab independently controls editor indicators, behavior methods,
 constraint notes, and documentation from concept `DocumentedNodeAnnotation`s.
+Editor indicators appear as clickable `Editor` stereotypes inside class boxes,
+rather than separate notes.
 Click a concept or interface box directly to open its declaration in MPS.
 Displayed editor indicators, behavior methods, and constraint notes also link
 to their corresponding nodes. Links work at every zoom level and after scrolling;

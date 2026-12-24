@@ -8,6 +8,8 @@ The format is *loosely* based on [Keep a Changelog](https://keepachangelog.com/e
 
 ### Changed
 
+- LangVis adds concept-name Jump to navigation, additional language-aspect overlays, automatic deprecation strikethrough, Ctrl/Cmd-click query-seed selection, Ctrl+wheel and platform pinch zoom, five-format diagram exports and selected/all-language statistics reports.
+- LangVis labels its diagram settings toggle Show/Hide Settings to make its expand and collapse behavior explicit.
 - LangVis: make expanded diagram settings taller and keep action buttons visible while scrolling.
 - LangVis serializes diagram rendering and discards superseded requests to prevent overlapping output writes and stale previews.
 - LangVis now offers visual concept queries with All/Any, negation, hierarchy/member/aspect predicates, match explanations, exclusions, and seed selection independent of diagram expansion.

@@ -27,17 +27,19 @@ To build from source, follow the [repository build guide](../../building.md).
    your keymap. The action is available on actual language structure models,
    not arbitrary models whose names end in `.structure`.
 2. The diagram opens in **Language Vis**, on the **Diagram** tab. Use the
-   toolbar to zoom and drag the diagram to pan.
-3. Click **Settings** in the bottom row. Settings start collapsed.
+   toolbar or **Ctrl+wheel** to zoom, and drag the diagram to pan.
+   To locate a displayed concept without filtering, enter part of its name
+   in the top-right field and press **Jump to** or Enter.
+3. Click **Show/Hide Settings** in the bottom row. Settings start collapsed.
 4. To find particular concepts, select the **Query** tab inside Settings,
    click **Add condition**, and inspect the matching concepts.
 5. Leave **Use** checked for the matches you want, then press
    **Apply / Reload** at the top of Settings.
 
 **Where is Query?** Open a structure or concept-context diagram, then follow
-**Language Vis > Diagram > Settings > Query**. Query is a settings tab, not a
-top-level tool-window tab. Module-dependency mode has different settings and
-does not show Query.
+**Language Vis > Diagram > Show/Hide Settings > Query**. Query is a settings
+tab, not a top-level tool-window tab. Module-dependency mode has different
+settings and does not show Query.
 
 To start with one concept instead, right-click its declaration and choose
 **Visualize Concept Context**. Enter a positive maximum traversal depth;
@@ -68,14 +70,28 @@ indicators, behavior methods, constraint notes, and documentation notes also
 link to their corresponding nodes.
 
 Links work after scrolling and at every zoom level. Dragging pans without
-opening a node. Clicking navigates; it does **not** add or remove a query seed.
-Use the Query table's **Use** checkboxes for selection.
+opening or selecting a node. Normal clicks navigate. **Ctrl/Cmd-click** a
+concept header or a property/role declaration to toggle its concept as a
+Query seed. This opens Settings at Query; use **Apply / Reload** to redraw.
+The Query table's **Use** checkboxes remain available for selection.
+
+**Jump to**, at the top right, finds case-insensitive substrings of simple or
+qualified concept names in the displayed diagram. Press Enter or **Jump to**
+to center a matching concept header. Repeat to cycle through the matches;
+the adjacent count shows the current position. Jumping preserves filters,
+the selected seeds, and zoom. It does not navigate to the MPS editor or search
+concepts outside the displayed diagram.
+
+Declarations marked deprecated in MPS are automatically struck through,
+including concept headers and deprecated members/aspect entries. This does
+not require **Attributes** to be enabled. For example, `RemarkStatement` in
+`jetbrains.mps.baseLanguage` is deprecated.
 
 ## Structure settings
 
-Expanding **Settings** gives the controls more vertical space. **Apply / Reload**
-and **Reset filter** stay at the top while the options scroll underneath them.
-Hide Settings again to give that space back to the diagram.
+Clicking **Show/Hide Settings** gives the controls more vertical space.
+**Apply / Reload** and **Reset filter** stay at the top while the options scroll
+underneath them. Click the toggle again to give that space back to the diagram.
 
 The scrollable settings have four tabs: **Query**, **Display**, **Expansion**,
 and **Aspects**. These control different stages:
@@ -174,7 +190,9 @@ Full-depth expansion, especially with inheritors, can produce a large diagram.
 ### Aspects: add implementation detail
 
 Enable any combination of **Editor indicators**, **Behavior methods**,
-**Constraint notes**, and **Documentation/comments**, then apply.
+**Constraint notes**, and **Documentation/comments**, then apply. Additional
+checkboxes expose the other language aspects registered in the running MPS
+installation, rather than a fixed list of four aspects.
 
 Editor indicators appear as clickable `Editor` stereotypes inside class boxes,
 not external notes. Behavior methods appear as linked operations; constraint
@@ -182,11 +200,19 @@ definitions and concept `DocumentedNodeAnnotation` text appear as notes.
 An empty constraints declaration may match a query without producing a note.
 These overlays start disabled and are independent of **Attributes**.
 
+Additional aspect entries associated with a concept appear in the lower
+compartment of its box, with links to their declarations. Aspect contents
+that belong to the language as a whole appear in separate language-wide
+summary notes; they are not presented as members of every concept.
+
 ## Zoom, refresh, and export
 
 The toolbar provides **Reload**, **ZoomIn**, **ZoomOut**, **1:1**, and
 **Maximize**. Maximize fits the diagram to the available viewport; it does not
 maximize the tool window. Scroll or drag to explore a zoomed-in diagram.
+**Ctrl+wheel** zooms around the pointer instead of scrolling. Pinch zoom is
+also supported when the operating system and MPS deliver magnification
+gestures; an ordinary wheel gesture continues to scroll.
 
 Zoom uses the retained SVG and does not rerun PlantUML. Reload regenerates the
 diagram from the current models and settings while retaining the current zoom.
@@ -200,6 +226,15 @@ static image. Export does not depend on preview zoom or display scaling.
 PNG starts at four times the SVG's native width and height; large exports are
 proportionally reduced to stay within 16 million pixels.
 
+The separate **Export...** button saves the displayed diagram as PlantUML
+(`.puml`), Mermaid (`.mmd`), plain text, JSON, or XML. These are diagram-data
+exports, not images. They use the displayed revision's captured source,
+entities, members, and relationships, even if the models change or another
+render finishes while the save dialog is open. PlantUML retains the exact
+source; the other formats translate the visible graph and its labels rather
+than reproducing PlantUML's layout. Mermaid represents arbitrary MPS badges as
+notes because its stereotype annotations accept only identifiers.
+
 Small previews use a cached raster, including on HiDPI displays. At larger
 zoom levels, SVG is painted into the visible region rather than allocating a
 bitmap of the whole diagram. Swing layout limits logical dimensions to one
@@ -209,9 +244,9 @@ PNG pixel limit.
 ## Module dependencies
 
 Right-click a model, choose **Visualize Module Dependencies**, and select a
-loaded module. The Diagram tab switches to dependency mode; click **Settings**
-for its controls. Structure Query/Display/Expansion/Aspects tabs are not shown
-in this mode.
+loaded module. The Diagram tab switches to dependency mode; click
+**Show/Hide Settings** for its controls. Structure
+Query/Display/Expansion/Aspects tabs are not shown in this mode.
 
 Language and solution nodes have distinct colors and labels. Solid **depends**
 links show declared dependencies, including scope and re-export status.
@@ -227,9 +262,9 @@ the limit. Press **Reload** to apply.
 
 Initially the diagram shows direct outgoing relationships of both kinds.
 Turning off both directions or both relationship kinds leaves the selected
-module without expanded neighbors. Zoom, panning, refresh, and snapshot export
-work as for structure diagrams. Run a structure/context action to return to
-structure mode.
+module without expanded neighbors. Zoom, panning, refresh, snapshot export,
+and diagram-data export work as for structure diagrams. Run a structure/context
+action to return to structure mode.
 
 ## Language statistics
 
@@ -253,13 +288,21 @@ dependencies are listed separately.
 selection where possible. Switching back to **Diagram** preserves the existing
 visualization and its settings.
 
+Click **Report...** to save statistics for the selected language or all loaded
+languages as CSV, plain text, JSON, or XML. The all-languages scope includes
+loaded languages hidden by the dropdown's Filter. Reports contain the package
+counts, totals, and external dependencies, rather than the current diagram.
+Collection runs in the background. If a language unloads during collection,
+the failure is reported instead of silently exporting incomplete statistics.
+
 ## Working files and troubleshooting
 
 LangVis writes `mps-metamodel.puml` and `mps-metamodel.svg` in your home
 directory. These are working files overwritten by later renders; use
-**Snapshot...** to keep a copy. You can open the SVG in an external viewer that
-refreshes on file changes. MPS-node navigation is provided by the integrated
-preview; exported MPS-specific hyperlinks are not ordinary web links.
+**Snapshot...** or **Export...** to keep a copy. You can open the SVG in an
+external viewer that refreshes on file changes. MPS-node navigation is provided
+by the integrated preview; exported MPS-specific hyperlinks are not ordinary
+web links.
 
 If a diagram is missing or fails to refresh, inspect the MPS Messages tool
 window. For Graphviz-related errors, check that `dot` is installed and visible

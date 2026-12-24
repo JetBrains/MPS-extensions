@@ -245,6 +245,139 @@
       </node>
       <node concept="15bAme" id="2yFW2a6XNsJ" role="15bAlL">
         <property role="15bAli" value="Po4Z58tnOF/changed" />
+        <node concept="2DRihI" id="1DSb6czVQZx" role="15bAlk">
+          <node concept="3oM_SD" id="1DSb6czVQZz" role="1PaTwD">
+            <property role="3oM_SC" value="LangVis" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZ$" role="1PaTwD">
+            <property role="3oM_SC" value="adds" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZ_" role="1PaTwD">
+            <property role="3oM_SC" value="concept-name" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZA" role="1PaTwD">
+            <property role="3oM_SC" value="Jump" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZB" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZC" role="1PaTwD">
+            <property role="3oM_SC" value="navigation," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZD" role="1PaTwD">
+            <property role="3oM_SC" value="additional" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZE" role="1PaTwD">
+            <property role="3oM_SC" value="language-aspect" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZF" role="1PaTwD">
+            <property role="3oM_SC" value="overlays," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZG" role="1PaTwD">
+            <property role="3oM_SC" value="automatic" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZH" role="1PaTwD">
+            <property role="3oM_SC" value="deprecation" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZI" role="1PaTwD">
+            <property role="3oM_SC" value="strikethrough," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZJ" role="1PaTwD">
+            <property role="3oM_SC" value="Ctrl/Cmd-click" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZK" role="1PaTwD">
+            <property role="3oM_SC" value="query-seed" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZL" role="1PaTwD">
+            <property role="3oM_SC" value="selection," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZM" role="1PaTwD">
+            <property role="3oM_SC" value="Ctrl+wheel" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZN" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZO" role="1PaTwD">
+            <property role="3oM_SC" value="platform" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZP" role="1PaTwD">
+            <property role="3oM_SC" value="pinch" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZQ" role="1PaTwD">
+            <property role="3oM_SC" value="zoom," />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZR" role="1PaTwD">
+            <property role="3oM_SC" value="five-format" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZS" role="1PaTwD">
+            <property role="3oM_SC" value="diagram" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZT" role="1PaTwD">
+            <property role="3oM_SC" value="exports" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZU" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZV" role="1PaTwD">
+            <property role="3oM_SC" value="selected/all-language" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZW" role="1PaTwD">
+            <property role="3oM_SC" value="statistics" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6czVQZX" role="1PaTwD">
+            <property role="3oM_SC" value="reports." />
+          </node>
+        </node>
+        <node concept="2DRihI" id="1DSb6cyWQkF" role="15bAlk">
+          <node concept="3oM_SD" id="1DSb6cyWQkH" role="1PaTwD">
+            <property role="3oM_SC" value="LangVis" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkI" role="1PaTwD">
+            <property role="3oM_SC" value="labels" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkJ" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkK" role="1PaTwD">
+            <property role="3oM_SC" value="diagram" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkL" role="1PaTwD">
+            <property role="3oM_SC" value="settings" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkM" role="1PaTwD">
+            <property role="3oM_SC" value="toggle" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkN" role="1PaTwD">
+            <property role="3oM_SC" value="Show/Hide" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkO" role="1PaTwD">
+            <property role="3oM_SC" value="Settings" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkP" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkQ" role="1PaTwD">
+            <property role="3oM_SC" value="make" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkR" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkS" role="1PaTwD">
+            <property role="3oM_SC" value="expand" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkT" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkU" role="1PaTwD">
+            <property role="3oM_SC" value="collapse" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkV" role="1PaTwD">
+            <property role="3oM_SC" value="behavior" />
+          </node>
+          <node concept="3oM_SD" id="1DSb6cyWQkW" role="1PaTwD">
+            <property role="3oM_SC" value="explicit." />
+          </node>
+        </node>
         <node concept="2DRihI" id="1DSb6cypuMg" role="15bAlk">
           <node concept="3oM_SD" id="1DSb6cypuMi" role="1PaTwD">
             <property role="3oM_SC" value="LangVis:" />

@@ -18,7 +18,7 @@ Semantic Versioning and the changes are simply documented in reverse chronologic
 
 ## Added
 
-- `com.mbeddr.doc.aspect`: Public wrapper method `getDocumentationForConcept` is added to `DocumentationAspectHelper`
+- `com.mbeddr.doc.aspect`: Added `DocumentationAspectHelper.getDocumentationForConcept(SRepository, SAbstractConcept)` to look up the cached documentation node for a concept.
 
 # November 2026
 

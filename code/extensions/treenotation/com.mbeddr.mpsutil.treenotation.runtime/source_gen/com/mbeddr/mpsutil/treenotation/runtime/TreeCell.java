@@ -28,8 +28,11 @@ import jetbrains.mps.util.IterableUtil;
 import jetbrains.mps.baseLanguage.closures.runtime.YieldingIterator;
 import java.util.Iterator;
 import java.awt.geom.Point2D;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.openapi.editor.TextBuilder;
 import jetbrains.mps.editor.runtime.TextBuilderImpl;
+import org.jetbrains.mps.openapi.language.SConcept;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 
 public class TreeCell extends EditorCell_Collection {
   private static final StyleAttribute<Boolean> TRANSPARENT_COLLECTION = StyleAttributes.getInstance().<Boolean>getAttribute("com.mbeddr.mpsutil.treenotation.styles", "tree-transparent-collection");
@@ -117,8 +120,11 @@ public class TreeCell extends EditorCell_Collection {
     checkNotFolded();
     IShape shape = null;
     shape = as_bzqhpc_a0a2a73(child.getStyle().get(INCOMING_SHAPE), IShape.class);
-    if (shape == null && child instanceof TreeCell) {
-      shape = ((TreeCell) child).getIncomingShape();
+    if (shape == null) {
+      TreeCell treeCell = getTreeCell(child);
+      if (treeCell != null) {
+        shape = treeCell.getIncomingShape();
+      }
     }
     if (shape == null) {
       return;
@@ -408,7 +414,7 @@ __switch__:
 
   public EditorCell getChildRoot(EditorCell child) {
     child = ignoreTransparentCollections(child);
-    if (child instanceof TreeCell) {
+    if (isNonFoldedTreeCell(child)) {
       child = ((TreeCell) child).getTreeRoot();
     }
     return child;
@@ -447,10 +453,15 @@ __switch__:
     if (cell instanceof TreeCell) {
       return ((TreeCell) cell);
     }
-    if (cell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection && cell.getStyle().get(TRANSPARENT_COLLECTION)) {
+    if (cell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection) {
+      boolean transparent = cell.getStyle().get(TRANSPARENT_COLLECTION);
+      SNode wrapper = cell.getSNode();
+      if (!(transparent) && (wrapper == null || !(SNodeOperations.isInstanceOf(wrapper, CONCEPTS.NodeAttribute$x2)) || SNodeOperations.getParent(wrapper) == null)) {
+        return null;
+      }
       for (EditorCell child : Sequence.fromIterable(((jetbrains.mps.openapi.editor.cells.EditorCell_Collection) cell))) {
         TreeCell t = getTreeCell(child);
-        if (t != null) {
+        if (t != null && (transparent || SNodeOperations.getParent(wrapper) == t.getSNode())) {
           return t;
         }
       }
@@ -477,5 +488,9 @@ __switch__:
   }
   private static <T> T as_bzqhpc_a0a2a73(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SConcept NodeAttribute$x2 = MetaAdapterFactory.getConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x2eb1ad060897da54L, "jetbrains.mps.lang.core.structure.NodeAttribute");
   }
 }

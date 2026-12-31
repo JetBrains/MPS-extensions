@@ -714,8 +714,9 @@
                               <node concept="3cmrfG" id="3LfhM$GfqDB" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$GfqDC" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xk" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -1427,8 +1428,9 @@
                               <node concept="3cmrfG" id="3LfhM$Gfves" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$Gfvet" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xl" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -2154,8 +2156,9 @@
                               <node concept="3cmrfG" id="3LfhM$Gfvja" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$Gfvjb" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xm" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -2964,8 +2967,9 @@
                               <node concept="3cmrfG" id="3LfhM$Gfvot" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$Gfvou" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xn" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -3677,8 +3681,9 @@
                               <node concept="3cmrfG" id="3LfhM$Gfvt6" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$Gfvt7" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xo" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -4514,8 +4519,9 @@
                               <node concept="3cmrfG" id="3LfhM$Gfvyv" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$Gfvyw" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xp" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -5282,8 +5288,9 @@
                               <node concept="3cmrfG" id="3LfhM$GfvFT" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$GfvFU" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xq" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -6044,8 +6051,9 @@
                               <node concept="3cmrfG" id="3LfhM$GfvKP" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$GfvKQ" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xr" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>
@@ -6765,8 +6773,9 @@
                               <node concept="3cmrfG" id="3LfhM$GfvPx" role="37wK5m">
                                 <property role="3cmrfH" value="480" />
                               </node>
-                              <node concept="3cmrfG" id="3LfhM$GfvPy" role="37wK5m">
-                                <property role="3cmrfH" value="2" />
+                              <node concept="10M0yZ" id="88fW8ui5Xs" role="37wK5m">
+                                <ref role="1PxDUh" to="jan3:~BufferedImage" resolve="BufferedImage" />
+                                <ref role="3cqZAo" to="jan3:~BufferedImage.TYPE_INT_ARGB" resolve="TYPE_INT_ARGB" />
                               </node>
                             </node>
                           </node>

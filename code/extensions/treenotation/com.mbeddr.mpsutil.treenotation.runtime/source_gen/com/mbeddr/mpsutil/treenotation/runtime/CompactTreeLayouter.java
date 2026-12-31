@@ -88,8 +88,10 @@ public class CompactTreeLayouter extends OrthogonalTreeLayouter {
       }
       rootAndFoldBounds.moveTo(tree.getX(), tree.getY());
       rootCell.relayout();
-      foldButton.moveTo(rootAndFoldBounds.getX(), BoundsExtensions.getCenterY(rootAndFoldBounds) - foldButton.getHeight() / 2);
-      foldButton.relayout();
+      if (foldButton != null) {
+        foldButton.moveTo(rootAndFoldBounds.getX(), BoundsExtensions.getCenterY(rootAndFoldBounds) - foldButton.getHeight() / 2);
+        foldButton.relayout();
+      }
     }
 
     IBounds rootBounds = getBounds(rootCell, transposed);

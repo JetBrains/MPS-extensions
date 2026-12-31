@@ -242,6 +242,7 @@
       <modulePath path="$PROJECT_DIR$/treenotation/com.mbeddr.mpsutil.treenotation.sandboxlang/com.mbeddr.mpsutil.treenotation.sandboxlang.mpl" folder="treenotation" />
       <modulePath path="$PROJECT_DIR$/treenotation/com.mbeddr.mpsutil.treenotation.styles/com.mbeddr.mpsutil.treenotation.styles.mpl" folder="treenotation" />
       <modulePath path="$PROJECT_DIR$/treenotation/com.mbeddr.mpsutil.treenotation/com.mbeddr.mpsutil.treenotation.mpl" folder="treenotation" />
+      <modulePath path="$PROJECT_DIR$/treenotation/solutions/com.jetbrains.mpsext.treenotation.test/com.jetbrains.mpsext.treenotation.test.msd" folder="treenotation" />
       <modulePath path="$PROJECT_DIR$/utils/solutions/de.itemis.mps.noderversioning.sandbox/de.itemis.mps.noderversioning.sandbox.msd" folder="nodeversioning" />
       <modulePath path="$PROJECT_DIR$/utils/solutions/de.itemis.mps.utils.serializer.xml/de.itemis.mps.utils.serializer.xml.msd" folder="utils" />
       <modulePath path="$PROJECT_DIR$/viewmodel/languages/com.jetbrains.mpsext.viewmodel.storage/com.jetbrains.mpsext.viewmodel.storage.mpl" folder="viewmodel" />
@@ -276,3 +277,4 @@
     </projectModules>
   </component>
 </project>
+

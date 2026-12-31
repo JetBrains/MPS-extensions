@@ -4,6 +4,7 @@ package com.mbeddr.mpsutil.treenotation.runtime;
 
 import jetbrains.mps.nodeEditor.cellLayout.AbstractCellLayout;
 import jetbrains.mps.openapi.editor.cells.EditorCell_Collection;
+import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Horizontal;
 import jetbrains.mps.openapi.editor.TextBuilder;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.editor.runtime.TextBuilderImpl;
@@ -13,7 +14,11 @@ public class TreeCellLayout extends AbstractCellLayout {
 
   @Override
   public void doLayout(EditorCell_Collection collection) {
-    TreeCell tree = ((TreeCell) collection);
+    final TreeCell tree = ((TreeCell) collection);
+    if (tree.isCollapsed()) {
+      new CellLayout_Horizontal().doLayout(collection);
+      return;
+    }
     if (tree.isTreeCollapsed()) {
       tree.getTreeLayouter().layoutCollapsed();
       return;
@@ -22,7 +27,7 @@ public class TreeCellLayout extends AbstractCellLayout {
     collection.setWidth(0);
     collection.setHeight(0);
 
-    tree.getTreeLayouter().layout();
+    tree.getContext().getRepository().getModelAccess().runReadAction(() -> tree.getTreeLayouter().layout());
   }
 
   @Override

@@ -107,13 +107,13 @@ public class TreeCell extends EditorCell_Collection {
   }
 
   @Override
-  protected void paintContent(Graphics g, ParentSettings settings) {
+  protected void paintContent(final Graphics g, ParentSettings settings) {
     super.paintContent(g, settings);
-    if (isTreeCollapsed()) {
+    if (isCollapsed() || isTreeCollapsed()) {
       return;
     }
 
-    getTreeLayouter().paintLines(((Graphics2D) g));
+    getContext().getRepository().getModelAccess().runReadAction(() -> getTreeLayouter().paintLines(((Graphics2D) g)));
   }
 
   protected void drawChildIncomingShape(Graphics2D _g, EditorCell child, Line2D line) {
@@ -123,7 +123,10 @@ public class TreeCell extends EditorCell_Collection {
     if (shape == null) {
       TreeCell treeCell = getTreeCell(child);
       if (treeCell != null) {
-        shape = treeCell.getIncomingShape();
+        shape = as_bzqhpc_a0a0a1a3a73(treeCell.getStyle().get(INCOMING_SHAPE), IShape.class);
+        if (shape == null) {
+          shape = treeCell.getIncomingShape();
+        }
       }
     }
     if (shape == null) {
@@ -376,13 +379,19 @@ __switch__:
   }
 
   protected <T> T getStyleForChild(EditorCell child, StyleAttribute<T> attribute) {
+    // Call inside a model read action to resolve annotated children.
     if (child.getStyle().isSpecified(attribute)) {
       return child.getStyle().get(attribute);
     }
-    if (isNonFoldedTreeCell(child)) {
-      TreeCell childTree = ((TreeCell) child);
-      if (childTree.getTreeRoot().getStyle().isSpecified(attribute)) {
-        return childTree.getTreeRoot().getStyle().get(attribute);
+    TreeCell childTree = getTreeCell(child);
+    if (childTree != null) {
+      if (childTree.getStyle().isSpecified(attribute)) {
+        return childTree.getStyle().get(attribute);
+      }
+      if (isNonFoldedTreeCell(childTree)) {
+        if (childTree.getTreeRoot().getStyle().isSpecified(attribute)) {
+          return childTree.getTreeRoot().getStyle().get(attribute);
+        }
       }
     }
     for (EditorCell intermediate = child.getParent(); intermediate != null && intermediate != this; intermediate = intermediate.getParent()) {
@@ -450,18 +459,26 @@ __switch__:
   }
 
   public TreeCell getTreeCell(EditorCell cell) {
+    // Call inside a model read action to traverse attribute parents.
     if (cell instanceof TreeCell) {
       return ((TreeCell) cell);
     }
     if (cell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection) {
       boolean transparent = cell.getStyle().get(TRANSPARENT_COLLECTION);
       SNode wrapper = cell.getSNode();
-      if (!(transparent) && (wrapper == null || !(SNodeOperations.isInstanceOf(wrapper, CONCEPTS.NodeAttribute$x2)) || SNodeOperations.getParent(wrapper) == null)) {
-        return null;
+      SNode attributed = null;
+      if (!(transparent)) {
+        attributed = wrapper;
+        while (attributed != null && SNodeOperations.isInstanceOf(attributed, CONCEPTS.NodeAttribute$x2)) {
+          attributed = SNodeOperations.getParent(attributed);
+        }
+        if (attributed == wrapper || attributed == null) {
+          return null;
+        }
       }
       for (EditorCell child : Sequence.fromIterable(((jetbrains.mps.openapi.editor.cells.EditorCell_Collection) cell))) {
         TreeCell t = getTreeCell(child);
-        if (t != null && (transparent || SNodeOperations.getParent(wrapper) == t.getSNode())) {
+        if (t != null && (transparent || attributed == t.getSNode())) {
           return t;
         }
       }
@@ -487,6 +504,9 @@ __switch__:
     return null;
   }
   private static <T> T as_bzqhpc_a0a2a73(Object o, Class<T> type) {
+    return (type.isInstance(o) ? (T) o : null);
+  }
+  private static <T> T as_bzqhpc_a0a0a1a3a73(Object o, Class<T> type) {
     return (type.isInstance(o) ? (T) o : null);
   }
 

@@ -9656,6 +9656,41 @@
             <ref role="3bR37D" node="5kBF9y1Ckf7" resolve="com.jetbrains.mpsext.langvis.plantuml" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1DSb6cyTWrb" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWrc" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4X" resolve="jetbrains.mps.lang.editor" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWrd" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWre" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4x" resolve="jetbrains.mps.lang.constraints" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWrf" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWrg" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4p" resolve="jetbrains.mps.lang.behavior" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWDX" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWDY" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L6C" resolve="jetbrains.mps.lang.generator" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWDZ" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWE0" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4j" resolve="jetbrains.mps.lang.actions" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWE1" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWE2" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KZG" resolve="jetbrains.mps.baseLanguage.closures" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWE3" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWE4" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KYb" resolve="jetbrains.mps.baseLanguage" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="5kBF9y1Ckf7" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -28335,6 +28370,16 @@
         <node concept="1SiIV0" id="5kBF9y1oha8" role="3bR37C">
           <node concept="3bR9La" id="5kBF9y1oha9" role="1SiIV1">
             <ref role="3bR37D" node="5kBF9y1og9G" resolve="com.jetbrains.mpsext.langvis.testdata" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWrh" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWri" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4X" resolve="jetbrains.mps.lang.editor" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1DSb6cyTWrl" role="3bR37C">
+          <node concept="3bR9La" id="1DSb6cyTWrm" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L4p" resolve="jetbrains.mps.lang.behavior" />
           </node>
         </node>
       </node>

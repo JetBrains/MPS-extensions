@@ -22361,6 +22361,114 @@
         </node>
       </node>
     </node>
+    <node concept="2G$12M" id="2GgBVF2KY_v" role="3989C9">
+      <property role="TrG5h" value="treenotation-tests" />
+      <node concept="1E1JtA" id="2GgBVF2KY_w" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.jetbrains.mpsext.treenotation.test" />
+        <property role="3LESm3" value="709391ac-a73a-4de8-82d8-2d3df4ad7f23" />
+        <property role="aoJFB" value="eYcmk9QOlj/sources_and_tests" />
+        <node concept="398BVA" id="2GgBVF2KY_x" role="3LF7KH">
+          <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+          <node concept="2Ry0Ak" id="2GgBVF2KY_y" role="iGT6I">
+            <property role="2Ry0Am" value="treenotation" />
+            <node concept="2Ry0Ak" id="2GgBVF2KY_z" role="2Ry0An">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="2GgBVF2KY_$" role="2Ry0An">
+                <property role="2Ry0Am" value="com.jetbrains.mpsext.treenotation.test" />
+                <node concept="2Ry0Ak" id="2GgBVF2KY__" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.jetbrains.mpsext.treenotation.test.msd" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KY_C" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KY_D" role="1SiIV1">
+            <ref role="3bR37D" node="2jlBy7bQp6P" resolve="com.mbeddr.mpsutil.treenotation.runtime" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="2GgBVF2KY_E" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="2GgBVF2KY_F" role="1HemKq">
+            <node concept="398BVA" id="2GgBVF2KY_G" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="2GgBVF2KY_H" role="iGT6I">
+                <property role="2Ry0Am" value="treenotation" />
+                <node concept="2Ry0Ak" id="2GgBVF2KY_I" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="2GgBVF2KY_J" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.jetbrains.mpsext.treenotation.test" />
+                    <node concept="2Ry0Ak" id="2GgBVF2KY_K" role="2Ry0An">
+                      <property role="2Ry0Am" value="models" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="2GgBVF2KY_L" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="2GgBVF2KY_M" role="3bR31x">
+          <node concept="3LXTmp" id="2GgBVF2KY_N" role="3rtmxm">
+            <node concept="3qWCbU" id="2GgBVF2KY_O" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="2GgBVF2KY_P" role="3LXTmr">
+              <ref role="398BVh" node="PE3B26neqW" resolve="extensions.code" />
+              <node concept="2Ry0Ak" id="2GgBVF2KY_Q" role="iGT6I">
+                <property role="2Ry0Am" value="treenotation" />
+                <node concept="2Ry0Ak" id="2GgBVF2KY_R" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="2GgBVF2KY_S" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.jetbrains.mpsext.treenotation.test" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KY_V" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KY_W" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KY_X" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KY_Y" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KY_Z" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KYA0" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KYA1" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KYA2" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KYA3" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KYA4" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KYA5" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KYA6" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:3MI1gu0QouH" resolve="jetbrains.mps.editor.runtime" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="2GgBVF2KYA7" role="3bR37C">
+          <node concept="3bR9La" id="2GgBVF2KYA8" role="1SiIV1">
+            <ref role="3bR37D" node="2jlBy7bQtz0" resolve="com.mbeddr.mpsutil.treenotation.styles" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2G$12M" id="7NiuBZ$hZTs" role="3989C9">
       <property role="TrG5h" value="pagination-tests" />
       <node concept="1E1JtA" id="7NiuBZ$i0jE" role="2G$12L">
@@ -27571,6 +27679,9 @@
       <node concept="L2wRC" id="7g5FWGK132j" role="39821P">
         <ref role="L2wRA" node="7g5FWGK0Kzy" resolve="test.org.modelix.model.mpsadapters" />
       </node>
+      <node concept="L2wRC" id="2GgBVF2KY_T" role="39821P">
+        <ref role="L2wRA" node="2GgBVF2KY_w" resolve="com.jetbrains.mpsext.treenotation.test" />
+      </node>
       <node concept="L2wRC" id="7NiuBZ$i0Mf" role="39821P">
         <ref role="L2wRA" node="7NiuBZ$i0jE" resolve="de.itemis.mps.editor.pagination.test" />
       </node>
@@ -27722,6 +27833,9 @@
       </node>
       <node concept="22LTRM" id="7g5FWGK131$" role="22LTRK">
         <ref role="22LTRN" node="7g5FWGK0Kzy" resolve="test.org.modelix.model.mpsadapters" />
+      </node>
+      <node concept="22LTRM" id="2GgBVF2KY_U" role="22LTRK">
+        <ref role="22LTRN" node="2GgBVF2KY_w" resolve="com.jetbrains.mpsext.treenotation.test" />
       </node>
       <node concept="22LTRM" id="7NiuBZ$i0Ql" role="22LTRK">
         <ref role="22LTRN" node="7NiuBZ$i0jE" resolve="de.itemis.mps.editor.pagination.test" />

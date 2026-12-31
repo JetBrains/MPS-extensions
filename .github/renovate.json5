@@ -12,7 +12,7 @@
 
   "packageRules": [
     {
-      "matchPackageNames": ["download-jbr:download-jbr.gradle.plugin", "de.itemis.mps.gradle.common:de.itemis.mps.gradle.common.gradle.plugin"],
+      "matchPackageNames": ["de.itemis.mps.gradle.common:de.itemis.mps.gradle.common.gradle.plugin"],
       "groupName": "mps-gradle-plugin",
       "allowedVersions": "< 2.0"
     },
@@ -119,15 +119,29 @@
     },
 
     {
-      // MPS:
-      // - schedule updates at any time
-      // - merge PRs on Wednesday morning
-      // - do not require dashboard approval (since versions are branch-specific)
-      "matchPackageNames": ["com.jetbrains:mps", "com.jetbrains.mps:mps-prerelease"],
+      // MPS and itemis artifacts are only published to itemis Nexus; avoid querying Maven Central for them
+      "matchPackageNames": ["com.jetbrains:mps", "com.jetbrains.mps:*", "de.itemis.mps*"],
+      "registryUrls": ["https://artifacts.itemis.cloud/repository/maven-mps/"]
+    },
+
+    {
+      // Released MPS patches: open and auto-merge anytime (versions are branch-specific)
+      "matchPackageNames": ["com.jetbrains:mps"],
       "schedule": ["at any time"],
       "automerge": true,
-      "platformAutomerge": false,
-      "automergeSchedule": "* 4-6 * * 3",
+      "platformAutomerge": true,
+      "dependencyDashboardApproval": false
+    },
+
+    {
+      // MPS prereleases: open once a week and let GitHub auto-merge when CI passes.
+      // minimumReleaseAge prevents a JetBrains build triggered by Wednesday's merge
+      // from being picked up again during the same Wednesday window.
+      "matchPackageNames": ["com.jetbrains.mps:mps-prerelease"],
+      "schedule": ["* * * * 3"],
+      "minimumReleaseAge": "1 day",
+      "automerge": true,
+      "platformAutomerge": true,
       "dependencyDashboardApproval": false
     }
   ]

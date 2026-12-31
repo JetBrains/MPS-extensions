@@ -14,9 +14,8 @@ import java.util.concurrent.atomic.AtomicInteger;
 import jetbrains.mps.ide.ThreadUtils;
 import jetbrains.mps.editor.runtime.HeadlessEditorComponent;
 import com.mbeddr.mpsutil.treenotation.runtime.TreeCell;
-import org.jetbrains.mps.openapi.model.SModel;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.junit.Assert;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
 import com.mbeddr.mpsutil.treenotation.runtime.IShape;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
@@ -92,8 +91,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("direct: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("direct: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("direct: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -107,7 +105,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(childTree);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -134,8 +132,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("annotated: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("annotated: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("annotated: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -152,7 +149,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -179,8 +176,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("compactAnnotated: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("compactAnnotated: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("compactAnnotated: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -198,7 +194,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -225,11 +221,9 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("stacked: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("stacked: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("stacked: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
-            final SModel childDocumentationModel = SNodeOperations.getModel(getAnnotatedNode("childDocumentation"));
-            Assert.assertNotNull("stacked: childDocumentation must be attached to a repository", childDocumentationModel.getRepository());
+            Assert.assertNotNull("stacked: childDocumentation must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childDocumentation")).getRepository());
             Assert.assertSame("stacked: childDocumentation must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childDocumentation")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -249,7 +243,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(outer);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -276,8 +270,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("unrelatedOnly: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("unrelatedOnly: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("unrelatedOnly: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -294,7 +287,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -321,8 +314,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("unrelatedBeforeChild: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("unrelatedBeforeChild: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("unrelatedBeforeChild: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -344,7 +336,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -371,8 +363,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("explicitOverride: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("explicitOverride: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("explicitOverride: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -391,7 +382,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -418,8 +409,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("folded: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("folded: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("folded: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -439,7 +429,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             parentTree.setTreeChildren(children);
             Assert.assertSame("folded: folded endpoint must be the child itself", childTree, parentTree.getChildRoot(wrapper));
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);
@@ -466,8 +456,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
         myProject.getRepository().getModelAccess().executeCommand(() -> editor[0] = new HeadlessEditorComponent(myProject.getRepository()));
         try {
           myProject.getRepository().getModelAccess().executeCommand(() -> {
-            final SModel childCommentModel = SNodeOperations.getModel(getAnnotatedNode("childComment"));
-            Assert.assertNotNull("childStyle: childComment must be attached to a repository", childCommentModel.getRepository());
+            Assert.assertNotNull("childStyle: childComment must be attached to a repository", SNodeOperations.getModel(getAnnotatedNode("childComment")).getRepository());
             Assert.assertSame("childStyle: childComment must annotate the child", getAnnotatedNode("childNode"), SNodeOperations.getParent(getAnnotatedNode("childComment")));
             final TreeCell parentTree = new TreeCell(editor[0].getEditorContext(), getAnnotatedNode("otherNode"));
             parentTree.setTreeRoot(new EditorCell_Constant(editor[0].getEditorContext(), getAnnotatedNode("otherNode"), "parentTree"));
@@ -484,7 +473,7 @@ public class TreeIncomingShapeTest_Test extends BaseTransformationTest {
             children.addEditorCell(wrapper);
             parentTree.setTreeChildren(children);
           });
-          final BufferedImage image = new BufferedImage(640, 480, 2);
+          final BufferedImage image = new BufferedImage(640, 480, BufferedImage.TYPE_INT_ARGB);
           final Graphics2D canvas = image.createGraphics();
           try {
             canvas.setClip(0, 0, 640, 480);

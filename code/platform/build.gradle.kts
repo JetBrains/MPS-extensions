@@ -6,7 +6,7 @@ import de.itemis.mps.gradle.tasks.Remigrate
 import javax.xml.parsers.DocumentBuilderFactory
 
 plugins {
-    id("com.specificlanguages.mps") version "2.1.2"
+    id("com.specificlanguages.mps") version "3.0.0-pre.1"
     id("de.itemis.mps.gradle.common")
     id("buildlogic.versioning")
     id("buildlogic.maven-publishing")

@@ -17,7 +17,7 @@ plugins {
     id("de.itemis.mps.gradle.launcher")
     id("org.cyclonedx.bom") version "3.6.1"
 
-    id("com.specificlanguages.mps") version "2.1.2"
+    id("com.specificlanguages.mps") version "3.0.0-pre.1"
 }
 
 group = "de.itemis.mps"

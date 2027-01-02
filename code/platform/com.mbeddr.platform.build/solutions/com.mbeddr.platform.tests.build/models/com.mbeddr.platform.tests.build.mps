@@ -165,9 +165,6 @@
     <property role="TrG5h" value="com.mbeddr.platform.ts.tests.build" />
     <property role="2DA0ip" value="../../../build/generated" />
     <property role="turDy" value="build-ts-tests.xml" />
-    <node concept="398rNT" id="5ueaxoTn61l" role="1l3spd">
-      <property role="TrG5h" value="artifacts.root" />
-    </node>
     <node concept="2_Ic$z" id="2tUvrc9VMMN" role="3989C9">
       <property role="2_GNG2" value="2048" />
       <property role="TZNOO" value="1.8" />
@@ -241,9 +238,21 @@
     <node concept="398rNT" id="6RmoJr9td1v" role="1l3spd">
       <property role="TrG5h" value="platform.artifacts" />
       <node concept="398BVA" id="5ueaxoTpkOW" role="398pKh">
-        <ref role="398BVh" node="5ueaxoTn61l" resolve="artifacts.root" />
-        <node concept="2Ry0Ak" id="5ueaxoTpkOX" role="iGT6I">
-          <property role="2Ry0Am" value="com.mbeddr.platform" />
+        <ref role="398BVh" node="7eF9rfAnzU3" resolve="project.root" />
+        <node concept="2Ry0Ak" id="6dXZbGYPVj0" role="iGT6I">
+          <property role="2Ry0Am" value="code" />
+          <node concept="2Ry0Ak" id="6dXZbGYPVj1" role="2Ry0An">
+            <property role="2Ry0Am" value="platform" />
+            <node concept="2Ry0Ak" id="6dXZbGYPVj2" role="2Ry0An">
+              <property role="2Ry0Am" value="build" />
+              <node concept="2Ry0Ak" id="6dXZbGYPVj3" role="2Ry0An">
+                <property role="2Ry0Am" value="artifacts" />
+                <node concept="2Ry0Ak" id="6dXZbGYPVj4" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.mbeddr.platform" />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
       </node>
     </node>
@@ -3141,9 +3150,6 @@
     <node concept="398rNT" id="E0fxGqls69" role="1l3spd">
       <property role="TrG5h" value="mps.home" />
     </node>
-    <node concept="398rNT" id="E0fxGqls73" role="1l3spd">
-      <property role="TrG5h" value="artifacts.root" />
-    </node>
     <node concept="398rNT" id="E0fxGqls7d" role="1l3spd">
       <property role="TrG5h" value="project.root" />
       <node concept="55IIr" id="E0fxGqls7e" role="398pKh">
@@ -3206,9 +3212,21 @@
     <node concept="2sgV4H" id="E0fxGqls5r" role="1l3spa">
       <ref role="1l3spb" to="al5i:3AVJcIMlF8l" resolve="com.mbeddr.platform" />
       <node concept="398BVA" id="4xZxQlOFM87" role="2JcizS">
-        <ref role="398BVh" node="E0fxGqls73" resolve="artifacts.root" />
-        <node concept="2Ry0Ak" id="4xZxQlOFM88" role="iGT6I">
-          <property role="2Ry0Am" value="com.mbeddr.platform" />
+        <ref role="398BVh" node="E0fxGqls7d" resolve="project.root" />
+        <node concept="2Ry0Ak" id="6dXZbGYPVj5" role="iGT6I">
+          <property role="2Ry0Am" value="code" />
+          <node concept="2Ry0Ak" id="6dXZbGYPVj6" role="2Ry0An">
+            <property role="2Ry0Am" value="platform" />
+            <node concept="2Ry0Ak" id="6dXZbGYPVj7" role="2Ry0An">
+              <property role="2Ry0Am" value="build" />
+              <node concept="2Ry0Ak" id="6dXZbGYPVj8" role="2Ry0An">
+                <property role="2Ry0Am" value="artifacts" />
+                <node concept="2Ry0Ak" id="6dXZbGYPVj9" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.mbeddr.platform" />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
       </node>
     </node>

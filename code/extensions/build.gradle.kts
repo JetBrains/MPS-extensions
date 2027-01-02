@@ -8,7 +8,6 @@ import de.itemis.mps.gradle.tasks.MpsMigrate
 import de.itemis.mps.gradle.tasks.Remigrate
 import groovy.xml.XmlSlurper
 import groovy.xml.slurpersupport.GPathResult
-import java.util.*
 
 plugins {
     id("de.itemis.mps.gradle.common")
@@ -187,11 +186,9 @@ val tests by mpsBuilds.creating(TestBuild::class) {
     }
 }
 
-val buildDate = Date().toString()
 val antVersionProperties: Map<String, String> by extra
 
 tasks.withType<RunAnt>().configureEach {
-    valueProperties.put("buildDate", buildDate)
     valueProperties.putAll(antVersionProperties)
 }
 

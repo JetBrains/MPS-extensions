@@ -60,8 +60,6 @@ providers.gradleProperty("mpsHomeDir").orNull?.let { mpsHomeDir ->
     mpsDefaults.mpsHome = rootProject.layout.projectDirectory.dir(mpsHomeDir)
 }
 
-mpsDefaults.pathVariables.put("artifacts.root", artifactsDirectory.map { it.asFile })
-
 tasks.withType<RunAnt>().configureEach {
     valueProperties.putAll(antVersionProperties)
 }

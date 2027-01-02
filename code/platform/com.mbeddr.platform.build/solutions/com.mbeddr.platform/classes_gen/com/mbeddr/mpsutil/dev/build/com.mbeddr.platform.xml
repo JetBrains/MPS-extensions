@@ -6,9 +6,8 @@
   <property name="project.root" location="${basedir}/../../../../" />
   <property name="mps.home" location="" />
   <property name="platform_lib" location="${mps.home}/lib" />
-  <property name="artifacts.root" location="${project.root}/artifacts" />
   <property name="dependencies.root" location="${project.root}/code/platform/build/dependencies" />
-  <property name="artifacts.actionsfilter" location="${artifacts.root}/com.mbeddr.mpsutil.actionsfilter" />
+  <property name="artifacts.actionsfilter" location="${project.root}/code/platform/build/artifacts/com.mbeddr.mpsutil.actionsfilter" />
   <property name="mpsutil" location="${project.root}/code/platform/com.mbeddr.mpsutil" />
   <property name="mbeddr.doc" location="${project.root}/code/platform/com.mbeddr.doc" />
   <property name="mbeddr.doc.aspect" location="${project.root}/code/platform/com.mbeddr.doc.aspect" />
@@ -16211,7 +16210,6 @@
       <macro name="project.root" path="${project.root}" />
       <macro name="mps.home" path="${mps.home}" />
       <macro name="platform_lib" path="${platform_lib}" />
-      <macro name="artifacts.root" path="${artifacts.root}" />
       <macro name="dependencies.root" path="${dependencies.root}" />
       <macro name="artifacts.actionsfilter" path="${artifacts.actionsfilter}" />
       <macro name="mpsutil" path="${mpsutil}" />
